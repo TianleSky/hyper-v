@@ -1,0 +1,47 @@
+2026-12-10 01:20:37 INFO  (LoggingInitialization) Using log config file: jar:file:/D:/Tools/AI/Msrc/lab/tools/re-suite/ghidra-home/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-10 01:20:37 INFO  (LoggingInitialization) Using log file: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\storvsp.sys\work\pass3_log.txt  
+2026-12-10 01:20:37 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-10 01:20:37 INFO  (Preferences) Loading user preferences: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences  
+2026-12-10 01:20:37 INFO  (ClassSearcher) Searching for classes...  
+2026-12-10 01:20:38 INFO  (ClassSearcher) Class search complete (816 ms)  
+2026-12-10 01:20:38 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-10 01:20:38 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-10 01:20:38 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-12-10 01:20:38 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-12-10 01:20:38 INFO  (AnalyzeHeadless) Headless startup complete (2076 ms)  
+2026-12-10 01:20:38 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-12-10 01:20:39 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\storvsp.sys\work
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts  
+2026-12-10 01:20:39 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-12-10 01:20:39 INFO  (HeadlessAnalyzer) Opening existing project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\storvsp.sys\ghidra-proj\HVEntry  
+2026-12-10 01:20:39 INFO  (HeadlessProject) Opening project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\storvsp.sys\ghidra-proj\HVEntry  
+2026-12-10 01:20:40 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /storvsp.sys  
+2026-12-10 01:20:40 INFO  (HeadlessAnalyzer) REPORT: Execute script: DumpStateTable.java   
+2026-12-10 01:20:42 INFO  (HeadlessAnalyzer) SCRIPT: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\storvsp.sys\work\DumpStateTable.java  
+2026-12-10 01:20:42 INFO  (GhidraScript) DumpStateTable.java> DumpStateTable done  
+2026-12-10 01:20:42 INFO  (HeadlessAnalyzer) REPORT: Execute script: Decomp.java 'APPEND' '140005160' '14000be20' '14000be40' '14000be60' '14000be80' '14002b010' '14000c01c'   
+2026-12-10 01:20:42 INFO  (HeadlessAnalyzer) SCRIPT: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\storvsp.sys\work\Decomp.java  
+2026-12-10 01:20:42 INFO  (GhidraScript) Decomp.java> Decomp done -> work\decomp_out.txt  
+2026-12-10 01:20:42 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /storvsp.sys  

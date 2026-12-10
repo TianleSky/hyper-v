@@ -1,0 +1,27 @@
+SYMBOL ProtocolStateTable @ 14001d000
+STATE[0][0] 14001d000 -> VStorProtocolUninitialized@14000c1d0
+STATE[0][1] 14001d008 -> (0 or non-image: 100000000)
+STATE[0][2] 14001d010 -> (0 or non-image: d0000000d)
+STATE[0][3] 14001d018 -> (0 or non-image: d0000000d)
+STATE[1][0] 14001d020 -> (0 or non-image: 0)
+STATE[1][1] 14001d028 -> (0 or non-image: d00000000)
+STATE[1][2] 14001d030 -> (0 or non-image: d00000002)
+STATE[1][3] 14001d038 -> (0 or non-image: d0000000d)
+STATE[2][0] 14001d040 -> VStorProtocolVersionRequested@14000c1f0
+STATE[2][1] 14001d048 -> (0 or non-image: d00000000)
+STATE[2][2] 14001d050 -> (0 or non-image: d0000000d)
+STATE[2][3] 14001d058 -> (0 or non-image: d0000000d)
+STATE[3][0] 14001d060 -> (0 or non-image: 0)
+STATE[3][1] 14001d068 -> (0 or non-image: d00000000)
+STATE[3][2] 14001d070 -> (0 or non-image: 40000000d)
+STATE[3][3] 14001d078 -> (0 or non-image: d0000000d)
+STATE[4][0] 14001d080 -> VStorProtocolPropertiesQueried@14000bf70
+STATE[4][1] 14001d088 -> (0 or non-image: d00000000)
+STATE[4][2] 14001d090 -> (0 or non-image: d0000000d)
+STATE[4][3] 14001d098 -> (0 or non-image: d00000005)
+STATE[5][0] 14001d0a0 -> (0 or non-image: 0)
+STATE[5][1] 14001d0a8 -> (0 or non-image: d00000000)
+STATE[5][2] 14001d0b0 -> (0 or non-image: d0000000d)
+STATE[5][3] 14001d0b8 -> (0 or non-image: 60000000d)
+TRANSITION TABLE @ 14001d008 (dwords):
+0 1 13 13 13 13 0 0 0 13 2 13 13 13 1073791472 1 0 13 13 13 13 13 0 0 0 13 13 4 13 13 1073790832 1 0 13 13 13 5 13 0 0 0 13 13 13 13 6 1073790736 1 0 13 13 13 13 13 0 0 0 13 13 8 13 13 1073790832 1 

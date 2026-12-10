@@ -1,0 +1,933 @@
+
+
+////////// DriverEntry @ 14003003c (asked 0x14003003c) //////////
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+ulonglong DriverEntry(undefined8 param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  ulonglong uVar3;
+  ulonglong uVar4;
+  undefined1 auStack_1b8 [32];
+  undefined4 *local_198;
+  undefined8 *local_190;
+  undefined4 local_178;
+  undefined4 local_174;
+  code *local_170;
+  code *local_168;
+  undefined4 local_160;
+  undefined4 local_15c;
+  undefined8 local_158 [2];
+  undefined4 local_148;
+  uint local_144;
+  uint local_140;
+  ulonglong local_28;
+  
+  local_28 = __security_cookie ^ (ulonglong)auStack_1b8;
+  local_174 = 0;
+  local_160 = 0;
+  local_158[0] = 0;
+  wil_InitializeFeatureStaging();
+  memset(&local_144,0,0x110);
+  local_148 = 0x114;
+  iVar1 = RtlGetVersion(&local_148);
+  if ((-1 < iVar1) && ((6 < local_144 || ((local_144 == 6 && (1 < local_140)))))) {
+    ExDefaultMdlProtection = 0x40000000;
+  }
+  _WPP_MAIN_CB = 0;
+  DAT_140020be8 = &WPP_ThisDir_CTLGUID_VMBusDriverTraceGuid;
+  DAT_140020bf0 = 0;
+  _DAT_140020c00 = 0;
+  _DAT_140020c08 = 1;
+  WppLoadTracingSupport();
+  _DAT_140020c00 = 0;
+  WppInitKm();
+  McGenEventRegister_EtwRegister();
+  InitializeTelemetryAssertsKMByDriverObject(param_1);
+  local_174 = 0;
+  local_160 = 0;
+  if (WdfClientVersionHigherThanFramework == '\0') {
+    local_178 = 0x20;
+  }
+  else if (WdfStructureCount < 0x19) {
+    local_178 = 0xffffffff;
+  }
+  else {
+    local_178 = *(undefined4 *)(WdfStructures + 0xc0);
+  }
+  local_15c = 0x57756256;
+  local_170 = RootDeviceAdd;
+  local_190 = local_158;
+  local_168 = VmBusDriverUnload;
+  local_198 = &local_178;
+  uVar2 = (**(code **)(WdfFunctions_01033 + 0x3a0))(WdfDriverGlobals,param_1,param_2,0);
+  uVar4 = (ulonglong)uVar2;
+  if ((int)uVar2 < 0) {
+    if ((((undefined **)WPP_GLOBAL_Control != &WPP_GLOBAL_Control) &&
+        ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 1) != 0)) && (1 < (byte)WPP_GLOBAL_Control[0x29]))
+    {
+      WPP_SF_d(*(undefined8 *)(WPP_GLOBAL_Control + 0x18),10,
+               &WPP_9e459d95b5f83e526cd0ff3b047e831b_Traceguids,uVar2);
+    }
+  }
+  else {
+    uVar3 = InstanceInitializeNuma();
+    uVar4 = uVar3 & 0xffffffff;
+    if (-1 < (int)uVar3) {
+      _CrashLock = 1;
+      _DAT_140020948 = 0;
+      _DAT_140020950 = 0;
+      KeInitializeEvent(&DAT_140020958,1);
+      CrashChannels = &CrashChannels;
+      DAT_140020b18 = &CrashChannels;
+      return 0;
+    }
+  }
+  VmBusDriverCleanup();
+  return uVar4;
+}
+
+
+
+////////// ChReceiveChannelMessage @ 140011d08 (asked 0x140011d08) //////////
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+undefined8
+ChReceiveChannelMessage(longlong param_1,int *param_2,undefined8 param_3,undefined8 param_4)
+
+{
+  int iVar1;
+  char cVar2;
+  bool bVar3;
+  int *piVar4;
+  uint uVar5;
+  undefined8 uVar6;
+  
+  piVar4 = param_2;
+  uVar6 = param_3;
+  if ((ChMessageProcessingHook == (code *)0x0) ||
+     (cVar2 = (*ChMessageProcessingHook)(), cVar2 == '\0')) {
+    uVar5 = (uint)param_3;
+    if (uVar5 < 8) {
+      return 0xc0000023;
+    }
+    iVar1 = *param_2;
+    if (iVar1 < 0xd) {
+      if (iVar1 == 0xc) {
+        if (uVar5 < 0xc) {
+          return 0xc000000d;
+        }
+        ChmGpadlTorndown(param_1,(longlong)param_2);
+      }
+      else if (iVar1 == 1) {
+        uVar6 = 0;
+        bVar3 = ChpValidateMessage(param_1,uVar5,0);
+        if (!bVar3) {
+          return 0xc000000d;
+        }
+        ChmOfferChannel(param_1,(longlong)param_2,uVar6,param_4);
+      }
+      else if (iVar1 == 2) {
+        if (uVar5 < 0xc) {
+          return 0xc000000d;
+        }
+        ChmRescindOffer(param_1,(longlong)param_2);
+      }
+      else if (iVar1 == 4) {
+        ChmAllOffersDelivered(param_1);
+      }
+      else if (iVar1 == 6) {
+        if (uVar5 < 0x14) {
+          return 0xc000000d;
+        }
+        ChmOpenResult(param_1,(longlong)param_2,uVar6);
+      }
+      else {
+        if (iVar1 != 10) {
+          return 0xc000000d;
+        }
+        if (uVar5 < 0x14) {
+          return 0xc000000d;
+        }
+        ChmGpadlCreated(param_1,(longlong)param_2,uVar6);
+      }
+    }
+    else if (iVar1 == 0xf) {
+      if (uVar5 < 0x10) {
+        return 0xc000000d;
+      }
+      ChmVersionResponse(param_1,param_2,uVar5);
+    }
+    else if (iVar1 == 0x11) {
+      ChmUnloadComplete(param_1,piVar4,uVar6);
+    }
+    else if (iVar1 == 0x17) {
+      if (uVar5 < 0x2c) {
+        return 0xc000000d;
+      }
+      ChmTlConnectRequestResult(param_1,(longlong)param_2);
+    }
+    else {
+      if ((iVar1 != 0x18) || (uVar5 < 0x10)) {
+        return 0xc000000d;
+      }
+      ChmModifyChannelResponse(param_1,(longlong)param_2);
+    }
+  }
+  return 0;
+}
+
+
+
+////////// RootDeviceAdd @ 14002aa00 (asked 0x14002aa00) //////////
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+ulonglong RootDeviceAdd(undefined8 param_1,undefined8 param_2)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  uint uVar3;
+  undefined4 *puVar4;
+  longlong lVar5;
+  undefined8 uVar6;
+  ulonglong uVar7;
+  undefined2 uVar8;
+  ulonglong uVar9;
+  undefined1 auStack_278 [32];
+  undefined8 local_258;
+  undefined4 local_250;
+  longlong local_238;
+  undefined8 local_230;
+  uint local_228 [2];
+  ulonglong local_220;
+  code *pcStack_218;
+  code *local_210;
+  undefined8 uStack_208;
+  longlong local_200;
+  undefined8 uStack_1f8;
+  undefined *local_1f0;
+  ulonglong local_1e8;
+  code *pcStack_1e0;
+  undefined8 local_1d8;
+  undefined8 local_1d0;
+  wchar_t *local_1c8;
+  undefined4 local_1c0;
+  undefined4 local_1bc;
+  code *local_1b8;
+  undefined8 local_1b0;
+  code *local_1a8;
+  undefined8 local_1a0;
+  undefined8 uStack_198;
+  undefined4 local_190;
+  undefined4 local_18c;
+  undefined8 local_188;
+  undefined8 *local_180;
+  undefined4 local_178;
+  undefined4 local_174;
+  undefined8 local_170;
+  undefined8 uStack_168;
+  undefined4 local_158;
+  undefined4 local_154;
+  code *local_148;
+  code *local_130;
+  code *local_128;
+  code *local_120;
+  undefined4 local_f8;
+  undefined4 local_f4;
+  code *local_d0;
+  code *local_c8;
+  code *local_b0;
+  code *local_a8;
+  code *local_a0;
+  undefined4 local_68;
+  undefined4 uStack_64;
+  undefined4 uStack_60;
+  undefined4 uStack_5c;
+  undefined8 local_58;
+  wchar_t local_50 [16];
+  ulonglong local_30;
+  
+  local_30 = __security_cookie ^ (ulonglong)auStack_278;
+  local_f4 = 0;
+  local_1e8 = (ulonglong)(uint)local_1e8;
+  local_1bc = 0;
+  builtin_wcsncpy(local_50,L"\\Device\\VMBus",0xe);
+  local_1c8 = local_50;
+  local_200 = 0;
+  uStack_1f8 = 0;
+  local_1a0 = 0;
+  uStack_198 = 0;
+  local_220 = (ulonglong)(uint)local_220;
+  local_238 = 0;
+  local_18c = 0;
+  local_174 = 0;
+  local_1d0 = 0x1c001a;
+  local_230 = param_2;
+  (**(code **)(WdfFunctions_01033 + 0x210))(WdfDriverGlobals,param_2,0x2a);
+  (**(code **)(WdfFunctions_01033 + 0x1e8))(WdfDriverGlobals,local_230,3);
+  local_1bc = 0;
+  local_1b0 = 0;
+  if (WdfClientVersionHigherThanFramework == '\0') {
+    local_1c0 = 0x20;
+  }
+  else if (WdfStructureCount < 0x1c) {
+    local_1c0 = 0xffffffff;
+  }
+  else {
+    local_1c0 = *(undefined4 *)(WdfStructures + 0xd8);
+  }
+  local_1b8 = RootFilterAddResourceRequirements;
+  local_1a8 = RootRemoveAddedResources;
+  (**(code **)(WdfFunctions_01033 + 0x400))(WdfDriverGlobals,local_230,&local_1c0);
+  memset(&local_f8,0,0x90);
+  if (WdfClientVersionHigherThanFramework == '\0') {
+    local_f8 = 0x90;
+  }
+  else if (WdfStructureCount < 0x2a) {
+    local_f8 = 0xffffffff;
+  }
+  else {
+    local_f8 = *(undefined4 *)(WdfStructures + 0x148);
+  }
+  local_d0 = RootDevicePrepareHardwareChild;
+  local_c8 = RootDeviceReleaseHardwareChild;
+  local_b0 = RootDeviceSelfManagedIoInit;
+  local_a0 = RootDeviceSelfManagedIoRestart;
+  local_a8 = RootDeviceSelfManagedIoSuspend;
+  (**(code **)(WdfFunctions_01033 + 0x1b8))(WdfDriverGlobals,local_230,&local_f8);
+  (**(code **)(WdfFunctions_01033 + 0x1f8))(WdfDriverGlobals);
+  memset(&local_158,0,0x60);
+  if (WdfClientVersionHigherThanFramework == '\0') {
+    local_158 = 0x60;
+  }
+  else if (WdfStructureCount < 3) {
+    local_158 = 0xffffffff;
+  }
+  else {
+    local_158 = *(undefined4 *)(WdfStructures + 0x10);
+  }
+  local_148 = RootDeviceListCreatePdo;
+  local_154 = 0xd0;
+  local_130 = InstanceDeviceListIdentificationDescriptionDuplicate;
+  local_120 = InstanceDeviceListIdentificationDescriptionCompare;
+  local_128 = InstanceDeviceListIdentificationDescriptionCleanup;
+  (**(code **)(WdfFunctions_01033 + 0x410))(WdfDriverGlobals,local_230,&local_158,0);
+  local_200 = 0;
+  uStack_1f8 = 0;
+  if (WdfClientVersionHigherThanFramework == '\0') {
+    local_220 = 0x38;
+  }
+  else if (WdfStructureCount < 0x27) {
+    local_220 = 0xffffffff;
+  }
+  else {
+    local_220 = (ulonglong)*(uint *)(WdfStructures + 0x130);
+  }
+  local_1f0 = PTR__WDF_VMBUS_FDO_CONTEXT_TYPE_INFO_14001c0b8;
+  pcStack_218 = RootDeviceContextCleanup;
+  local_210 = RootDeviceContextDestroy;
+  uStack_208 = 0x100000002;
+  uVar3 = (**(code **)(WdfFunctions_01033 + 0x218))(WdfDriverGlobals,local_230,&local_1d0);
+  uVar9 = (ulonglong)uVar3;
+  if ((int)uVar3 < 0) {
+    if ((undefined **)WPP_GLOBAL_Control == &WPP_GLOBAL_Control) {
+      return uVar9;
+    }
+    if ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 1) == 0) {
+      return uVar9;
+    }
+    if ((byte)WPP_GLOBAL_Control[0x29] < 2) {
+      return uVar9;
+    }
+    uVar8 = 0xb;
+  }
+  else {
+    uVar3 = (**(code **)(WdfFunctions_01033 + 0x220))
+                      (WdfDriverGlobals,local_230,&SDDL_DEVOBJ_KERNEL_ONLY);
+    uVar9 = (ulonglong)uVar3;
+    if ((int)uVar3 < 0) {
+      if ((undefined **)WPP_GLOBAL_Control == &WPP_GLOBAL_Control) {
+        return uVar9;
+      }
+      if ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 1) == 0) {
+        return uVar9;
+      }
+      if ((byte)WPP_GLOBAL_Control[0x29] < 2) {
+        return uVar9;
+      }
+      uVar8 = 0xc;
+    }
+    else {
+      local_250 = 0;
+      local_258 = 0;
+      uVar3 = (**(code **)(WdfFunctions_01033 + 0x248))
+                        (WdfDriverGlobals,local_230,RootFileRdmaIoctlPreprocess,0xe);
+      if ((int)uVar3 < 0) {
+        return (ulonglong)uVar3;
+      }
+      RtlInitUnicodeString(&local_1a0,L"\\Callback\\SoftRestart");
+      local_180 = &local_1a0;
+      local_190 = 0x30;
+      local_188 = 0;
+      local_178 = 0x50;
+      local_170 = 0;
+      uStack_168 = 0;
+      iVar2 = ExCreateCallback(&KsrCallbackObject,&local_190,0,1);
+      if (-1 < iVar2) {
+        ExRegisterCallback(KsrCallbackObject,RootDeviceKsrCallback,0);
+      }
+      uVar3 = RootFileInit(local_230);
+      uVar9 = (ulonglong)uVar3;
+      if ((int)uVar3 < 0) {
+        if ((undefined **)WPP_GLOBAL_Control == &WPP_GLOBAL_Control) {
+          return uVar9;
+        }
+        if ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 1) == 0) {
+          return uVar9;
+        }
+        if ((byte)WPP_GLOBAL_Control[0x29] < 2) {
+          return uVar9;
+        }
+        uVar8 = 0xd;
+      }
+      else {
+        uVar3 = AddFdoSupportedInterfaces(local_230);
+        if ((int)uVar3 < 0) {
+          return (ulonglong)uVar3;
+        }
+        uVar3 = (**(code **)(WdfFunctions_01033 + 600))
+                          (WdfDriverGlobals,&local_230,&local_220,&local_238);
+        uVar9 = (ulonglong)uVar3;
+        if ((int)uVar3 < 0) {
+          if ((undefined **)WPP_GLOBAL_Control == &WPP_GLOBAL_Control) {
+            return uVar9;
+          }
+          if ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 1) == 0) {
+            return uVar9;
+          }
+          if ((byte)WPP_GLOBAL_Control[0x29] < 2) {
+            return uVar9;
+          }
+          uVar8 = 0xe;
+        }
+        else {
+          puVar4 = (undefined4 *)
+                   (**(code **)(WdfFunctions_01033 + 0x650))
+                             (WdfDriverGlobals,local_238,
+                              PTR__WDF_VMBUS_FDO_CONTEXT_TYPE_INFO_14001c0b8);
+          puVar1 = puVar4 + 0x14;
+          *puVar4 = 0x746f6f72;
+          *(undefined4 **)(puVar4 + 0x16) = puVar1;
+          *(undefined4 **)puVar1 = puVar1;
+          puVar1 = puVar4 + 0x18;
+          *(undefined4 **)(puVar4 + 0x1a) = puVar1;
+          *(undefined4 **)puVar1 = puVar1;
+          puVar1 = puVar4 + 0x20;
+          *(undefined4 **)(puVar4 + 0x22) = puVar1;
+          *(undefined4 **)puVar1 = puVar1;
+          puVar4[6] = 1;
+          *(undefined8 *)(puVar4 + 8) = 0;
+          puVar4[10] = 0;
+          KeInitializeEvent(puVar4 + 0xc,1,0);
+          if (WdfClientVersionHigherThanFramework == '\0') {
+            local_1e8 = 0x18;
+          }
+          else if (WdfStructureCount < 0x44) {
+            local_1e8 = 0xffffffff;
+          }
+          else {
+            local_1e8 = (ulonglong)*(uint *)(WdfStructures + 0x218);
+          }
+          local_1d8 = 1;
+          pcStack_1e0 = RootNotifyDeviceInterfaceArrival;
+          local_1f0 = (undefined *)0x0;
+          pcStack_218 = (code *)0x0;
+          local_210 = (code *)0x0;
+          uStack_1f8 = 0;
+          if (WdfClientVersionHigherThanFramework == '\0') {
+            local_220 = 0x38;
+          }
+          else if (WdfStructureCount < 0x27) {
+            local_220 = 0xffffffff;
+          }
+          else {
+            local_220 = (ulonglong)*(uint *)(WdfStructures + 0x130);
+          }
+          local_200 = local_238;
+          uStack_208 = 0x100000001;
+          uVar3 = (**(code **)(WdfFunctions_01033 + 0xbd8))
+                            (WdfDriverGlobals,&local_1e8,&local_220,puVar4 + 0x28);
+          if ((int)uVar3 < 0) {
+            return (ulonglong)uVar3;
+          }
+          uVar3 = KeQueryMaximumProcessorCountEx(0xffff);
+          lVar5 = ExAllocatePool2(0x40,uVar3,0x73756256);
+          *(longlong *)(puVar4 + 0x26) = lVar5;
+          if (lVar5 == 0) {
+            return 0xc000009a;
+          }
+          uVar6 = IsInterruptEnlightenmentAvailable();
+          if ((int)uVar6 == 0) {
+            lVar5 = ExAllocatePool2(0x40,(ulonglong)uVar3 * 8,0x73756256);
+            *(longlong *)(puVar4 + 0x24) = lVar5;
+            if (lVar5 == 0) {
+              return 0xc000009a;
+            }
+          }
+          ChRootDeviceObject = (**(code **)(WdfFunctions_01033 + 0xf8))(WdfDriverGlobals,local_238);
+          ChVmContext = local_238;
+          uVar3 = ChOfferCacheInit();
+          uVar9 = 0;
+          if ((int)uVar3 < 0) {
+            uVar9 = (ulonglong)uVar3;
+          }
+          if ((int)uVar9 < 0) {
+            if ((undefined **)WPP_GLOBAL_Control == &WPP_GLOBAL_Control) {
+              return uVar9;
+            }
+            if ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 1) == 0) {
+              return uVar9;
+            }
+            if ((byte)WPP_GLOBAL_Control[0x29] < 2) {
+              return uVar9;
+            }
+            uVar8 = 0xf;
+          }
+          else {
+            uVar7 = XPartInit(local_238);
+            uVar9 = uVar7 & 0xffffffff;
+            if ((int)uVar7 < 0) {
+              if ((undefined **)WPP_GLOBAL_Control == &WPP_GLOBAL_Control) {
+                return uVar9;
+              }
+              if ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 1) == 0) {
+                return uVar9;
+              }
+              if ((byte)WPP_GLOBAL_Control[0x29] < 2) {
+                return uVar9;
+              }
+              uVar8 = 0x10;
+            }
+            else {
+              local_228[0] = 0xc0000001;
+              iVar2 = RtlRunOnceExecuteOnce(&DAT_14001c388,AwpInitializeQueues,local_228,0);
+              if ((iVar2 < 0) && (uVar9 = (ulonglong)local_228[0], (int)local_228[0] < 0)) {
+                if ((undefined **)WPP_GLOBAL_Control == &WPP_GLOBAL_Control) {
+                  return uVar9;
+                }
+                if ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 1) == 0) {
+                  return uVar9;
+                }
+                if ((byte)WPP_GLOBAL_Control[0x29] < 2) {
+                  return uVar9;
+                }
+                uVar8 = 0x13;
+              }
+              else {
+                uVar7 = UtilExportInit(local_238,puVar4);
+                uVar9 = uVar7 & 0xffffffff;
+                if (-1 < (int)uVar7) {
+                  (**(code **)(WdfFunctions_01033 + 0x188))(WdfDriverGlobals,local_238,1,1);
+                  (**(code **)(WdfFunctions_01033 + 0x188))(WdfDriverGlobals,local_238,2,1);
+                  (**(code **)(WdfFunctions_01033 + 0x188))(WdfDriverGlobals,local_238,3,1);
+                  (**(code **)(WdfFunctions_01033 + 0x188))(WdfDriverGlobals,local_238,6,1);
+                  uVar3 = RootIoctlInit(local_238);
+                  if (-1 < (int)uVar3) {
+                    local_68 = 0xb95b836b;
+                    uStack_64 = 0x4857234e;
+                    uStack_60 = 0xd9d0f8a1;
+                    uStack_5c = 0xc5c1bea9;
+                    local_58 = 0xf;
+                    (**(code **)(WdfFunctions_01033 + 0x2a8))(WdfDriverGlobals,local_238,&local_68);
+                    return 0;
+                  }
+                  return (ulonglong)uVar3;
+                }
+                if ((undefined **)WPP_GLOBAL_Control == &WPP_GLOBAL_Control) {
+                  return uVar9;
+                }
+                if ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 1) == 0) {
+                  return uVar9;
+                }
+                if ((byte)WPP_GLOBAL_Control[0x29] < 2) {
+                  return uVar9;
+                }
+                uVar8 = 0x14;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  WPP_SF_d(*(undefined8 *)(WPP_GLOBAL_Control + 0x18),uVar8,
+           &WPP_fd626f6fe443318f557d9a290d66eda3_Traceguids,(int)uVar9);
+  return uVar9;
+}
+
+
+
+////////// RootDevicePrepareHardwareChild @ 14002b510 (asked 0x14002b510) //////////
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+int RootDevicePrepareHardwareChild(undefined8 param_1,undefined8 param_2,undefined8 param_3)
+
+{
+  int iVar1;
+  byte bVar2;
+  uint uVar3;
+  int iVar4;
+  longlong lVar5;
+  undefined8 uVar6;
+  char *pcVar7;
+  ulonglong uVar8;
+  uint uVar9;
+  ulonglong uVar10;
+  undefined2 uVar11;
+  ulonglong uVar12;
+  ulonglong uVar13;
+  ulonglong uVar14;
+  undefined4 local_res20 [2];
+  int local_78 [2];
+  undefined8 local_70;
+  longlong local_68;
+  code *local_60;
+  undefined8 local_58;
+  undefined8 local_50;
+  char local_48;
+  undefined4 local_44;
+  char local_40;
+  undefined4 local_3c;
+  undefined8 local_38;
+  short local_30;
+  
+  local_78[1] = 0;
+  memset(local_78,0,0x4c);
+  uVar13 = 0;
+  local_res20[0] = 0;
+  lVar5 = (**(code **)(WdfFunctions_01033 + 0x650))
+                    (WdfDriverGlobals,param_1,PTR__WDF_VMBUS_FDO_CONTEXT_TYPE_INFO_14001c0b8);
+  *(undefined8 *)(lVar5 + 8) = 0;
+  uVar6 = IsInterruptEnlightenmentAvailable();
+  if ((int)uVar6 == 0) {
+    bVar2 = XPartQueryAutoEoiAvailability();
+    while( true ) {
+      uVar3 = (**(code **)(WdfFunctions_01033 + 0x980))(WdfDriverGlobals,param_3);
+      if (uVar3 <= (uint)uVar13) break;
+      pcVar7 = (char *)(**(code **)(WdfFunctions_01033 + 0x988))(WdfDriverGlobals,param_3,uVar13);
+      if (*pcVar7 == '\x02') {
+        memset(local_78,0,0x50);
+        local_78[0] = 1;
+        local_70 = (**(code **)(WdfFunctions_01033 + 0x108))(WdfDriverGlobals,param_1);
+        local_44 = *(undefined4 *)(pcVar7 + 8);
+        local_40 = pcVar7[4];
+        local_48 = pcVar7[4];
+        local_38 = *(undefined8 *)(pcVar7 + 0xc);
+        local_30 = *(short *)(pcVar7 + 6);
+        if (bVar2 != 0) {
+          local_50 = 0xfffffffffffffffc;
+        }
+        local_3c = 1;
+        uVar14 = 0;
+        if (*(ulonglong *)(pcVar7 + 0xc) != 0) {
+          for (; (*(ulonglong *)(pcVar7 + 0xc) >> uVar14 & 1) == 0; uVar14 = uVar14 + 1) {
+          }
+        }
+        local_58 = 0;
+        local_60 = XPartPncIsr;
+        local_68 = *(longlong *)(lVar5 + 0x90) + uVar14 * 8;
+        uVar10 = *(ulonglong *)(lVar5 + 8);
+        uVar12 = *(ulonglong *)(pcVar7 + 0xc);
+        uVar8 = uVar10 | uVar12;
+        while (uVar8 != uVar10) {
+          if ((uVar12 >> (uVar14 & 0x3f) & 1) != 0) {
+            *(char *)(uVar14 + *(longlong *)(lVar5 + 0x98)) = pcVar7[8];
+            uVar10 = *(ulonglong *)(lVar5 + 8) | 1L << (uVar14 & 0x3f);
+            *(ulonglong *)(lVar5 + 8) = uVar10;
+          }
+          uVar12 = *(ulonglong *)(pcVar7 + 0xc);
+          uVar14 = (ulonglong)((int)uVar14 + 1);
+          uVar8 = uVar12 | uVar10;
+        }
+        if (WdmlibIointexInitialized == '\0') {
+          WdmlibIointexInit();
+        }
+        iVar1 = local_78[0];
+        iVar4 = (*PfnIoConnectInterruptEx)(local_78);
+        if (((iVar4 == -0x3fffff45) && (iVar1 == 4)) && (local_30 == 0)) {
+          local_78[0] = 1;
+          iVar4 = (*PfnIoConnectInterruptEx)(local_78);
+        }
+        if (iVar4 < 0) {
+          if ((undefined **)WPP_GLOBAL_Control == &WPP_GLOBAL_Control) {
+            return iVar4;
+          }
+          if ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 1) == 0) {
+            return iVar4;
+          }
+          if ((byte)WPP_GLOBAL_Control[0x29] < 2) {
+            return iVar4;
+          }
+          uVar11 = 0x22;
+          goto LAB_14002b761;
+        }
+      }
+      uVar13 = (ulonglong)((uint)uVar13 + 1);
+    }
+  }
+  else {
+    iVar4 = HvlRegisterInterruptCallback(3,XPartEnlightenedIsr,local_res20);
+    if (iVar4 < 0) {
+      if ((undefined **)WPP_GLOBAL_Control == &WPP_GLOBAL_Control) {
+        return iVar4;
+      }
+      if ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 1) == 0) {
+        return iVar4;
+      }
+      if ((byte)WPP_GLOBAL_Control[0x29] < 2) {
+        return iVar4;
+      }
+      uVar11 = 0x23;
+      goto LAB_14002b761;
+    }
+    *(undefined1 *)(lVar5 + 0x11) = 1;
+    uVar3 = KeQueryMaximumProcessorCountEx(0xffff);
+    if (uVar3 != 0) {
+      do {
+        *(undefined1 *)(uVar13 + *(longlong *)(lVar5 + 0x98)) = (undefined1)local_res20[0];
+        uVar9 = (int)uVar13 + 1;
+        uVar13 = (ulonglong)uVar9;
+      } while (uVar9 < uVar3);
+    }
+    *(undefined8 *)(lVar5 + 8) = 1;
+  }
+  if (*(longlong *)(lVar5 + 8) == 0) {
+    return 0;
+  }
+  iVar4 = XPartPncPostInterruptsEnabledChild(*(undefined8 *)(lVar5 + 0x98));
+  *(undefined1 *)(lVar5 + 0x10) = 1;
+  if (-1 < iVar4) {
+    return iVar4;
+  }
+  if ((undefined **)WPP_GLOBAL_Control == &WPP_GLOBAL_Control) {
+    return iVar4;
+  }
+  if ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 1) == 0) {
+    return iVar4;
+  }
+  if ((byte)WPP_GLOBAL_Control[0x29] < 2) {
+    return iVar4;
+  }
+  uVar11 = 0x24;
+LAB_14002b761:
+  WPP_SF_d(*(undefined8 *)(WPP_GLOBAL_Control + 0x18),uVar11,
+           &WPP_fd626f6fe443318f557d9a290d66eda3_Traceguids,iVar4);
+  return iVar4;
+}
+
+
+
+////////// PipeAccept @ 14002a600 (asked 0x14002a600) //////////
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+ulonglong PipeAccept(longlong param_1,undefined8 param_2,ulonglong param_3,short *param_4)
+
+{
+  uint uVar1;
+  undefined8 uVar2;
+  ulonglong uVar3;
+  ulonglong uVar4;
+  int iVar5;
+  int iVar6;
+  undefined8 local_38 [2];
+  
+  local_38[0] = 0;
+  uVar2 = (**(code **)(WdfFunctions_01033 + 0xf8))(WdfDriverGlobals);
+  uVar1 = VmbChannelAllocate(uVar2,0,local_38);
+  uVar4 = (ulonglong)uVar1;
+  if (-1 < (int)uVar1) {
+    iVar5 = 5;
+    *(undefined8 *)(param_1 + 0x100) = local_38[0];
+    iVar6 = iVar5;
+    if (param_4 != (short *)0x0) {
+      if (*param_4 != 0) {
+        uVar1 = VmbChannelInitSetFriendlyName(local_38[0],param_4);
+        uVar4 = (ulonglong)uVar1;
+        if ((int)uVar1 < 0) goto LAB_14002a6eb;
+      }
+      uVar1 = *(uint *)(param_4 + 8);
+      if (uVar1 != 0) {
+        iVar6 = (uint)((uVar1 & 0xfff) != 0) + (uVar1 >> 0xc);
+      }
+      uVar1 = *(uint *)(param_4 + 10);
+      if (uVar1 != 0) {
+        iVar5 = (uint)((uVar1 & 0xfff) != 0) + (uVar1 >> 0xc);
+      }
+      if ((0xfb < iVar6 - 5U) || (0xfb < iVar5 - 5U)) {
+        uVar4 = 0xc000000d;
+        goto LAB_14002a6eb;
+      }
+    }
+    VmbChannelInitSetFlags(local_38[0],1);
+    VmbClientChannelInitSetRingBufferPageCount(local_38[0],iVar5,iVar6);
+    uVar2 = (**(code **)(WdfFunctions_01033 + 0xf8))(WdfDriverGlobals,param_2);
+    VmbClientChannelInitSetTargetFile(local_38[0],uVar2,-(ulonglong)(param_3 != 0) & param_3);
+    uVar3 = PipeStartChannel(param_1);
+    uVar4 = uVar3 & 0xffffffff;
+    if (-1 < (int)uVar3) {
+      return 0;
+    }
+  }
+LAB_14002a6eb:
+  PipeClose(param_1);
+  return uVar4;
+}
+
+
+
+////////// PipeStartChannel @ 14000527c (asked 0x14000527c) //////////
+
+undefined8 PipeStartChannel(longlong param_1)
+
+{
+  undefined8 uVar1;
+  undefined8 uVar2;
+  undefined4 local_38;
+  undefined4 local_34;
+  code *local_30;
+  code *local_28;
+  code *local_20;
+  code *local_18;
+  undefined8 local_10;
+  
+  local_10 = 0;
+  uVar2 = *(undefined8 *)(param_1 + 0x100);
+  local_38 = 1;
+  local_34 = 0x30;
+  local_30 = PipeEvtChannelOpened;
+  local_28 = PipeEvtChannelClosed;
+  local_20 = PipeEvtChannelSuspend;
+  local_18 = PipeEvtChannelStarted;
+  VmbChannelInitSetStateChangeCallbacks(uVar2,&local_38);
+  VmbChannelInitSuppressQueueManagement(uVar2,PipeEvtChannelSignalArrived);
+  VmbChannelSetPointer(uVar2,param_1);
+  *(undefined4 *)(param_1 + 8) = 1;
+  uVar1 = VmbChannelGetClientStatsBuffer(uVar2);
+  *(undefined8 *)(param_1 + 0x108) = uVar1;
+  uVar2 = VmbChannelEnable(uVar2);
+  if (-1 < (int)uVar2) {
+    *(undefined1 *)(param_1 + 0x1bd) = 1;
+    uVar2 = 0;
+  }
+  return uVar2;
+}
+
+
+
+////////// RootSetupHvSocketPartition @ 14002bffc (asked 0x14002bffc) //////////
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+int RootSetupHvSocketPartition(undefined8 param_1,char param_2,longlong *param_3)
+
+{
+  undefined8 *puVar1;
+  int iVar2;
+  longlong lVar3;
+  longlong lVar4;
+  undefined8 uVar5;
+  undefined4 local_48;
+  undefined4 uStack_44;
+  undefined4 uStack_40;
+  undefined4 uStack_3c;
+  code *local_38;
+  code *local_30;
+  undefined8 local_28;
+  undefined **local_20;
+  
+  lVar3 = ChTlAcquireParentPartitionHandle();
+  if (lVar3 != 0) {
+    lVar4 = (**(code **)(WdfFunctions_01033 + 0x650))
+                      (WdfDriverGlobals,param_1,PTR__WDF_VMBUS_FDO_CONTEXT_TYPE_INFO_14001c0b8);
+    if (param_2 != '\0') {
+      HvSocketFillInterface(lVar4 + 0xb8);
+      uVar5 = (**(code **)(WdfFunctions_01033 + 0xf8))(WdfDriverGlobals,param_1);
+      iVar2 = HvSocketProviderStart(param_1,uVar5,0,lVar4 + 0x70);
+      if (iVar2 < 0) goto LAB_14002c0b1;
+    }
+    if (*(longlong *)(lVar4 + 0xc0) != 0) {
+      local_28 = 0;
+      local_38 = RootStartTlDeviceInterface;
+      local_30 = ChTlConnectRequest;
+      local_20 = &PipeInterface;
+      local_48 = 0xa42e7cda;
+      uStack_44 = 0x480cd03f;
+      uStack_40 = 0xdea4c29c;
+      uStack_3c = 0x78b8ab20;
+      uVar5 = (**(code **)(WdfFunctions_01033 + 0xf8))(WdfDriverGlobals,param_1);
+      puVar1 = (undefined8 *)(lVar4 + 0x78);
+      iVar2 = (**(code **)(lVar4 + 0xc0))
+                        (*(undefined8 *)(lVar4 + 0x70),param_1,uVar5,0,&local_48,lVar3,&local_38,
+                         puVar1);
+      if (iVar2 < 0) {
+LAB_14002c0b1:
+        ChTlReleaseParentPartitionHandle(lVar3);
+        return iVar2;
+      }
+      RootDeviceRegisterArrivalNotifications(param_1,*(longlong *)(lVar4 + 0xf0),*puVar1);
+      ChRegisterConnectResultNotificationCallback(lVar3,*(undefined8 *)(lVar4 + 0xf8),*puVar1);
+      (**(code **)(WdfFunctions_01033 + 0xbe0))(WdfDriverGlobals,*(undefined8 *)(lVar4 + 0xa0));
+    }
+    *param_3 = lVar3;
+  }
+  return 0;
+}
+
+
+
+////////// RootDeviceControl @ 14002c210 (asked 0x14002c210) //////////
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+void RootDeviceControl(undefined8 param_1,longlong param_2,undefined8 param_3,undefined8 param_4,
+                      uint param_5)
+
+{
+  undefined8 uVar1;
+  longlong lVar2;
+  
+  uVar1 = (**(code **)(WdfFunctions_01033 + 0x8a8))(WdfDriverGlobals);
+  lVar2 = (**(code **)(WdfFunctions_01033 + 0x650))
+                    (WdfDriverGlobals,uVar1,PTR__WDF_ROOT_FILE_CONTEXT_TYPE_INFO_14001c0e0);
+  if (*(int *)(lVar2 + 8) == 7) {
+    InstanceIoctlDispatch(lVar2 + 0x50,param_2,(ulonglong)param_5);
+  }
+  else {
+    (**(code **)(WdfFunctions_01033 + 0x838))(WdfDriverGlobals,param_2,0xc0000010);
+  }
+  return;
+}
+
+
+
+////////// PipeSetStateChangeCallbacks @ 14002a9e0 (asked 0x14002a9e0) //////////
+
+void PipeSetStateChangeCallbacks(longlong param_1,undefined8 param_2,undefined8 param_3)
+
+{
+  *(undefined8 *)(param_1 + 0x178) = param_2;
+  *(undefined8 *)(param_1 + 0x180) = param_3;
+  return;
+}
+

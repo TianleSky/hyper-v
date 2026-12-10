@@ -1,0 +1,444 @@
+Program: winhv.sys
+ImageBase: 1c0000000
+ExecutableFormat: Portable Executable (PE)
+
+===== EXTERNAL ENTRY POINTS (exports) =====
+  1c0012080  DllInitialize
+  1c0010010  DllUnload
+  1c0012120  DriverEntry
+  1c0002380  WinHvAllocateOverlayPages
+  1c0003f70  WinHvControlHypervisorIptTrace
+  1c0003c40  WinHvDisablePartitionVtl
+  1c0003cd0  WinHvDisableVpVtl
+  1c0003d70  WinHvEnablePartitionVtl
+  1c0003e40  WinHvEnableVpVtl
+  1c00023a0  WinHvFreeOverlayPages
+  1c0003520  WinHvGetCurrentVpIndex
+  1c0001010  WinHvGetSintEventFlags
+  1c0002b90  WinHvGetSintEventFlags2
+  1c0002c20  WinHvGetSintMessage
+  1c0002c50  WinHvGetSintMessage2
+  1c0003580  WinHvGetVpRegisters
+  1c0001080  WinHvModifySparseGpaPageHostVisibility
+  1c0003610  WinHvNtProcessorToVpIndex
+  1c00028c0  WinHvPostMessage
+  1c00028e0  WinHvPostMessage2
+  1c0003650  WinHvProcessorNumberToVpIndex
+  1c0004020  WinHvQueryReferenceCounter
+  1c0002ce0  WinHvReconnectSynic
+  1c00107c0  WinHvRetargetDeviceInterrupt
+  1c0002d00  WinHvSetEndOfMessage
+  1c0002d20  WinHvSetEndOfMessage2
+  1c0002d80  WinHvSetSint
+  1c0002dc0  WinHvSetSint2
+  1c0002ec0  WinHvSetSintOnCurrentProcessor
+  1c0002ef0  WinHvSetSintOnCurrentProcessor2
+  1c00036a0  WinHvSetVpRegisters
+  1c0002a00  WinHvSignalEvent
+  1c0012010  entry
+
+===== ALL FUNCTIONS =====
+Count: 136
+  1c0001010  [53 bytes]  WinHvGetSintEventFlags
+  1c0001060  [8 bytes]  __report_gsfailure
+  1c000106d  [7 bytes]  __C_specific_handler
+  1c0001080  [104 bytes]  WinHvModifySparseGpaPageHostVisibility
+  1c00010f0  [31 bytes]  wil_details_FeatureDescriptors_SkipPadding
+  1c0001118  [331 bytes]  wil_details_RecordCachedUsage
+  1c0001270  [125 bytes]  wil_details_RecordFeatureUsageReporting
+  1c00012f4  [93 bytes]  WinHvpCheckPartitionPrivileges
+  1c0001358  [29 bytes]  WinHvpSetHypervisorInformation
+  1c0001380  [273 bytes]  WinHvpAllocateHypercallBuffer
+  1c00014a0  [77 bytes]  WinHvpFreeHypercallBuffer
+  1c00014f4  [74 bytes]  WinHvpHypercall
+  1c0001548  [89 bytes]  WinHvpHypercallRoutine
+  1c00015b0  [80 bytes]  WinHvpReleaseFallbackBuffers
+  1c0001610  [40 bytes]  WinHvpReleasePoolBuffers
+  1c0001640  [256 bytes]  WinHvpSetupHypercall
+  1c0001748  [121 bytes]  WinHvpSimplePoolHypercall_CallViaMacro
+  1c00017c8  [690 bytes]  WinHvpSpecialListRepHypercall
+  1c0001a84  [59 bytes]  WinHvpVariableHeaderHypercall
+  1c0001ac8  [314 bytes]  WinHvpCleanupIsolation
+  1c0001c0c  [774 bytes]  WinHvpEnableIsolation
+  1c0001f1c  [7 bytes]  WinHvpIsIsolated
+  1c0001f2c  [535 bytes]  WinHvpIsolatedHypercall
+  1c000214c  [248 bytes]  WinHvpReadIsolatedMsr
+  1c000224c  [32 bytes]  WinHvpSetIsolatedVpRegister64Self
+  1c0002274  [254 bytes]  WinHvpWriteIsolatedMsr
+  1c0002380  [16 bytes]  WinHvAllocateOverlayPages
+  1c00023a0  [20 bytes]  WinHvFreeOverlayPages
+  1c00023bc  [379 bytes]  WinHvpAllocateHypervisorVisiblePages
+  1c0002540  [197 bytes]  WinHvpAllocateOverlayPages
+  1c0002610  [34 bytes]  WinHvpAllocateOverlayTableEntry
+  1c0002640  [20 bytes]  WinHvpCompareOverlayTableEntry
+  1c000265c  [134 bytes]  WinHvpFreeOverlayPages
+  1c00026f0  [26 bytes]  WinHvpFreeOverlayTableEntry
+  1c0002714  [189 bytes]  WinHvpModifyMdlHostVisibility
+  1c00027d8  [108 bytes]  WinHvpReclaimAndFreeHypervisorVisiblePages
+  1c000284c  [103 bytes]  WinHvpValidateAndMapOverlayAddress
+  1c00028c0  [25 bytes]  WinHvPostMessage
+  1c00028e0  [268 bytes]  WinHvPostMessage2
+  1c0002a00  [237 bytes]  WinHvSignalEvent
+  1c0002af4  [147 bytes]  WinHvpSetProcessorPartitionSints
+  1c0002b90  [121 bytes]  WinHvGetSintEventFlags2
+  1c0002c20  [32 bytes]  WinHvGetSintMessage
+  1c0002c50  [120 bytes]  WinHvGetSintMessage2
+  1c0002ce0  [16 bytes]  WinHvReconnectSynic
+  1c0002d00  [16 bytes]  WinHvSetEndOfMessage
+  1c0002d20  [76 bytes]  WinHvSetEndOfMessage2
+  1c0002d80  [44 bytes]  WinHvSetSint
+  1c0002dc0  [234 bytes]  WinHvSetSint2
+  1c0002ec0  [36 bytes]  WinHvSetSintOnCurrentProcessor
+  1c0002ef0  [189 bytes]  WinHvSetSintOnCurrentProcessor2
+  1c0002fb4  [451 bytes]  WinHvpConnectToSynic
+  1c0003180  [143 bytes]  WinHvpDisableSynic
+  1c0003218  [161 bytes]  WinHvpDisableSynicComponent
+  1c00032c0  [297 bytes]  WinHvpEnableSynic
+  1c00033f0  [292 bytes]  WinHvpEnableSynicComponent
+  1c0003520  [75 bytes]  WinHvGetCurrentVpIndex
+  1c0003580  [124 bytes]  WinHvGetVpRegisters
+  1c0003610  [45 bytes]  WinHvNtProcessorToVpIndex
+  1c0003650  [69 bytes]  WinHvProcessorNumberToVpIndex
+  1c00036a0  [300 bytes]  WinHvSetVpRegisters
+  1c00037d4  [328 bytes]  WinHvpGetMsrNameFromRegisterName
+  1c000392c  [17 bytes]  WinHvpGetVpRegister64Self
+  1c0003944  [121 bytes]  WinHvpGetVpRegister64Self2
+  1c00039d0  [17 bytes]  WinHvpSetVpRegister64Self
+  1c00039e8  [114 bytes]  WinHvpSetVpRegister64Self2
+  1c0003a70  [26 bytes]  WinHvpSetVpRegisterAdvancer
+  1c0003aa0  [45 bytes]  WinHvpSetVpRegisterBuilder
+  1c0003ad4  [353 bytes]  WinHvpSetVpRegistersElevated
+  1c0003c40  [135 bytes]  WinHvDisablePartitionVtl
+  1c0003cd0  [148 bytes]  WinHvDisableVpVtl
+  1c0003d70  [190 bytes]  WinHvEnablePartitionVtl
+  1c0003e40  [294 bytes]  WinHvEnableVpVtl
+  1c0003f70  [160 bytes]  WinHvControlHypervisorIptTrace
+  1c0004020  [38 bytes]  WinHvQueryReferenceCounter
+  1c0004050  [46 bytes]  WinHvpFreeAllVpDataPages
+  1c0004088  [57 bytes]  HviGetEnlightenmentInformation
+  1c00040c8  [57 bytes]  HviGetHypervisorFeatures
+  1c0004108  [125 bytes]  HviGetSharedGpaBoundary
+  1c000418c  [85 bytes]  HviIsAnyHypervisorPresent
+  1c00041e8  [80 bytes]  HviIsHypervisorMicrosoftCompatible
+  1c0004250  [3 bytes]  _guard_check_icall
+  1c0004268  [29 bytes]  __GSHandlerCheck
+  1c000428c  [95 bytes]  __GSHandlerCheckCommon
+  1c0004300  [180 bytes]  __cpu_features_init
+  1c00043d0  [5 bytes]  _sev_vmgexit
+  1c00043e0  [27 bytes]  _sev_pvalidate
+  1c0004410  [13 bytes]  _sev_rmpadjust
+  1c0004430  [25 bytes]  WinHvpReadIsolatedMsrDirect
+  1c0004460  [30 bytes]  WinHvpWriteIsolatedMsrDirect
+  1c00044a0  [13 bytes]  WinHvpIsolatedHypercallDirect
+  1c00044d0  [30 bytes]  __security_check_cookie
+  1c0004510  [6 bytes]  _guard_dispatch_icall
+  1c0004540  [2 bytes]  _guard_dispatch_icall
+  1c0004570  [6 bytes]  _guard_xfg_dispatch_icall_nop
+  1c00045c0  [537 bytes]  memcpy
+  1c00048c0  [236 bytes]  memset
+  1c0004a00  [67 bytes]  __memset_repmovs
+  1c0004a80  [38 bytes]  __memset_query
+  1c0004b00  [227 bytes]  __memset_spec_ermsb
+  1c0004c40  [51 bytes]  __memset_spec_ermsb_repmovsb
+  1c0004cc0  [214 bytes]  __memset_spec_plain
+  1c0010010  [125 bytes]  DllUnload
+  1c0010094  [54 bytes]  WinHvpEnvInit
+  1c00100d4  [41 bytes]  WinHvpEnvUninit
+  1c0010104  [80 bytes]  wil_UninitializeFeatureStaging
+  1c001015c  [97 bytes]  wil_details_BuildFeatureStateCacheFromQueryResults
+  1c00101c4  [174 bytes]  wil_details_EvaluateFeatureDependencies
+  1c001027c  [47 bytes]  wil_details_EvaluateFeatureDependencies_GetCachedFeatureEnabledState
+  1c00102b4  [196 bytes]  wil_details_EvaluateFeatureDependencies_ReevaluateCachedFeatureEnabledState
+  1c0010380  [77 bytes]  wil_details_OnFeatureUsageProviderFlushNotification
+  1c00103e0  [19 bytes]  wil_details_ReevaluateOnFeatureConfigurationChange
+  1c00103fc  [173 bytes]  wil_details_UpdateFeatureConfiguredStates
+  1c00104b0  [75 bytes]  WinHvpConnectToHypervisor
+  1c0010504  [8 bytes]  WinHvpDisconnectFromHypervisor
+  1c0010514  [109 bytes]  WinHvpCleanupHypercallSupport
+  1c0010588  [216 bytes]  WinHvpInitializeFallbackHypercallBuffers
+  1c0010668  [310 bytes]  WinHvpInitializeHypercallLookasideBuffer
+  1c00107a8  [6 bytes]  WinHvpSlowHypercallRemote
+  1c00107c0  [193 bytes]  WinHvRetargetDeviceInterrupt
+  1c0010888  [34 bytes]  WinHvAllocateHostVisiblePages
+  1c00108b4  [21 bytes]  WinHvFreeHostVisiblePages
+  1c00108d0  [357 bytes]  WinHvpCleanupSynicSupport
+  1c0010a3c  [46 bytes]  WinHvpTeardownNodeInfo
+  1c0010a74  [341 bytes]  WinHvpBuildVpIndexCache
+  1c0010bd0  [46 bytes]  WinHvpTeardownVpIndexCache
+  1c0012010  [43 bytes]  entry
+  1c0012044  [46 bytes]  __security_init_cookie
+  1c0012080  [152 bytes]  DllInitialize
+  1c0012120  [1 bytes]  DriverEntry
+  1c0012130  [10 bytes]  WinHvpHypervisorDriverInitialization
+  1c0012144  [230 bytes]  wil_InitializeFeatureStaging
+  1c0012234  [225 bytes]  wil_details_PopulateInitialConfiguredFeatureStates
+  1c001231c  [306 bytes]  WinHvpBuildNumaMaps
+  1c0012458  [53 bytes]  WinHvpTeardownNumaMaps
+  1c0012494  [585 bytes]  WinHvpInitialize
+
+===== THUNKS (imports) AND THEIR CALLERS =====
+  __C_specific_handler  <- [(no callers found)]
+  _guard_dispatch_icall  <- [WinHvpSpecialListRepHypercall@1c00017c8, WinHvPostMessage2@1c00028e0, WinHvDisablePartitionVtl@1c0003c40, WinHvEnableVpVtl@1c0003e40, WinHvEnablePartitionVtl@1c0003d70, WinHvDisableVpVtl@1c0003cd0, WinHvRetargetDeviceInterrupt@1c00107c0, WinHvControlHypervisorIptTrace@1c0003f70, WinHvSignalEvent@1c0002a00]
+
+===== FUNCTIONS REFERENCED FROM DATA (potential callback tables) =====
+  WinHvGetSintEventFlags@1c0001010  dataRefs: [1c0011054(DATA), 1c000e000(DATA), 1c0013000(DATA), Entry Point(EXTERNAL)]
+  __report_gsfailure@1c0001060  dataRefs: [1c000e00c(DATA), 1c0013005(DATA)]
+  __C_specific_handler@1c000106d  dataRefs: [1c000e018(DATA), 1c0006928(DATA), 1c000694c(DATA)]
+  WinHvModifySparseGpaPageHostVisibility@1c0001080  dataRefs: [1c0011068(DATA), 1c000e024(DATA), 1c001300a(DATA), Entry Point(EXTERNAL)]
+  wil_details_FeatureDescriptors_SkipPadding@1c00010f0  dataRefs: [1c000e030(DATA)]
+  wil_details_RecordCachedUsage@1c0001118  dataRefs: [1c000e03c(DATA)]
+  wil_details_RecordFeatureUsageReporting@1c0001270  dataRefs: [1c000e048(DATA), 1c001300f(DATA), 1c00121e1(DATA)]
+  WinHvpCheckPartitionPrivileges@1c00012f4  dataRefs: [1c000e054(DATA)]
+  WinHvpSetHypervisorInformation@1c0001358  dataRefs: [1c000e060(DATA)]
+  WinHvpAllocateHypercallBuffer@1c0001380  dataRefs: [1c000e06c(DATA), 1c0013014(DATA), 1c0010719(DATA)]
+  WinHvpFreeHypercallBuffer@1c00014a0  dataRefs: [1c000e078(DATA), 1c0013019(DATA), 1c0010703(DATA)]
+  WinHvpHypercall@1c00014f4  dataRefs: [1c000e084(DATA)]
+  WinHvpHypercallRoutine@1c0001548  dataRefs: [1c000e090(DATA)]
+  WinHvpReleaseFallbackBuffers@1c00015b0  dataRefs: [1c000e09c(DATA), 1c001301e(DATA), 1c00016f3(DATA), 1c00016fe(DATA), 1c00019b3(DATA)]
+  WinHvpReleasePoolBuffers@1c0001610  dataRefs: [1c000e0a8(DATA), 1c0013023(DATA), 1c0001697(DATA), 1c000169e(DATA)]
+  WinHvpSetupHypercall@1c0001640  dataRefs: [1c000e0b4(DATA)]
+  WinHvpSimplePoolHypercall_CallViaMacro@1c0001748  dataRefs: [1c000e0c0(DATA)]
+  WinHvpSpecialListRepHypercall@1c00017c8  dataRefs: [1c000e0cc(DATA)]
+  WinHvpVariableHeaderHypercall@1c0001a84  dataRefs: [1c000e0d8(DATA)]
+  WinHvpCleanupIsolation@1c0001ac8  dataRefs: [1c000e0e4(DATA)]
+  WinHvpEnableIsolation@1c0001c0c  dataRefs: [1c000e0f0(DATA)]
+  WinHvpIsIsolated@1c0001f1c  dataRefs: [1c000e0fc(DATA)]
+  WinHvpIsolatedHypercall@1c0001f2c  dataRefs: [1c000e108(DATA)]
+  WinHvpReadIsolatedMsr@1c000214c  dataRefs: [1c000e114(DATA)]
+  WinHvpSetIsolatedVpRegister64Self@1c000224c  dataRefs: [1c000e120(DATA)]
+  WinHvpWriteIsolatedMsr@1c0002274  dataRefs: [1c000e12c(DATA)]
+  WinHvAllocateOverlayPages@1c0002380  dataRefs: [1c0011034(DATA), 1c000e138(DATA), 1c0013028(DATA), Entry Point(EXTERNAL)]
+  WinHvFreeOverlayPages@1c00023a0  dataRefs: [1c001104c(DATA), 1c000e144(DATA), 1c001302d(DATA), Entry Point(EXTERNAL)]
+  WinHvpAllocateHypervisorVisiblePages@1c00023bc  dataRefs: [1c000e150(DATA)]
+  WinHvpAllocateOverlayPages@1c0002540  dataRefs: [1c000e15c(DATA)]
+  WinHvpAllocateOverlayTableEntry@1c0002610  dataRefs: [1c000e168(DATA), 1c0013032(DATA), 1c0012638(DATA)]
+  WinHvpCompareOverlayTableEntry@1c0002640  dataRefs: [1c000e174(DATA), 1c0013037(DATA), 1c001263f(DATA)]
+  WinHvpFreeOverlayPages@1c000265c  dataRefs: [1c000e180(DATA)]
+  WinHvpFreeOverlayTableEntry@1c00026f0  dataRefs: [1c000e18c(DATA), 1c001303c(DATA), 1c0012631(DATA)]
+  WinHvpModifyMdlHostVisibility@1c0002714  dataRefs: [1c000e198(DATA)]
+  WinHvpReclaimAndFreeHypervisorVisiblePages@1c00027d8  dataRefs: [1c000e1a4(DATA)]
+  WinHvpValidateAndMapOverlayAddress@1c000284c  dataRefs: [1c000e1b0(DATA)]
+  WinHvPostMessage@1c00028c0  dataRefs: [1c0011070(DATA), 1c000e1bc(DATA), 1c0013041(DATA), Entry Point(EXTERNAL)]
+  WinHvPostMessage2@1c00028e0  dataRefs: [1c0011074(DATA), 1c000e1c8(DATA), 1c0013046(DATA), Entry Point(EXTERNAL)]
+  WinHvSignalEvent@1c0002a00  dataRefs: [1c00110a4(DATA), 1c000e1d4(DATA), 1c001304b(DATA), Entry Point(EXTERNAL)]
+  WinHvpSetProcessorPartitionSints@1c0002af4  dataRefs: [1c000e1e0(DATA)]
+  WinHvGetSintEventFlags2@1c0002b90  dataRefs: [1c0011058(DATA), 1c000e1ec(DATA), 1c0013050(DATA), Entry Point(EXTERNAL)]
+  WinHvGetSintMessage@1c0002c20  dataRefs: [1c001105c(DATA), 1c000e1f8(DATA), 1c0013055(DATA), Entry Point(EXTERNAL)]
+  WinHvGetSintMessage2@1c0002c50  dataRefs: [1c0011060(DATA), 1c000e204(DATA), 1c001305a(DATA), Entry Point(EXTERNAL)]
+  WinHvReconnectSynic@1c0002ce0  dataRefs: [1c0011080(DATA), 1c000e210(DATA), 1c001305f(DATA), Entry Point(EXTERNAL)]
+  WinHvSetEndOfMessage@1c0002d00  dataRefs: [1c0011088(DATA), 1c000e21c(DATA), 1c0013064(DATA), Entry Point(EXTERNAL)]
+  WinHvSetEndOfMessage2@1c0002d20  dataRefs: [1c001108c(DATA), 1c000e228(DATA), 1c0013069(DATA), Entry Point(EXTERNAL)]
+  WinHvSetSint@1c0002d80  dataRefs: [1c0011090(DATA), 1c000e234(DATA), 1c001306e(DATA), Entry Point(EXTERNAL)]
+  WinHvSetSint2@1c0002dc0  dataRefs: [1c0011094(DATA), 1c000e240(DATA), 1c0013073(DATA), Entry Point(EXTERNAL)]
+  WinHvSetSintOnCurrentProcessor@1c0002ec0  dataRefs: [1c0011098(DATA), 1c000e24c(DATA), 1c0013078(DATA), Entry Point(EXTERNAL)]
+  WinHvSetSintOnCurrentProcessor2@1c0002ef0  dataRefs: [1c001109c(DATA), 1c000e258(DATA), 1c001307d(DATA), Entry Point(EXTERNAL)]
+  WinHvpConnectToSynic@1c0002fb4  dataRefs: [1c000e264(DATA)]
+  WinHvpDisableSynic@1c0003180  dataRefs: [1c000e270(DATA)]
+  WinHvpDisableSynicComponent@1c0003218  dataRefs: [1c000e27c(DATA)]
+  WinHvpEnableSynic@1c00032c0  dataRefs: [1c000e288(DATA)]
+  WinHvpEnableSynicComponent@1c00033f0  dataRefs: [1c000e294(DATA)]
+  WinHvGetCurrentVpIndex@1c0003520  dataRefs: [1c0011050(DATA), 1c000e2a0(DATA), 1c0013082(DATA), Entry Point(EXTERNAL)]
+  WinHvGetVpRegisters@1c0003580  dataRefs: [1c0011064(DATA), 1c000e2ac(DATA), 1c0013087(DATA), Entry Point(EXTERNAL)]
+  WinHvNtProcessorToVpIndex@1c0003610  dataRefs: [1c001106c(DATA), 1c000e2b8(DATA), 1c001308c(DATA), Entry Point(EXTERNAL)]
+  WinHvProcessorNumberToVpIndex@1c0003650  dataRefs: [1c0011078(DATA), 1c000e2c4(DATA), 1c0013091(DATA), Entry Point(EXTERNAL)]
+  WinHvSetVpRegisters@1c00036a0  dataRefs: [1c00110a0(DATA), 1c000e2d0(DATA), 1c0013096(DATA), Entry Point(EXTERNAL)]
+  WinHvpGetMsrNameFromRegisterName@1c00037d4  dataRefs: [1c000e2dc(DATA)]
+  WinHvpGetVpRegister64Self@1c000392c  dataRefs: [1c000e2e8(DATA)]
+  WinHvpGetVpRegister64Self2@1c0003944  dataRefs: [1c000e2f4(DATA)]
+  WinHvpSetVpRegister64Self@1c00039d0  dataRefs: [1c000e300(DATA)]
+  WinHvpSetVpRegister64Self2@1c00039e8  dataRefs: [1c000e30c(DATA)]
+  WinHvpSetVpRegisterAdvancer@1c0003a70  dataRefs: [1c000e318(DATA), 1c001309b(DATA), 1c000374e(DATA), 1c000375e(DATA)]
+  WinHvpSetVpRegisterBuilder@1c0003aa0  dataRefs: [1c000e324(DATA), 1c00130a0(DATA), 1c0003763(DATA), 1c000376a(DATA)]
+  WinHvpSetVpRegistersElevated@1c0003ad4  dataRefs: [1c000e330(DATA)]
+  WinHvDisablePartitionVtl@1c0003c40  dataRefs: [1c001103c(DATA), 1c000e33c(DATA), 1c00130a5(DATA), Entry Point(EXTERNAL)]
+  WinHvDisableVpVtl@1c0003cd0  dataRefs: [1c0011040(DATA), 1c000e348(DATA), 1c00130aa(DATA), Entry Point(EXTERNAL)]
+  WinHvEnablePartitionVtl@1c0003d70  dataRefs: [1c0011044(DATA), 1c000e354(DATA), 1c00130af(DATA), Entry Point(EXTERNAL)]
+  WinHvEnableVpVtl@1c0003e40  dataRefs: [1c0011048(DATA), 1c000e360(DATA), 1c00130b4(DATA), Entry Point(EXTERNAL)]
+  WinHvControlHypervisorIptTrace@1c0003f70  dataRefs: [1c0011038(DATA), 1c000e36c(DATA), 1c00130b9(DATA), Entry Point(EXTERNAL)]
+  WinHvQueryReferenceCounter@1c0004020  dataRefs: [1c001107c(DATA), 1c000e378(DATA), 1c00130be(DATA), Entry Point(EXTERNAL)]
+  WinHvpFreeAllVpDataPages@1c0004050  dataRefs: [1c000e384(DATA)]
+  HviGetEnlightenmentInformation@1c0004088  dataRefs: [1c000e390(DATA)]
+  HviGetHypervisorFeatures@1c00040c8  dataRefs: [1c000e39c(DATA)]
+  HviGetSharedGpaBoundary@1c0004108  dataRefs: [1c000e3a8(DATA)]
+  HviIsAnyHypervisorPresent@1c000418c  dataRefs: [1c000e3b4(DATA)]
+  HviIsHypervisorMicrosoftCompatible@1c00041e8  dataRefs: [1c000e3c0(DATA)]
+  _guard_check_icall@1c0004250  dataRefs: [1c000e3cc(DATA), 1c000f1e0(DATA), 1c00130c3(DATA), 1c000f1f0(DATA)]
+  __GSHandlerCheck@1c0004268  dataRefs: [1c00065b0(DATA), 1c0006634(DATA), 1c00066cc(DATA), 1c00066f4(DATA), 1c0006878(DATA), 1c0006810(DATA), 1c00068d4(DATA), 1c00069ac(DATA), 1c000e3d8(DATA), 1c0006600(DATA), 1c00067e8(DATA), 1c0006904(DATA), 1c0006614(DATA)]
+  __GSHandlerCheckCommon@1c000428c  dataRefs: [1c000e3e4(DATA)]
+  __cpu_features_init@1c0004300  dataRefs: [1c000e3f0(DATA), 1c00130c8(DATA)]
+  _sev_vmgexit@1c00043d0  dataRefs: [1c000e3fc(DATA)]
+  _sev_pvalidate@1c00043e0  dataRefs: [1c000e408(DATA)]
+  _sev_rmpadjust@1c0004410  dataRefs: [1c000e414(DATA)]
+  WinHvpReadIsolatedMsrDirect@1c0004430  dataRefs: [1c000e420(DATA)]
+  WinHvpWriteIsolatedMsrDirect@1c0004460  dataRefs: [1c000e42c(DATA)]
+  WinHvpIsolatedHypercallDirect@1c00044a0  dataRefs: [1c000e438(DATA)]
+  __security_check_cookie@1c00044d0  dataRefs: [1c000e444(DATA)]
+  _guard_dispatch_icall@1c0004510  dataRefs: [1c000e450(DATA)]
+  _guard_dispatch_icall@1c0004540  dataRefs: [1c000e45c(DATA), 1c000f1e8(DATA)]
+  _guard_xfg_dispatch_icall_nop@1c0004570  dataRefs: [1c000e468(DATA), 1c000f1f8(DATA), 1c000f200(DATA)]
+  memcpy@1c00045c0  dataRefs: [1c000e474(DATA)]
+  memset@1c00048c0  dataRefs: [1c000e480(DATA)]
+  __memset_repmovs@1c0004a00  dataRefs: [1c000e48c(DATA), 1c00130cd(DATA)]
+  __memset_query@1c0004a80  dataRefs: [1c000e498(DATA), 1c00130d2(DATA)]
+  __memset_spec_ermsb@1c0004b00  dataRefs: [1c000e4a4(DATA)]
+  __memset_spec_ermsb_repmovsb@1c0004c40  dataRefs: [1c000e4b0(DATA), 1c00130d7(DATA)]
+  __memset_spec_plain@1c0004cc0  dataRefs: [1c000e4bc(DATA)]
+  DllUnload@1c0010010  dataRefs: [1c001102c(DATA), 1c000e4c8(DATA), 1c00130dc(DATA), Entry Point(EXTERNAL)]
+  WinHvpEnvInit@1c0010094  dataRefs: [1c000e4d4(DATA)]
+  WinHvpEnvUninit@1c00100d4  dataRefs: [1c000e4e0(DATA)]
+  wil_UninitializeFeatureStaging@1c0010104  dataRefs: [1c000e4ec(DATA)]
+  wil_details_BuildFeatureStateCacheFromQueryResults@1c001015c  dataRefs: [1c000e4f8(DATA)]
+  wil_details_EvaluateFeatureDependencies@1c00101c4  dataRefs: [1c000e504(DATA)]
+  wil_details_EvaluateFeatureDependencies_GetCachedFeatureEnabledState@1c001027c  dataRefs: [1c000e510(DATA)]
+  wil_details_EvaluateFeatureDependencies_ReevaluateCachedFeatureEnabledState@1c00102b4  dataRefs: [1c000e51c(DATA)]
+  wil_details_OnFeatureUsageProviderFlushNotification@1c0010380  dataRefs: [1c000e528(DATA), 1c00130e1(DATA), 1c00121f8(DATA)]
+  wil_details_ReevaluateOnFeatureConfigurationChange@1c00103e0  dataRefs: [1c000e534(DATA), 1c00130e6(DATA), 1c00121bc(DATA)]
+  wil_details_UpdateFeatureConfiguredStates@1c00103fc  dataRefs: [1c000e540(DATA)]
+  WinHvpConnectToHypervisor@1c00104b0  dataRefs: [1c000e54c(DATA)]
+  WinHvpDisconnectFromHypervisor@1c0010504  dataRefs: [1c000e558(DATA)]
+  WinHvpCleanupHypercallSupport@1c0010514  dataRefs: [1c000e564(DATA)]
+  WinHvpInitializeFallbackHypercallBuffers@1c0010588  dataRefs: [1c000e570(DATA)]
+  WinHvpInitializeHypercallLookasideBuffer@1c0010668  dataRefs: [1c000e57c(DATA)]
+  WinHvpSlowHypercallRemote@1c00107a8  dataRefs: [1c000e588(DATA)]
+  WinHvRetargetDeviceInterrupt@1c00107c0  dataRefs: [1c0011084(DATA), 1c000e594(DATA), 1c00130eb(DATA), Entry Point(EXTERNAL)]
+  WinHvAllocateHostVisiblePages@1c0010888  dataRefs: [1c000e5a0(DATA)]
+  WinHvFreeHostVisiblePages@1c00108b4  dataRefs: [1c000e5ac(DATA)]
+  WinHvpCleanupSynicSupport@1c00108d0  dataRefs: [1c000e5b8(DATA)]
+  WinHvpTeardownNodeInfo@1c0010a3c  dataRefs: [1c000e5c4(DATA)]
+  WinHvpBuildVpIndexCache@1c0010a74  dataRefs: [1c000e5d0(DATA)]
+  WinHvpTeardownVpIndexCache@1c0010bd0  dataRefs: [1c000e5dc(DATA)]
+  entry@1c0012010  dataRefs: [1c0000118(DATA), 1c000e5e8(DATA), 1c00130f0(DATA), Entry Point(EXTERNAL)]
+  __security_init_cookie@1c0012044  dataRefs: [1c000e5f4(DATA)]
+  DllInitialize@1c0012080  dataRefs: [1c0011028(DATA), 1c000e600(DATA), 1c00130f5(DATA), Entry Point(EXTERNAL)]
+  DriverEntry@1c0012120  dataRefs: [1c0011030(DATA), 1c000e60c(DATA), 1c00130fa(DATA), Entry Point(EXTERNAL)]
+  WinHvpHypervisorDriverInitialization@1c0012130  dataRefs: [1c000e618(DATA), 1c00130ff(DATA), 1c00100a8(DATA)]
+  wil_InitializeFeatureStaging@1c0012144  dataRefs: [1c000e624(DATA)]
+  wil_details_PopulateInitialConfiguredFeatureStates@1c0012234  dataRefs: [1c000e630(DATA)]
+  WinHvpBuildNumaMaps@1c001231c  dataRefs: [1c000e63c(DATA)]
+  WinHvpTeardownNumaMaps@1c0012458  dataRefs: [1c000e648(DATA)]
+  WinHvpInitialize@1c0012494  dataRefs: [1c000e654(DATA)]
+
+===== DEFINED STRINGS =====
+  1c0006160  "\Driver\WinHv"
+  1c0006328  ".gehcont"
+  1c000633c  ".rdata"
+  1c0006374  ".data"
+  1c0006394  ".bss$WilStagingAlmostROZ"
+  1c00063b8  ".pdata"
+  1c000644c  ".edata"
+  1c000f56a  "ExAllocatePool2"
+  1c000f57c  "RtlCopyUnicodeString"
+  1c000f594  "RtlRecordFeatureUsage"
+  1c000f5ac  "RtlRegisterFeatureUsageProvider"
+  1c000f5ce  "RtlArmFeatureUsageProviderFlushNotification"
+  1c000f5fc  "RtlQueryFeatureConfiguration"
+  1c000f61c  "RtlRegisterFeatureConfigurationChangeNotification"
+  1c000f650  "RtlQueryFeatureConfigurationChangeStamp"
+  1c000f67a  "ExFreePoolWithTag"
+  1c000f68e  "RtlUnregisterFeatureUsageProvider"
+  1c000f6b2  "RtlUnregisterFeatureConfigurationChangeNotification"
+  1c000f6e8  "IoCreateDriver"
+  1c000f6fa  "IoDeleteDriver"
+  1c000f70c  "ZwSetSystemInformation"
+  1c000f726  "KeGetCurrentIrql"
+  1c000f73a  "MmGetPhysicalAddress"
+  1c000f752  "ExFreeToNPagedLookasideList"
+  1c000f770  "ExAllocateFromNPagedLookasideList"
+  1c000f794  "ExReleaseFastMutex"
+  1c000f7aa  "KeReleaseSpinLock"
+  1c000f7be  "ExAcquireFastMutex"
+  1c000f7d4  "KeAcquireSpinLockRaiseToDpc"
+  1c000f7f2  "ExInitializeNPagedLookasideList"
+  1c000f814  "ExDeleteNPagedLookasideList"
+  1c000f832  "KeInitializeSpinLock"
+  1c000f84a  "KeInitializeEvent"
+  1c000f85e  "HvlInvokeHypercall"
+  1c000f874  "KeQueryActiveProcessorCountEx"
+  1c000f894  "KeSetSystemGroupAffinityThread"
+  1c000f8b6  "InitializeSListHead"
+  1c000f8cc  "MmMapLockedPagesSpecifyCache"
+  1c000f8ec  "ExpInterlockedPushEntrySList"
+  1c000f90c  "ExpInterlockedPopEntrySList"
+  1c000f92a  "KeRevertToUserGroupAffinityThread"
+  1c000f94e  "KfRaiseIrql"
+  1c000f95c  "KeLowerIrql"
+  1c000f96a  "KeAcquireSpinLockAtDpcLevel"
+  1c000f988  "KeReleaseSpinLockFromDpcLevel"
+  1c000f9a8  "RtlInitializeGenericTable"
+  1c000f9c4  "MmAllocatePagesForMdlEx"
+  1c000f9de  "MmUnmapLockedPages"
+  1c000f9f4  "MmFreePagesFromMdl"
+  1c000fa0a  "RtlInsertElementGenericTable"
+  1c000fa2a  "RtlLookupElementGenericTable"
+  1c000fa4a  "RtlDeleteElementGenericTable"
+  1c000fa6a  "MmMapIoSpaceEx"
+  1c000fa7c  "MmUnmapIoSpace"
+  1c000fa8e  "KeQueryGroupAffinity"
+  1c000faa6  "RtlInitializeBitMap"
+  1c000fabc  "RtlTestBit"
+  1c000faca  "RtlSetBit"
+  1c000fad6  "RtlClearAllBits"
+  1c000fae8  "KeQueryMaximumProcessorCountEx"
+  1c000fb0a  "KeQueryHighestNodeNumber"
+  1c000fb26  "KeQueryNodeActiveAffinity"
+  1c000fb42  "KeGetProcessorIndexFromNumber"
+  1c000fb62  "__C_specific_handler"
+  1c000fb7a  "KeGetProcessorNumberFromIndex"
+  1c000fb9a  "RtlGetVersion"
+  1c000fba8  "ntoskrnl.exe"
+  1c0011168  "winhv.sys"
+  1c0011172  "DllInitialize"
+  1c0011180  "DllUnload"
+  1c001118a  "DriverEntry"
+  1c0011196  "WinHvAllocateOverlayPages"
+  1c00111b0  "WinHvControlHypervisorIptTrace"
+  1c00111cf  "WinHvDisablePartitionVtl"
+  1c00111e8  "WinHvDisableVpVtl"
+  1c00111fa  "WinHvEnablePartitionVtl"
+  1c0011212  "WinHvEnableVpVtl"
+  1c0011223  "WinHvFreeOverlayPages"
+  1c0011239  "WinHvGetCurrentVpIndex"
+  1c0011250  "WinHvGetSintEventFlags"
+  1c0011267  "WinHvGetSintEventFlags2"
+  1c001127f  "WinHvGetSintMessage"
+  1c0011293  "WinHvGetSintMessage2"
+  1c00112a8  "WinHvGetVpRegisters"
+  1c00112bc  "WinHvModifySparseGpaPageHostVisibility"
+  1c00112e3  "WinHvNtProcessorToVpIndex"
+  1c00112fd  "WinHvPostMessage"
+  1c001130e  "WinHvPostMessage2"
+  1c0011320  "WinHvProcessorNumberToVpIndex"
+  1c001133e  "WinHvQueryReferenceCounter"
+  1c0011359  "WinHvReconnectSynic"
+  1c001136d  "WinHvRetargetDeviceInterrupt"
+  1c001138a  "WinHvSetEndOfMessage"
+  1c001139f  "WinHvSetEndOfMessage2"
+  1c00113b5  "WinHvSetSint"
+  1c00113c2  "WinHvSetSint2"
+  1c00113d0  "WinHvSetSintOnCurrentProcessor"
+  1c00113ef  "WinHvSetSintOnCurrentProcessor2"
+  1c001140f  "WinHvSetVpRegisters"
+  1c0011423  "WinHvSignalEvent"
+  1c00140c2  "StringFileInfo"
+  1c00140e6  "040904B0"
+  1c00140fe  "CompanyName"
+  1c0014118  "Microsoft Corporation"
+  1c001414a  "FileDescription"
+  1c001416c  "Windows Hypervisor Interface Driver"
+  1c00141ba  "FileVersion"
+  1c00141d4  "10.0.26100.4768 (WinBuild.160101.0800)"
+  1c001422a  "InternalName"
+  1c0014244  "WinHv"
+  1c0014256  "LegalCopyright"
+  1c0014274  "© Microsoft Corporation. All rights reserved."
+  1c00142d6  "OriginalFilename"
+  1c00142f8  "WinHv.sys"
+  1c0014312  "ProductName"
+  1c001432c  "Microsoft® Windows® Operating System"
+  1c001437e  "ProductVersion"
+  1c001439c  "10.0.26100.4768"
+  1c00143c2  "VarFileInfo"
+  1c00143e2  "Translation"
+  ff000002d0  ""
+  ff000002ee  ""
+  ff00001268  ""

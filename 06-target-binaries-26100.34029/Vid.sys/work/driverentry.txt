@@ -1,0 +1,68 @@
+
+////////// DriverEntry @ 1400ca03c //////////
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+int DriverEntry(longlong param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  ulonglong local_28;
+  code *local_20;
+  code *local_18;
+  undefined4 local_10;
+  undefined4 local_c;
+  
+  _DAT_140052708 = 1;
+  _WPP_MAIN_CB = 0;
+  local_28 = (ulonglong)(uint)local_28;
+  DAT_1400526f0 = 0;
+  DAT_1400526e8 = &WPP_ThisDir_CTLGUID_VidDriverTraceGuid;
+  _DAT_140052700 = 0;
+  WppLoadTracingSupport();
+  _DAT_140052700 = 0;
+  WppInitKm();
+  if ((((undefined **)WPP_GLOBAL_Control != &WPP_GLOBAL_Control) &&
+      ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 1) != 0)) && (3 < (byte)WPP_GLOBAL_Control[0x29])) {
+    WPP_SF_q(*(undefined8 *)(WPP_GLOBAL_Control + 0x18),10,
+             &WPP_d5cdf1347ade318a81c61116fbc4f20a_Traceguids,param_1);
+  }
+  wil_InitializeFeatureStaging();
+  local_28 = 0x20;
+  local_20 = VidDeviceAdd;
+  local_18 = VidDriverUnload;
+  local_10 = 0;
+  local_c = 0x64576456;
+  if (*(int *)InitSafeBootMode_exref == 0) {
+    iVar1 = WinHvReportPresentHypervisor();
+    if (-1 < iVar1) {
+      _VidFastIoDispatch = 0xe0;
+      _DAT_140052770 = VidIoControlFast;
+      _DAT_1400527b0 = VsmmMemXferFastIoMdlWritePrepare;
+      _DAT_1400527b8 = VsmmMemXferFastIoMdlWriteComplete;
+      *(undefined **)(param_1 + 0x50) = &VidFastIoDispatch;
+    }
+  }
+  VidTraceInitialize();
+  iVar1 = (**(code **)(WdfFunctions_01015 + 0x3a0))(WdfDriverGlobals,param_1,param_2,0,&local_28,0);
+  if (iVar1 < 0) {
+    if ((((undefined **)WPP_GLOBAL_Control != &WPP_GLOBAL_Control) &&
+        ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 1) != 0)) && (1 < (byte)WPP_GLOBAL_Control[0x29]))
+    {
+      WPP_SF_D(*(undefined8 *)(WPP_GLOBAL_Control + 0x18),0xb,
+               &WPP_d5cdf1347ade318a81c61116fbc4f20a_Traceguids,iVar1);
+    }
+    VidTraceErrorStatusInternal0
+              ("DriverEntry","onecore\\vm\\vid\\sys\\driver\\viddriver.c",0x115,iVar1);
+    VidTraceErrorStatusInternal0
+              ("DriverEntry","onecore\\vm\\vid\\sys\\driver\\viddriver.c",0x121,iVar1);
+    wil_UninitializeFeatureStaging();
+    VidTraceTeardown();
+  }
+  else {
+    VidTraceInfoInternal0("DriverEntry","onecore\\vm\\vid\\sys\\driver\\viddriver.c",0x11d);
+  }
+  return iVar1;
+}
+

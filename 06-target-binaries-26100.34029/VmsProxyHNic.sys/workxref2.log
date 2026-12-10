@@ -1,0 +1,83 @@
+INFO  Using log config file: jar:file:/D:/Tools/AI/Msrc/lab/tools/re-suite/ghidra-home/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (753 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (1982 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\VmsProxyHNic.sys\work
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\VmsProxyHNic.sys\ghidra-proj\HVEntry (HeadlessAnalyzer)  
+INFO  Opening project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\VmsProxyHNic.sys\ghidra-proj\HVEntry (HeadlessProject)  
+INFO  REPORT: Processing project file: /VmsProxyHNic.sys (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: Xref2.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\VmsProxyHNic.sys\work\Xref2.java (HeadlessAnalyzer)  
+INFO  Xref2.java> [REFS] VmsNicPxyAdapterShutdownEx  <-  [?@14000900c:DATA, ?@14000d004:DATA, DriverEntry@14000c4c2:DATA, DriverEntry@14000c4c9:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyAllocateMiniport  <-  [?@140009018:DATA, VmsNicPxyIMInitDevInstance@140001bb9:UNCONDITIONAL_CALL, VmsNicPxyLWMInitialize@140002022:UNCONDITIONAL_CALL] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyCancelDirectOidRequest  <-  [?@140009024:DATA, ?@14000d008:DATA, DriverEntry@14000c47c:DATA, DriverEntry@14000c483:DATA, DriverEntry@14000c58b:DATA, DriverEntry@14000c592:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyCancelOidRequest  <-  [?@140009030:DATA, ?@14000d00c:DATA, DriverEntry@14000c460:DATA, DriverEntry@14000c467:DATA, DriverEntry@14000c573:DATA, DriverEntry@14000c57c:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyCancelSendNetBufferLists  <-  [?@14000903c:DATA, ?@14000d010:DATA, DriverEntry@14000c4a6:DATA, DriverEntry@14000c4ad:DATA, DriverEntry@14000c5ac:DATA, DriverEntry@14000c5b3:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyClose  <-  [?@140009048:DATA, ?@14000d014:DATA, DriverEntry@14000c66b:DATA, DriverEntry@14000c672:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyCloseNDKAdapterHandler  <-  [?@140009054:DATA, ?@14000d018:DATA, VmsNicPxySetOptionsHandler@140002d45:DATA, VmsNicPxySetOptionsHandler@140002d57:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyConfigRestore  <-  [?@140009060:DATA, ?@14000d01c:DATA, VmsNicPxySwitchRegister@140002ecc:DATA, VmsNicPxySwitchRegister@140002ed3:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyConfigSave  <-  [?@14000906c:DATA, ?@14000d020:DATA, VmsNicPxySwitchRegister@140002ec1:DATA, VmsNicPxySwitchRegister@140002ec8:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyCreate  <-  [?@140009078:DATA, ?@14000d024:DATA, DriverEntry@14000c658:DATA, DriverEntry@14000c65f:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyDeviceControl  <-  [?@140009084:DATA, ?@14000d028:DATA, DriverEntry@14000c679:DATA, DriverEntry@14000c680:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyDevicePnPEvent  <-  [?@140009090:DATA, ?@14000d02c:DATA, DriverEntry@14000c4b4:DATA, DriverEntry@14000c4bb:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyDirectOidRequest  <-  [?@14000909c:DATA, ?@14000d030:DATA, DriverEntry@14000c46e:DATA, DriverEntry@14000c475:DATA, DriverEntry@14000c580:DATA, DriverEntry@14000c587:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyDriverUnload  <-  [?@1400090a8:DATA, ?@14000d034:DATA, DriverEntry@14000c42b:DATA, DriverEntry@14000c436:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyFindMiniportByHandle  <-  [?@1400090b4:DATA, VmsNicPxyConfigRestore@140001572:UNCONDITIONAL_CALL, VmsNicPxyConfigSave@1400015e8:UNCONDITIONAL_CALL, VmsNicPxyIndicateStatus@140001cea:UNCONDITIONAL_CALL, VmsNicPxyIsMiniportReloaded@140001ed5:UNCONDITIONAL_CALL, VmsNicPxyLWMStart@14000212b:UNCONDITIONAL_CALL, VmsNicPxyLWMUninitialize@1400021f7:UNCONDITIONAL_CALL, VmsNicPxyMiniportUnload@1400024b2:UNCONDITIONAL_CALL, VmsNicPxySetMiniportAttributes@140002b46:UNCONDITIONAL_CALL] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyHaltEx  <-  [?@1400090c0:DATA, ?@14000d038:DATA, DriverEntry@14000c416:DATA, DriverEntry@14000c424:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyIMInitDevInstance  <-  [?@1400090cc:DATA, ?@14000d03c:DATA, VmsNicPxySwitchRegister@140002eab:DATA, VmsNicPxySwitchRegister@140002eb2:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyIndicateStatus  <-  [?@1400090d8:DATA, ?@14000d040:DATA, VmsNicPxySwitchRegister@140002e95:DATA, VmsNicPxySwitchRegister@140002e9c:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyInitializeEx  <-  [?@1400090e4:DATA, ?@14000d044:DATA, DriverEntry@14000c400:DATA, DriverEntry@14000c40e:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyIsMiniportReloaded  <-  [?@1400090f0:DATA, ?@14000d048:DATA, VmsNicPxySwitchRegister@140002f1c:DATA, VmsNicPxySwitchRegister@140002f23:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyLWMInitialize  <-  [?@1400090fc:DATA, ?@14000d04c:DATA, VmsNicPxySwitchRegister@140002eff:DATA, VmsNicPxySwitchRegister@140002f10:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyLWMStart  <-  [?@140009108:DATA, ?@14000d050:DATA, VmsNicPxySwitchRegister@140002ef8:DATA, VmsNicPxySwitchRegister@140002f14:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyLWMUninitialize  <-  [?@140009114:DATA, ?@14000d054:DATA, VmsNicPxySwitchRegister@140002ef1:DATA, VmsNicPxySwitchRegister@140002f18:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyMiniportDeref  <-  [?@140009120:DATA, VmsNicPxyAdapterShutdownEx@14000107a:UNCONDITIONAL_CALL, VmsNicPxyCancelDirectOidRequest@140001341:UNCONDITIONAL_CALL, VmsNicPxyCancelOidRequest@1400013d1:UNCONDITIONAL_CALL, VmsNicPxyCloseNDKAdapterHandler@1400014f8:UNCONDITIONAL_CALL, VmsNicPxyDevicePnPEvent@140001848:UNCONDITIONAL_CALL, VmsNicPxyDirectOidRequest@1400018fc:UNCONDITIONAL_CALL, VmsNicPxyHaltEx@140001a6a:UNCONDITIONAL_CALL, VmsNicPxyOidRequest@140002668:UNCONDITIONAL_CALL, VmsNicPxyOpenNDKAdapterHandler@140002757:UNCONDITIONAL_CALL, VmsNicPxyPause@14000283d:UNCONDITIONAL_CALL, VmsNicPxyRestart@140002a65:UNCONDITIONAL_CALL] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyMiniportRef  <-  [?@14000912c:DATA, VmsNicPxyAdapterShutdownEx@140001036:UNCONDITIONAL_CALL, VmsNicPxyCancelDirectOidRequest@140001300:UNCONDITIONAL_CALL, VmsNicPxyCancelOidRequest@140001390:UNCONDITIONAL_CALL, VmsNicPxyCloseNDKAdapterHandler@1400014b0:UNCONDITIONAL_CALL, VmsNicPxyDevicePnPEvent@140001800:UNCONDITIONAL_CALL, VmsNicPxyDirectOidRequest@1400018d4:UNCONDITIONAL_CALL, VmsNicPxyHaltEx@140001a26:UNCONDITIONAL_CALL, VmsNicPxyOidRequest@140002640:UNCONDITIONAL_CALL, VmsNicPxyOpenNDKAdapterHandler@140002721:UNCONDITIONAL_CALL, VmsNicPxyPause@1400027e1:UNCONDITIONAL_CALL, VmsNicPxyRestart@140002a0a:UNCONDITIONAL_CALL] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyMiniportRefOpen  <-  [?@140009138:DATA, VmsNicPxyIMInitDevInstance@140001c9e:UNCONDITIONAL_CALL, VmsNicPxyInitializeEx@140001e97:UNCONDITIONAL_CALL, VmsNicPxyLWMStart@140002160:UNCONDITIONAL_CALL] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyMiniportUnload  <-  [?@140009144:DATA, ?@14000d058:DATA, VmsNicPxySwitchRegister@140002e7c:DATA, VmsNicPxySwitchRegister@140002e83:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyNetPnPEvent  <-  [?@140009150:DATA, ?@14000d05c:DATA, VmsNicPxySwitchRegister@140002ea0:DATA, VmsNicPxySwitchRegister@140002ea7:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyOidRequest  <-  [?@14000915c:DATA, ?@14000d060:DATA, DriverEntry@14000c452:DATA, DriverEntry@14000c459:DATA, DriverEntry@14000c55d:DATA, DriverEntry@14000c56b:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyOpenNDKAdapterHandler  <-  [?@140009168:DATA, ?@14000d064:DATA, VmsNicPxySetOptionsHandler@140002d34:DATA, VmsNicPxySetOptionsHandler@140002d3b:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyPause  <-  [?@140009174:DATA, ?@14000d068:DATA, DriverEntry@14000c3f9:DATA, DriverEntry@14000c432:DATA, DriverEntry@14000c54e:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyRemoveMiniport  <-  [?@140009180:DATA, VmsNicPxyHaltEx@140001a9a:UNCONDITIONAL_CALL, VmsNicPxyLWMInitialize@14000206f:UNCONDITIONAL_CALL, VmsNicPxyLWMUninitialize@140002249:UNCONDITIONAL_CALL] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyRestart  <-  [?@14000918c:DATA, ?@14000d06c:DATA, DriverEntry@14000c43d:DATA, DriverEntry@14000c44b:DATA, DriverEntry@14000c547:DATA, DriverEntry@14000c552:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyReturnNetBufferLists  <-  [?@140009198:DATA, ?@14000d070:DATA, DriverEntry@14000c498:DATA, DriverEntry@14000c49f:DATA, DriverEntry@14000c5a1:DATA, DriverEntry@14000c5a8:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxySendNetBufferLists  <-  [?@1400091a4:DATA, ?@14000d074:DATA, DriverEntry@14000c48a:DATA, DriverEntry@14000c491:DATA, DriverEntry@14000c596:DATA, DriverEntry@14000c59d:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxySetMiniportAttributes  <-  [?@1400091b0:DATA, ?@14000d078:DATA, VmsNicPxySwitchRegister@140002e8a:DATA, VmsNicPxySwitchRegister@140002e91:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxySetOptionalHandlers  <-  [?@1400091bc:DATA, ?@14000d07c:DATA, VmsNicPxySwitchRegister@140002eb6:DATA, VmsNicPxySwitchRegister@140002ebd:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxySetOptionsHandler  <-  [?@1400091c8:DATA, ?@14000d080:DATA, DriverEntry@14000c4d0:DATA, DriverEntry@14000c4d7:DATA, DriverEntry@14000c5b7:DATA, DriverEntry@14000c5be:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxySwitchRegister  <-  [?@1400091d4:DATA, VmsNicPxyDeviceControl@14000178a:UNCONDITIONAL_CALL] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxySwitchUnregister  <-  [?@1400091e0:DATA, ?@14000d084:DATA, VmsNicPxySwitchRegister@140002e6a:DATA, VmsNicPxySwitchRegister@140002e75:DATA] (GhidraScript)  
+INFO  Xref2.java> [REFS] VmsNicPxyUnload  <-  [?@1400091ec:DATA, ?@14000d088:DATA, DriverEntry@14000c6ea:UNCONDITIONAL_CALL, DriverEntry@14000c720:DATA, DriverEntry@14000c727:DATA] (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /VmsProxyHNic.sys (HeadlessAnalyzer)  

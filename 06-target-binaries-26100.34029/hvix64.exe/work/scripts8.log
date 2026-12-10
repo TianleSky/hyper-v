@@ -1,0 +1,51 @@
+INFO  Using log config file: jar:file:/D:/Tools/AI/Msrc/lab/tools/re-suite/ghidra-home/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (810 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (2200 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\hvix64.exe\work (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\hvix64.exe\ghidra-proj\HVEntry (HeadlessAnalyzer)  
+INFO  Opening project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\hvix64.exe\ghidra-proj\HVEntry (HeadlessProject)  
+INFO  REPORT: Processing project file: /hvix64.exe (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompAddr.java 'D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\hvix64.exe\work\r4.out' '0xfffff800003a4930' '0xfffff8000035d240' '0xfffff800003a6980' '0xfffff800003a6781' '0xfffff80000340630'  (HeadlessAnalyzer)  
+INFO  SCRIPT: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\hvix64.exe\work\DecompAddr.java (HeadlessAnalyzer)  
+WARN  Decompiling fffff800003a6980, pcode error at fffff800003a699b: Unable to resolve constructor at fffff800003a699b (DecompileCallback)  
+WARN  Decompiling fffff80000340630, pcode error at fffff80000340655: Unable to resolve constructor at fffff80000340655 (DecompileCallback)  
+INFO  DecompAddr.java> WROTE D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\hvix64.exe\work\r4.out (GhidraScript)  
+INFO  REPORT: Execute script: XrefWalk.java 'D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\hvix64.exe\work\xrefs2.txt' '0xfffff80000340630' '0xfffff8000033f860' '0xfffff800003a4930'  (HeadlessAnalyzer)  
+INFO  SCRIPT: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\hvix64.exe\work\XrefWalk.java (HeadlessAnalyzer)  
+INFO  XrefWalk.java> done (GhidraScript)  
+INFO  REPORT: Execute script: DisasmRange.java 'D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\hvix64.exe\work\asm3.txt' '0xfffff800003a6900' '0xfffff800003a6f00'  (HeadlessAnalyzer)  
+INFO  SCRIPT: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\hvix64.exe\work\DisasmRange.java (HeadlessAnalyzer)  
+INFO  DisasmRange.java> done (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /hvix64.exe (HeadlessAnalyzer)  

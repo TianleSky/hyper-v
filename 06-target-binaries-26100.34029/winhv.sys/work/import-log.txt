@@ -1,0 +1,148 @@
+INFO  Using log config file: jar:file:/D:/Tools/AI/Msrc/lab/tools/re-suite/ghidra-home/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (781 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (2026 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\winhv.sys\work
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\winhv.sys\ghidra-proj\HVEntry (HeadlessAnalyzer)  
+INFO  Creating project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\winhv.sys\ghidra-proj\HVEntry (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\winhv.sys\ghidra-proj\HVEntry (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///D:/Tools/AI/Msrc/hyper-v/06-target-binaries-26100.34029/winhv.sys/winhv.sys (HeadlessAnalyzer)  
+INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:64:default:windows (ProgramLoader)  
+INFO  Using Library Search Path: [., C:\Windows\SysWOW64, D:\Tools\AI\Msrc\lab\tools\re-suite\jdk21-home\jdk-21.0.12.1+1\bin, C:\Windows\Sun\Java\bin, C:\Windows\system32, C:\Windows, C:\Program Files\PowerShell\7, D:\Program Files\Python312\Scripts, D:\Program Files\Python312, D:\Tools\Scan\Fortify\scan\bin, D:\Tools\Scan\Fortify\app-tools\bin, C:\Program Files (x86)\Common Files\Oracle\Java\javapath, D:\Study\VM\bin\, C:\Windows\System32\Wbem, C:\Windows\System32\WindowsPowerShell\v1.0\, C:\Windows\System32\OpenSSH\, C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common, C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR, D:\Program Files\Java\jdk1.8.0_341\bin, D:\Program Files\Java\apache-tomcat-8.5.50\bin, D:\Program Files\Java\apache-tomcat-8.5.50\lib, D:\Program Files\Java\apache-maven-3.6.3\bin, D:\Tools\Scan\Codeql\codeql, D:\Program Files\Java\Nodejs\node_global, D:\Tools\Android\AndridStudiopuls\sdk\platform-tools, D:\Tools\code_scan\Codeql\codeql, C:\Program Files\dotnet\, D:\Tools\Tools\OA-scan\nuclei, D:\Program Files\cgo\mingw64\bin, D:\Windows Kits\10\Windows Performance Toolkit\, D:\Program Files\Java\Nodejs\, C:\Program Files\Git\cmd, D:\Qoder\bin, D:\Qoder CN IDE\bin, C:\Program Files\ojdkbuild\java-17-openjdk-17.0.3.0.6-1\bin, C:\Program Files\Go\bin, D:\cursor\resources\app\bin, C:\Program Files\PowerShell\7\, D:\Tools\AI\AIsrc\CyberStrikeAI\bin, C:\Users\Administrator\AppData\Roaming\npm, D:\Program Files\go\bin, C:\Users\Administrator\AppData\Local\Microsoft\WindowsApps, D:\zip\, D:\Program Files\Java\Microsoft VS Code\bin, D:\Tools\Fiddler, C:\Users\Administrator\go\bin, C:\Users\Administrator\.dotnet\tools, D:\Program Files\JetBrains\PyCharm Community Edition 2024.3.5\bin, C:\Users\Administrator\AppData\Local\cursor-agent, C:\Users\Administrator\.grok\bin, C:\Users\Administrator\AppData\Local\Microsoft\WinGet\Links] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///D:/Tools/AI/Msrc/hyper-v/06-target-binaries-26100.34029/winhv.sys/winhv.sys?MD5=4dddcee0e62d5923230e9dabf99e2221...
+------------------------------------------------
+
+Searching 43 paths for library NTOSKRNL.EXE...
+Loading file:///C:/Windows/System32/ntoskrnl.exe?MD5=124a75e2d0291a533a5ae197e165adc2...
+Using existing exports file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\ntoskrnl.exports
+Library not saved to project.
+------------------------------------------------
+
+Applying C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\ntoskrnl.exports
+Linking the External Programs of 'winhv.sys' to imported libraries...
+  [NTOSKRNL.EXE] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: SetPdbPath.java  (HeadlessAnalyzer)  
+ERROR SetPdbPath.java:8: error: incompatible types: java.util.List<java.lang.String> cannot be converted to java.lang.String[]
+        String[] keys = opts.getOptionNames();
+                                           ^
+skipping D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\winhv.sys\work\SetPdbPath.java
+ (HeadlessAnalyzer)  
+ERROR REPORT SCRIPT ERROR: SetPdbPath.java : The class could not be found. It must be the public class of the .java file: SetPdbPath not found by bc69a225 [1] (HeadlessAnalyzer) ghidra.app.script.GhidraScriptLoadException: The class could not be found. It must be the public class of the .java file: SetPdbPath not found by bc69a225 [1]
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:114)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScriptsList(HeadlessAnalyzer.java:917)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1012)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileWithImport(HeadlessAnalyzer.java:1591)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithLoader(HeadlessAnalyzer.java:1751)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1692)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1776)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:452)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:199)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:81)
+	at ghidra.Ghidra.main(Ghidra.java:54)
+Caused by: java.lang.ClassNotFoundException: SetPdbPath not found by bc69a225 [1]
+	at org.apache.felix.framework.BundleWiringImpl.findClassOrResourceByDelegation(BundleWiringImpl.java:1591)
+	at org.apache.felix.framework.BundleWiringImpl.access$300(BundleWiringImpl.java:79)
+	at org.apache.felix.framework.BundleWiringImpl$BundleClassLoader.loadClass(BundleWiringImpl.java:1976)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	at org.apache.felix.framework.Felix.loadBundleClass(Felix.java:2116)
+	at org.apache.felix.framework.BundleImpl.loadClass(BundleImpl.java:986)
+	at ghidra.app.script.JavaScriptProvider.loadClass(JavaScriptProvider.java:166)
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
+	... 10 more
+ 
+INFO  ANALYZING all memory and code: file:///D:/Tools/AI/Msrc/hyper-v/06-target-binaries-26100.34029/winhv.sys/winhv.sys (HeadlessAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+INFO  PDB analyzer parsing file: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\winhv.sys\winhv.pdb (PdbUniversalAnalyzer)  
+INFO  resolveCount: 0 (DefaultPdbApplicator)  
+INFO  conflictCount: 0 (DefaultPdbApplicator)  
+INFO  PDB Types and Main Symbols Processing Terminated Normally (DefaultPdbApplicator)  
+INFO  PDB Universal: scheduling PDB Function Internals Analysis (PdbUniversalAnalyzer)  
+INFO  Packed database cache: C:\Users\Administrator\AppData\Local\ghidra\packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: windows_vs12_64 (ApplyDataArchiveAnalyzer)  
+WARN  Decompiling 1c0004430, pcode error at 1c0004449: Unable to resolve constructor at 1c0004449 (DecompileCallback)  
+WARN  Decompiling 1c00044a0, pcode error at 1c00044ad: Unable to resolve constructor at 1c00044ad (DecompileCallback)  
+WARN  Decompiling 1c0004460, pcode error at 1c000447e: Unable to resolve constructor at 1c000447e (DecompileCallback)  
+INFO  PDB Function Internals Processing Terminated Normally (DefaultPdbApplicator)  
+INFO  PDB Applicator Reporting (DefaultPdbApplicator)  
+INFO  PDB Applicator Reporting Terminated Normally (DefaultPdbApplicator)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.215 secs
+    Apply Data Archives                        0.415 secs
+    Call Convention ID                         0.003 secs
+    Call-Fixup Installer                       0.016 secs
+    Create Address Tables                      0.010 secs
+    Create Address Tables - One Time           0.008 secs
+    Create Function                            0.006 secs
+    Data Reference                             0.011 secs
+    Decompiler Parameter ID                    2.718 secs
+    Decompiler Switch Analysis                 2.754 secs
+    Demangler Microsoft                        0.028 secs
+    Disassemble Entry Points                   0.289 secs
+    Disassemble Entry Points - One Time        0.002 secs
+    Embedded Media                             0.003 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.134 secs
+    Function Start Search                      0.008 secs
+    Non-Returning Functions - Discovered       0.014 secs
+    Non-Returning Functions - Known            0.003 secs
+    PDB Universal                              0.100 secs
+    PDB Universal Function Internals           0.005 secs
+    PDB Universal Reporting                    0.000 secs
+    Reference                                  0.007 secs
+    Scalar Operand References                  0.025 secs
+    Shared Return Calls                        0.009 secs
+    Stack                                      0.161 secs
+    Subroutine References                      0.008 secs
+    Subroutine References - One Time           0.002 secs
+    Windows x86 PE Exception Handling          0.006 secs
+    Windows x86 PE RTTI Analyzer               0.007 secs
+    Windows x86 Thread Environment Block (TEB) Analyzer     0.009 secs
+    WindowsResourceReference                   0.341 secs
+    x86 Constant Reference Analyzer            0.148 secs
+-----------------------------------------------------
+     Total Time   7 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///D:/Tools/AI/Msrc/hyper-v/06-target-binaries-26100.34029/winhv.sys/winhv.sys (HeadlessAnalyzer)  
+INFO  /winhv.sys: file created (Administrator) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /winhv.sys (HVEntry:/winhv.sys) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

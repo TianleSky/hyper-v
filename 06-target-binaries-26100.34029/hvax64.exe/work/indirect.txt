@@ -1,0 +1,8 @@
+SITE fffff80000393d60  FUN_fffff80000393d40@fffff80000393d40
+      JMPF [RAX]
+SITE fffff800003940e5  FUN_fffff800003940a0@fffff800003940a0
+      CALL qword ptr [0xfffff800000aa0b8]
+
+TOTAL computed call/jmp sites: 811
+
+===== table bases used by indexed dispatch =====

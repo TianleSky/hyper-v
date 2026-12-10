@@ -1,0 +1,188 @@
+========== SOCKET IMPORT USERS ==========
+
+--- WSAEventSelect ---
+  1402749e8 <- <no fn>
+  14014e3db <- SetSocketBlocking @ 14014e3a8
+  14014e565 <- SetSocketNonBlocking @ 14014e52c
+
+--- WSAPoll ---
+  140274a38 <- <no fn>
+  14014be06 <- IsReceiveDataAvailable @ 14014bdc0
+
+--- WSARecv ---
+  1402749f8 <- <no fn>
+  14014c68f <- PostReceiveBuffer @ 14014c5c8
+
+--- WSASend ---
+  140274a40 <- <no fn>
+  14014e1a5 <- SendSynchronously @ 14014e0ec
+  14014d9c9 <- SendAsynchronously @ 14014d92c
+
+--- WSAIoctl ---
+  140274a28 <- <no fn>
+  14014aa21 <- EnableTcpKeepAlive @ 14014a96c
+  140080cf2 <- SetupConnection @ 140080c68
+  140080da0 <- SetupConnection @ 140080c68
+
+--- recv ---
+  140274a20 <- <no fn>
+  14014cb76 <- ReceiveData @ 14014c9d8
+
+--- ioctlsocket ---
+  1402749f0 <- <no fn>
+  14014e418 <- SetSocketBlocking @ 14014e3a8
+  14014e5aa <- SetSocketNonBlocking @ 14014e52c
+
+--- WSAGetOverlappedResult ---
+  140274a48 <- <no fn>
+  14014e268 <- SendSynchronously @ 14014e0ec
+  14014aa74 <- EnableTcpKeepAlive @ 14014a96c
+  14014adcf <- FlushPendingReceives @ 14014ad24
+
+--- WSAEnumNetworkEvents ---
+  140274a18 <- <no fn>
+  14014cb04 <- ReceiveData @ 14014c9d8
+
+========== RPC DISPATCH DATA ==========
+
+--- data @ 140269d98 ---
+  [0] -> 0x1400612b0  NdrServerCallAll @ 1400612b0
+  [1] null/invalid
+  [2] null/invalid
+  [3] -> 0x140273d90  DATA: DAT_140273d90 @ 140273d90
+  [4] -> 0x140208790  MIDL_user_allocate @ 140208790
+  [5] -> 0x1402087b0  MIDL_user_free @ 1402087b0
+  [6] -> 0x140356b50  DATA: DAT_140356b50 @ 140356b50
+  [7] null/invalid
+  >> dumping 40 ptrs at first target 1400612b0:
+    [0] -> 0xcccc002136ca25ff
+    [1] -> 0xcccccccccccccccc
+    [2] -> 0xcccc002136b225ff
+    [3] -> 0xcccccccccccccccc
+    [4] -> 0x6666cccccccccccc
+    [5] -> 0x841f0f
+    [6] -> 0x54894808244c8948
+    [7] -> 0x4c182444894c1024
+    [8] -> 0x68ec834820244c89
+    [9] -> 0xf662024447f0f66
+    [10] -> 0x547f0f6630244c7f
+    [11] -> 0x50245c7f0f664024
+    [12] -> 0xfffe0d8d48d08b48
+    [13] -> 0x66001cd731e8002c
+    [14] -> 0x6f0f662024446f0f
+    [15] -> 0x24546f0f6630244c
+    [16] -> 0x4850245c6f0f6640
+    [17] -> 0x24548b4870244c8b
+    [18] -> 0x8024848b4c78
+    [19] -> 0x88248c8b4c00
+    [20] -> 0xff00eb68c4834800
+    [21] -> 0x48cccccccccccce0
+    [22] -> 0x75e900322d12058d
+    [23] -> 0xccccccccccffffff
+    [24] -> 0x322cf8058d48cc
+    [25] -> 0xccccccffffff63e9
+    [26] -> 0x2cde058d48cccccc
+    [27] -> 0xccffffff51e90032
+    [28] -> 0x58d48cccccccccc
+    [29] -> 0xffff3fe900322ce4
+    [30] -> 0x894808244c8948ff
+    [31] -> 0x182444894c102454
+    [32] -> 0xec834820244c894c
+    [33] -> 0x662024447f0f6668
+    [34] -> 0x7f0f6630244c7f0f
+    [35] -> 0x245c7f0f66402454
+    [36] -> 0x5d0d8d48d08b4850
+    [37] -> 0x1cd670e8002cff
+    [38] -> 0xf662024446f0f66
+    [39] -> 0x546f0f6630244c6f
+
+--- data @ 140269e50 ---
+  [0] -> 0x1400612c0  NdrServerCall2 @ 1400612c0
+  [1] null/invalid
+  [2] -> 0x1402d4928  DATA: RTTI_Complete_Object_Locator{for_IVidPartitionTimers} @ 1402d4928
+  [3] -> 0x140209e50  GetRootReferenceTime @ 140209e50
+  [4] -> 0x14003cd40  GetVmReferenceTime @ 14003cd40
+  [5] -> 0x1402d4800  DATA: RTTI_Complete_Object_Locator @ 1402d4800
+  [6] -> 0x1402096a0  `vector_deleting_destructor' @ 1402096a0
+  [7] -> 0x14014c730  PrepareSelf @ 14014c730
+  >> dumping 40 ptrs at first target 1400612c0:
+    [0] -> 0xcccc002136b225ff
+    [1] -> 0xcccccccccccccccc
+    [2] -> 0x6666cccccccccccc
+    [3] -> 0x841f0f
+    [4] -> 0x54894808244c8948
+    [5] -> 0x4c182444894c1024
+    [6] -> 0x68ec834820244c89
+    [7] -> 0xf662024447f0f66
+    [8] -> 0x547f0f6630244c7f
+    [9] -> 0x50245c7f0f664024
+    [10] -> 0xfffe0d8d48d08b48
+    [11] -> 0x66001cd731e8002c
+    [12] -> 0x6f0f662024446f0f
+    [13] -> 0x24546f0f6630244c
+    [14] -> 0x4850245c6f0f6640
+    [15] -> 0x24548b4870244c8b
+    [16] -> 0x8024848b4c78
+    [17] -> 0x88248c8b4c00
+    [18] -> 0xff00eb68c4834800
+    [19] -> 0x48cccccccccccce0
+    [20] -> 0x75e900322d12058d
+    [21] -> 0xccccccccccffffff
+    [22] -> 0x322cf8058d48cc
+    [23] -> 0xccccccffffff63e9
+    [24] -> 0x2cde058d48cccccc
+    [25] -> 0xccffffff51e90032
+    [26] -> 0x58d48cccccccccc
+    [27] -> 0xffff3fe900322ce4
+    [28] -> 0x894808244c8948ff
+    [29] -> 0x182444894c102454
+    [30] -> 0xec834820244c894c
+    [31] -> 0x662024447f0f6668
+    [32] -> 0x7f0f6630244c7f0f
+    [33] -> 0x245c7f0f66402454
+    [34] -> 0x5d0d8d48d08b4850
+    [35] -> 0x1cd670e8002cff
+    [36] -> 0xf662024446f0f66
+    [37] -> 0x546f0f6630244c6f
+    [38] -> 0x50245c6f0f664024
+    [39] -> 0x548b4870244c8b48
+
+--- data @ 140274978 ---
+  [0] -> 0x335c7c  <data?>
+  [1] -> 0x335c68  <data?>
+  [2] -> 0x335c56  <data?>
+  [3] -> 0x335c0a  <data?>
+  [4] -> 0x335bac  <data?>
+  [5] -> 0x335b60  <data?>
+  [6] -> 0x335b24  <data?>
+  [7] -> 0x334d54  <data?>
+
+--- data @ 140274980 ---
+  [0] -> 0x335c68  <data?>
+  [1] -> 0x335c56  <data?>
+  [2] -> 0x335c0a  <data?>
+  [3] -> 0x335bac  <data?>
+  [4] -> 0x335b60  <data?>
+  [5] -> 0x335b24  <data?>
+  [6] -> 0x334d54  <data?>
+  [7] -> 0x335b44  <data?>
+
+--- data @ 140277774 ---
+  [0] -> 0x612c0000612b0  <data?>
+  [1] -> 0x6148000061450  <data?>
+  [2] -> 0x61540000614b0  <data?>
+  [3] -> 0x61e7000061550  <data?>
+  [4] -> 0x61f2000061ee0  <data?>
+  [5] -> 0x61fa000061f60  <data?>
+  [6] -> 0x62940000624f0  <data?>
+  [7] -> 0x62b2000062aa0  <data?>
+
+--- data @ 140277778 ---
+  [0] -> 0x61450000612c0  <data?>
+  [1] -> 0x614b000061480  <data?>
+  [2] -> 0x6155000061540  <data?>
+  [3] -> 0x61ee000061e70  <data?>
+  [4] -> 0x61f6000061f20  <data?>
+  [5] -> 0x624f000061fa0  <data?>
+  [6] -> 0x62aa000062940  <data?>
+  [7] -> 0x63a5000062b20  <data?>

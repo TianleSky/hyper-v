@@ -1,0 +1,160 @@
+2026-12-10 01:11:23 INFO  (LoggingInitialization) Using log config file: jar:file:/D:/Tools/AI/Msrc/lab/tools/re-suite/ghidra-home/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-10 01:11:23 INFO  (LoggingInitialization) Using log file: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\storvsp.sys\work\import_log.txt  
+2026-12-10 01:11:23 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-10 01:11:23 INFO  (Preferences) Loading user preferences: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences  
+2026-12-10 01:11:23 INFO  (ClassSearcher) Searching for classes...  
+2026-12-10 01:11:24 INFO  (ClassSearcher) Class search complete (844 ms)  
+2026-12-10 01:11:24 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-10 01:11:24 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-10 01:11:24 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-12-10 01:11:24 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-12-10 01:11:42 INFO  (LoggingInitialization) Using log config file: jar:file:/D:/Tools/AI/Msrc/lab/tools/re-suite/ghidra-home/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-10 01:11:42 INFO  (LoggingInitialization) Using log file: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\storvsp.sys\work\import_log.txt  
+2026-12-10 01:11:42 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-10 01:11:42 INFO  (Preferences) Loading user preferences: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences  
+2026-12-10 01:11:42 INFO  (ClassSearcher) Searching for classes...  
+2026-12-10 01:11:43 INFO  (ClassSearcher) Class search complete (825 ms)  
+2026-12-10 01:11:43 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-10 01:11:43 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-10 01:11:43 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-12-10 01:11:43 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-12-10 01:11:43 INFO  (AnalyzeHeadless) Headless startup complete (2235 ms)  
+2026-12-10 01:11:43 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-12-10 01:11:43 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts  
+2026-12-10 01:11:43 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-12-10 01:11:43 INFO  (HeadlessAnalyzer) Creating project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\storvsp.sys\ghidra-proj\HVEntry  
+2026-12-10 01:11:43 INFO  (DefaultProject) Creating project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\storvsp.sys\ghidra-proj\HVEntry  
+2026-12-10 01:11:44 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-12-10 01:11:44 INFO  (HeadlessAnalyzer)      project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\storvsp.sys\ghidra-proj\HVEntry  
+2026-12-10 01:11:44 INFO  (HeadlessAnalyzer) IMPORTING: file:///D:/Tools/AI/Msrc/hyper-v/06-target-binaries-26100.34029/storvsp.sys/storvsp.sys  
+2026-12-10 01:11:45 INFO  (ProgramLoader) Using Loader: Portable Executable (PE)  
+2026-12-10 01:11:45 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:64:default:windows  
+2026-12-10 01:11:45 INFO  (ProgramLoader) Using Library Search Path: [., C:\Windows\SysWOW64, D:\Tools\AI\Msrc\lab\tools\re-suite\jdk21-home\jdk-21.0.12.1+1\bin, C:\Windows\Sun\Java\bin, C:\Windows\system32, C:\Windows, C:\Program Files\PowerShell\7, D:\Program Files\Python312\Scripts, D:\Program Files\Python312, D:\Tools\Scan\Fortify\scan\bin, D:\Tools\Scan\Fortify\app-tools\bin, C:\Program Files (x86)\Common Files\Oracle\Java\javapath, D:\Study\VM\bin\, C:\Windows\System32\Wbem, C:\Windows\System32\WindowsPowerShell\v1.0\, C:\Windows\System32\OpenSSH\, C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common, C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR, D:\Program Files\Java\jdk1.8.0_341\bin, D:\Program Files\Java\apache-tomcat-8.5.50\bin, D:\Program Files\Java\apache-tomcat-8.5.50\lib, D:\Program Files\Java\apache-maven-3.6.3\bin, D:\Tools\Scan\Codeql\codeql, D:\Program Files\Java\Nodejs\node_global, D:\Tools\Android\AndridStudiopuls\sdk\platform-tools, D:\Tools\code_scan\Codeql\codeql, C:\Program Files\dotnet\, D:\Tools\Tools\OA-scan\nuclei, D:\Program Files\cgo\mingw64\bin, D:\Windows Kits\10\Windows Performance Toolkit\, D:\Program Files\Java\Nodejs\, C:\Program Files\Git\cmd, D:\Qoder\bin, D:\Qoder CN IDE\bin, C:\Program Files\ojdkbuild\java-17-openjdk-17.0.3.0.6-1\bin, C:\Program Files\Go\bin, D:\cursor\resources\app\bin, C:\Program Files\PowerShell\7\, D:\Tools\AI\AIsrc\CyberStrikeAI\bin, C:\Users\Administrator\AppData\Roaming\npm, D:\Program Files\go\bin, C:\Users\Administrator\AppData\Local\Microsoft\WindowsApps, D:\zip\, D:\Program Files\Java\Microsoft VS Code\bin, D:\Tools\Fiddler, C:\Users\Administrator\go\bin, C:\Users\Administrator\.dotnet\tools, D:\Program Files\JetBrains\PyCharm Community Edition 2024.3.5\bin, C:\Users\Administrator\AppData\Local\cursor-agent, C:\Users\Administrator\.grok\bin, C:\Users\Administrator\AppData\Local\Microsoft\WinGet\Links]  
+2026-12-10 01:11:45 DEBUG (WEVTResourceDataType) Error processing Provider Element.  
+2026-12-10 01:11:57 INFO  (ProgramLoader) Additional info:
+Loading file:///D:/Tools/AI/Msrc/hyper-v/06-target-binaries-26100.34029/storvsp.sys/storvsp.sys?MD5=d960f388dd62e42c9d2592e49b53dd8c...
+[storvsp.sys]: failed to create WEVTResource at 14003dfa0: Failed to resolve data length for WEVTResource
+------------------------------------------------
+
+Searching 43 paths for library HAL.DLL...
+Loading file:///C:/Windows/System32/hal.dll?MD5=7377770ce5fee421e5688014d6cf5f38...
+Using existing exports file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\hal.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 43 paths for library NTOSKRNL.EXE...
+Loading file:///C:/Windows/System32/ntoskrnl.exe?MD5=124a75e2d0291a533a5ae197e165adc2...
+Using existing exports file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\ntoskrnl.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 43 paths for library VMBKMCLR.SYS...
+Library not found.
+------------------------------------------------
+
+Searching 43 paths for library WDFLDR.SYS...
+Library not found.
+------------------------------------------------
+
+Searching 43 paths for library WPPRECORDER.SYS...
+Library not found.
+------------------------------------------------
+
+Applying C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\ntoskrnl.exports
+Applying C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\hal.exports
+Applying C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\vmbkmclr.exports
+Applying C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\wpprecorder.exports
+Applying C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win64\wdfldr.exports
+Linking the External Programs of 'storvsp.sys' to imported libraries...
+  [NTOSKRNL.EXE] -> not found in project
+  [HAL.DLL] -> not found in project
+  [VMBKMCLR.SYS] -> not found in project
+  [WPPRECORDER.SYS] -> not found in project
+  [WDFLDR.SYS] -> not found in project
+------------------------------------------------
+
+  
+2026-12-10 01:11:57 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-12-10 01:11:57 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///D:/Tools/AI/Msrc/hyper-v/06-target-binaries-26100.34029/storvsp.sys/storvsp.sys  
+2026-12-10 01:11:57 WARN  (NoReturnFunctionAnalyzer) Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn  
+2026-12-10 01:11:57 WARN  (NoReturnFunctionAnalyzer) Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\data\PEFunctionsThatDoNotReturn  
+2026-12-10 01:11:57 DEBUG (SymbolServerService) SymbolServerService: querying Program's Import Location - D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\storvsp.sys for storvsp.pdb, f68364b8-67a8-3610-1461-1c093301a9db, 1, 0, ???  
+2026-12-10 01:11:57 DEBUG (SymbolServerService) SymbolServerService: got 1 results from Program's Import Location - D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\storvsp.sys  
+2026-12-10 01:11:57 DEBUG (SymbolServerService) SymbolServerService: found 1 matches  
+2026-12-10 01:11:57 DEBUG (SymbolServerService) SymbolServerService: getting symbol file: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\storvsp.sys\storvsp.pdb  
+2026-12-10 01:11:57 DEBUG (SymbolServerService) SymbolServerService: local file now: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\storvsp.sys\storvsp.pdb  
+2026-12-10 01:11:57 INFO  (PdbUniversalAnalyzer) PDB analyzer parsing file: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\storvsp.sys\storvsp.pdb  
+2026-12-10 01:11:57 INFO  (DefaultPdbApplicator) resolveCount: 0  
+2026-12-10 01:11:57 INFO  (DefaultPdbApplicator) conflictCount: 0  
+2026-12-10 01:11:57 INFO  (DefaultPdbApplicator) PDB Types and Main Symbols Processing Terminated Normally  
+2026-12-10 01:11:57 INFO  (PdbUniversalAnalyzer) PDB Universal: scheduling PDB Function Internals Analysis  
+2026-12-10 01:12:10 INFO  (PackedDatabaseCache) Packed database cache: C:\Users\Administrator\AppData\Local\ghidra\packed-db-cache  
+2026-12-10 01:12:10 DEBUG (PackedDatabaseCache) Using cached packed database: D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\data\typeinfo\win32\windows_vs12_64.gdt  
+2026-12-10 01:12:15 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: windows_vs12_64  
+2026-12-10 01:12:20 INFO  (DefaultPdbApplicator) PDB Function Internals Processing Terminated Normally  
+2026-12-10 01:12:20 INFO  (DefaultPdbApplicator) PDB Applicator Reporting  
+2026-12-10 01:12:20 INFO  (DefaultPdbApplicator) PDB Applicator Reporting Terminated Normally  
+2026-12-10 01:12:21 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.357 secs
+    Apply Data Archives                        4.635 secs
+    Call Convention ID                         0.009 secs
+    Call-Fixup Installer                       0.007 secs
+    Create Address Tables                      0.061 secs
+    Create Address Tables - One Time           0.037 secs
+    Create Function                            0.036 secs
+    Data Reference                             0.058 secs
+    Decompiler Parameter ID                    2.899 secs
+    Decompiler Switch Analysis                 4.009 secs
+    Demangler Microsoft                        0.575 secs
+    Disassemble Entry Points                   1.294 secs
+    Disassemble Entry Points - One Time        0.001 secs
+    Embedded Media                             0.015 secs
+    External Entry References                  0.000 secs
+    Function ID                                5.583 secs
+    Function Start Search                      0.010 secs
+    Non-Returning Functions - Discovered       0.051 secs
+    Non-Returning Functions - Known            0.015 secs
+    PDB Universal                              0.337 secs
+    PDB Universal Function Internals           0.027 secs
+    PDB Universal Reporting                    0.001 secs
+    Reference                                  0.093 secs
+    Scalar Operand References                  0.342 secs
+    Shared Return Calls                        0.040 secs
+    Stack                                      1.489 secs
+    Subroutine References                      0.027 secs
+    Subroutine References - One Time           0.015 secs
+    Windows x86 PE Exception Handling          0.016 secs
+    Windows x86 PE RTTI Analyzer               0.005 secs
+    Windows x86 Thread Environment Block (TEB) Analyzer     0.041 secs
+    WindowsResourceReference                   0.450 secs
+    x86 Constant Reference Analyzer            1.031 secs
+-----------------------------------------------------
+     Total Time   23 secs
+-----------------------------------------------------
+  
+2026-12-10 01:12:21 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///D:/Tools/AI/Msrc/hyper-v/06-target-binaries-26100.34029/storvsp.sys/storvsp.sys  
+2026-12-10 01:12:21 INFO  (LocalFileSystem) /storvsp.sys: file created (Administrator)  
+2026-12-10 01:12:21 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /storvsp.sys (HVEntry:/storvsp.sys)  
+2026-12-10 01:12:21 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  

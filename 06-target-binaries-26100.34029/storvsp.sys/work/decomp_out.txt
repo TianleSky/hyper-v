@@ -1,0 +1,1163 @@
+// ===== FUNCTION VspStartJob @ 140003a30 (requested 140003a30) =====
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+/* WARNING: Removing unreachable block (ram,0x000140003be0) */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+/* void __cdecl VspStartJob(struct _VSP_REQUEST_PRIVATE * __ptr64,union _LARGE_INTEGER * __ptr64) */
+
+void __cdecl VspStartJob(_VSP_REQUEST_PRIVATE *param_1,_LARGE_INTEGER *param_2)
+
+{
+  _VDEVICE_OBJECT *p_Var1;
+  uint uVar2;
+  _VDEVICE_OBJECT _Var3;
+  _VMSCSI_REQUEST *p_Var4;
+  _VADAPTER_OBJECT *p_Var5;
+  _VDEVICE_OBJECT *p_Var6;
+  _MDL *p_Var7;
+  ulonglong uVar8;
+  uchar uVar9;
+  char cVar10;
+  undefined4 uVar11;
+  undefined8 uVar12;
+  _INQUIRYDATA *p_Var13;
+  _VMSCSI_REQUEST _Var14;
+  ulonglong in_stack_ffffffffffffffb8;
+  
+  p_Var4 = *(_VMSCSI_REQUEST **)(param_1 + 8);
+  p_Var5 = *(_VADAPTER_OBJECT **)(param_1 + 0x48);
+  p_Var6 = *(_VDEVICE_OBJECT **)(param_1 + 0x50);
+  p_Var7 = *(_MDL **)(param_1 + 0x10);
+  if (*(ushort *)p_Var4 < 0x24) {
+LAB_140003ba1:
+    _Var14 = (_VMSCSI_REQUEST)0x6;
+LAB_140003ba4:
+    StorVspTrace((_GUID *)"VspValidateRequest",0xcf7,2,(_GUID *)0x2,"Invalid SRB.");
+LAB_140003acd:
+    StorVspTrace((_GUID *)"VspStartJob",0xf00,2,(_GUID *)0x2,"Cleanup [0]");
+  }
+  else {
+    if (0x7f < (byte)p_Var4[6]) {
+      _Var14 = (_VMSCSI_REQUEST)0x21;
+      goto LAB_140003ba4;
+    }
+    if (p_Var4[7] == (_VMSCSI_REQUEST)0xff) {
+      _Var14 = (_VMSCSI_REQUEST)0x20;
+      goto LAB_140003ba4;
+    }
+    if ((0x10 < (byte)p_Var4[8]) || (0x14 < (byte)p_Var4[9])) goto LAB_140003ba1;
+    if (p_Var7 == (_MDL *)0x0) {
+      switch(p_Var4[0x10]) {
+      case (_VMSCSI_REQUEST)0x3:
+      case (_VMSCSI_REQUEST)0x8:
+      case (_VMSCSI_REQUEST)0xa:
+      case (_VMSCSI_REQUEST)0x12:
+      case (_VMSCSI_REQUEST)0x1a:
+      case (_VMSCSI_REQUEST)0x25:
+      case (_VMSCSI_REQUEST)0x28:
+      case (_VMSCSI_REQUEST)0x2a:
+      case (_VMSCSI_REQUEST)0x42:
+      case (_VMSCSI_REQUEST)0x43:
+      case (_VMSCSI_REQUEST)0x46:
+      case (_VMSCSI_REQUEST)0x5a:
+      case (_VMSCSI_REQUEST)0x88:
+      case (_VMSCSI_REQUEST)0x8a:
+      case (_VMSCSI_REQUEST)0xa0:
+      case (_VMSCSI_REQUEST)0xa8:
+      case (_VMSCSI_REQUEST)0xaa:
+      case (_VMSCSI_REQUEST)0xad:
+      case (_VMSCSI_REQUEST)0xbd:
+        _Var14 = (_VMSCSI_REQUEST)0x6;
+        break;
+      default:
+        if (*(int *)(p_Var4 + 0xc) == 0) goto LAB_140003c01;
+        _Var14 = (_VMSCSI_REQUEST)0x6;
+      }
+      goto LAB_140003acd;
+    }
+    if (*(longlong *)p_Var7 == 0) {
+      if (*(int *)(p_Var7 + 0x28) != *(int *)(p_Var4 + 0xc)) {
+        _Var14 = (_VMSCSI_REQUEST)0x12;
+        goto LAB_140003acd;
+      }
+    }
+    else {
+      uVar9 = VspIsValidSgRequest(param_1);
+      if (uVar9 == '\0') {
+        _Var14 = (_VMSCSI_REQUEST)0x6;
+        goto LAB_140003acd;
+      }
+    }
+LAB_140003c01:
+    param_1[0x28] = (_VSP_REQUEST_PRIVATE)0x0;
+    *(_VSP_REQUEST_PRIVATE **)param_1 = param_1 + 0xe0;
+    p_Var13 = (_INQUIRYDATA *)0x0;
+    uVar11 = 0;
+    if (*(char *)(*(longlong *)(param_1 + 8) + 0x10) == -0x78) {
+switchD_140003ca5_caseD_8:
+      uVar11 = 1;
+    }
+    else {
+      switch(*(char *)(*(longlong *)(param_1 + 8) + 0x10)) {
+      case '\b':
+      case '(':
+      case -0x58:
+        goto switchD_140003ca5_caseD_8;
+      default:
+        break;
+      case '\n':
+      case '*':
+      case 'B':
+      case -0x76:
+      case -0x56:
+        uVar11 = 2;
+        break;
+      case '5':
+      case -0x6f:
+        uVar11 = 3;
+      }
+    }
+    *(undefined4 *)(param_1 + 0x30) = uVar11;
+    if (param_2 == (_LARGE_INTEGER *)0x0) {
+      uVar12 = KeQueryPerformanceCounter(0);
+    }
+    else {
+      uVar12 = *(undefined8 *)param_2;
+    }
+    *(undefined8 *)(param_1 + 0x68) = uVar12;
+    *(undefined2 *)(p_Var4 + 2) = 0;
+    if ((p_Var4[0x10] == (_VMSCSI_REQUEST)0xa0) || (p_Var4[0x10] == (_VMSCSI_REQUEST)0x12)) {
+      if (((byte)p_Var7[10] & 5) == 0) {
+        p_Var13 = (_INQUIRYDATA *)
+                  MmMapLockedPagesSpecifyCache
+                            (p_Var7,0,1,0,in_stack_ffffffffffffffb8 & 0xffffffff00000000,0x40000010);
+      }
+      else {
+        p_Var13 = *(_INQUIRYDATA **)(p_Var7 + 0x18);
+      }
+      if (p_Var13 == (_INQUIRYDATA *)0x0) {
+        _Var14 = (_VMSCSI_REQUEST)0x30;
+        StorVspTrace((_GUID *)"VspStartJob",0xf14,2,(_GUID *)0x2,"Cleanup [srbStatus = 0x30]");
+        goto LAB_140003af8;
+      }
+    }
+    uVar8 = _DAT_fffff78000000008;
+    if (p_Var4[0x10] != (_VMSCSI_REQUEST)0xa0) {
+      if (p_Var4[0x10] == (_VMSCSI_REQUEST)0x12) {
+        if (p_Var6 == (_VDEVICE_OBJECT *)0x0) {
+          if (p_Var4[7] != (_VMSCSI_REQUEST)0x0) goto LAB_140003e09;
+          _Var14 = (_VMSCSI_REQUEST)VspHandleAbsentLun0Inquiry(param_1,p_Var13,p_Var7);
+          if (1 < (byte)_Var14) {
+            _Var14 = (_VMSCSI_REQUEST)VspAdapterHandleInquiry(p_Var4,p_Var13);
+          }
+          goto LAB_140003af3;
+        }
+LAB_140003c6c:
+        if ((*(longlong *)(p_Var6 + 0x590) != -1) && (*(ulonglong *)(p_Var6 + 0x590) <= _DAT_fffff78000000008)
+           ) {
+          LOCK();
+          p_Var1 = p_Var6 + 0x124;
+          uVar2 = *(uint *)p_Var1;
+          *(uint *)p_Var1 = *(uint *)p_Var1 & 0xfffffffd;
+          UNLOCK();
+          if ((uVar2 >> 1 & 1) == 0) {
+            LOCK();
+            p_Var1 = p_Var6 + 0x124;
+            uVar2 = *(uint *)p_Var1;
+            *(uint *)p_Var1 = *(uint *)p_Var1 | 1;
+            UNLOCK();
+            if ((uVar2 & 1) == 0) {
+              VspDeviceIssueQoSStatusRequest(p_Var6);
+            }
+          }
+          else {
+            VspDeviceProcessQoSStatusResponse(p_Var6,uVar8);
+          }
+        }
+        _Var3 = p_Var6[0x7a1];
+        if ((_Var3 == (_VDEVICE_OBJECT)0x0) ||
+           (cVar10 = ExAcquireRundownProtection(p_Var6 + 0x7a8), cVar10 != '\0')) {
+          (**(code **)(*(longlong *)(p_Var6 + 0x70) + 0x50))(*(undefined8 *)(p_Var6 + 0x78),param_1);
+          if (_Var3 == (_VDEVICE_OBJECT)0x0) {
+            return;
+          }
+          ExReleaseRundownProtection(p_Var6 + 0x7a8);
+          return;
+        }
+      }
+      else if (p_Var6 != (_VDEVICE_OBJECT *)0x0) goto LAB_140003c6c;
+LAB_140003e09:
+      _Var14 = (_VMSCSI_REQUEST)0x20;
+      goto LAB_140003af8;
+    }
+    _Var14 = (_VMSCSI_REQUEST)VspAdapterHandleReportLuns(p_Var5,p_Var4,(_LUN_LIST *)p_Var13);
+  }
+LAB_140003af3:
+  if (_Var14 == (_VMSCSI_REQUEST)0x0) {
+    return;
+  }
+LAB_140003af8:
+  if ((((byte)_Var14 & 0x3f) != 1) && (((byte)_Var14 & 0x3f) != 0x20)) {
+    StorVspTrace((_GUID *)"VspStartJob",0xf4e,2,(_GUID *)0x2,
+                 "Log status 0x%08X: SCSIOP = 0x%02X, SrbStatus = 0x%02X");
+  }
+  p_Var4[2] = _Var14;
+  VspRequestComplete(param_1);
+  return;
+}
+
+
+
+// ===== FUNCTION VspWorker @ 1400033b0 (requested 1400033b0) =====
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+/* void __cdecl VspWorker(void * __ptr64,void * __ptr64,struct _IO_WORKITEM * __ptr64) */
+
+void __cdecl VspWorker(void *param_1,void *param_2,_IO_WORKITEM *param_3)
+
+{
+  _VADAPTER_CHANNEL_CONTEXT *p_Var1;
+  _VADAPTER_CHANNEL_CONTEXT *p_Var2;
+  int *piVar3;
+  _VADAPTER_CHANNEL_CONTEXT *p_Var4;
+  longlong *plVar5;
+  longlong lVar6;
+  undefined8 uVar7;
+  code *pcVar8;
+  _VSP_NODE_INFO *p_Var9;
+  undefined1 *puVar10;
+  undefined1 uVar11;
+  char cVar12;
+  longlong lVar13;
+  longlong lVar14;
+  uint uVar15;
+  ulonglong uVar16;
+  undefined1 *puVar17;
+  uint uVar18;
+  ulonglong uVar19;
+  uint uVar20;
+  ulonglong uVar21;
+  _VADAPTER_CHANNEL_CONTEXT *p_Var22;
+  _VADAPTER_CHANNEL_CONTEXT *p_Var23;
+  bool bVar24;
+  undefined1 auStack_98 [8];
+  undefined1 auStack_90 [24];
+  char local_78;
+  bool local_77;
+  int local_74;
+  longlong local_70;
+  _VADAPTER_CHANNEL_CONTEXT *local_68;
+  _VADAPTER_CHANNEL_CONTEXT *local_60;
+  longlong local_58;
+  undefined8 uStack_50;
+  undefined8 local_48;
+  undefined8 uStack_40;
+  ulonglong local_38;
+  
+  puVar17 = auStack_98;
+  local_38 = __security_cookie ^ (ulonglong)auStack_98;
+  p_Var4 = *(_VADAPTER_CHANNEL_CONTEXT **)((longlong)param_2 + 8);
+  local_58 = 0;
+  uStack_50 = 0;
+  local_48 = 0;
+  uStack_40 = 0;
+  local_60 = param_2;
+  lVar13 = KeQueryPerformanceCounter(0);
+  local_74 = 0;
+  local_78 = '\0';
+  if ((((*(int *)(*(longlong *)p_Var4 + 0x90c) == 0) && (p_Var4[0xf2] == (_VADAPTER_CHANNEL_CONTEXT)0x0)) &&
+      (*(int *)(p_Var4 + 0x15c) == 1)) && (*(longlong *)(p_Var4 + 8) != 0)) {
+    VmbChannelSetPollingMode(*(longlong *)(p_Var4 + 8),1);
+    p_Var4[0xf2] = (_VADAPTER_CHANNEL_CONTEXT)0x1;
+  }
+  p_Var1 = p_Var4 + 0x140;
+  uVar11 = KeAcquireSpinLockRaiseToDpc(p_Var1);
+  p_Var4[0xf3] = (_VADAPTER_CHANNEL_CONTEXT)0x0;
+  if ((*(int *)(*(longlong *)p_Var4 + 0x910) != 0) && (*(longlong *)(p_Var4 + 0xf8) != 0)) {
+    local_58 = *(longlong *)(p_Var4 + 0xf8);
+    uStack_50 = *(undefined8 *)(p_Var4 + 0x100);
+  }
+  KeReleaseSpinLock(p_Var1,uVar11);
+  if (local_58 != 0) {
+    KeSetSystemGroupAffinityThread(&local_58,&local_48);
+    local_78 = '\x01';
+  }
+  p_Var23 = p_Var4 + 0x158;
+  local_68 = p_Var23;
+  while( true ) {
+    p_Var22 = local_68;
+    uVar21 = 1;
+    lVar14 = KeQueryPerformanceCounter(0);
+    local_70 = lVar14;
+    if (p_Var4[0xf2] == (_VADAPTER_CHANNEL_CONTEXT)0x0) {
+      uVar11 = KeAcquireSpinLockRaiseToDpc(p_Var1);
+    }
+    else {
+      uVar11 = KfRaiseIrql(2);
+      if (*(int *)(p_Var4 + 0x14) == 0) {
+        LOCK();
+        bVar24 = *(int *)(p_Var4 + 0x14) == 0;
+        if (bVar24) {
+          *(int *)(p_Var4 + 0x14) = 1;
+        }
+        UNLOCK();
+        if (bVar24) {
+          cVar12 = VmbChannelPollRingBuffer(*(undefined8 *)(p_Var4 + 8));
+          if ((cVar12 != '\0') && (p_Var23 = p_Var22, *(uint *)p_Var22 == 0)) {
+            KeLowerIrql(uVar11);
+            VmbChannelPollRingBuffer(*(undefined8 *)(p_Var4 + 8));
+            KfRaiseIrql(2);
+          }
+          *(undefined4 *)(p_Var4 + 0x14) = 0;
+        }
+      }
+      KeAcquireSpinLockAtDpcLevel(p_Var1);
+      lVar14 = local_70;
+    }
+    if (*(uint *)p_Var23 == 0) {
+      local_60[0x18] = (_VADAPTER_CHANNEL_CONTEXT)0x0;
+      *(int *)(p_Var4 + 0x15c) = *(int *)(p_Var4 + 0x15c) + -1;
+      LOCK();
+      *(int *)(VspNodeInfo + (ulonglong)*(uint *)(p_Var4 + 0x2c) * 0x18 + 4) =
+           *(int *)(VspNodeInfo + (ulonglong)*(uint *)(p_Var4 + 0x2c) * 0x18 + 4) + -1;
+      p_Var9 = VspNodeInfo;
+      UNLOCK();
+      if (*(int *)(VspNodeInfo + (ulonglong)*(uint *)(p_Var4 + 0x2c) * 0x18) == 0) goto LAB_140003697;
+      uVar20 = *(uint *)(VspNodeInfo + (ulonglong)*(uint *)(p_Var4 + 0x2c) * 0x18 + 4);
+      if (*(uint *)(VspNodeInfo + (ulonglong)*(uint *)(p_Var4 + 0x2c) * 0x18 + 4) < 4) {
+        uVar20 = 4;
+      }
+      uVar16 = (ulonglong)*(uint *)(p_Var4 + 0x2c);
+      if (*(uint *)(VspNodeInfo + uVar16 * 0x18) < uVar20) {
+        uVar20 = *(uint *)(VspNodeInfo + uVar16 * 0x18);
+      }
+      if (uVar20 == *(uint *)(p_Var4 + 0xf4)) goto LAB_140003697;
+      *(undefined2 *)(p_Var4 + 0x100) = *(undefined2 *)(VspNodeInfo + uVar16 * 0x18 + 0x10);
+      *(undefined8 *)(p_Var4 + 0xf8) = 0;
+      *(uint *)(p_Var4 + 0xf4) = uVar20;
+      if (uVar20 != 0) goto LAB_140003900;
+      goto LAB_140003697;
+    }
+    p_Var2 = p_Var4 + 0x148;
+    plVar5 = *(longlong **)p_Var2;
+    if (((_VADAPTER_CHANNEL_CONTEXT *)plVar5[1] != p_Var2) ||
+       (lVar6 = *plVar5, *(longlong **)(lVar6 + 8) != plVar5)) break;
+    *(longlong *)p_Var2 = lVar6;
+    *(_VADAPTER_CHANNEL_CONTEXT **)(lVar6 + 8) = p_Var2;
+    *(uint *)p_Var23 = *(uint *)p_Var23 - 1;
+    if (plVar5[-0xd] != 0) {
+      piVar3 = (int *)(plVar5[-0xd] + 0x120);
+      *piVar3 = *piVar3 + 1;
+    }
+    local_77 = false;
+    if (((p_Var4[0xf3] == (_VADAPTER_CHANNEL_CONTEXT)0x0) &&
+        ((uint)(*(int *)(p_Var4 + 0x138) * 2) <= *(uint *)(p_Var4 + 0x13c))) && (*(uint *)p_Var23 != 0)) {
+      uVar21 = *(ulonglong *)(p_Var4 + 0x130);
+      uVar16 = *(ulonglong *)(p_Var4 + 0x128);
+      uVar20 = (*(int *)(p_Var4 + 0x120) - *(int *)(p_Var4 + 0x124)) + *(uint *)p_Var23;
+      uVar19 = (ulonglong)*(uint *)(*(longlong *)p_Var4 + 0x900);
+      if (*(uint *)(*(longlong *)p_Var4 + 0x900) == 0) {
+        if ((uVar16 == 0) || (uVar21 == 0)) {
+          uVar19 = 8;
+          goto LAB_140003742;
+        }
+        if (uVar16 < uVar21) {
+          uVar18 = (uint)(uVar21 / uVar16);
+          uVar15 = (uint)((uVar20 * uVar16) / uVar21);
+          if (0x40 < uVar18) {
+            uVar18 = 0x40;
+            uVar15 = uVar20 >> 6;
+          }
+        }
+        else {
+          uVar18 = 1;
+          uVar15 = uVar20;
+        }
+      }
+      else {
+LAB_140003742:
+        uVar18 = (uint)uVar19;
+        uVar15 = (uint)(*(uint *)p_Var23 / uVar19);
+      }
+      *(uint *)(p_Var4 + 0x138) = uVar18;
+      *(undefined4 *)(p_Var4 + 0x13c) = 0;
+      if (uVar15 == 0) {
+        uVar15 = 1;
+      }
+      else if (*(uint *)(*(longlong *)p_Var4 + 0x904) < uVar15) {
+        uVar15 = *(uint *)(*(longlong *)p_Var4 + 0x904);
+      }
+      uVar20 = *(uint *)p_Var23;
+      if (uVar15 <= *(uint *)p_Var23) {
+        uVar20 = uVar15;
+      }
+      local_77 = *(uint *)(p_Var4 + 0x15c) < uVar20;
+      if (local_77) {
+        *(uint *)(p_Var4 + 0x15c) = *(uint *)(p_Var4 + 0x15c) + 1;
+        LOCK();
+        *(int *)(VspNodeInfo + (ulonglong)*(uint *)(p_Var4 + 0x2c) * 0x18 + 4) =
+             *(int *)(VspNodeInfo + (ulonglong)*(uint *)(p_Var4 + 0x2c) * 0x18 + 4) + 1;
+        UNLOCK();
+        p_Var4[0xf3] = (_VADAPTER_CHANNEL_CONTEXT)0x1;
+      }
+      p_Var9 = VspNodeInfo;
+      lVar14 = local_70;
+      if (*(int *)(VspNodeInfo + (ulonglong)*(uint *)(p_Var4 + 0x2c) * 0x18) != 0) {
+        uVar20 = *(uint *)(VspNodeInfo + (ulonglong)*(uint *)(p_Var4 + 0x2c) * 0x18 + 4);
+        if (*(uint *)(VspNodeInfo + (ulonglong)*(uint *)(p_Var4 + 0x2c) * 0x18 + 4) < 4) {
+          uVar20 = 4;
+        }
+        uVar21 = (ulonglong)*(uint *)(p_Var4 + 0x2c);
+        if (*(uint *)(VspNodeInfo + uVar21 * 0x18) < uVar20) {
+          uVar20 = *(uint *)(VspNodeInfo + uVar21 * 0x18);
+        }
+        if (uVar20 != *(uint *)(p_Var4 + 0xf4)) {
+          *(undefined2 *)(p_Var4 + 0x100) = *(undefined2 *)(VspNodeInfo + uVar21 * 0x18 + 0x10);
+          *(undefined8 *)(p_Var4 + 0xf8) = 0;
+          *(uint *)(p_Var4 + 0xf4) = uVar20;
+          for (uVar16 = 1; (uVar20 != 0 && (uVar16 != 0)); uVar16 = uVar16 * 2) {
+            if ((*(ulonglong *)(p_Var9 + uVar21 * 0x18 + 8) & uVar16) != 0) {
+              *(ulonglong *)(p_Var4 + 0xf8) = *(ulonglong *)(p_Var4 + 0xf8) | uVar16;
+              uVar20 = uVar20 - 1;
+            }
+          }
+        }
+      }
+    }
+    bVar24 = false;
+    if ((*(longlong *)(p_Var4 + 0xf8) != local_58) && (local_78 != '\0')) {
+      local_58 = *(longlong *)(p_Var4 + 0xf8);
+      uStack_50 = *(undefined8 *)(p_Var4 + 0x100);
+      bVar24 = true;
+    }
+    if (local_74 != 0) {
+      *(int *)(p_Var4 + 0x108) = *(int *)(p_Var4 + 0x108) + local_74;
+      *(longlong *)(p_Var4 + 0x110) = *(longlong *)(p_Var4 + 0x110) + (lVar14 - lVar13);
+      local_74 = 0;
+      if (0x7f < *(uint *)(p_Var4 + 0x108)) {
+        VspUpdateChannelStats(p_Var4);
+      }
+    }
+    KeReleaseSpinLock(p_Var1,uVar11);
+    if (local_77 != false) {
+      VspStartNewThread(p_Var4);
+    }
+    if (bVar24) {
+      KeSetSystemGroupAffinityThread(&local_58,0);
+    }
+    local_74 = local_74 + 1;
+    VspStartJob((_VSP_REQUEST_PRIVATE *)(plVar5 + -0x18),(_LARGE_INTEGER *)&local_70);
+    lVar13 = lVar14;
+  }
+  pcVar8 = (code *)swi(0x29);
+  (*pcVar8)(3);
+  puVar17 = auStack_90;
+LAB_1400037e2:
+  puVar10 = puVar17;
+  if (*(int *)(p_Var4 + 0x15c) == 0) {
+    p_Var4[0xf2] = (_VADAPTER_CHANNEL_CONTEXT)0x0;
+    *(undefined8 *)(puVar17 + -8) = 0x140003804;
+    KeReleaseSpinLock(p_Var1,uVar11);
+    uVar7 = *(undefined8 *)(p_Var4 + 8);
+    *(undefined8 *)(puVar17 + -8) = 0x140003816;
+    VmbChannelSetPollingMode(uVar7,0);
+    goto LAB_1400036b7;
+  }
+  goto LAB_1400036a4;
+  while( true ) {
+    if ((*(ulonglong *)(p_Var9 + uVar16 * 0x18 + 8) & uVar21) != 0) {
+      *(ulonglong *)(p_Var4 + 0xf8) = *(ulonglong *)(p_Var4 + 0xf8) | uVar21;
+      uVar20 = uVar20 - 1;
+    }
+    uVar21 = uVar21 * 2;
+    if (uVar20 == 0) break;
+LAB_140003900:
+    if (uVar21 == 0) break;
+  }
+LAB_140003697:
+  puVar10 = auStack_98;
+  p_Var22 = local_60;
+  if (p_Var4[0xf2] != (_VADAPTER_CHANNEL_CONTEXT)0x0) goto LAB_1400037e2;
+LAB_1400036a4:
+  puVar17 = puVar10;
+  *(undefined8 *)(puVar17 + -8) = 0x1400036b2;
+  KeReleaseSpinLock(p_Var1,uVar11);
+LAB_1400036b7:
+  if (puVar17[0x20] != '\0') {
+    *(undefined8 *)(puVar17 + -8) = 0x1400036ca;
+    KeRevertToUserGroupAffinityThread(puVar17 + 0x50);
+  }
+  *(undefined8 *)(puVar17 + -8) = 0x1400036da;
+  ExReleaseRundownProtection(p_Var22 + 0x10);
+  *(undefined8 *)(puVar17 + -8) = 0x1400036f4;
+  return;
+}
+
+
+
+// ===== FUNCTION VspAdapterHandleReportLuns @ 140004f00 (requested 140004f00) =====
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+/* unsigned char __cdecl VspAdapterHandleReportLuns(struct _VADAPTER_OBJECT * __ptr64,struct _VMSCSI_REQUEST *
+   __ptr64,struct _LUN_LIST * __ptr64) */
+
+uchar __cdecl
+VspAdapterHandleReportLuns(_VADAPTER_OBJECT *param_1,_VMSCSI_REQUEST *param_2,_LUN_LIST *param_3)
+
+{
+  _VADAPTER_OBJECT *p_Var1;
+  _VADAPTER_OBJECT _Var2;
+  code *pcVar3;
+  byte *pbVar4;
+  byte bVar5;
+  uchar uVar6;
+  long lVar7;
+  _VADAPTER_OBJECT *p_Var8;
+  uint uVar9;
+  ulonglong uVar10;
+  ulonglong uVar11;
+  uint uVar12;
+  ulonglong uVar13;
+  undefined1 auStackY_98 [32];
+  byte local_58 [32];
+  ulonglong local_38;
+  
+  local_38 = __security_cookie ^ (ulonglong)auStackY_98;
+  uVar6 = '\x01';
+  StorVspTrace((_GUID *)"VspAdapterHandleReportLuns",0x932,4,(_GUID *)0x2,"SCSI COMMAND: Report LUNS %x %x");
+  uVar10 = 0;
+  if (param_2[10] == (_VMSCSI_REQUEST)0x0) {
+    *(undefined8 *)(param_2 + 0x10) = 0;
+    *(undefined8 *)(param_2 + 0x18) = 0;
+    *(undefined2 *)(param_2 + 0x20) = 0;
+    uVar6 = '\x06';
+    param_2[0x10] = (_VMSCSI_REQUEST)0xf0;
+    param_2[0x1c] = (_VMSCSI_REQUEST)0x20;
+    param_2[0x12] = (_VMSCSI_REQUEST)((byte)param_2[0x12] & 0xf5 | 5);
+  }
+  else {
+    if ((*(int *)(param_1 + 0x88) == 3) && (lVar7 = FcVirtualPortRescan(param_1), lVar7 < 0)) {
+      StorVspTrace((_GUID *)"VspAdapterHandleReportLuns",0x94d,2,(_GUID *)0x2,
+                   "FcVirtualPortRescan failed 0x%08X");
+    }
+    memset(param_3,0,(ulonglong)*(uint *)(param_2 + 0xc));
+    KeEnterCriticalRegion();
+    ExAcquirePushLockExclusiveEx(param_1 + 0xe8,0);
+    p_Var1 = param_1 + 0x100;
+    p_Var8 = *(_VADAPTER_OBJECT **)p_Var1;
+    local_58[0] = 0;
+    local_58[1] = 0;
+    local_58[2] = 0;
+    local_58[3] = 0;
+    local_58[4] = 0;
+    local_58[5] = 0;
+    local_58[6] = 0;
+    local_58[7] = 0;
+    local_58[8] = 0;
+    local_58[9] = 0;
+    local_58[10] = 0;
+    local_58[0xb] = 0;
+    local_58[0xc] = 0;
+    local_58[0xd] = 0;
+    local_58[0xe] = 0;
+    local_58[0xf] = 0;
+    local_58[0x10] = 0;
+    local_58[0x11] = 0;
+    local_58[0x12] = 0;
+    local_58[0x13] = 0;
+    local_58[0x14] = 0;
+    local_58[0x15] = 0;
+    local_58[0x16] = 0;
+    local_58[0x17] = 0;
+    local_58[0x18] = 0;
+    local_58[0x19] = 0;
+    local_58[0x1a] = 0;
+    local_58[0x1b] = 0;
+    local_58[0x1c] = 0;
+    local_58[0x1d] = 0;
+    local_58[0x1e] = 0;
+    local_58[0x1f] = 0;
+    if (p_Var8 != p_Var1) {
+      _Var2 = *(_VADAPTER_OBJECT *)(param_2 + 5);
+      uVar13 = uVar10;
+      do {
+        if ((p_Var8[0x38] == _Var2) && (p_Var8[0x39] == *(_VADAPTER_OBJECT *)(param_2 + 6))) {
+          pbVar4 = local_58 + ((longlong)(int)(uint)(byte)p_Var8[0x3a] >> 3);
+          uVar12 = (byte)p_Var8[0x3a] & 7;
+          bVar5 = *pbVar4;
+          *pbVar4 = *pbVar4 | '\x01' << uVar12;
+          if ((bVar5 >> uVar12 & 1) == 0) {
+            uVar13 = (ulonglong)((int)uVar13 + 1);
+          }
+        }
+        p_Var8 = *(_VADAPTER_OBJECT **)p_Var8;
+      } while (p_Var8 != p_Var1);
+      uVar12 = (uint)uVar13;
+      if (uVar12 != 0) {
+        if (7 < *(uint *)(param_2 + 0xc)) {
+          *(uint *)param_3 =
+               (uVar12 & 0x1fffffff) >> 0x15 | (uVar12 * 8 & 0xff0000) >> 8 | (uVar12 * 8 & 0xff00) << 8 |
+               uVar12 << 0x1b;
+        }
+        uVar11 = uVar10;
+        if ((ulonglong)*(uint *)(param_2 + 0xc) < uVar13 * 8 + 8) {
+          StorVspTrace((_GUID *)"VspAdapterHandleReportLuns",0x987,4,(_GUID *)0x2,"overflow in report luns");
+        }
+        else {
+          while (uVar9 = (uint)uVar10, uVar9 < 0x100) {
+            if ((local_58[(longlong)(int)uVar9 >> 3] >> (uVar9 & 7) & 1) != 0) {
+              if (uVar12 <= (uint)uVar11) {
+                pcVar3 = (code *)swi(0x29);
+                (*pcVar3)(0x1c);
+                pcVar3 = (code *)swi(3);
+                uVar6 = (*pcVar3)();
+                return uVar6;
+              }
+              *(ulonglong *)(param_3 + uVar11 * 8 + 8) =
+                   (ulonglong)(ushort)((ushort)uVar10 >> 8 | (ushort)uVar10 << 8);
+              uVar11 = (ulonglong)((uint)uVar11 + 1);
+            }
+            uVar10 = (ulonglong)(uVar9 + 1);
+          }
+          *(uint *)(param_2 + 0xc) = uVar12 * 8 + 8;
+        }
+      }
+    }
+    ExReleasePushLockExclusiveEx(param_1 + 0xe8,0);
+    KeLeaveCriticalRegion();
+  }
+  return uVar6;
+}
+
+
+
+// ===== FUNCTION VspHandleAbsentLun0Inquiry @ 140006974 (requested 140006974) =====
+
+/* unsigned char __cdecl VspHandleAbsentLun0Inquiry(struct _VSP_REQUEST_PRIVATE * __ptr64,struct _INQUIRYDATA
+   * __ptr64,struct _MDL * __ptr64) */
+
+uchar __cdecl VspHandleAbsentLun0Inquiry(_VSP_REQUEST_PRIVATE *param_1,_INQUIRYDATA *param_2,_MDL *param_3)
+
+{
+  _VSP_REQUEST_PRIVATE _Var1;
+  undefined4 uVar2;
+  _VMSCSI_REQUEST *p_Var3;
+  _VSP_REQUEST_PRIVATE *p_Var4;
+  undefined8 uVar5;
+  undefined8 uVar6;
+  uchar uVar7;
+  _VDEVICE_OBJECT *p_Var8;
+  undefined8 *puVar9;
+  undefined8 *puVar10;
+  longlong lVar11;
+  
+  p_Var3 = *(_VMSCSI_REQUEST **)(param_1 + 8);
+  uVar2 = *(undefined4 *)(p_Var3 + 0xc);
+  if (p_Var3[10] == (_VMSCSI_REQUEST)0x0) {
+    uVar7 = '\x06';
+  }
+  else {
+    p_Var8 = VspFindDeviceForLun0Inquiry(*(_VADAPTER_OBJECT **)(param_1 + 0x48),p_Var3);
+    if (p_Var8 == (_VDEVICE_OBJECT *)0x0) {
+      uVar7 = '\b';
+    }
+    else {
+      puVar9 = (undefined8 *)ExAllocatePool2(0x40,0x28,0x20745356);
+      if (puVar9 == (undefined8 *)0x0) {
+        uVar7 = '0';
+      }
+      else {
+        puVar10 = (undefined8 *)ExAllocatePool2(0x40,0x34,0x20745356);
+        puVar9[3] = puVar10;
+        if (puVar10 == (undefined8 *)0x0) {
+          uVar7 = '0';
+        }
+        else {
+          lVar11 = ExAllocatePool2(0x40,(ulonglong)*(uint *)(p_Var8 + 0x80) + 0xe0,0x20745356);
+          puVar9[4] = lVar11;
+          if (lVar11 == 0) {
+            uVar7 = '0';
+          }
+          else {
+            uVar5 = *(undefined8 *)p_Var3;
+            uVar6 = *(undefined8 *)(p_Var3 + 8);
+            *(undefined4 *)(puVar9 + 1) = uVar2;
+            puVar9[2] = param_1;
+            *puVar9 = param_2;
+            *puVar10 = uVar5;
+            puVar10[1] = uVar6;
+            uVar5 = *(undefined8 *)(p_Var3 + 0x18);
+            puVar10[2] = *(undefined8 *)(p_Var3 + 0x10);
+            puVar10[3] = uVar5;
+            uVar5 = *(undefined8 *)(p_Var3 + 0x28);
+            puVar10[4] = *(undefined8 *)(p_Var3 + 0x20);
+            puVar10[5] = uVar5;
+            *(undefined4 *)(puVar10 + 6) = *(undefined4 *)(p_Var3 + 0x30);
+            *(_VDEVICE_OBJECT *)(puVar9[3] + 7) = p_Var8[0x52];
+            p_Var4 = (_VSP_REQUEST_PRIVATE *)puVar9[4];
+            *(_VSP_REQUEST_PRIVATE **)p_Var4 = p_Var4 + 0xe0;
+            *(undefined8 *)(p_Var4 + 8) = puVar9[3];
+            *(_MDL **)(p_Var4 + 0x10) = param_3;
+            p_Var4[0x28] = (_VSP_REQUEST_PRIVATE)0x0;
+            _Var1 = param_1[0x29];
+            *(undefined4 *)(p_Var4 + 0x30) = 0;
+            p_Var4[0x29] = _Var1;
+            *(code **)(p_Var4 + 0x40) = VspCompleteLun0Inquiry;
+            *(undefined4 *)(p_Var4 + 0x38) = 3;
+            *(undefined8 *)(p_Var4 + 0x48) = *(undefined8 *)(param_1 + 0x48);
+            *(_VDEVICE_OBJECT **)(p_Var4 + 0x50) = p_Var8;
+            *(undefined8 **)(p_Var4 + 0xd0) = puVar9;
+            uVar7 = VspExecuteScsiRequest(p_Var4,p_Var8);
+            if (uVar7 == '\0') {
+              return '\0';
+            }
+          }
+        }
+        if (puVar9[3] != 0) {
+          ExFreePoolWithTag(puVar9[3],0x20745356);
+          puVar9[3] = 0;
+        }
+        lVar11 = puVar9[4];
+        if (lVar11 != 0) {
+          ExFreePoolWithTag(lVar11,0x20745356);
+          puVar9[4] = 0;
+        }
+        ExFreePoolWithTag(puVar9,0x20745356);
+      }
+    }
+  }
+  return uVar7;
+}
+
+
+
+// ===== FUNCTION VspValidateAdapterSavedStateInfo @ 14002a704 (requested 14002a704) =====
+
+/* long __cdecl VspValidateAdapterSavedStateInfo(void * __ptr64,unsigned int,struct
+   _STORAGE_TRACELOGGING_ACTIVITY * __ptr64) */
+
+long __cdecl
+VspValidateAdapterSavedStateInfo(void *param_1,uint param_2,_STORAGE_TRACELOGGING_ACTIVITY *param_3)
+
+{
+  int iVar1;
+  char cVar2;
+  _tlgProvider_t *p_Var3;
+  undefined *puVar4;
+  long lVar5;
+  uint local_res10 [4];
+  char *local_res20;
+  char *local_18 [2];
+  
+  if (param_2 < 0x18) {
+    if ((2 < DAT_14001d218) && (cVar2 = _tlgKeywordOn(0x14001d218,0x100), cVar2 != '\0')) {
+      local_res20 = "Saved state buffer length was smaller than the size of the SAVED_STATE_INFO struct!";
+      _tlgWriteTemplate<long___cdecl(_tlgProvider_t_const*___ptr64,void_const*___ptr64,_GUID_const*___ptr64,_GUID_const*___ptr64,unsigned_int,_EVENT_DATA_DESCRIPTOR*___ptr64),&long___cdecl__tlgWriteTransfer_EtwWriteTransfer(struct__tlgProvider_t_const*___ptr64,void_const*___ptr64,struct__GUID_const*___ptr64,struct__GUID_const*___ptr64,unsigned_int,struct__EVENT_DATA_DESCRIPTOR*___ptr64),_GUID_const*___ptr64,_GUID_const*___ptr64>
+      ::Write<_tlgWrapSz<char>_>
+                ((_tlgProvider_t *)&DAT_14001d218,&DAT_140019642,(_GUID *)param_3,*(_GUID **)(param_3 + 0x10),
+                 (_tlgWrapSz<char> *)&local_res20);
+    }
+LAB_14002a8e6:
+    lVar5 = -0x3ffffff3;
+  }
+  else {
+    if (*(int *)((longlong)param_1 + 8) < 0xb) {
+      if (*(uint *)((longlong)param_1 + 0x10) < 5) {
+        iVar1 = *(int *)param_1;
+        if (iVar1 == 0x501) {
+          return 0;
+        }
+        if ((iVar1 != 0x600) && (iVar1 != 0x602)) {
+          if (2 < DAT_14001d218) {
+            p_Var3 = (_tlgProvider_t *)&DAT_14001d218;
+            cVar2 = _tlgKeywordOn(0x14001d218,0x100);
+            if (cVar2 != '\0') {
+              local_res20 = "Saved state version is not supported!";
+              local_res10[0] = iVar1;
+              _tlgWriteTemplate<long___cdecl(_tlgProvider_t_const*___ptr64,void_const*___ptr64,_GUID_const*___ptr64,_GUID_const*___ptr64,unsigned_int,_EVENT_DATA_DESCRIPTOR*___ptr64),&long___cdecl__tlgWriteTransfer_EtwWriteTransfer(struct__tlgProvider_t_const*___ptr64,void_const*___ptr64,struct__GUID_const*___ptr64,struct__GUID_const*___ptr64,unsigned_int,struct__EVENT_DATA_DESCRIPTOR*___ptr64),_GUID_const*___ptr64,_GUID_const*___ptr64>
+              ::Write<_tlgWrapSz<char>,_tlgWrapperByVal<4>_>
+                        (p_Var3,&DAT_140019586,(_GUID *)param_3,*(_GUID **)(param_3 + 0x10),
+                         (_tlgWrapSz<char> *)&local_res20,(_tlgWrapperByVal<4> *)local_res10);
+            }
+          }
+          return -0x3fffffa7;
+        }
+        if (0x1b < param_2) {
+          return 0;
+        }
+        if (2 < DAT_14001d218) {
+          p_Var3 = (_tlgProvider_t *)&DAT_14001d218;
+          cVar2 = _tlgKeywordOn(0x14001d218,0x100);
+          if (cVar2 != '\0') {
+            local_18[0] = "Saved state was not valid!";
+            local_res20 = (char *)CONCAT44(local_res20._4_4_,iVar1);
+            local_res10[0] = param_2;
+            _tlgWriteTemplate<long___cdecl(_tlgProvider_t_const*___ptr64,void_const*___ptr64,_GUID_const*___ptr64,_GUID_const*___ptr64,unsigned_int,_EVENT_DATA_DESCRIPTOR*___ptr64),&long___cdecl__tlgWriteTransfer_EtwWriteTransfer(struct__tlgProvider_t_const*___ptr64,void_const*___ptr64,struct__GUID_const*___ptr64,struct__GUID_const*___ptr64,unsigned_int,struct__EVENT_DATA_DESCRIPTOR*___ptr64),_GUID_const*___ptr64,_GUID_const*___ptr64>
+            ::Write<_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>_>
+                      (p_Var3,&DAT_1400193ef,(_GUID *)param_3,*(_GUID **)(param_3 + 0x10),
+                       (_tlgWrapSz<char> *)local_18,(_tlgWrapperByVal<4> *)&local_res20,
+                       (_tlgWrapperByVal<4> *)local_res10);
+          }
+        }
+        goto LAB_14002a8e6;
+      }
+      if ((2 < DAT_14001d218) && (cVar2 = _tlgKeywordOn(0x14001d218,0x100), cVar2 != '\0')) {
+        local_res20 = "Saved state was corrupt! Invalid adapter operational status.";
+        puVar4 = &DAT_1400197c0;
+        goto LAB_14002a7a7;
+      }
+    }
+    else if ((2 < DAT_14001d218) && (cVar2 = _tlgKeywordOn(0x14001d218,0x100), cVar2 != '\0')) {
+      local_res20 = "Saved state was corrupt! Protocol state in file was greater than maximum supported.";
+      puVar4 = &DAT_1400192c8;
+LAB_14002a7a7:
+      _tlgWriteTemplate<long___cdecl(_tlgProvider_t_const*___ptr64,void_const*___ptr64,_GUID_const*___ptr64,_GUID_const*___ptr64,unsigned_int,_EVENT_DATA_DESCRIPTOR*___ptr64),&long___cdecl__tlgWriteTransfer_EtwWriteTransfer(struct__tlgProvider_t_const*___ptr64,void_const*___ptr64,struct__GUID_const*___ptr64,struct__GUID_const*___ptr64,unsigned_int,struct__EVENT_DATA_DESCRIPTOR*___ptr64),_GUID_const*___ptr64,_GUID_const*___ptr64>
+      ::Write<_tlgWrapSz<char>_>
+                ((_tlgProvider_t *)&DAT_14001d218,puVar4,(_GUID *)param_3,*(_GUID **)(param_3 + 0x10),
+                 (_tlgWrapSz<char> *)&local_res20);
+    }
+    lVar5 = -0x3ffffefe;
+  }
+  return lVar5;
+}
+
+
+
+// ===== FUNCTION VStorProtocolUninitialized @ 14000c1d0 (requested 14000c1d0) =====
+
+/* long __cdecl VStorProtocolUninitialized(struct _VADAPTER_OBJECT * __ptr64,void * __ptr64,enum
+   _VSTOR_PROTOCOL_STATE * __ptr64) */
+
+long __cdecl
+VStorProtocolUninitialized(_VADAPTER_OBJECT *param_1,void *param_2,_VSTOR_PROTOCOL_STATE *param_3)
+
+{
+  *(undefined4 *)(param_1 + 200) = 0;
+  *param_3 = 0xc;
+  return 0;
+}
+
+
+
+// ===== FUNCTION VStorProtocolVersionRequested @ 14000c1f0 (requested 14000c1f0) =====
+
+/* long __cdecl VStorProtocolVersionRequested(struct _VADAPTER_OBJECT * __ptr64,void * __ptr64,enum
+   _VSTOR_PROTOCOL_STATE * __ptr64) */
+
+long __cdecl
+VStorProtocolVersionRequested(_VADAPTER_OBJECT *param_1,void *param_2,_VSTOR_PROTOCOL_STATE *param_3)
+
+{
+  short sVar1;
+  undefined8 uVar2;
+  
+  sVar1 = *(short *)((longlong)param_2 + 0xc);
+  if (sVar1 == 0x200) {
+    *(undefined2 *)((longlong)param_2 + 0xc) = 0x200;
+    *param_3 = 3;
+  }
+  else {
+    if (sVar1 == 0x402) {
+      *(undefined2 *)((longlong)param_2 + 0xc) = 0x402;
+    }
+    else {
+      if (sVar1 == 0x501) {
+        *(undefined2 *)((longlong)param_2 + 0xc) = 0x501;
+      }
+      else {
+        if ((sVar1 != 0x600) &&
+           (((sVar1 != 0x602 && (sVar1 != 0xa00)) || (*(uint *)(param_1 + 0x8c) < 0x602))))
+        goto LAB_14000c283;
+        *(short *)((longlong)param_2 + 0xc) = sVar1;
+      }
+      if (*(int *)(param_1 + 0x88) != 2) {
+        param_1[0xcb] = (_VADAPTER_OBJECT)0x1;
+      }
+    }
+    *param_3 = 7;
+  }
+  uVar2 = VStorProtocolSetVersionPacketSize((longlong)param_1,sVar1);
+  if (-1 < (int)uVar2) {
+    return (int)uVar2;
+  }
+LAB_14000c283:
+  *(undefined2 *)((longlong)param_2 + 0xc) = 0xffff;
+  *(undefined4 *)(param_1 + 0x2c) = 0x240030;
+  *param_3 = 1;
+  return -0x3fffffa7;
+}
+
+
+
+// ===== FUNCTION VStorProtocolPropertiesQueried @ 14000bf70 (requested 14000bf70) =====
+
+/* long __cdecl VStorProtocolPropertiesQueried(struct _VADAPTER_OBJECT * __ptr64,void * __ptr64,enum
+   _VSTOR_PROTOCOL_STATE * __ptr64) */
+
+long __cdecl
+VStorProtocolPropertiesQueried(_VADAPTER_OBJECT *param_1,void *param_2,_VSTOR_PROTOCOL_STATE *param_3)
+
+{
+  *(undefined8 *)((longlong)param_2 + 0xc) = 0;
+  *(undefined8 *)((longlong)param_2 + 0x14) = 0;
+  *(undefined8 *)((longlong)param_2 + 0x1c) = 0;
+  *(undefined4 *)((longlong)param_2 + 0x18) = *(undefined4 *)(param_1 + 0x28);
+  if ((param_1[0xcb] != (_VADAPTER_OBJECT)0x0) && (*(short *)(param_1 + 0x38a) != 0)) {
+    *(uint *)((longlong)param_2 + 0x14) = *(uint *)((longlong)param_2 + 0x14) | 1;
+    *(undefined2 *)((longlong)param_2 + 0x10) = *(undefined2 *)(param_1 + 0x38a);
+  }
+  *param_3 = 0xc;
+  return 0;
+}
+
+
+
+// ===== FUNCTION VspDeviceSendPacket @ 140033bcc (requested 140033bcc) =====
+
+/* long __cdecl VspDeviceSendPacket(struct _VDEVICE_OBJECT * __ptr64,struct _IRP * __ptr64) */
+
+long __cdecl VspDeviceSendPacket(_VDEVICE_OBJECT *param_1,_IRP *param_2)
+
+{
+  _VSP_OBJECT_HEADER *p_Var1;
+  _VMSCSI_REQUEST *p_Var2;
+  longlong lVar3;
+  uchar uVar4;
+  _VSP_REQUEST_PRIVATE *p_Var5;
+  long lVar6;
+  
+  p_Var1 = *(_VSP_OBJECT_HEADER **)(param_1 + 0xb0);
+  uVar4 = VspObjectAcquireRundown(p_Var1,'\x01');
+  if (uVar4 == '\0') {
+    lVar6 = -0x3ffffe7c;
+  }
+  else {
+    if (*(uint *)(*(longlong *)(param_2 + 0xb8) + 0x10) < 0x34) {
+      lVar6 = -0x3ffffff3;
+    }
+    else {
+      p_Var2 = *(_VMSCSI_REQUEST **)(param_2 + 0x18);
+      p_Var5 = (_VSP_REQUEST_PRIVATE *)
+               ExAllocatePool2(0x40,(ulonglong)*(uint *)(param_1 + 0x80) + 0xe0,0x65745356);
+      if (p_Var5 != (_VSP_REQUEST_PRIVATE *)0x0) {
+        lVar3 = *(longlong *)(param_2 + 0xb8);
+        *(undefined4 *)(p_Var5 + 0x38) = 1;
+        *(_IRP **)(p_Var5 + 0x40) = param_2;
+        *(byte *)(lVar3 + 3) = *(byte *)(lVar3 + 3) | 1;
+        if (((*(longlong *)(p_Var1 + 0x98) == 0) && (((byte)p_Var2[4] & 1) != 0)) &&
+           (param_1[0x7a0] != (_VDEVICE_OBJECT)0x0)) {
+          p_Var5[0x2b] = (_VSP_REQUEST_PRIVATE)0x1;
+        }
+        KeEnterCriticalRegion();
+        lVar3 = *(longlong *)(p_Var1 + 0xa0);
+        if ((lVar3 == 0) || (*(char *)(lVar3 + 0x370) == '\0')) {
+          VspHandleSCSIRequest
+                    ((_VADAPTER_OBJECT *)p_Var1,param_1,p_Var5,'\x01',p_Var2,*(_MDL **)(param_2 + 8),
+                     (_VADAPTER_CHANNEL_CONTEXT *)0x0);
+        }
+        else {
+          ExAcquirePushLockExclusiveEx(lVar3 + 0x368,0);
+          VspHandleSCSIRequest
+                    ((_VADAPTER_OBJECT *)p_Var1,param_1,p_Var5,'\x01',p_Var2,*(_MDL **)(param_2 + 8),
+                     *(_VADAPTER_CHANNEL_CONTEXT **)(p_Var1 + 0xa0));
+          ExReleasePushLockExclusiveEx(*(longlong *)(p_Var1 + 0xa0) + 0x368,0);
+          if (param_1[0x7a0] != (_VDEVICE_OBJECT)0x0) {
+            VspObjectReleaseRundown((_VSP_OBJECT_HEADER *)param_1);
+          }
+        }
+        KeLeaveCriticalRegion();
+        return 0x103;
+      }
+      lVar6 = -0x3fffff66;
+    }
+    if (p_Var1 != (_VSP_OBJECT_HEADER *)0x0) {
+      VspObjectReleaseRundown(p_Var1);
+    }
+  }
+  return lVar6;
+}
+
+
+
+// ===== FUNCTION VspDeviceRestoreSaveStateData @ 1400289ac (requested 1400289ac) =====
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+/* long __cdecl VspDeviceRestoreSaveStateData(struct _VDEVICE_OBJECT * __ptr64,unsigned long,struct _IRP *
+   __ptr64) */
+
+long __cdecl VspDeviceRestoreSaveStateData(_VDEVICE_OBJECT *param_1,ulong param_2,_IRP *param_3)
+
+{
+  char cVar1;
+  int iVar2;
+  _tlgProvider_t *p_Var3;
+  undefined1 auStackY_a8 [32];
+  _VDEVICE_OBJECT local_58;
+  _VDEVICE_OBJECT local_57;
+  _VDEVICE_OBJECT local_56 [6];
+  _VDEVICE_OBJECT *local_50;
+  _VDEVICE_OBJECT *local_48;
+  _VDEVICE_OBJECT *local_40;
+  undefined8 local_38;
+  undefined8 uStack_30;
+  _GUID *local_28;
+  ulonglong local_20;
+  
+  local_20 = __security_cookie ^ (ulonglong)auStackY_a8;
+  local_28 = (_GUID *)0x0;
+  local_38 = 0;
+  uStack_30 = 0;
+  StorVspTrace((_GUID *)"VspDeviceRestoreSaveStateData",0x8e1,4,(_GUID *)0x2,"Restoring state.");
+  EtwActivityIdControl(3,&local_38);
+  local_28 = (_GUID *)0x0;
+  if (4 < DAT_14001d218) {
+    p_Var3 = (_tlgProvider_t *)&DAT_14001d218;
+    cVar1 = _tlgKeywordOn(0x14001d218,0x100);
+    if (cVar1 != '\0') {
+      local_50 = param_1 + 0x60;
+      local_58 = param_1[0x52];
+      local_57 = param_1[0x51];
+      local_56[0] = param_1[0x50];
+      local_40 = param_1 + 0x88;
+      local_48 = param_1;
+      _tlgWriteTemplate<long___cdecl(_tlgProvider_t_const*___ptr64,void_const*___ptr64,_GUID_const*___ptr64,_GUID_const*___ptr64,unsigned_int,_EVENT_DATA_DESCRIPTOR*___ptr64),&long___cdecl__tlgWriteTransfer_EtwWriteTransfer(struct__tlgProvider_t_const*___ptr64,void_const*___ptr64,struct__GUID_const*___ptr64,struct__GUID_const*___ptr64,unsigned_int,struct__EVENT_DATA_DESCRIPTOR*___ptr64),_GUID_const*___ptr64,_GUID_const*___ptr64>
+      ::
+      Write<_tlgWrapBuffer<_UNICODE_STRING>,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByRef<16>_>
+                (p_Var3,&DAT_140019112,(_GUID *)&local_38,(_GUID *)0x0,
+                 (_tlgWrapBuffer<_UNICODE_STRING> *)&local_40,(_tlgWrapperByVal<8> *)&local_48,
+                 (_tlgWrapperByVal<1> *)local_56,(_tlgWrapperByVal<1> *)&local_57,
+                 (_tlgWrapperByVal<1> *)&local_58,(_tlgWrapperByRef<16> *)&local_50);
+    }
+  }
+  if ((param_2 == 0x2481fc) && (*(code **)(*(longlong *)(param_1 + 0x70) + 0x138) != (code *)0x0)) {
+    local_50 = (_VDEVICE_OBJECT *)CONCAT44(local_50._4_4_,1);
+    iVar2 = (**(code **)(*(longlong *)(param_1 + 0x70) + 0x138))
+                      (*(undefined8 *)(param_1 + 0x78),*(undefined4 *)(param_1 + 0x84),
+                       *(undefined8 *)(param_3 + 0x18),*(undefined4 *)(*(longlong *)(param_3 + 0xb8) + 0x10));
+LAB_140028b18:
+    if (iVar2 < 0) {
+      if (2 < DAT_14001d218) {
+        p_Var3 = (_tlgProvider_t *)&DAT_14001d218;
+        cVar1 = _tlgKeywordOn(0x14001d218,0x100);
+        if (cVar1 != '\0') {
+          local_50 = (_VDEVICE_OBJECT *)CONCAT44(local_50._4_4_,iVar2);
+          _tlgWriteTemplate<long___cdecl(_tlgProvider_t_const*___ptr64,void_const*___ptr64,_GUID_const*___ptr64,_GUID_const*___ptr64,unsigned_int,_EVENT_DATA_DESCRIPTOR*___ptr64),&long___cdecl__tlgWriteTransfer_EtwWriteTransfer(struct__tlgProvider_t_const*___ptr64,void_const*___ptr64,struct__GUID_const*___ptr64,struct__GUID_const*___ptr64,unsigned_int,struct__EVENT_DATA_DESCRIPTOR*___ptr64),_GUID_const*___ptr64,_GUID_const*___ptr64>
+          ::Write<_tlgWrapperByVal<4>_>
+                    (p_Var3,&DAT_14001826e,(_GUID *)&local_38,local_28,(_tlgWrapperByVal<4> *)&local_50);
+        }
+      }
+      goto LAB_140028b24;
+    }
+  }
+  else if (*(code **)(*(longlong *)(param_1 + 0x70) + 0x70) != (code *)0x0) {
+    iVar2 = (**(code **)(*(longlong *)(param_1 + 0x70) + 0x70))
+                      (*(undefined8 *)(param_1 + 0x78),*(undefined4 *)(param_1 + 0x84),
+                       *(undefined8 *)(param_3 + 0x18),*(undefined4 *)(*(longlong *)(param_3 + 0xb8) + 0x10));
+    goto LAB_140028b18;
+  }
+  iVar2 = 0;
+LAB_140028b24:
+  if (4 < DAT_14001d218) {
+    p_Var3 = (_tlgProvider_t *)&DAT_14001d218;
+    cVar1 = _tlgKeywordOn(0x14001d218,0x100);
+    if (cVar1 != '\0') {
+      local_48 = param_1 + 0x88;
+      local_50 = (_VDEVICE_OBJECT *)CONCAT44(local_50._4_4_,iVar2);
+      local_40 = param_1;
+      _tlgWriteTemplate<long___cdecl(_tlgProvider_t_const*___ptr64,void_const*___ptr64,_GUID_const*___ptr64,_GUID_const*___ptr64,unsigned_int,_EVENT_DATA_DESCRIPTOR*___ptr64),&long___cdecl__tlgWriteTransfer_EtwWriteTransfer(struct__tlgProvider_t_const*___ptr64,void_const*___ptr64,struct__GUID_const*___ptr64,struct__GUID_const*___ptr64,unsigned_int,struct__EVENT_DATA_DESCRIPTOR*___ptr64),_GUID_const*___ptr64,_GUID_const*___ptr64>
+      ::Write<_tlgWrapBuffer<_UNICODE_STRING>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>_>
+                (p_Var3,&DAT_140018945,(_GUID *)&local_38,local_28,
+                 (_tlgWrapBuffer<_UNICODE_STRING> *)&local_48,(_tlgWrapperByVal<8> *)&local_40,
+                 (_tlgWrapperByVal<4> *)&local_50);
+    }
+  }
+  return iVar2;
+}
+
+
+
+// ===== FUNCTION VspExecuteScsiRequest @ 140006b70 (requested 140006b70) =====
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+/* unsigned char __cdecl VspExecuteScsiRequest(struct _VSP_REQUEST_PRIVATE * __ptr64,struct _VDEVICE_OBJECT *
+   __ptr64) */
+
+uchar __cdecl VspExecuteScsiRequest(_VSP_REQUEST_PRIVATE *param_1,_VDEVICE_OBJECT *param_2)
+
+{
+  _VDEVICE_OBJECT _Var1;
+  char cVar2;
+  
+  _Var1 = param_2[0x7a1];
+  if ((_Var1 != (_VDEVICE_OBJECT)0x0) && (cVar2 = ExAcquireRundownProtection(param_2 + 0x7a8), cVar2 == '\0'))
+  {
+    return ' ';
+  }
+  (**(code **)(*(longlong *)(param_2 + 0x70) + 0x50))(*(undefined8 *)(param_2 + 0x78),param_1);
+  if (_Var1 != (_VDEVICE_OBJECT)0x0) {
+    ExReleaseRundownProtection(param_2 + 0x7a8);
+  }
+  return '\0';
+}
+
+
+
+// ===== FUNCTION VspCompleteRequestToInitiator @ 140006c60 (requested 140006c60) =====
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+/* void __cdecl VspCompleteRequestToInitiator(struct _VSP_REQUEST_PRIVATE * __ptr64) */
+
+void __cdecl VspCompleteRequestToInitiator(_VSP_REQUEST_PRIVATE *param_1)
+
+{
+  longlong *plVar1;
+  longlong lVar2;
+  ulonglong uVar3;
+  ulonglong uVar4;
+  undefined4 uVar5;
+  longlong lVar6;
+  
+  if (*(int *)(param_1 + 0x38) == 2) {
+    lVar6 = *(longlong *)(param_1 + 0x50);
+    if ((lVar6 != 0) && (*(char *)(lVar6 + 0x7a0) == '\0')) {
+      lVar6 = 0;
+    }
+    lVar2 = *(longlong *)(param_1 + 8);
+    *(undefined4 *)(lVar2 + -0xc) = 1;
+    uVar5 = 0;
+    if ((*(byte *)(*(longlong *)(param_1 + 8) + 2) & 0x3f) != 1) {
+      uVar5 = 0xc0000001;
+    }
+    *(undefined4 *)(lVar2 + -4) = uVar5;
+    if (*(longlong *)(param_1 + 0x58) != 0) {
+      uVar3 = (_VspPcTimerFrequency * 10) / 1000;
+      uVar4 = *(longlong *)(param_1 + 0x70) - *(longlong *)(param_1 + 0x68);
+      if (uVar3 < (*(longlong *)(param_1 + 0x70) - *(longlong *)(param_1 + 0x68) & 0xffffffffffffU)) {
+        uVar4 = uVar3;
+      }
+      LOCK();
+      plVar1 = (longlong *)(*(longlong *)(param_1 + 0x58) + 0x118);
+      *plVar1 = *plVar1 + (uVar4 * 0x10000 | 1);
+      UNLOCK();
+      LOCK();
+      *(int *)(*(longlong *)(param_1 + 0x58) + 0x124) = *(int *)(*(longlong *)(param_1 + 0x58) + 0x124) + 1;
+      UNLOCK();
+    }
+    VmbChannelPacketComplete(*(undefined8 *)(param_1 + 0x40),lVar2 + -0xc,*(undefined4 *)(param_1 + 0x78));
+    if (lVar6 != 0) {
+      ExReleaseRundownProtection(lVar6 + 0x7b0);
+    }
+  }
+  else if (*(int *)(param_1 + 0x38) == 1) {
+    VspEmulatedRequestComplete(param_1);
+  }
+  else {
+    (**(code **)(param_1 + 0x40))();
+  }
+  return;
+}
+
+
+

@@ -1,0 +1,517 @@
+
+////////// DECOMP VmsIfpCoreIsIoctlValid @ 18000bf28 //////////
+
+/* unsigned char __cdecl VmsIfpCoreIsIoctlValid(unsigned long,struct _VMSIF_IO_DESCRIPTOR * __ptr64
+   * __ptr64) */
+
+uchar __cdecl VmsIfpCoreIsIoctlValid(ulong param_1,_VMSIF_IO_DESCRIPTOR **param_2)
+
+{
+  ulonglong uVar1;
+  
+  uVar1 = 0;
+  *param_2 = (_VMSIF_IO_DESCRIPTOR *)0x0;
+  while( true ) {
+    if (0x70 < (uint)uVar1) {
+      return '\0';
+    }
+    if ((*(ulong *)(&DAT_1800430d0 + uVar1 * 6) == param_1) ||
+       ((&DAT_1800430d4)[uVar1 * 6] == param_1)) break;
+    uVar1 = (ulonglong)((uint)uVar1 + 1);
+  }
+  *param_2 = (_VMSIF_IO_DESCRIPTOR *)(&DAT_1800430d0 + uVar1 * 6);
+  return '\x01';
+}
+
+
+
+////////// DECOMP LibIoctlPrivSendIoctl @ 1800280dc //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+DWORD LibIoctlPrivSendIoctl(undefined8 *param_1)
+
+{
+  DWORD nOutBufferSize;
+  undefined *puVar1;
+  BOOL BVar2;
+  DWORD DVar3;
+  DWORD DVar4;
+  HANDLE hObject;
+  LPVOID lpOutBuffer;
+  DWORD local_res8 [2];
+  undefined8 in_stack_ffffffffffffff98;
+  undefined4 uVar5;
+  LPDWORD lpBytesReturned;
+  _OVERLAPPED local_48;
+  
+  puVar1 = PTR_DAT_180044548;
+  uVar5 = (undefined4)((ulonglong)in_stack_ffffffffffffff98 >> 0x20);
+  DVar4 = 0;
+  local_res8[0] = 0;
+  local_48.Internal = 0;
+  local_48.InternalHigh = 0;
+  hObject = (HANDLE)0x0;
+  local_48.u.Pointer = (PVOID)0x0;
+  local_48.hEvent = (HANDLE)0x0;
+  (**(code **)(PTR_DAT_180044548 + 0x18))(3,L"LibIoctlPrivSendIoctl");
+  (**(code **)(PTR_DAT_180044548 + 0x18))
+            (4,
+             L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+             ,param_1,*(uint *)((longlong)param_1 + 0x14) >> 2 & 0xfff,param_1[3],param_1[7],
+             CONCAT44(uVar5,*(undefined4 *)(param_1 + 9)),param_1[8],
+             *(undefined4 *)((longlong)param_1 + 0x4c));
+  DVar3 = *(uint *)((longlong)param_1 + 0x14) & 0xffffdfff;
+  if (*(char *)((longlong)param_1 + 0x13) == '\0') {
+    DVar3 = *(DWORD *)((longlong)param_1 + 0x14);
+  }
+  if ((LPOVERLAPPED)param_1[1] != (LPOVERLAPPED)0x0) {
+    BVar2 = DeviceIoControl((HANDLE)*param_1,DVar3,(LPVOID)param_1[7],*(DWORD *)(param_1 + 9),
+                            (LPVOID)param_1[8],*(DWORD *)((longlong)param_1 + 0x4c),(LPDWORD)0x0,
+                            (LPOVERLAPPED)param_1[1]);
+    if (BVar2 != 0) {
+      return 0;
+    }
+    DVar3 = GetLastError();
+    return DVar3;
+  }
+  if (*(char *)(param_1 + 2) != '\0') {
+    hObject = CreateEventA((LPSECURITY_ATTRIBUTES)0x0,0,0,(LPCSTR)0x0);
+    if (hObject == (HANDLE)0x0) {
+      DVar3 = GetLastError();
+      (**(code **)(PTR_DAT_180044548 + 0x18))
+                (1,L"Failed to create event for overlapped object. error=%d",DVar3);
+      return DVar3;
+    }
+    local_48.hEvent = (HANDLE)((ulonglong)hObject | 1);
+    local_48.InternalHigh = 0;
+    local_48.u.Pointer = (PVOID)0x0;
+  }
+  BVar2 = DeviceIoControl((HANDLE)*param_1,DVar3,(LPVOID)param_1[7],*(DWORD *)(param_1 + 9),
+                          (LPVOID)param_1[8],*(DWORD *)((longlong)param_1 + 0x4c),local_res8,
+                          (LPOVERLAPPED)
+                          (-(ulonglong)(*(char *)(param_1 + 2) != '\0') & (ulonglong)&local_48));
+  if (BVar2 == 0) {
+    DVar4 = GetLastError();
+    DVar4 = LibIoctlPrivWaitForPendingOverlapped(param_1,DVar4,local_res8,&local_48);
+    if (((DVar4 == 0xea) || ((param_1[3] != 0 && (DVar4 == 0x7a)))) && (local_res8[0] == 4)) {
+      DVar4 = 0;
+      nOutBufferSize = *(DWORD *)param_1[8];
+      (**(code **)(puVar1 + 0x10))();
+      lpOutBuffer = (LPVOID)(**(code **)(puVar1 + 8))(nOutBufferSize);
+      (**(code **)(PTR_DAT_180044548 + 0x18))
+                (4,L"LibIoctlPrivSendIoctl: First IOCTL returns output buffersize needed=%d",
+                 nOutBufferSize);
+      if (lpOutBuffer == (LPVOID)0x0) {
+        *(undefined4 *)((longlong)param_1 + 0x4c) = 0;
+        param_1[8] = 0;
+        DVar4 = 0xe;
+        (**(code **)(PTR_DAT_180044548 + 0x18))
+                  (1,L"LibIoctlPrivSendIoctl: Failed to allocate IOCTL output buffer with size %d",
+                   nOutBufferSize);
+        goto LAB_180028483;
+      }
+      param_1[8] = lpOutBuffer;
+      *(DWORD *)((longlong)param_1 + 0x4c) = nOutBufferSize;
+      lpBytesReturned = local_res8;
+      BVar2 = DeviceIoControl((HANDLE)*param_1,DVar3,(LPVOID)param_1[7],*(DWORD *)(param_1 + 9),
+                              lpOutBuffer,nOutBufferSize,lpBytesReturned,
+                              (LPOVERLAPPED)
+                              (-(ulonglong)(*(char *)(param_1 + 2) != '\0') & (ulonglong)&local_48))
+      ;
+      uVar5 = (undefined4)((ulonglong)lpBytesReturned >> 0x20);
+      if (BVar2 == 0) {
+        DVar3 = GetLastError();
+        DVar4 = LibIoctlPrivWaitForPendingOverlapped(param_1,DVar3,local_res8,&local_48);
+        if (DVar4 != 0) {
+          (**(code **)(PTR_DAT_180044548 + 0x18))
+                    (2,L"IOCTL returned from kernel with error %d",DVar4);
+          (**(code **)(PTR_DAT_180044548 + 0x18))
+                    (2,
+                     L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+                     ,param_1,*(uint *)((longlong)param_1 + 0x14) >> 2 & 0xfff,param_1[3],param_1[7]
+                     ,CONCAT44(uVar5,*(undefined4 *)(param_1 + 9)),param_1[8],
+                     *(undefined4 *)((longlong)param_1 + 0x4c));
+        }
+      }
+      (**(code **)(PTR_DAT_180044548 + 0x18))
+                (4,L"LibIoctlPrivSendIoctl: Second IOCTL returns with error=%d",DVar4);
+    }
+  }
+  (**(code **)(PTR_DAT_180044548 + 0x18))
+            (3,L"LibIoctlPrivSendIoctl: IOCTL returns with error=%d",DVar4);
+  *(DWORD *)((longlong)param_1 + 0x4c) = local_res8[0];
+LAB_180028483:
+  if (hObject != (HANDLE)0x0) {
+    CloseHandle(hObject);
+  }
+  return DVar4;
+}
+
+
+
+////////// DECOMP VmsIfDriverOpenRaw @ 18000a31c //////////
+
+/* unsigned long __cdecl VmsIfDriverOpenRaw(unsigned short const * __ptr64,unsigned long,unsigned
+   long,struct _SECURITY_ATTRIBUTES * __ptr64,unsigned long,unsigned long,void * __ptr64,struct
+   _VMSIF_HANDLE * __ptr64 * __ptr64) */
+
+ulong __cdecl
+VmsIfDriverOpenRaw(ushort *param_1,ulong param_2,ulong param_3,_SECURITY_ATTRIBUTES *param_4,
+                  ulong param_5,ulong param_6,void *param_7,_VMSIF_HANDLE **param_8)
+
+{
+  char cVar1;
+  DWORD DVar2;
+  BOOL BVar3;
+  ulong uVar4;
+  _VMSIF_HANDLE *p_Var6;
+  HANDLE pvVar7;
+  ulong local_res10 [2];
+  ulonglong uVar5;
+  
+  pvVar7 = (HANDLE)0xffffffffffffffff;
+  p_Var6 = (_VMSIF_HANDLE *)0xffffffffffffffff;
+  local_res10[0] = param_2;
+  EnterCriticalSection(&g_VmsIfHandleCountLock);
+  if (DAT_180047370 == 0) {
+    DVar2 = 3;
+    p_Var6 = CreateFileW(L"\\\\.\\VmSwitch",0xc0000000,3,(LPSECURITY_ATTRIBUTES)0x0,3,0x80000080,
+                         (HANDLE)0x0);
+    if (p_Var6 != (_VMSIF_HANDLE *)0xffffffffffffffff) {
+      local_res10[0] = 0;
+      BVar3 = DeviceIoControl(p_Var6,0x22207c,(LPVOID)0x0,0,local_res10,4,(LPDWORD)0x0,
+                              (LPOVERLAPPED)0x0);
+      if ((char)BVar3 == '\0') {
+        CloseHandle(p_Var6);
+        p_Var6 = (_VMSIF_HANDLE *)0xffffffffffffffff;
+        goto LAB_18000a479;
+      }
+      uVar4 = VmsIfpCoreQueryVmswitchCapabilities(p_Var6);
+      if (uVar4 == 0) {
+        uVar5 = VmsIfCapsIsFeaturePresent(p_Var6,8);
+        cVar1 = (char)uVar5;
+      }
+      else {
+        cVar1 = '\0';
+      }
+      VmsIoctlInitialize(cVar1);
+      goto LAB_18000a42b;
+    }
+  }
+  else {
+LAB_18000a42b:
+    pvVar7 = CreateFileW((LPCWSTR)param_1,0xc0000000,param_3,(LPSECURITY_ATTRIBUTES)0x0,param_5,
+                         param_6 | 0x80000000,(HANDLE)0x0);
+    if (pvVar7 != (HANDLE)0xffffffffffffffff) {
+      DAT_180047370 = DAT_180047370 + 1;
+      DVar2 = 0;
+      goto LAB_18000a479;
+    }
+  }
+  DVar2 = GetLastError();
+LAB_18000a479:
+  LeaveCriticalSection(&g_VmsIfHandleCountLock);
+  if (p_Var6 != (_VMSIF_HANDLE *)0xffffffffffffffff) {
+    CloseHandle(p_Var6);
+  }
+  p_Var6 = VmsIfpEncodeHandle(pvVar7,param_6);
+  *param_8 = p_Var6;
+  return DVar2;
+}
+
+
+
+////////// DECOMP VmsIfpIoPrepareEx2 @ 18000bb74 //////////
+
+/* unsigned long __cdecl VmsIfpIoPrepareEx2(struct _VMSIF_HANDLE * __ptr64,struct _LIB_IOCTL_CONTEXT
+   * __ptr64 * __ptr64,unsigned long,unsigned long,struct _OVERLAPPED * __ptr64,enum
+   _VMS_IOCTL_RECORD_TYPE,struct _VMSIF_IOCTL_INFO const * __ptr64,void const * __ptr64,void *
+   __ptr64 * __ptr64) */
+
+ulong __cdecl
+VmsIfpIoPrepareEx2(_VMSIF_HANDLE *param_1,_LIB_IOCTL_CONTEXT **param_2,ulong param_3,ulong param_4,
+                  _OVERLAPPED *param_5,_VMS_IOCTL_RECORD_TYPE param_6,_VMSIF_IOCTL_INFO *param_7,
+                  void *param_8,void **param_9)
+
+{
+  _VMSIF_IO_DESCRIPTOR *p_Var1;
+  uchar uVar2;
+  ulong uVar3;
+  _LIB_IOCTL_CONTEXT **pp_Var4;
+  size_t sVar5;
+  size_t _Size;
+  uchar local_68 [8];
+  void *local_60;
+  _VMSIF_IO_DESCRIPTOR *local_58;
+  void *local_50;
+  longlong *local_48 [2];
+  
+  sVar5 = 0;
+  local_48[0] = (longlong *)0x0;
+  local_58 = (_VMSIF_IO_DESCRIPTOR *)0x0;
+  local_68[0] = '\0';
+  local_50 = (void *)0x0;
+  local_60 = (void *)0x0;
+  *param_2 = (_LIB_IOCTL_CONTEXT *)0x0;
+  if (param_9 != (void **)0x0) {
+    *param_9 = (void *)0x0;
+  }
+  pp_Var4 = param_2;
+  uVar3 = VmsIfpIsValidHandle(param_1,&local_50,local_68);
+  if (uVar3 == 0) {
+    if (((param_8 == (void *)0x0) && (_Size = sVar5, param_9 == (void **)0x0)) ||
+       ((sVar5 = 1, param_7 != (_VMSIF_IOCTL_INFO *)0x0 &&
+        (_Size = (size_t)(uint)(*(int *)(param_7 + 8) + *(int *)(param_7 + 4)),
+        *(uint *)(param_7 + 4) <= (uint)(*(int *)(param_7 + 8) + *(int *)(param_7 + 4)))))) {
+      uVar2 = VmsIfpCoreIsIoctlValid(param_4,&local_58);
+      p_Var1 = local_58;
+      if (uVar2 == '\0') {
+        uVar3 = 0x75;
+      }
+      else if ((local_58[0x12] == (_VMSIF_IO_DESCRIPTOR)0x0) || (local_68[0] != '\0')) {
+        if ((local_58[0x10] == (_VMSIF_IO_DESCRIPTOR)0x0) && ((param_3 & 1) == 0)) {
+          uVar3 = 0x3ec;
+        }
+        else {
+          uVar3 = LibIoctlPrivInitializeOperation
+                            (local_50,pp_Var4,param_4,(byte)(param_3 >> 2) & 1,local_68[0],param_5,
+                             0x20,(longlong *)local_48);
+          if (uVar3 == 0) {
+            *local_48[0] = (longlong)p_Var1;
+            *(ulong *)(local_48[0] + 1) = param_3;
+            local_48[0][2] = (longlong)param_1;
+            if ((char)sVar5 != '\0') {
+              uVar3 = LibIoctlAddRecordEx((longlong)*param_2,param_6,*(undefined4 *)param_7,
+                                          *(undefined4 *)(param_7 + 4),*(int *)(param_7 + 8),
+                                          (longlong *)&local_60);
+              if (uVar3 != 0) {
+                return uVar3;
+              }
+              if (param_8 != (void *)0x0) {
+                memcpy(local_60,param_8,_Size);
+              }
+              if (param_9 != (void **)0x0) {
+                *param_9 = local_60;
+              }
+            }
+            uVar3 = 0;
+          }
+        }
+      }
+      else {
+        uVar3 = 0x72;
+      }
+    }
+    else {
+      uVar3 = 0x57;
+    }
+  }
+  return uVar3;
+}
+
+
+
+////////// DECOMP VmsIfCapsQueryCapabilities @ 180004ff0 //////////
+
+DWORD VmsIfCapsQueryCapabilities(HANDLE param_1,undefined8 *param_2,ulonglong *param_3)
+
+{
+  BOOL BVar1;
+  DWORD DVar2;
+  void *pvVar3;
+  uint local_res20 [2];
+  DWORD local_28 [2];
+  void *local_20;
+  
+                    /* 0x4ff0  6  VmsIfCapsQueryCapabilities */
+  local_res20[0] = 0;
+  local_28[0] = 0;
+  pvVar3 = (void *)0x0;
+  local_20 = (LPVOID)0x0;
+  BVar1 = DeviceIoControl(param_1,0x223050,(LPVOID)0x0,0,local_res20,4,local_28,(LPOVERLAPPED)0x0);
+  if (BVar1 != 0) {
+    return 0xe8;
+  }
+  DVar2 = GetLastError();
+  if (DVar2 == 0xea) {
+    if (local_28[0] != 4) {
+      return 0xea;
+    }
+    if (local_res20[0] == 0) {
+      return 0xea;
+    }
+    DVar2 = VmsIfpMemAlloc((ulonglong)local_res20[0],&local_20);
+    pvVar3 = local_20;
+    if (DVar2 != 0) goto LAB_1800050e7;
+    BVar1 = DeviceIoControl(param_1,0x223050,(LPVOID)0x0,0,local_20,local_res20[0],local_28,
+                            (LPOVERLAPPED)0x0);
+    if (BVar1 != 0) {
+      *param_2 = pvVar3;
+      *param_3 = (ulonglong)local_res20[0];
+      return 0;
+    }
+    DVar2 = GetLastError();
+  }
+  if (DVar2 == 0) {
+    return 0;
+  }
+LAB_1800050e7:
+  if (pvVar3 != (void *)0x0) {
+    wil::details::FreeProcessHeap(pvVar3);
+  }
+  return DVar2;
+}
+
+
+
+////////// DECOMP VmsIfLiteInitialize @ 18000e7d8 //////////
+
+undefined8
+VmsIfLiteInitialize(undefined8 param_1,ulong param_2,undefined8 param_3,
+                   _SECURITY_ATTRIBUTES *param_4)
+
+{
+  ulong uVar1;
+  _VMSIF_HANDLE *local_res10 [3];
+  void *in_stack_ffffffffffffffe8;
+  
+  local_res10[0] = (_VMSIF_HANDLE *)0x0;
+  TraceLoggingRegisterEx_EventRegister_EventSetInformation();
+  DAT_180047430 = VmsIfCapabilitiesChangeNotify;
+  VmsIfCoreTrace = VmsIfIoctlLog;
+  VmsIfCoreCapabilitiesChanged = VmsIfLiteCapabilitiesChangeNotify;
+  InitializeCriticalSection(&g_VmsIfHandleCountLock);
+  uVar1 = VmsIfDriverOpenRaw((ushort *)L"\\\\.\\VmSwitch",param_2,3,param_4,3,0x100080,
+                             in_stack_ffffffffffffffe8,local_res10);
+  if (uVar1 == 0) {
+    VmsIfDriverClose(local_res10[0]);
+  }
+  return 0;
+}
+
+
+
+////////// DECOMP DllMain @ 180004d50 //////////
+
+undefined8 DllMain(HMODULE param_1,ulong param_2,undefined8 param_3,_SECURITY_ATTRIBUTES *param_4)
+
+{
+  REGHANDLE RegHandle;
+  
+  if (param_2 == 0) {
+    VmsIfDeinitializeCapsLib();
+    DeleteCriticalSection(&g_VmsIfHandleCountLock);
+    RegHandle = DAT_180043b88;
+    DAT_180043b88 = 0;
+    DAT_180043b68 = 0;
+    EventUnregister(RegHandle);
+  }
+  else if (param_2 == 1) {
+    DisableThreadLibraryCalls(param_1);
+    VmsIfLiteInitialize(param_1,param_2,param_3,param_4);
+  }
+  return 1;
+}
+
+
+
+===== CALLERS OF VmsIfIoExecuteEx @ 18000bd1c =====
+  CALLER 18000bf70 VmsIfDioNicSetAddresses
+  CALLER 18000c020 VmsIfDioNicSetMacAddress
+  CALLER 18000db10 VmsIfDioNicSetPacketFilterEx
+  CALLER 18000c160 VmsIfNicAllocateVF
+  CALLER 18000c300 VmsIfNicCollectInternalStats
+  CALLER 18000c410 VmsIfNicDisableMiniport
+  CALLER 18000c510 VmsIfNicDisableOptimizations
+  CALLER 18000c5f0 VmsIfNicEnableMiniport
+  CALLER 18000c6f0 VmsIfNicEnableOptimizations
+  CALLER 18000c7d0 VmsIfNicEndSave
+  CALLER 18000c8d0 VmsIfNicFreeVF
+  CALLER 18000c9b0 VmsIfNicGetAddresses
+  CALLER 18000df10 VmsIfNicGetInfoEx
+  CALLER 18000cc70 VmsIfNicGetInternalStats
+  CALLER 18000ce70 VmsIfNicGetStats
+  CALLER 18000cfb0 VmsIfNicGetStatus
+  CALLER 18000d110 VmsIfNicGetVmqInfo
+  CALLER 18000d300 VmsIfNicGetVrssEntryCount
+  CALLER 18000d410 VmsIfNicGetVrssInfo
+  CALLER 18000d5b0 VmsIfNicRelearnMac
+  CALLER 18000d700 VmsIfNicRestore
+  CALLER 18000e020 VmsIfNicSendStatusEx
+  CALLER 18000d880 VmsIfNicSetInfo
+  CALLER 18000d9c0 VmsIfNicSuspendSynthetic
+  CALLER 18000da30 VmsIfNicVmphuBegin
+  CALLER 18000daa0 VmsIfNicVmphuComplete
+  CALLER 18000dc40 VmsIfNicConnectLiteEx
+  CALLER 18000dd50 VmsIfNicDisconnectLiteEx
+  CALLER 18000e110 VmsIfExecMonitorConfigGet
+  CALLER 18000e200 VmsIfExecMonitorConfigSet
+  CALLER 18000e660 VmsIfExecMonitorReset
+  CALLER 18000e6d0 VmsIfGetInitState
+  CALLER 18000e870 VmsIfSwitchDeregisterProtocol
+  CALLER 18000e8e0 VmsIfSwitchDisableOptimization
+  CALLER 18000e950 VmsIfSwitchEnableOptimization
+  CALLER 18000e9c0 VmsIfSwitchServicingEnd
+  CALLER 18000ea30 VmsIfSwitchServicingStart
+  CALLER 18000eaa0 VmsIfSwitchShutdown
+  CALLER 18000eb10 VmsIfGlobalParameterQuery
+  CALLER 18000ec20 VmsIfGlobalParameterSet
+  CALLER 18000ef30 VmsIfPortFeatureStatusQuery
+  CALLER 18000f110 VmsIfPortGetEncapInfo
+  CALLER 18000f260 VmsIfPortGetHandleCount
+  CALLER 180010e80 VmsIfPortGetInfoEx
+  CALLER 18000f4c0 VmsIfPortGetStats
+  CALLER 18000f620 VmsIfPortGetVlanSettings
+  CALLER 18000f854 VmsIfPortPropertyAddLite
+  CALLER 18000fac0 VmsIfPortPropertyEnumerate
+  CALLER 18000fd60 VmsIfPortPropertyQuery
+  CALLER 18000ff34 VmsIfPortPropertyUpdateLite
+  CALLER 180010f90 VmsIfPortSetEncapInfoEx
+  CALLER 1800103c0 VmsIfPortSetInfo
+  CALLER 180010770 VmsIfPortSetSecurityInfo
+  CALLER 1800108e0 VmsIfPortSetVlanSettings
+  CALLER 180010aa0 VmsIfPortCreateLiteEx
+  CALLER 180010bac VmsIfPortDeleteLiteEx
+  CALLER 1800110a0 VmsIfProcClearProfilerStats
+  CALLER 180011110 VmsIfProcGetProfilerStats
+  CALLER 180011210 VmsIfProcGetStats
+  CALLER 180013530 VmsIfSwitchGetInfoEx
+  CALLER 180011694 VmsIfSwitchDeleteLite
+  CALLER 180011850 VmsIfSwitchFeatureStatusQuery
+  CALLER 180011b10 VmsIfSwitchGetInternalStats
+  CALLER 180011c10 VmsIfSwitchGetStats
+  CALLER 180011f90 VmsIfSwitchPropertyAdd
+  CALLER 180012260 VmsIfSwitchPropertyEnumerate
+  CALLER 1800124d0 VmsIfSwitchPropertyQuery
+  CALLER 180012680 VmsIfSwitchPropertyRemove
+  CALLER 180012900 VmsIfSwitchPropertyUpdate
+  CALLER 180012e60 VmsIfSwitchSetInfo
+  CALLER 1800130b0 VmsIfSwitchValidateLearnedMacAddress
+  CALLER 180013274 VmsIfSwitchCreateLiteEx
+  CALLER 18001f6e0 VmsIfNicDeleteMiniport
+  CALLER 18001f7b0 VmsIfNicDeleteMiniportLW
+  CALLER 18001faa0 VmsIfNicGetDropReasons
+  CALLER 18001fd60 VmsIfNicInitializeMiniport
+  CALLER 18001ffe0 VmsIfNicInitializeMiniportLW
+  CALLER 180020400 VmsIfNicMorphToEmulatedNicEx
+  CALLER 1800204e0 VmsIfNicMorphToSynthNic
+  CALLER 1800207f0 VmsIfNicPausedSynthetic
+  CALLER 180020930 VmsIfNicResumeSynthetic
+  CALLER 180020a20 VmsIfNicSetConnectionInfo
+  CALLER 180020b50 VmsIfPhysicalNicGetStoredVlanId
+  CALLER 180021080 VmsIfPortCreateWithHandle
+  CALLER 180021810 VmsIfPortPropertyRemove
+  CALLER 180022f18 VmsIfpSwitchSetExtensionBindingInfo
+  CALLER 180023100 VmsIfPortGetRequiredExtensions
+  CALLER 1800232a0 VmsIfPortSetRequiredExtensions
+  TOTAL=88
+
+===== CALLERS OF VmsIfIoctlSendIoctl @ 18000bb50 =====
+  TOTAL=0
+
+===== CALLERS OF VmsIfIoctlInitializeOperation @ 18000bb00 =====
+  TOTAL=0
+
+===== IOCTL-LIKE DWORD ARRAYS =====

@@ -1,0 +1,1294 @@
+A@0000004d  !This program cannot be run in DOS mode.
+A@00000208  .text
+A@0000022f  `fothk
+A@00000257  `.rdata
+A@0000027f  @.data
+A@000002a8  .pdata
+A@000002cf  @.rsrc
+A@000002f7  @.reloc
+A@000012c5  UWAVH
+A@00001561  D$pE3
+A@0000165b  L$0H3
+A@000017a5  L$HH3
+A@00001c34  |$ AVH
+A@00001dda  VWAVH
+A@00001ef2  @A^_^
+A@0000245f  WAVAWH
+A@000024b1  0A_A^_
+A@000024cf  SVWAVH
+A@00002520  8A^_^[
+A@0000253f  WAVAWH
+A@00002558  \$8H;
+A@0000258a  A_A^_
+A@00002a58  @SVWH
+A@00002b05  ntelA
+A@00002b0c  ineID
+A@00003019  H SVWH
+A@000034ee  \$ UVWATAUAVAWH
+A@00003595  fD9)H
+A@00003677  D9l$(|
+A@0000368d  D$,D8-Qy
+A@000036cf  tyD8-@y
+A@00003780  @USVWATAVAWH
+A@00003836  fD9!H
+A@00003918  D9d$(
+A@00003962  tyD8%
+A@00003a1c  A_A^A\_^[]
+A@00003a40  @SUVWATAUAVAW
+A@00003b39  A_A^A]A\_^][
+A@00003b80  t:fA9(t4H
+A@00003b8f  fA9,@u
+A@00003c19  L$(H3
+A@000040d5  p AWH
+A@00004452  VWAVH
+A@000044ec   A^_^
+A@00004731  UVWAVAWH
+A@000049f3  D$HH!\$@H!\$HD
+A@00004a95  A_A^_^]
+A@00004b31  UVWAVAWH
+A@00004df6  H!\$@H!\$HH
+A@00004e39  H!^(H
+A@00004e3f  L$@H!^0H!^8H!^@I
+A@00004eaa  A_A^_^]
+A@00004f47  l$ VWAVH
+A@00004f87  L$0E3
+A@00004fcc  L$0fD
+A@00005130  t$ WH
+A@00005294  D$ E3
+A@000052ac  L$(H3
+A@000052f4  @USVWATAUAVAWH
+A@00005437  9>vWH
+A@000054a4  xA_A^A]A\_^[]
+A@000054b3  D96tOA
+A@00005564  A8~8t
+A@00005641  x AVH
+A@000057e6  \$ UVWAVAWH
+A@00005835  t!D8=
+A@000059db  L9{Hu
+A@00005a9c  A_A^_^]
+A@00005c93  T$8H!|$8
+A@00005dc1  D$ E3
+A@00005eb6  L$(H3
+A@000060a6  \$ VWAVH
+A@00006168  D$0H;
+A@000061f6  UVWATAUAVAWH
+A@00006453  tc@8=
+A@00006495  fA9>u
+A@000064be  @8=3K
+A@000064e4  @A_A^A]A\_^]
+A@00006507  L$ SUVWH
+A@00006526  L$xH+
+A@0000656f  f9,Cu
+A@0000657e  L$(H3
+A@0000658c  8_^][
+A@0000659e  \$ VWATAVAWH
+A@0000661f  D$0H9
+A@00006675  L$HH3
+A@0000668b  PA_A^A\_^
+A@000066ac  |$ UH
+A@0000683d  UVWAVAWH
+A@0000685f  }0H+}(H
+A@0000693c   A_A^_^]
+A@00006ab4  @SUVWAVAWH
+A@00006b53  @utM9>u@H
+A@00006be1  L$0H3
+A@00006bef  HA_A^_^][
+A@00006c07  l$ VWATAVAWH
+A@00006d1d  L$(H3
+A@00006d35  0A_A^A\_^
+A@00006ee6  \$ UVWAVAWH
+A@0000700d   A_A^_^]
+A@0000709b  L$@H3
+A@000070f3  L$@H3
+A@000071d0  @SUVWATAUAVAWH
+A@00007264  T$0E3
+A@00007328  L$PH3
+A@00007336  hA_A^A]A\_^][
+A@00007351  UVWATAUAVAWH
+A@000076bc  C D8U
+A@0000774e  A_A^A]A\_^]
+A@00007769  UVWATAUAVAWH
+A@000079f0  D8ehtqD
+A@000079f8  EPD+EH
+A@00007a4b  EPD+EHD
+A@00007b00  A_A^A]A\_^]
+A@00007b28  t$ WH
+A@00007cc4  t$ WH
+A@00007e83  SVWAVAWH
+A@00007f3d  `A_A^_^[
+A@000080df  WATAUAVAWH
+A@00008185  fE9,Pu
+A@0000819d  ~HL9n@t
+A@000081a5  H9/s@H
+A@0000820f  t1E8(t,I
+A@0000821c  E8,(u
+A@0000825e  t4E8(t/I
+A@00008268  G8,0u
+A@000082d2   A_A^A]A\_
+A@000082f3  WAVAWH
+A@00008364  fD9?w
+A@00008378  C9fD9?u,
+A@000083f1   A_A^_
+A@00008424  t$ WATAUAVAWH
+A@000084b3  f94Au
+A@00008593  fA94@u
+A@000085d1  fF9<Fu
+A@0000860d  tF9)u
+A@000088c0  t4E8 t/H
+A@000088ca  E8$8u
+A@00008933   A_A^A]A\_
+A@0000894f  l$ VWAVH
+A@00008967  uPH9i
+A@00008a2e   A^_^
+A@00008aeb  L$ SVWAVH
+A@00008b56  L$(H3
+A@00008b64  8A^_^[
+A@00008b74  @SUVWAVAWH
+A@00008c5b  8A_A^_^][
+A@00008c6e  \$ UVWAVAWH
+A@00008d70   A_A^_^]
+A@00008f59  x UAVAWH
+A@00008f8c  T$0H+
+A@00008fd1  L$0fD
+A@00009105  HcD$$HcL$ H
+A@000091a9  A_A^]
+A@0000929b  t}SVWH
+A@0000950a  D$ E3
+A@00009808  L$(H3
+A@00009a17  WAVAWH
+A@00009a8e  fD96u)L
+A@00009b03   A_A^_
+A@00009c7d  x AVH
+A@00009d1f  WAVAWH
+A@00009df2   A_A^_
+A@0000a05b  UATAVH
+A@0000a15b  L$PH;
+A@0000a1b4  T$PL;
+A@0000a221  A^A\]
+A@0000a24c  L$ SVWH
+A@0000a2a8  T$peH
+A@0000a2fa  L$8H3
+A@0000a320  L$ SVWH
+A@0000a40f  L$HH3
+A@0000a433  L$ SVWATAVAWH
+A@0000a50b  \$ E3
+A@0000a603  L$hH3
+A@0000a611  xA_A^A\_^[
+A@0000a808  D$(E3
+A@0000a980  @SUVWAVH
+A@0000aa51  0A^_^][
+A@0000abd2  t$@E3
+A@0000ae0e  \$ UVWH
+A@0000b030  (t$0H
+A@0000b124  @SVWH
+A@0000b181  D$Pf9
+A@0000b1b5  L$XH3
+A@0000b1ee  \$ VWAVH
+A@0000b254  fD91uHH;
+A@0000b285  L$XH3
+A@0000b29b  `A^_^
+A@0000b322  \$ UVWATAVH
+A@0000b385  fD9$Hu
+A@0000b3ca  D$XD9d$P}PH
+A@0000b41b  A^A\_^]
+A@0000b46a  \$ UVWAVAWH
+A@0000b4cd  fD9<Hu
+A@0000b51f  D$XD9|$P}XH
+A@0000b578  A_A^_^]
+A@0000b71c  @SUVWAV
+A@0000b78e  \$ UVWATAUAVAWH
+A@0000b83d  fD9)H
+A@0000b924  D9l$(|
+A@0000b97e  t}D8-
+A@0000bb86  UWAVH
+A@0000be8a  \$ UVWH
+A@0000bf80  @SVWATAUAVAWH
+A@0000bfab  gfffffffI
+A@0000bfe2  fffffff
+A@0000c053  L$'I;
+A@0000c2ac  PA_A^A]A\_^[
+A@0000c2de  \$ UVWH
+A@0000c342  \$ UVWH
+A@0000c3a9  UVWATAUH
+A@0000c6d8  @A]A\_^]
+A@0000c764  L$0E8i
+A@0000c82d  x ATAVAWH
+A@0000c8a5  P H;0uBH
+A@0000caab  t$0D8f
+A@0000cb51  @A_A^A\
+A@0000cd70  t$ WAVAWH
+A@0000ce84  0A_A^_
+A@0000ce9d  UVWATAUAVAWH
+A@0000cfcd  0A_A^A]A\_^]
+A@0000cfe8  @SUVWATAVAWH
+A@0000d108  0A_A^A\_^][
+A@0000d12b  t$ WAVAWH
+A@0000d1bc  \$ H;
+A@0000d25c  0A_A^_
+A@0000d2ce  \$ UVWAVAWH
+A@0000d34f  UUUUUUU
+A@0000d4dd  @A_A^_^]
+A@0000d4fc  @SUVWAVH
+A@0000d50b  )t$PH
+A@0000d531  l$08]
+A@0000d5d5  (t$PH
+A@0000d5e5  `A^_^][
+A@0000d606  VWAVH
+A@0000d618  )t$pH
+A@0000d6cb  (t$pL
+A@0000d6fe  VWAVH
+A@0000d710  )t$pH
+A@0000d7c3  (t$pL
+A@0000d807  t$ WH
+A@0000d973  l$ WH
+A@0000e9c0  t$ WH
+A@0000ea5c  H;{ H
+A@0000f015  UVWAVAWH
+A@0000f077  fF9<Cu
+A@0000f190  pA_A^_^]
+A@0000f299  L$(E#
+A@0000f2d7  D$8I;
+A@0000f2e8  l$<u&D
+A@0000f3f2  L$(A#
+A@0000f430  D$8I;
+A@0000f43d  t$<u-D
+A@0000f532  WAVAWH
+A@0000f5f2   A_A^_
+A@0000f7e9  fB94Bu
+A@0000f807  L$(H3
+A@0000f89a  VWAVH
+A@0000f941   A^_^
+A@0000fbaa  L$4A#
+A@0000fd91  L$@H3
+A@0000fed5  [ UVWH
+A@0000ffb5  L$pH3
+A@00010129  UVWATAUAVAWH
+A@0001032d  pA_A^A]A\_^]
+A@000103c6  L$(H3
+A@000103e7  |$ UH
+A@000104e0  @SVWAVAWH
+A@0001051a  L$8E3
+A@0001059d  L$@H3
+A@000105ab  PA_A^_^[
+A@00010666  L$(H3
+A@000106c9  L$(H3
+A@00010763  L$@H3
+A@000107ff  f9<Pu
+A@000108b3  L$@H3
+A@0001094b  L$(H3
+A@000109e3  L$@H3
+A@00010a05  VWAVH
+A@00010acd   A^_^
+A@00010b18  H9\$ 
+A@00010b24  L$(H3
+A@00010b86  L$(H3
+A@00010cea  L$0H3
+A@00010da2  L$(H3
+A@00010e04  L$(H3
+A@00010f47  L$(H3
+A@00010fab  L$(H3
+A@00010fce  WAVAWH
+A@00010fdf  |$ E3
+A@000110a8  GT$(D
+A@00011107  A_A^_
+A@00011182  L$(H3
+A@00011213  L$@H3
+A@00011276  L$(H3
+A@000113da  L$(H3
+A@00011407  t$ WH
+A@000114a3  L$HH3
+A@000115e6  L$(H3
+A@00011646  L$(H3
+A@000116ae  @8r0tVH
+A@000117fa  UWAVH
+A@00011d03  t$ WH
+A@00011db2  L$PH3
+A@00011e54  t$ WH
+A@00011eed  L$(E#
+A@00011f2b  D$0I;
+A@00011f3c  l$4u&D
+A@00012041  L$(A#
+A@0001207b  D$0I;
+A@00012088  t$4u&D
+A@000120f8  @SUVWATAUAVAWH
+A@0001229a  L$0H3
+A@000122a8  HA_A^A]A\_^][
+A@000122c0  @SVWH
+A@000123c6  L$pH3
+A@00012465  VWAVH
+A@000125b9  VWAVH
+A@00012633  fF94Bu
+A@000126b1  L$XH3
+A@000126c7  `A^_^
+A@00012700  @SVWATAUAVAWH
+A@00012816  fF9,Bu
+A@00012a6d  fF9,Bu
+A@00012ad8  fF9,Bu
+A@00012fc2  T$@L9t$XH
+A@0001301c  D$`L;
+A@00013293  A_A^A]A\_^[
+A@00013547  SUVWH
+A@00013612  L$HH3
+A@00013620  X_^][
+A@00013662  (D$0L
+A@000139ab  D$0A#
+A@00013bd0  L$XH3
+A@00013d60  @SUVWAVH
+A@00013e0f  fF94Bu
+A@00013e64  L$8H3
+A@00013e72  @A^_^][
+A@00014079  L$0H3
+A@000140c0  @USVWAVAWH
+A@00014187  fF9<Gu
+A@000141dd  hA_A^_^[]
+A@00014324  L$0H3
+A@00014562  L$xH3
+A@0001469b  WATAUAVAWH
+A@00014701  fF9,pu
+A@00014903  D9l$p
+A@00014a8f  L$ E3
+A@00014af8  A_A^A]A\_
+A@00014bd0  @USVATAUAVAWH
+A@00014eaa  A_A^A]A\^[]
+A@0001527c  L$8H3
+A@000152db  9D$0u
+A@000152e9  L$8H3
+A@00015342  \$ UVWH
+A@00015361  !|$0H
+A@0001536f  D$ E3
+A@000153e9  L$8H3
+A@00015410  @SUVWAVH
+A@000154f0  L$@H3
+A@000154fe  PA^_^][
+A@0001554b  9D$0u
+A@00015559  L$8H3
+A@000155b1  X UVWATAUAVAWH
+A@0001560c  D$ E3
+A@000156a3  fD9,H
+A@000156d6  fF9,Bu
+A@00015813  A_A^A]A\_^]
+A@0001583c  @SUVWH
+A@0001586e  L$ E3
+A@00015897  u59|$0t
+A@000158b9  L$8H3
+A@000158c7  H_^][
+A@00015a1a  VWAVH
+A@00015af8  0A^_^
+A@00015b4d  UVWATAUAVAWH
+A@00015e4c  fD94Au
+A@00015fa7  A_A^A]A\_^]
+A@00016025  UVWATAUAVAWH
+A@000160e6  f9<Au
+A@00016198  fB9<@u
+A@000161e3  pA_A^A]A\_^]
+A@00016472  fB94Gu
+A@00016506  UWAVH
+A@00016713  L$PH3
+A@00016752  L$@E3
+A@0001676c  L$HH3
+A@00016897  t$ UATAUAVAWH
+A@00016b14  A_A^A]A\]
+A@00016f35  D$ E3
+A@0001705d  D$ E3
+A@00017125  L$0H3
+A@00017195  L$8H3
+A@00017219  L$8H3
+A@00017251  UVWATAUAVAWH
+A@00017426  `A_A^A]A\_^]
+A@000174c2  L$(H3
+A@00017563  L$ SVWAVH
+A@000175d1  L$(H3
+A@000175df  8A^_^[
+A@0001762c  (fB9,
+A@000177c0  H9s`t
+A@000179f5  f9D$ w)f9D$$w"
+A@00017a14  L$(H3
+A@00017daf  t$ WAVAWH
+A@00017ed4   A_A^_
+A@00018036  u)A8q
+A@0001842b  l$ VWATAVAWH
+A@00018651  L$(H3
+A@00018669  0A_A^A\_^
+A@0001872e  L$HH3
+A@00018a28  t$ WATAUAVAWH
+A@00018aea  H;\$8t
+A@00018af6  L9|$(
+A@00018b0a  L9|$(u
+A@00018bd6  A_A^A]A\_
+A@00018ca8  @SUVWAVH
+A@00018d9f  0A^_^][
+A@00018eb5  UVWATAUAVAWH
+A@00019008  ufD8m
+A@00019062   A_A^A]A\_^]
+A@000191e0  L$0H3
+A@000191fa  \$ UVWH
+A@00019261  UVWATAUAVAWH
+A@000192a3  H9P s
+A@000192db  vb'vb'v
+A@00019376  PA_A^A]A\_^]
+A@000198d5  \$0E3
+A@00019994  L$8H3
+A@00019a47  L$XH3
+A@00019a8a  WAVAWH
+A@00019b77  \$(E3
+A@00019b94  L$0H3
+A@00019bac  @A_A^_
+A@00019dc8  L$(H3
+A@0001a075  \$ H95
+A@0001a0c7  H9x s
+A@0001a0e4  H;yHr
+A@0001a0ff  tg@8q
+A@0001a14d  P(H;xHr
+A@0001a21e  GT$0A
+A@0001a544  L$0H3
+A@0001a731  9\$P})
+A@0001a860  @SVWH
+A@0001aa4e  L$@H3
+A@0001af0c  tvf;5
+A@0001afab  l$ VWATAVAWH
+A@0001b0f4   A_A^A\_^
+A@0001b11c  t$ WATAUAVAWH
+A@0001b27b  fE94Bu
+A@0001b28b  fF9tB
+A@0001b2b2  fD94Bu
+A@0001b2cf  fD94Bu
+A@0001b30f  fD94Bu
+A@0001b326  fD94Ju
+A@0001b37a  t$(sFeH
+A@0001b4ba  A_A^A]A\_
+A@0001b643  L$XH3
+A@0001b6c4  D$@OAUW
+A@0001b8f1  f9<Au
+A@0001bed2  L$`H3
+A@0001c1a4  u*9Q<|%
+A@0001c1b4  HcA<H
+A@0001c445  UVWATAUAVAWH
+A@0001c987  A_A^A]A\_^]
+A@0001cbd9  L$`H3
+A@0001cc93  SVWAVAWH
+A@0001ce23  (D$0f
+A@0001cefb  A_A^_^[
+A@0001cf76  UWAVH
+A@0001d103  L9u/t
+A@0001d160  @USVWATAVAWH
+A@0001d433  A_A^A\_^[]
+A@0001d4ed  [ VWATAVAWH
+A@0001d5fb  T$DA;
+A@0001d6b4  L$pH3
+A@0001d6ce  A_A^A\_^
+A@0001d756  VWAVH
+A@0001d825  @A^_^
+A@0001d9b5  H9{0t%
+A@0001db94  @SUVWAV
+A@0001deb9  x AVD
+A@0001dfeb  |$(A^
+A@0001e009  H WAVAWH
+A@0001e0b7  0A_A^_
+A@0001e260  @USVWATAUAVAWH
+A@0001e29d  L$XE3
+A@0001e3e7  (D$@f
+A@0001e5f3  A_A^A]A\_^[]
+A@0001e852  L$HH3
+A@0001e8a4  |$ ATAVAWH
+A@0001ebe6  A_A^A\
+A@0001ed20  @USVWAVH
+A@0001ed87  D$@L;
+A@0001ed8f  H9[8t
+A@0001edb5  D$@L;
+A@0001ede6  T$@H;
+A@0001eec7  T$@H;
+A@0001ef16  H9{xt
+A@0001f08e  T$ E3
+A@0001f11b  A^_^[]
+A@0001f1ba  L$PH3
+A@0001f23e  L$HH3
+A@0001f2a9  D$8E3
+A@0001f350  L$HH3
+A@0001f3e3  t$ WAVAWH
+A@0001f448  D$(I;
+A@0001f528  0A_A^_
+A@0001f580  |$ UAVAWH
+A@0001f5ba  C H9C
+A@0001f61b  3333333
+A@0001f6ea  A_A^]
+A@0001f762  D$hfI
+A@0001f7c9  (D$0f
+A@0001f80d  L$xH3
+A@0001f8dd  L$(!D$ L
+A@0001f946  \$ UVWAVAWH
+A@0001faea  `A_A^_^]
+A@0001fd31  UVWAVAWH
+A@0001fdf5  `A_A^_^]
+A@0001fe20  @SUVWAVH
+A@0001ff08  |$pfD
+A@0001ff38  L$xH3
+A@0001ff4a  A^_^][
+A@00020062  L$@H3
+A@000200ba  VWAVH
+A@00020193   A^_^H
+A@000201e4  L$HH3
+A@00020269  UVWATAUAVAWH
+A@0002044d  `A_A^A]A\_^]
+A@000204ba  UWATAVAWH
+A@0002061a  A_A^A\_]
+A@0002066d  x ATAVAWH
+A@000206f6  E;L$(
+A@0002070c  A;T$(
+A@000207dc   A_A^A\
+A@00020946  UWAVH
+A@000209cc  D9E8s
+A@00020a85  UVWAVAWH
+A@00020b6f  0A_A^_^]
+A@00020c95  x AVH
+A@00020d1d  x AVH
+A@000257f0  Unknown exception
+A@00025808  Exception
+A@00025818  ReturnNt
+A@00025828  ReturnHr
+A@00025834  LogNt
+A@0002583c  LogHr
+A@00025848  FailFast
+A@00025988  RtlDisownModuleHeapAllocation
+A@000259c8  RaiseFailFastException
+A@000259e0  WIL Exception
+A@00025a20  onecore\internal\sdk\inc\wil\opensource\wil\resource.h
+A@00025a68  WilError_03
+A@00025a78  RtlNtStatusToDosErrorNoTeb
+A@00025a98  RtlDllShutdownInProgress
+A@00025ab8  WilFailureNotifyWatchers
+A@00025c00  RtlRegisterFeatureConfigurationChangeNotification
+A@00025c38  RtlUnregisterFeatureConfigurationChangeNotification
+A@00025c70  RtlNotifyFeatureUsage
+A@00025c88  NtQueryWnfStateData
+A@00025ca0  NtUpdateWnfStateData
+A@00025cb8  onecore\internal\sdk\inc\wil/Staging.h
+A@00025ce0  WilStaging_02
+A@00025fe8  OneCore\Internal\VM\inc\MarshalXml.h
+A@00026040  OneCore\Internal\VM\inc\MarshalVirtualDeviceRepository.h
+A@000260a8  onecore\vm\dv\inc\VirtualDevice.h
+A@000260e0  onecore\vm\common\vml\VmDelegate.h
+A@00026178  Vml::VmNewThreadpool::AssociateIoHandler
+A@000261e0  onecore\vm\common\vmbuspipeio\VmbusUserModeTransport.h
+A@00026218  onecore\vm\common\version\lib\VmVersionType.h
+A@00026258  onecore\vm\common\vml\VmMachineLocalSettingsStore.h
+A@00026290  onecore\vm\common\vml\VmOsVersion.h
+A@000262b8  onecore\vm\common\vml\VmEnvironment.h
+A@000262f8  onecore\vm\common\vml\VmPath.h
+A@00026318  onecore\vm\common\mgmt\inc\VirtualizationSettings.h
+A@000263a8  onecore\vm\dv\vmbus\vdev\dll\vmbusvdev.cpp
+A@00026580  VmbusVdev::PowerOnRestore
+A@000265a0  onecore\vm\dv\inc\VirtualDeviceServices.h
+A@000265d0  onecore\internal\sdk\inc\wil\opensource\wil\wrl.h
+A@00026608  unordered_map/set too long
+A@00026628  invalid hash bucket count
+A@000266d0  onecore\vm\common\vml\VmMemory.h
+A@000266f8  onecore\vm\common\vml\VmSecurity.h
+A@00026c60  map/set too long
+A@00026dc8  onecore\vm\common\vml\VmRegistry.h
+A@00026f30  onecore\vm\common/vml/VmCom.h
+A@000270f0  onecore\vm\common\vml\VmModules.h
+A@00027118  bad allocation
+A@00027130  lifecycleState
+A@000271a0  onecore\vm\common\vml\VmSharableObject.h
+A@000271d0  vector too long
+A@000271f8  string too long
+A@00027208  bad array new length
+A@00027370  Vml::VmSingletonObject<class Vml::VmComClassObject<class VmbusVdev>,class Vml::VmComClassObject<class VmbusVdev> >::OpenSharedInternal
+A@00027448  Vml::VmSharableObject::WaitUntilAllocatedObjectCountIsZero
+A@00027660  onecore\vm\common\vml\VmModuleUtils.h
+A@00027688  onecore\internal\sdk\inc\wil\opensource/wil/win32_helpers.h
+A@000276e8  bad function call
+A@00027700  onecore\internal\sdk\inc\wil\opensource\wil\result_macros.h
+A@00027740  onecore\vm\dv\vmbus\user\VMBusUser.h
+A@00027768  onecore\vm\common\vmbuspipeio\vmbususermodetransport.cpp
+A@000277a8  onecore\vm\common\vmhandlebroker\utils\vmhandlebrokerutils.cpp
+A@00027870  %.*ls
+A@00027878  onecore\vm\dv\vmbus\user\channel.cpp
+A@000278b0  onecore\vm\dv\vmbus\user\rdma.cpp
+A@000278d8  o%x c%x lim%x
+A@000278e8  onecore\vm\dv\vmbus\user\interrupthandler.cpp
+A@00027918  onecore\vm\dv\vmbus\user\pipe.cpp
+A@00027940  onecore\vm\dv\vmbus\user\ringhelpers.cpp
+A@0002a837  FallbackError
+A@0002a845  PartA_PrivTags
+A@0002a855  PartA_PrivTags
+A@0002a865  wilResult
+A@0002a871  hresult
+A@0002a87a  fileName
+A@0002a884  lineNumber
+A@0002a890  module
+A@0002a898  failureType
+A@0002a8a5  message
+A@0002a8ae  threadId
+A@0002a8b8  callContext
+A@0002a8c5  originatingContextId
+A@0002a8db  originatingContextName
+A@0002a8f3  originatingContextMessage
+A@0002a90e  currentContextId
+A@0002a920  currentContextName
+A@0002a934  currentContextMessage
+A@0002a95a  FallbackError
+A@0002a968  PartA_PrivTags
+A@0002a978  wilResult
+A@0002a984  hresult
+A@0002a98d  fileName
+A@0002a997  lineNumber
+A@0002a9a3  module
+A@0002a9ab  failureType
+A@0002a9b8  message
+A@0002a9c1  threadId
+A@0002a9cb  callContext
+A@0002a9d8  originatingContextId
+A@0002a9ee  originatingContextName
+A@0002aa06  originatingContextMessage
+A@0002aa21  currentContextId
+A@0002aa33  currentContextName
+A@0002aa47  currentContextMessage
+A@0002aa5e  failureId
+A@0002aa69  failureCount
+A@0002aa77  function
+A@0002aa85  .&`%N
+A@0002aa94  Microsoft.Windows.HyperV.VMBus
+A@0002aacc  vmbusvdev.pdb
+A@0002aae8  .text
+A@0002aaf8  .text$di
+A@0002ab0c  .text$mn
+A@0002ab20  .text$mn$00
+A@0002ab34  .text$x
+A@0002ab44  .text$yd
+A@0002ab58  fogrp
+A@0002ab68  .rdata$brc
+A@0002ab7c  .rdata$T$brc
+A@0002ab94  .idata$5
+A@0002aba8  .00cfg
+A@0002abb8  .CRT$XCA
+A@0002abcc  .CRT$XCU
+A@0002abe0  .CRT$XCZ
+A@0002abf4  .CRT$XDA
+A@0002ac08  .CRT$XDU
+A@0002ac1c  .CRT$XDZ
+A@0002ac30  .CRT$XIA
+A@0002ac44  .CRT$XIC
+A@0002ac58  .CRT$XIZ
+A@0002ac6c  .CRT$XLA
+A@0002ac80  .CRT$XLC
+A@0002ac94  .CRT$XLZ
+A@0002aca8  .CRT$XPA
+A@0002acbc  .CRT$XPZ
+A@0002acd0  .CRT$XTA
+A@0002ace4  .CRT$XTZ
+A@0002acf8  .gehcont
+A@0002ad0c  .gfids
+A@0002ad1c  .rdata
+A@0002ad2c  .rdata$CastGuardVftablesA
+A@0002ad50  .rdata$CastGuardVftablesB
+A@0002ad74  .rdata$CastGuardVftablesC
+A@0002ad98  .rdata$r
+A@0002adac  .rdata$voltmd
+A@0002adc4  .rdata$zETW0
+A@0002addc  .rdata$zETW1
+A@0002adf4  .rdata$zETW2
+A@0002ae0c  .rdata$zETW9
+A@0002ae24  .rdata$zzzdbg
+A@0002ae3c  .rtc$IAA
+A@0002ae50  .rtc$IZZ
+A@0002ae64  .rtc$TAA
+A@0002ae78  .rtc$TZZ
+A@0002ae9c  .tls$
+A@0002aeac  .tls$ZZZ
+A@0002aec0  .xdata
+A@0002aed0  .xdata$x
+A@0002aee4  .edata
+A@0002aef4  .idata$2
+A@0002af08  .idata$3
+A@0002af1c  .idata$4
+A@0002af30  .idata$6
+A@0002af44  .data$brc
+A@0002af58  .data$r$brc
+A@0002af6c  .data$rs$brc
+A@0002af84  .data
+A@0002afa4  .pdata
+A@0002afb4  .rsrc$01
+A@0002afc8  .rsrc$02
+A@0002d1d5  08Nf-
+A@0002ed60  vmbusvdev.dll
+A@0002ed6e  DllCanUnloadNow
+A@0002ed7e  DllGetClassObject
+A@0002ed90  DllRegisterServer
+A@0002eda2  DllUnregisterServer
+A@0002f6e2  _initterm
+A@0002f6ee  _initterm_e
+A@0002f6fa  api-ms-win-crt-runtime-l1-1-0.dll
+A@0002f71e  __CxxFrameHandler4
+A@0002f734  __C_specific_handler
+A@0002f74c  __std_terminate
+A@0002f75e  _o___std_exception_copy
+A@0002f778  _o___std_exception_destroy
+A@0002f796  _o___std_type_info_destroy_list
+A@0002f7b8  _o___stdio_common_vsnwprintf_s
+A@0002f7da  _o___stdio_common_vswprintf
+A@0002f7f8  _o___stdio_common_vswprintf_s
+A@0002f818  _o___stdio_common_vswscanf
+A@0002f836  _o__aligned_free
+A@0002f84a  _o__aligned_malloc
+A@0002f860  _o__callnewh
+A@0002f870  _o__cexit
+A@0002f87c  _o__configure_narrow_argv
+A@0002f898  _o__crt_atexit
+A@0002f8aa  _o__errno
+A@0002f8b6  _o__execute_onexit_table
+A@0002f8d2  _o__initialize_narrow_environment
+A@0002f8f6  _o__initialize_onexit_table
+A@0002f914  _o__invalid_parameter_noinfo
+A@0002f934  _o__invalid_parameter_noinfo_noreturn
+A@0002f95c  _o__purecall
+A@0002f96c  _o__register_onexit_function
+A@0002f98c  _o__resetstkoflw
+A@0002f9a0  _o__seh_filter_dll
+A@0002f9b6  _o__wcsicmp
+A@0002f9c4  _o_ceilf
+A@0002f9d0  _o_free
+A@0002f9da  _o_malloc
+A@0002f9e6  _o_terminate
+A@0002f9f6  _o_wcscpy_s
+A@0002fa04  _o_wcstoll
+A@0002fa12  _o_wcstoull
+A@0002fa20  __CxxFrameHandler3
+A@0002fa36  __current_exception
+A@0002fa4c  __current_exception_context
+A@0002fa6a  memset
+A@0002fa74  _CxxThrowException
+A@0002fa88  api-ms-win-crt-private-l1-1-0.dll
+A@0002faaa  api-ms-win-crt-string-l1-1-0.dll
+A@0002face  GetModuleFileNameA
+A@0002fae4  CreateSemaphoreExW
+A@0002fafa  HeapFree
+A@0002fb06  SetLastError
+A@0002fb16  EnterCriticalSection
+A@0002fb2e  ReleaseSemaphore
+A@0002fb42  GetModuleHandleExW
+A@0002fb58  RegGetValueW
+A@0002fb68  RegOpenKeyExW
+A@0002fb78  LeaveCriticalSection
+A@0002fb90  InitializeCriticalSectionEx
+A@0002fbae  WaitForThreadpoolTimerCallbacks
+A@0002fbd0  WaitForSingleObject
+A@0002fbe6  GetCurrentThreadId
+A@0002fbfc  ReleaseMutex
+A@0002fc0c  RtlCaptureStackBackTrace
+A@0002fc28  FormatMessageW
+A@0002fc3a  GetLastError
+A@0002fc4a  ReleaseSRWLockExclusive
+A@0002fc64  OutputDebugStringW
+A@0002fc7a  CloseThreadpoolTimer
+A@0002fc92  AcquireSRWLockExclusive
+A@0002fcac  WaitForSingleObjectEx
+A@0002fcc4  OpenSemaphoreW
+A@0002fcd6  CloseHandle
+A@0002fce4  SetThreadpoolTimer
+A@0002fcfa  ReleaseSRWLockShared
+A@0002fd12  CreateThreadpoolTimer
+A@0002fd2a  HeapAlloc
+A@0002fd36  GetProcAddress
+A@0002fd48  CreateMutexExW
+A@0002fd5a  AcquireSRWLockShared
+A@0002fd72  DeleteCriticalSection
+A@0002fd8a  GetCurrentProcessId
+A@0002fda0  GetProcessHeap
+A@0002fdb2  GetModuleHandleW
+A@0002fdc6  WideCharToMultiByte
+A@0002fddc  RegCloseKey
+A@0002fdea  DebugBreak
+A@0002fdf8  IsDebuggerPresent
+A@0002fe0c  EventWrite
+A@0002fe1a  CoTaskMemFree
+A@0002fe2a  InitializeSRWLock
+A@0002fe3e  CreateXmlReaderInputWithEncodingName
+A@0002fe66  CreateXmlReader
+A@0002fe78  WakeAllConditionVariable
+A@0002fe94  ResetEvent
+A@0002fea2  SetEvent
+A@0002feae  WaitForThreadpoolIoCallbacks
+A@0002fece  SetThreadpoolThreadMaximum
+A@0002feec  CloseThreadpool
+A@0002fefe  CreateThreadpoolWork
+A@0002ff16  SubmitThreadpoolWork
+A@0002ff2e  TrySubmitThreadpoolCallback
+A@0002ff4c  CreateThreadpoolIo
+A@0002ff62  CloseThreadpoolIo
+A@0002ff76  StartThreadpoolIo
+A@0002ff8a  CancelThreadpoolIo
+A@0002ffa0  WakeByAddressAll
+A@0002ffb4  RegEnumKeyExW
+A@0002ffc4  RegQueryInfoKeyW
+A@0002ffd8  RegQueryValueExW
+A@0002ffec  RegSetValueExW
+A@0002fffe  RegDeleteValueW
+A@00030010  GetVersionExW
+A@00030020  GetEnvironmentVariableW
+A@0003003a  PathIsUNCServerW
+A@0003004e  PathIsUNCServerShareW
+A@00030066  WNetGetResourceInformationW
+A@00030084  GetFileAttributesW
+A@0003009a  CreateFileW
+A@000300a8  InitializeConditionVariable
+A@000300c6  CreateEventW
+A@000300d6  LocalFree
+A@000300e2  CopySid
+A@000300ec  LocalAlloc
+A@000300fa  GetLengthSid
+A@0003010a  GetCurrentProcess
+A@0003011e  OpenProcessToken
+A@00030132  GetTokenInformation
+A@00030148  ConvertSidToStringSidW
+A@00030162  ConvertStringSecurityDescriptorToSecurityDescriptorW
+A@0003019a  DeviceIoControl
+A@000301ac  GetOverlappedResult
+A@000301c2  CancelIoEx
+A@000301d0  SleepConditionVariableSRW
+A@000301ec  DuplicateHandle
+A@000301fe  NtSetInformationFile
+A@00030216  CloseThreadpoolWork
+A@0003022c  CloseThreadpoolWait
+A@00030242  WaitForThreadpoolWaitCallbacks
+A@00030264  SetThreadpoolWait
+A@00030278  WaitForThreadpoolWorkCallbacks
+A@0003029a  CoTaskMemAlloc
+A@000302ac  InitializeCriticalSection
+A@000302c8  EventWriteTransfer
+A@000302de  EventUnregister
+A@000302f0  EventSetInformation
+A@00030306  EventRegister
+A@00030316  InitOnceBeginInitialize
+A@00030330  InitOnceComplete
+A@00030344  StringFromCLSID
+A@00030356  RegCreateKeyExW
+A@00030368  RegDeleteKeyExW
+A@0003037a  GetModuleFileNameW
+A@00030390  EventEnabled
+A@000303a0  K32GetModuleInformation
+A@000303ba  RtlPcToFileHeader
+A@000303ce  RaiseFailFastException
+A@000303e8  GetTickCount
+A@000303f8  QueryPerformanceCounter
+A@00030412  GetSystemTimeAsFileTime
+A@0003042c  InitializeSListHead
+A@00030442  RtlCaptureContext
+A@00030456  RtlLookupFunctionEntry
+A@00030470  RtlVirtualUnwind
+A@00030484  UnhandledExceptionFilter
+A@000304a0  SetUnhandledExceptionFilter
+A@000304be  IsProcessorFeaturePresent
+A@000304da  TerminateProcess
+A@000304ec  api-ms-win-core-libraryloader-l1-2-0.dll
+A@00030516  api-ms-win-core-synch-l1-1-0.dll
+A@00030538  api-ms-win-core-heap-l1-1-0.dll
+A@00030558  api-ms-win-core-errorhandling-l1-1-0.dll
+A@00030582  api-ms-win-core-registry-l1-1-0.dll
+A@000305a6  api-ms-win-core-threadpool-l1-2-0.dll
+A@000305cc  api-ms-win-core-processthreads-l1-1-0.dll
+A@000305f6  api-ms-win-core-rtlsupport-l1-1-0.dll
+A@0003061c  api-ms-win-core-localization-l1-2-0.dll
+A@00030644  api-ms-win-core-debug-l1-1-0.dll
+A@00030666  api-ms-win-core-handle-l1-1-0.dll
+A@00030688  api-ms-win-core-string-l1-1-0.dll
+A@000306aa  api-ms-win-eventing-provider-l1-1-0.dll
+A@000306d2  api-ms-win-core-com-l1-1-0.dll
+A@000306f2  XmlLite.dll
+A@000306fe  OLEAUT32.dll
+A@0003070c  api-ms-win-core-synch-l1-2-0.dll
+A@0003072e  api-ms-win-core-sysinfo-l1-1-0.dll
+A@00030752  api-ms-win-core-processenvironment-l1-1-0.dll
+A@00030780  api-ms-win-core-shlwapi-legacy-l1-1-0.dll
+A@000307aa  MPR.dll
+A@000307b2  api-ms-win-core-file-l1-1-0.dll
+A@000307d2  api-ms-win-core-heap-l2-1-0.dll
+A@000307f2  api-ms-win-security-base-l1-1-0.dll
+A@00030816  api-ms-win-security-sddl-l1-1-0.dll
+A@0003083a  api-ms-win-core-io-l1-1-0.dll
+A@00030858  ntdll.dll
+A@00030862  api-ms-win-core-psapi-l1-1-0.dll
+A@00030884  api-ms-win-core-errorhandling-l1-1-2.dll
+A@000308ae  api-ms-win-core-profile-l1-1-0.dll
+A@000308d2  api-ms-win-core-interlocked-l1-1-0.dll
+A@000308fa  api-ms-win-core-processthreads-l1-1-1.dll
+A@00030926  CreateEventExW
+A@00030938  NtOpenFile
+A@00030946  CreateThreadpoolWait
+A@0003095e  memcmp
+A@00030968  memcpy
+A@00030972  memmove
+A@00031210  .?AVbad_alloc@std@@
+A@00031238  .?AVResultException@wil@@
+A@00031268  .?AVexception@std@@
+A@00031290  .?AVVmbusVdev@@
+A@000312b0  .?AUIsWeaklyUsedQualifier@?$WhileQualifier@PEAVVmSharableObject@Vml@@@Vml@@
+A@00031310  .?AW4UnmarshalError@Marshal@@
+A@00031340  .?AVbad_array_new_length@std@@
+A@00031370  .?AVlength_error@std@@
+A@00031398  .?AVlogic_error@std@@
+A@000313c0  .?AVbad_function_call@std@@
+A@000313f0  .?AV<lambda_c2baa6c6f2465f471839e66996a1b73e>@@
+A@00031430  .?AV<lambda_dbbed1ab1f078589af387ec62aef3fc5>@@
+A@00031470  .?AVtype_info@@
+A@00031490  .?AV?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@
+A@000314e0  .?AV?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@
+A@00031550  .?AVVirtualizationSettings@@
+A@00031580  .?AVVmMachineLocalSettingsStore@Vml@@
+A@000315b8  .?AVISettingsStore@@
+A@000315e0  .?AV?$RuntimeClass@U?$RuntimeClassFlags@$05@WRL@Microsoft@@UIVMBusTransport@@@WRL@Microsoft@@
+A@00031650  .?AV?$RuntimeClassImpl@U?$RuntimeClassFlags@$05@WRL@Microsoft@@$0A@$0A@$0A@UIVMBusTransport@@@Details@WRL@Microsoft@@
+A@000316e0  .?AU?$ImplementsHelper@U?$RuntimeClassFlags@$05@WRL@Microsoft@@$0A@UIVMBusTransport@@@Details@WRL@Microsoft@@
+A@00031760  .?AVVMBusUserModeTransport@@
+A@00031790  .?AV?$VmCompletionHandlerIoMethodCaller@VVmbusVdev@@@Vml@@
+A@000317e0  .?AV?$Mixin@V?$Mixin@VVirtualDeviceBase@@@?$ConfigurationSchema@UVMBusDevice@VMBus@Devices@Config@@$0CAB@$0EAA@$0PPPPPPPP@@@@?$ServiceDependencies@UISecurityManager@@UIVmMemoryManagement@@UIVmPartitionServices@@UIVmHandleBrokerServices@@@@
+A@000318e0  .?AV?$Mixin@VVirtualDeviceBase@@@?$ConfigurationSchema@UVMBusDevice@VMBus@Devices@Config@@$0CAB@$0EAA@$0PPPPPPPP@@@
+A@00031970  .?AV?$VirtualDeviceEx@VVirtualDeviceBase@@U?$ConfigurationSchema@UVMBusDevice@VMBus@Devices@Config@@$0CAB@$0EAA@$0PPPPPPPP@@@U?$ServiceDependencies@UISecurityManager@@UIVmMemoryManagement@@UIVmPartitionServices@@UIVmHandleBrokerServices@@@@@@
+A@00031a80  .?AV?$VmComObjectBase@VVmbusVdev@@V?$VmComMultiInstanceObject@VVmbusVdev@@@Vml@@$0A@@Vml@@
+A@00031af0  .?AV?$VmComLockServerImp@$0A@@Vml@@
+A@00031b30  .?AV?$VmComMultiInstanceObject@VVmbusVdev@@@Vml@@
+A@00031b78  .?AVVmCompletionHandlerIo@Vml@@
+A@00031ba8  .?AVVmNewThreadpool@Vml@@
+A@00031bd8  .?AVVmCompletionHandler@Vml@@
+A@00031c08  .?AVVmThreadpool@Vml@@
+A@00031c30  .?AVVmSharableObject@Vml@@
+A@00031c60  .?AVVmDispatcher@Vml@@
+A@00031c88  .?AVVirtualDeviceBase@@
+A@00031cb0  .?AVByteArrayReader@Details@Marshal@@
+A@00031cf0  .?AV?$RuntimeClass@U?$RuntimeClassFlags@$05@WRL@Microsoft@@UISequentialStream@@@WRL@Microsoft@@
+A@00031d60  .?AV?$RuntimeClassImpl@U?$RuntimeClassFlags@$05@WRL@Microsoft@@$0A@$0A@$0A@UISequentialStream@@@Details@WRL@Microsoft@@
+A@00031df0  .?AV?$RuntimeClassBaseT@$05@Details@WRL@Microsoft@@
+A@00031e40  .?AU?$ImplementsHelper@U?$RuntimeClassFlags@$05@WRL@Microsoft@@$0A@UISequentialStream@@@Details@WRL@Microsoft@@
+A@00031ec0  .?AU?$ImplementsHelper@U?$RuntimeClassFlags@$05@WRL@Microsoft@@$00$$V@Details@WRL@Microsoft@@
+A@00031f30  .?AVUTF16StringWriter@Details@Marshal@@
+A@00031f68  .?AVDontUseNewUseMake@Details@WRL@Microsoft@@
+A@00031fa8  .?AU?$RuntimeClassFlags@$03@WRL@Microsoft@@
+A@00031fe8  .?AVRuntimeClassBase@Details@WRL@Microsoft@@
+A@00032028  .?AVUnmarshalFieldContext@Details@Marshal@@
+A@00032068  .?AVUnmarshalContext@Marshal@@
+A@00032098  .?AUIVMBusTransport@@
+A@000320c0  .?AUIVmbusServices@@
+A@000320e8  .?AUITransferableHandles@@
+A@00032118  .?AUIVirtualDevice@@
+A@00032140  .?AVVmComObject@Vml@@
+A@00032168  .?AUIVmInnerUnknown@@
+A@00032190  .?AUISequentialStream@@
+A@000321b8  .?AUIUnknown@@
+A@000321d8  .?AVVmbusTraceProvider@@
+A@00032210  .?AV?$VmComObjectBase@V?$VmComClassObject@VVmbusVdev@@@Vml@@V?$VmComSingletonObject@V?$VmComClassObject@VVmbusVdev@@@Vml@@@2@$00@Vml@@
+A@000322a8  .?AV?$VmComLockServerImp@$00@Vml@@
+A@000322e0  .?AV?$VmComSingletonObject@V?$VmComClassObject@VVmbusVdev@@@Vml@@@Vml@@
+A@00032340  .?AV?$VmSingletonObject@V?$VmComClassObject@VVmbusVdev@@@Vml@@V12@@Vml@@
+A@000323a0  .?AV?$VmComClassObject@VVmbusVdev@@@Vml@@
+A@000323e0  .?AV?$VmComDllModule@VVmbusVdevModule@@V?$VmDllModule@VVmbusVdevModule@@@Vml@@@Vml@@
+A@00032448  .?AV?$VmDllModule@VVmbusVdevModule@@@Vml@@
+A@00032488  .?AV?$VmModule@VVmbusVdevModule@@@Vml@@
+A@000324c0  .?AVVmbusVdevModule@@
+A@000324e8  .?AVVmModuleBase@Vml@@
+A@00032510  .?AUIClassFactory@@
+A@00032538  .?AVTraceLoggingProvider@wil@@
+A@00032568  .?AUIFailureCallback@details@wil@@
+A@000325a0  .?AV?$_Func_base@X_N@std@@
+A@000325d0  .?AV?$_Func_impl_no_alloc@V<lambda_c2baa6c6f2465f471839e66996a1b73e>@@X_N@std@@
+A@00032630  .?AV?$_Func_base@X$$V@std@@
+A@00032660  .?AV?$_Ref_count_obj2@V<lambda_25b051592d3803a8f5dcce4dc7f54cbf>@@@std@@
+A@000326c0  .?AV_Ref_count_base@std@@
+A@000326f0  .?AV?$_Func_impl_no_alloc@V<lambda_dbbed1ab1f078589af387ec62aef3fc5>@@X$$V@std@@
+A@0003d4d0  CRIMh
+A@0003d4f4  WEVTD
+A@0003dd68  TEMPh
+A@0003dfd0  PRVA\
+A@0003e108  EVNT0
+A@000400e1  Washington1
+A@000400f6  Redmond1
+A@00040108  Microsoft Corporation1.0,
+A@00040127  %Microsoft Windows Production PCA 20110
+A@00040151  260416190915Z
+A@00040160  261017190915Z0p1
+A@00040187  Washington1
+A@0004019c  Redmond1
+A@000401ae  Microsoft Corporation1
+A@000401ce  Microsoft Windows0
+A@000402f8  8%IHe
+A@00040367  Microsoft Corporation1
+A@00040387  229879+5075080
+A@000403bd  P0N0L
+A@000403c7  Fhttp://www.microsoft.com/pkiops/crl/MicWinProPCA2011_2011-10-19.crl%200a
+A@0004041b  U0S0Q
+A@0004042b  Ehttp://www.microsoft.com/pkiops/certs/MicWinProPCA2011_2011-10-19.crt0
+A@000405d6  Washington1
+A@000405eb  Redmond1
+A@000405fd  Microsoft Corporation1200
+A@0004061c  )Microsoft Root Certificate Authority 20100
+A@0004064a  111019184142Z
+A@00040659  261019185142Z0
+A@00040681  Washington1
+A@00040696  Redmond1
+A@000406a8  Microsoft Corporation1.0,
+A@000406c7  %Microsoft Windows Production PCA 20110
+A@000408ae  O0M0K
+A@000408b8  Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+A@0004090b  N0L0J
+A@0004091b  >http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+A@000409d3  TlP0X
+A@000409e7  R!s4Z
+A@00040b97  Washington1
+A@00040bac  Redmond1
+A@00040bbe  Microsoft Corporation1.0,
+A@00040bdd  %Microsoft Windows Production PCA 2011
+A@00040c87  @AFDE789E8C2FA4FD97637900A9B26EB51314F2A4394D117356C0FFC34A0FA48D0Z
+A@00040d03   http://www.microsoft.com/windows0
+A@00040de0  3={A]
+A@00040ee3  20260808162640.741Z0
+A@00040f1d  Washington1
+A@00040f32  Redmond1
+A@00040f44  Microsoft Corporation1%0#
+A@00040f64  Microsoft America Operations1'0%
+A@00040f8b  nShield TSS ESN:8603-05E0-D9471%0#
+A@00040fb4  Microsoft Time-Stamp Service
+A@0004101f  Washington1
+A@00041034  Redmond1
+A@00041046  Microsoft Corporation1&0$
+A@00041066  Microsoft Time-Stamp PCA 20100
+A@00041087  260219194001Z
+A@00041096  270517194001Z0
+A@000410be  Washington1
+A@000410d3  Redmond1
+A@000410e5  Microsoft Corporation1%0#
+A@00041105  Microsoft America Operations1'0%
+A@0004112c  nShield TSS ESN:8603-05E0-D9471%0#
+A@00041155  Microsoft Time-Stamp Service0
+A@000413e7  X0V0T
+A@000413f1  Nhttp://www.microsoft.com/pkiops/crl/Microsoft%20Time-Stamp%20PCA%202010(1).crl0l
+A@0004144d  `0^0\
+A@0004145d  Phttp://www.microsoft.com/pkiops/certs/Microsoft%20Time-Stamp%20PCA%202010(1).crt0
+A@0004154f  <a,L_
+A@0004160e  mJNWB
+A@00041744  Washington1
+A@00041759  Redmond1
+A@0004176b  Microsoft Corporation1200
+A@0004178a  )Microsoft Root Certificate Authority 20100
+A@000417b8  210930182225Z
+A@000417c7  300930183225Z0|1
+A@000417ee  Washington1
+A@00041803  Redmond1
+A@00041815  Microsoft Corporation1&0$
+A@00041835  Microsoft Time-Stamp PCA 20100
+A@000418d9  q\Q17
+A@000418e7  &S|9a
+A@00041a16  !]_0t
+A@00041ae0  U0S0Q
+A@00041b02  3http://www.microsoft.com/pkiops/Docs/Repository.htm0
+A@00041bad  O0M0K
+A@00041bb7  Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+A@00041c0a  N0L0J
+A@00041c1a  >http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+A@00041c86  >NGdx
+A@00041cb0  fg:SM
+A@00041ce6  xSu$W
+A@00041d36  as.,k{n?,
+A@00041d53  J>f;O
+A@00041dba  !TkjE
+A@00041e9c  Washington1
+A@00041eb1  Redmond1
+A@00041ec3  Microsoft Corporation1%0#
+A@00041ee3  Microsoft America Operations1'0%
+A@00041f0a  nShield TSS ESN:8603-05E0-D9471%0#
+A@00041f33  Microsoft Time-Stamp Service
+A@00041f6e  pnIl^
+A@00041f96  Washington1
+A@00041fab  Redmond1
+A@00041fbd  Microsoft Corporation1&0$
+A@00041fdd  Microsoft Time-Stamp PCA 20100
+A@00042014  20260808070241Z
+A@00042025  20260809070241Z0t0:
+A@00042044  1,0*0
+A@00042080  1(0&0
+A@0004210a  =,WB)
+A@00042181  J'HuE
+A@000421e6  Washington1
+A@000421fb  Redmond1
+A@0004220d  Microsoft Corporation1&0$
+A@0004222d  Microsoft Time-Stamp PCA 2010
+A@000422a4  HFx4v
+A@000422f4  t%1j3
+A@0004231f  Washington1
+A@00042334  Redmond1
+A@00042346  Microsoft Corporation1&0$
+A@00042366  Microsoft Time-Stamp PCA 2010
+A@0004249b  !-rDq
+A@000424ac  v7OKU6/
+W@00025858  %hs(%u)\%hs!%p: 
+W@00025880  %hs!%p: 
+W@00025898  (caller: %p) 
+W@000258b8  %hs(%d) tid(%x) %08X %ws
+W@00025900  Msg:[%ws] 
+W@00025918  CallContext:[%hs] 
+W@00025940  [%hs(%hs)]
+W@00025958  [%hs]
+W@00025970  ntdll.dll
+W@000259a8  kernelbase.dll
+W@000259f8  std::exception: %hs
+W@00025ad8  TraceFlags
+W@00025af0  StopLevel
+W@00025b08  DebugBreakEnabled
+W@00025b30  TraceLevel
+W@00025b48  TraceLevelsEnabled
+W@00025b70  Trace%i
+W@00025b80  [%hs()@%d] %ls
+W@00025ba0  unknown error
+W@00025bc0  [%hs()@%d] %ls: %ls (0x%08x)
+W@00025cf0  LeakWaitSeconds
+W@00025d10  Local\SM0:%lu:%lu:%hs
+W@00025d60  ClientAssertMask
+W@00025d90  SOFTWARE\Microsoft\Windows NT\CurrentVersion\Virtualization\VML
+W@00025e10  SOFTWARE\Microsoft\Windows NT\CurrentVersion\Virtualization
+W@00026010  integer
+W@00026020  UTF-16
+W@00026080  VDEVVersion
+W@00026098  version
+W@000260d0  %u.%u
+W@00026110  CreateThreadpoolIo() failed - GetLastError(): %lu
+W@000261a8  VMBus
+W@000261b8  MessageRedirection
+W@00026248  %hu.%hu
+W@000262e0  ProgramData
+W@00026350  \Microsoft\Windows\Hyper-V
+W@00026388  VmbusVdevHandle
+W@000263d8  \\.\VMBus\vdev\{
+W@00026410  S-1-15-3-1024-2268835264-3721307629-241982045-173645152-1490879176-104643441-2915960892-1612460704
+W@000264d8  (A;;FA;;;
+W@000264f0  )(A;;FA;;;BA)
+W@00026510  D:(A;;FA;;;
+W@00026530  IOCTL_VMBUS_PUT_SAVE_INFO failed %x
+W@00026728  VmbusContext%d
+W@00026758  EnableFirmwareDebugging
+W@00026788  AllowFirmwareLoadFromFile
+W@000267c0  ManagementVtlUpgradePolicy
+W@000267f8  WmiClientNameRequired
+W@00026828  HyperVLowMemoryThresholdInMB
+W@00026868  MemoryAllocationPolicy
+W@00026898  MaximumPressureLevelVmStartup
+W@000268d8  RamReservationPolicy
+W@00026908  BalancerIncludeMinroot
+W@00026938  SubnodePackingOrder
+W@00026960  CompatibleVmVersion
+W@00026988  MinimumImportVmVersion
+W@000269b8  DefaultVmVersion
+W@000269e0  CurrentVmVersion
+W@00026a08  VmmsFastRestoreOnLaunch
+W@00026a38  AzureFeatureSet
+W@00026a58  UseLegacyPnPHostVNics
+W@00026a88  EnhancedMode
+W@00026ab0  DefaultVirtualHardDiskCachingMode
+W@00026af8  AllowedHashAlgorithms
+W@00026b28  TrustedIssuerCertificateHashes
+W@00026b70  DisableSelfSignedCertificateGeneration
+W@00026bc0  AuthCertificateHash
+W@00026be8  MetricsFlushInterval
+W@00026c18  NumaSpanning
+W@00026c38  ConfigurationStore
+W@00026c80  Unexpected error - QWORD value larger than 8 bytes
+W@00026cf0  Registry type mismatch - expected = %u, actual = %u
+W@00026d60  Unexpected error - DWORD value larger than 4 bytes
+W@00026e80  Reference count on COM object underflowed!
+W@00026ee0  Reference count on COM object bounced!
+W@00026f60  A derivative of VmModuleBase has not been constructed!
+W@00026fce     This usually occurs because a portion of the VML has been
+W@00027048     used in a component that is not built from one of the VML
+W@000270c2     module classes.
+W@00027140  %hs(%u) : unexpected integer value : %hs == %d
+W@00027220  VmbusVdev.1
+W@00027238  VmbusVdev
+W@00027250  SOFTWARE\Classes
+W@00027278  CLSID
+W@00027288  ProgID
+W@00027298  VersionIndependentProgID
+W@000272d0  CurVer
+W@000272e0  InprocServer32
+W@00027300  LocalServer32
+W@00027320  InprocHandler32
+W@00027350  ThreadingModel
+W@000273f8  %hs failed!
+W@00027420  Caught exception
+W@00027490  %hs is taking a long time - giving up on module: %ws
+W@00027500  Detected a leaked instance - this leak should be fixed ASAP - terminating process rather than waiting forever or risking crash during module cleanup due to invalid state.
+W@000277e8  offer
+W@00027800  \??\VMBus\offer\{00000000-0000-0000-0000-000000000000}
+W@0003d0ea  WEVT_TEMPLATE
+W@0003d116  VS_VERSION_INFO
+W@0003d172  StringFileInfo
+W@0003d196  040904B0
+W@0003d1ae  CompanyName
+W@0003d1c8  Microsoft Corporation
+W@0003d1fa  FileDescription
+W@0003d21c  Microsoft Virtual Machine Bus Device
+W@0003d26e  FileVersion
+W@0003d288  10.0.26100.33296 (WinBuild.160101.0800)
+W@0003d2de  InternalName
+W@0003d2f8  VmBusVdev.dll
+W@0003d31a  LegalCopyright
+W@0003d33a   Microsoft Corporation. All rights reserved.
+W@0003d39a  OriginalFilename
+W@0003d3bc  VmBusVdev.dll
+W@0003d3de  ProductName
+W@0003d3f8  Microsoft
+W@0003d40c   Windows
+W@0003d41e   Operating System
+W@0003d44a  ProductVersion
+W@0003d468  10.0.26100.33296
+W@0003d492  VarFileInfo
+W@0003d4b2  Translation
+W@0003d574  Microsoft-Windows-Hyper-V-Worker-Admin
+W@0003d5c8  Microsoft-Windows-Hyper-V-Worker-Analytic
+W@0003d65f  VmlDebugTrace
+W@0003d684  xmlns
+W@0003d692  6http://www.microsoft.com/Windows/Virtualization/Events
+W@0003d70c  TraceData
+W@0003d74c  StackFrameCount
+W@0003d77d  StackFrame
+W@0003d7a4  ModuleCount
+W@0003d7cd  Module
+W@0003d8b0  TraceData
+W@0003d8d8  StackFrameCount
+W@0003d8fc  StackFrame
+W@0003d918  ModuleCount
+W@0003d934  Module
+W@0003d958  BaseAddress
+W@0003d974  SizeOfImage
+W@0003d990  TimeDateStamp
+W@0003d9e3  VmlEventLog
+W@0003da04  xmlns
+W@0003da12  6http://www.microsoft.com/Windows/Virtualization/Events
+W@0003da8c  VmName
+W@0003dac6  Device
+W@0003db1c  VmName
+W@0003db40  Device
+W@0003db87  VmlEventLog
+W@0003dba8  xmlns
+W@0003dbb6  6http://www.microsoft.com/Windows/Virtualization/Events
+W@0003dc30  VmName
+W@0003dc6a  ErrorCodeString
+W@0003dc9b  ErrorCode
+W@0003dd0c  VmName
+W@0003dd30  ErrorCodeString
+W@0003dd54  ErrorCode
+W@0003dd9f  VmlEventLog
+W@0003ddc0  xmlns
+W@0003ddce  6http://www.microsoft.com/Windows/Virtualization/Events
+W@0003de48  VmName
+W@0003de82  Device
+W@0003dea1  ServerVersion
+W@0003dece  ClientVersion
+W@0003df5c  VmName
+W@0003df80  Device
+W@0003df94  ServerVersion
+W@0003dfb4  ClientVersion
+W@0003dfe4  Microsoft-Windows-Hyper-V-VmbusVdev
+W@0003e078  win:Critical
+W@0003e098  win:Error
+W@0003e0b0  win:Warning
+W@0003e0cc  win:Informational
+W@0003e2c8  WEVT_TEMPLATE
+W@0003e318  en-US
+W@00040cdd  "Microsoft Window

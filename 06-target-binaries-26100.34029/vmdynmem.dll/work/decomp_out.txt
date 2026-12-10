@@ -1,0 +1,67 @@
+INFO  Using log config file: jar:file:/D:/Tools/AI/Msrc/lab/tools/re-suite/ghidra-home/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (758 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (1984 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\vmdynmem.dll\work
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\vmdynmem.dll\ghidra-proj\HVEntry (HeadlessAnalyzer)  
+INFO  Opening project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\vmdynmem.dll\ghidra-proj\HVEntry (HeadlessProject)  
+INFO  REPORT: Processing project file: /vmdynmem.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompBatch.java 'D:/Tools/AI/Msrc/hyper-v/06-target-binaries-26100.34029/vmdynmem.dll/work' '18000da90:exp_DllGetClassObject' '18000dac0:exp_DllRegisterServer' '18000dad0:exp_DllUnregisterServer' '18000da60:exp_DllCanUnloadNow' '180002a20:DllMain' '180002a70:tls_callback' '180006e14:DllGetClassObject_internal' '180006f84:DllRegisterServer_internal' '1800296d0:ClassFactory_CreateInstance' '180012a28:DynMemDevice_ctor' '180015a98:CreateProtocolHandler' '18001bd80:Dev_OnMessageReceived' '18001ba70:Dev_OnError' '18001be50:Dev_OnMessageSent' '18002c5a4:PH_OnMessageReceived' '180031d94:PipeIO_OnReadCompletion' '18002ac78:TryProcess_VersionRequest' '18002a540:TryProcess_BalloonResponse' '18002a674:TryProcess_CapabilitiesReport' '18002a7a8:TryProcess_HotAddResponse' '18002a8dc:TryProcess_RemoveResponse' '18002aa10:TryProcess_StatusReport' '18002ab44:TryProcess_UnballoonResponse' '18003068c:VMBusPipeIO_ctor'  (HeadlessAnalyzer)  
+INFO  SCRIPT: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\vmdynmem.dll\work\DecompBatch.java (HeadlessAnalyzer)  
+INFO  DecompBatch.java> decompiled exp_DllGetClassObject -> DllGetClassObject (GhidraScript)  
+INFO  DecompBatch.java> decompiled exp_DllRegisterServer -> DllRegisterServer (GhidraScript)  
+INFO  DecompBatch.java> decompiled exp_DllUnregisterServer -> DllUnregisterServer (GhidraScript)  
+INFO  DecompBatch.java> decompiled exp_DllCanUnloadNow -> DllCanUnloadNow (GhidraScript)  
+INFO  DecompBatch.java> decompiled DllMain -> entry (GhidraScript)  
+INFO  DecompBatch.java> decompiled tls_callback -> tls_callback_0 (GhidraScript)  
+INFO  DecompBatch.java> decompiled DllGetClassObject_internal -> Vml::VmComDllModule<VmDynMemModule,Vml::VmDllModule<VmDynMemModule>_>::DllGetClassObject (GhidraScript)  
+INFO  DecompBatch.java> decompiled DllRegisterServer_internal -> Vml::VmComDllModule<VmDynMemModule,Vml::VmDllModule<VmDynMemModule>_>::DllRegisterServer (GhidraScript)  
+INFO  DecompBatch.java> decompiled ClassFactory_CreateInstance -> Vml::VmComClassObject<DynMemDevice>::CreateInstance (GhidraScript)  
+INFO  DecompBatch.java> decompiled DynMemDevice_ctor -> DynMemDevice::DynMemDevice (GhidraScript)  
+INFO  DecompBatch.java> decompiled CreateProtocolHandler -> DynMemDevice::CreateProtocolHandler (GhidraScript)  
+INFO  DecompBatch.java> decompiled Dev_OnMessageReceived -> DynMemDevice::OnMessageReceived (GhidraScript)  
+INFO  DecompBatch.java> decompiled Dev_OnError -> DynMemDevice::OnError (GhidraScript)  
+INFO  DecompBatch.java> decompiled Dev_OnMessageSent -> DynMemDevice::OnMessageSent (GhidraScript)  
+INFO  DecompBatch.java> decompiled PH_OnMessageReceived -> DynMemProtocolHandler::OnMessageReceived (GhidraScript)  
+INFO  DecompBatch.java> decompiled PipeIO_OnReadCompletion -> VMBusPipeIO::OnReadCompletion (GhidraScript)  
+INFO  DecompBatch.java> decompiled TryProcess_VersionRequest -> DynMemProtocolHandler::TryProcessMessage<_DYNMEM_VERSION_REQUEST_MESSAGE> (GhidraScript)  
+INFO  DecompBatch.java> decompiled TryProcess_BalloonResponse -> DynMemProtocolHandler::TryProcessMessage<_DYNMEM_BALLOON_RESPONSE_MESSAGE> (GhidraScript)  
+INFO  DecompBatch.java> decompiled TryProcess_CapabilitiesReport -> DynMemProtocolHandler::TryProcessMessage<_DYNMEM_CAPABILITIES_REPORT_MESSAGE> (GhidraScript)  
+INFO  DecompBatch.java> decompiled TryProcess_HotAddResponse -> DynMemProtocolHandler::TryProcessMessage<_DYNMEM_HOT_ADD_RESPONSE_MESSAGE> (GhidraScript)  
+INFO  DecompBatch.java> decompiled TryProcess_RemoveResponse -> DynMemProtocolHandler::TryProcessMessage<_DYNMEM_REMOVE_RESPONSE_MESSAGE> (GhidraScript)  
+INFO  DecompBatch.java> decompiled TryProcess_StatusReport -> DynMemProtocolHandler::TryProcessMessage<_DYNMEM_STATUS_REPORT_MESSAGE> (GhidraScript)  
+INFO  DecompBatch.java> decompiled TryProcess_UnballoonResponse -> DynMemProtocolHandler::TryProcessMessage<_DYNMEM_UNBALLOON_RESPONSE_MESSAGE> (GhidraScript)  
+INFO  DecompBatch.java> decompiled VMBusPipeIO_ctor -> VMBusPipeIO::VMBusPipeIO (GhidraScript)  
+INFO  DecompBatch.java> [DONE] DecompBatch (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /vmdynmem.dll (HeadlessAnalyzer)  

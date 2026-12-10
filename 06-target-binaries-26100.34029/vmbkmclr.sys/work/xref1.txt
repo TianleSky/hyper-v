@@ -1,0 +1,275 @@
+==== PART 1: XREFS TO KEY INTERNAL FUNCTIONS ====
+--- KmclpVmbusIsr @ 140001340
+    [DATA] from 140022030 in (data/global)
+    [DATA] from 14002f005 in (data/global)
+    [DATA] from 14000a349 in KmclpResumePausedChannelAndUnlock@14000a12c
+    [PARAM] from 14000a35e in KmclpResumePausedChannelAndUnlock@14000a12c
+--- KmclpVmbusManualIsr @ 1400095f0
+    [DATA] from 140022924 in (data/global)
+    [DATA] from 14002f05a in (data/global)
+    [DATA] from 14000a357 in KmclpResumePausedChannelAndUnlock@14000a12c
+--- InpProcessingDpcRoutine @ 140001ad0
+    [DATA] from 140022108 in (data/global)
+    [DATA] from 14002f00a in (data/global)
+    [DATA] from 140012709 in InInitializeQueue@1400126fc
+    [DATA] from 14001273a in InInitializeQueue@1400126fc
+--- InpProcessingWorkerRoutine @ 140001110
+    [DATA] from 140022024 in (data/global)
+    [DATA] from 14002f000 in (data/global)
+    [DATA] from 1400039f4 in InpReleaseLockAndPerformWork@140003940
+--- OutpPollingDpcRoutine @ 140015750
+    [DATA] from 140022f84 in (data/global)
+    [DATA] from 14002f0fa in (data/global)
+    [DATA] from 1400147a7 in OutInitializeQueue@14001473c
+    [DATA] from 1400147c4 in OutInitializeQueue@14001473c
+--- KmclpWaitForActionCompleted @ 140016ed0
+    [DATA] from 1400230c8 in (data/global)
+    [DATA] from 14002f140 in (data/global)
+    [DATA] from 14000c11d in KmclpStartWaitForAction@14000c070
+    [DATA] from 14000c185 in KmclpStartWaitForAction@14000c070
+--- KmclpWaitForActionWorkerRoutine @ 14000b7e0
+    [DATA] from 140022a08 in (data/global)
+    [DATA] from 14002f078 in (data/global)
+    [DATA] from 14000c0d3 in KmclpStartWaitForAction@14000c070
+    [DATA] from 140016edb in KmclpWaitForActionCompleted@140016ed0
+--- KmclpStatsCallback @ 140029a10
+    [DATA] from 140023884 in (data/global)
+    [DATA] from 14002f2df in (data/global)
+    [DATA] from 14001877e in KmclpUsePerformanceCounters@14001870c
+    [DATA] from 1400187a7 in KmclpUsePerformanceCounters@14001870c
+    [DATA] from 140018809 in KmclpUsePerformanceCounters@14001870c
+    [DATA] from 140018863 in KmclpUsePerformanceCounters@14001870c
+--- KmclpStatsRequest @ 14002af70
+    [DATA] from 1400238f0 in (data/global)
+    [UNCONDITIONAL_CALL] from 140029a3b in KmclpStatsCallback@140029a10
+--- WppTraceCallback @ 1400291f0
+    [DATA] from 140023800 in (data/global)
+    [DATA] from 14002f2cb in (data/global)
+    [DATA] from 140029075 in WppInitKm@140029014
+--- _tlgEnableCallback @ 140029480
+    [DATA] from 14002380c in (data/global)
+    [DATA] from 14002f2d0 in (data/global)
+    [DATA] from 140028f29 in TraceLoggingRegisterEx_EtwRegister_EtwSetInformation@140028ee4
+--- McGenControlCallbackV2 @ 1400181d0
+    [DATA] from 14002332c in (data/global)
+    [DATA] from 14002f217 in (data/global)
+    [DATA] from 1400182f9 in McGenEventRegister_EtwRegister@1400182e0
+--- KmclpSynchronousPacketCompletionRoutine @ 140015dd0
+    [DATA] from 140023008 in (data/global)
+    [DATA] from 14002f109 in (data/global)
+    [DATA] from 14000557c in VmbChannelSendMultipleBufferSynchronousRequest@1400054dc
+    [DATA] from 140005583 in VmbChannelSendMultipleBufferSynchronousRequest@1400054dc
+--- KmclpFreeCompletionRoutine @ 140015db0
+    [DATA] from 140022ffc in (data/global)
+    [DATA] from 14002f104 in (data/global)
+    [DATA] from 14000b707 in VmbPacketAllocate@14000b6e0
+--- InpChannelProcessPacketExNoOp @ 140013500
+    [DATA] from 140022e10 in (data/global)
+    [DATA] from 14002f0e1 in (data/global)
+    [DATA] from 1400127d7 in InInitializeQueue@1400126fc
+    [DATA] from 1400127de in InInitializeQueue@1400126fc
+--- InpChannelProcessPacketNoOp @ 140013520
+    [DATA] from 140022e1c in (data/global)
+    [DATA] from 14002f0e6 in (data/global)
+    [DATA] from 140012800 in InInitializeQueue@1400126fc
+    [DATA] from 140012807 in InInitializeQueue@1400126fc
+--- KmclpDefaultChannelOpenedEx @ 140012160
+    [DATA] from 140022ccc in (data/global)
+    [DATA] from 14002f0a5 in (data/global)
+    [DATA] from 14000ae40 in VmbChannelInitSetStateChangeCallbacks@14000ae00
+    [DATA] from 14000ae52 in VmbChannelInitSetStateChangeCallbacks@14000ae00
+    [DATA] from 14000b05a in KmclInitializeChannel@14000af2c
+    [DATA] from 14000b068 in KmclInitializeChannel@14000af2c
+--- LockChildPagesCompletionRoutineInternal @ 140017700
+    [DATA] from 140023164 in (data/global)
+    [DATA] from 14002f159 in (data/global)
+    [DATA] from 140017d30 in VmbChannelLockChildPages@140017cb0
+--- VmbusSendInterfaceQueryCompletionRoutine @ 140016200
+    [DATA] from 14002308c in (data/global)
+    [DATA] from 14002f136 in (data/global)
+    [DATA] from 14000b5d2 in VmbusSendInterfaceQuery@14000b534
+    [DATA] from 14000b5df in VmbusSendInterfaceQuery@14000b534
+--- RestoreFindSubChannel @ 1400188e0
+    [DATA] from 1400233b0 in (data/global)
+    [UNCONDITIONAL_CALL] from 140029dac in VmbChannelRestoreFromBuffer@140029c50
+--- RestoreReadVersion @ 1400189a8
+    [DATA] from 1400233bc in (data/global)
+    [UNCONDITIONAL_CALL] from 140029d9d in VmbChannelRestoreFromBuffer@140029c50
+--- SaveCommit @ 1400189d8
+    [DATA] from 1400233c8 in (data/global)
+    [UNCONDITIONAL_CALL] from 140018b54 in SaveWriteNextSubChannel@140018aec
+    [UNCONDITIONAL_CALL] from 140027be7 in InSaveQueue@140027b7c
+    [UNCONDITIONAL_CALL] from 140027c66 in InSaveQueue@140027b7c
+    [UNCONDITIONAL_CALL] from 140028691 in OutSavePacket@140028334
+    [UNCONDITIONAL_CALL] from 1400289bd in OutpSaveCompletionPacket@14002893c
+    [UNCONDITIONAL_CALL] from 140029b04 in SaveContinueSaving@140029a8c
+    [UNCONDITIONAL_CALL] from 140029be1 in SaveContinueSaving@140029a8c
+--- SaveCopyRawBytes @ 140018a14
+    [DATA] from 1400233d4 in (data/global)
+    [UNCONDITIONAL_CALL] from 140027bdf in InSaveQueue@140027b7c
+    [UNCONDITIONAL_CALL] from 140027c5e in InSaveQueue@140027b7c
+    [UNCONDITIONAL_CALL] from 14002846e in OutSavePacket@140028334
+    [UNCONDITIONAL_CALL] from 1400289b5 in OutpSaveCompletionPacket@14002893c
+--- SaveGetBuffer @ 140018a54
+    [DATA] from 1400233e0 in (data/global)
+    [UNCONDITIONAL_CALL] from 140018a27 in SaveCopyRawBytes@140018a14
+    [UNCONDITIONAL_CALL] from 140018ac8 in SaveStart@140018ab4
+    [UNCONDITIONAL_CALL] from 140018b3d in SaveWriteNextSubChannel@140018aec
+    [UNCONDITIONAL_CALL] from 1400283fb in OutSavePacket@140028334
+    [UNCONDITIONAL_CALL] from 140028568 in OutSavePacket@140028334
+    [UNCONDITIONAL_CALL] from 140028999 in OutpSaveCompletionPacket@14002893c
+    [UNCONDITIONAL_CALL] from 140029bd1 in SaveContinueSaving@140029a8c
+--- SaveStart @ 140018ab4
+    [DATA] from 1400233ec in (data/global)
+    [UNCONDITIONAL_CALL] from 140018b30 in SaveWriteNextSubChannel@140018aec
+    [UNCONDITIONAL_CALL] from 140027bc4 in InSaveQueue@140027b7c
+    [UNCONDITIONAL_CALL] from 140027c43 in InSaveQueue@140027b7c
+    [UNCONDITIONAL_CALL] from 1400283ec in OutSavePacket@140028334
+    [UNCONDITIONAL_CALL] from 14002898c in OutpSaveCompletionPacket@14002893c
+    [UNCONDITIONAL_CALL] from 140029afc in SaveContinueSaving@140029a8c
+    [UNCONDITIONAL_CALL] from 140029bc4 in SaveContinueSaving@140029a8c
+--- SaveWriteNextSubChannel @ 140018aec
+    [DATA] from 1400233f8 in (data/global)
+    [UNCONDITIONAL_CALL] from 140029b26 in SaveContinueSaving@140029a8c
+--- SaveContinueSaving @ 140029a8c
+    [DATA] from 140023890 in (data/global)
+    [UNCONDITIONAL_CALL] from 14002a0e0 in VmbChannelSaveContinue@14002a020
+--- InRestorePacket @ 140027a54
+    [DATA] from 140023728 in (data/global)
+    [UNCONDITIONAL_CALL] from 140029dd5 in VmbChannelRestoreFromBuffer@140029c50
+--- OutRestorePacket @ 140027de4
+    [DATA] from 14002374c in (data/global)
+    [UNCONDITIONAL_CALL] from 140029d92 in VmbChannelRestoreFromBuffer@140029c50
+--- OutRestoreCompletionPacket @ 140027cd8
+    [DATA] from 140023740 in (data/global)
+    [UNCONDITIONAL_CALL] from 140029ddf in VmbChannelRestoreFromBuffer@140029c50
+--- OutSetRestorePacket @ 14002885c
+    [DATA] from 14002377c in (data/global)
+    [UNCONDITIONAL_CALL] from 140015f53 in VmbPacketRestore@140015ee0
+    [UNCONDITIONAL_CALL] from 14002800d in OutRestorePacket@140027de4
+--- InSaveQueue @ 140027b7c
+    [DATA] from 140023734 in (data/global)
+    [UNCONDITIONAL_CALL] from 140029ba7 in SaveContinueSaving@140029a8c
+--- OutSaveQueue @ 1400286f0
+    [DATA] from 140023764 in (data/global)
+    [UNCONDITIONAL_CALL] from 140029b8b in SaveContinueSaving@140029a8c
+--- OutSaveSentPackets @ 1400287b0
+    [DATA] from 140023770 in (data/global)
+    [UNCONDITIONAL_CALL] from 140029b6b in SaveContinueSaving@140029a8c
+--- OutSavePacket @ 140028334
+    [DATA] from 140023758 in (data/global)
+    [UNCONDITIONAL_CALL] from 140027c37 in InSaveQueue@140027b7c
+    [UNCONDITIONAL_CALL] from 14002873a in OutSaveQueue@1400286f0
+    [UNCONDITIONAL_CALL] from 1400287f6 in OutSaveSentPackets@1400287b0
+--- OutpSaveCompletionPacket @ 14002893c
+    [DATA] from 140023788 in (data/global)
+    [UNCONDITIONAL_CALL] from 140028744 in OutSaveQueue@1400286f0
+--- MicrosoftTelemetryAssertTriggeredWorker @ 140018f60
+    [DATA] from 140023458 in (data/global)
+    [UNCONDITIONAL_CALL] from 140018f4e in MicrosoftTelemetryAssertTriggeredArgsKM@140018f30
+--- MicrosoftTelemetryAssertTriggeredArgsKM @ 140018f30
+    [DATA] from 14002344c in (data/global)
+    [UNCONDITIONAL_CALL] from 140004a79 in InCompletePacket@140003ea0
+    [UNCONDITIONAL_CALL] from 140006081 in OutSendCompletionAtDpcLevel@140005b90
+--- KmclpEnablePerformanceCounters @ 1400185a4
+    [DATA] from 14002338c in (data/global)
+    [UNCONDITIONAL_CALL] from 14000c308 in KmclpInitializeVmbusConnection@14000c2ac
+--- KmclpUsePerformanceCounters @ 14001870c
+    [DATA] from 1400233a4 in (data/global)
+    [UNCONDITIONAL_CALL] from 1400185bf in KmclpEnablePerformanceCounters@1400185a4
+--- DvClaimHandleEntry @ 14001966c
+    [DATA] from 140023470 in (data/global)
+    [UNCONDITIONAL_CALL] from 140027eed in OutRestorePacket@140027de4
+--- KmclUnlockChannel @ 14000a0fc
+    [DATA] from 140022954 in (data/global)
+    [UNCONDITIONAL_CALL] from 140009823 in VmbChannelEnable@140009630
+    [UNCONDITIONAL_CALL] from 1400098b8 in VmbChannelEnable@140009630
+    [UNCONDITIONAL_CALL] from 1400098d5 in VmbChannelEnable@140009630
+    [UNCONDITIONAL_CALL] from 140009b33 in VmbChannelEnable@140009630
+    [UNCONDITIONAL_CALL] from 140009bdb in VmbChannelEnable@140009630
+    [UNCONDITIONAL_CALL] from 140009bf0 in VmbChannelEnable@140009630
+    [UNCONDITIONAL_CALL] from 140009e76 in KmclpClientFindVmbusAndUnlock@140009cbc
+    [UNCONDITIONAL_CALL] from 14000a29f in KmclpResumePausedChannelAndUnlock@14000a12c
+    [UNCONDITIONAL_CALL] from 14000a6e7 in KmclpResumePausedChannelAndUnlock@14000a12c
+    [UNCONDITIONAL_CALL] from 14000bed6 in KmclpStartChannelAndUnlock@14000bbb4
+    [UNCONDITIONAL_CALL] from 14000d040 in KmclpContinueChannelRundownAndUnlock@14000cae8
+    [UNCONDITIONAL_CALL] from 14000d5b0 in KmclpContinueChannelRundownAndUnlock@14000cae8
+    [UNCONDITIONAL_CALL] from 14000d93b in KmclpContinueChannelRundownAndUnlock@14000cae8
+    [UNCONDITIONAL_CALL] from 14000dbad in KmclpContinueChannelRundownAndUnlock@14000cae8
+    [UNCONDITIONAL_CALL] from 14000e47f in KmclpDisableChannel@14000e26c
+    [UNCONDITIONAL_CALL] from 14000e5bd in KmclpDisableChannel@14000e26c
+    [UNCONDITIONAL_CALL] from 14000e6cf in KmclpDisableChannel@14000e26c
+    [UNCONDITIONAL_CALL] from 14000ee49 in KmclpFinishSuspendProcessAndUnlock@14000ec38
+    [UNCONDITIONAL_CALL] from 14000f057 in KmclpFinishSuspendProcessAndUnlock@14000ec38
+    [UNCONDITIONAL_CALL] from 14000f250 in KmclpRundownChannelStateAndUnlock@14000f0a8
+    [UNCONDITIONAL_CALL] from 1400165e7 in KmclpPauseChannel@1400162a4
+    [UNCONDITIONAL_CALL] from 140016750 in KmclpPauseChannel@1400162a4
+    [UNCONDITIONAL_CALL] from 14000b2d3 in VmbChannelCleanup@14000b250
+    [UNCONDITIONAL_CALL] from 14000bb5c in KmclpWaitForActionWorkerRoutine@14000b7e0
+    [UNCONDITIONAL_CALL] from 14000f581 in KmclpRundownCountZero@14000f450
+    [UNCONDITIONAL_CALL] from 14001242b in VmbChannelInitSetPrimaryChannel@140012330
+    [UNCONDITIONAL_CALL] from 140016e25 in KmclpVmbusArrivalNotification@1400169f0
+    [UNCONDITIONAL_CALL] from 140016e91 in KmclpVmbusArrivalNotification@1400169f0
+    [UNCONDITIONAL_CALL] from 140017337 in VmbChannelSetServicingState@140016fc0
+    [UNCONDITIONAL_CALL] from 140028c2a in VmbChannelPurge@140028a10
+    [UNCONDITIONAL_CALL] from 140028dbe in VmbChannelStart@140028cd0
+    [UNCONDITIONAL_CALL] from 140029e31 in VmbChannelRestoreFromBuffer@140029c50
+    [UNCONDITIONAL_CALL] from 14002a001 in VmbChannelSaveBegin@140029e90
+    [UNCONDITIONAL_CALL] from 14002a0fd in VmbChannelSaveContinue@14002a020
+    [UNCONDITIONAL_CALL] from 14002a1d1 in VmbChannelSaveEnd@14002a160
+--- Feature_3130672440__private_IsEnabledDeviceUsageNoInline @ 1400125f0
+    [DATA] from 140022d5c in (data/global)
+    [UNCONDITIONAL_CALL] from 14000ab8c in KmclDecrementRundownCount@14000ab48
+    [UNCONDITIONAL_CALL] from 14000ac80 in KmclDecrementRundownCount@14000ab48
+    [UNCONDITIONAL_CALL] from 140009d34 in KmclpClientFindVmbusAndUnlock@140009cbc
+    [UNCONDITIONAL_CALL] from 14000a1af in KmclpResumePausedChannelAndUnlock@14000a12c
+    [UNCONDITIONAL_CALL] from 14000a5c8 in KmclpResumePausedChannelAndUnlock@14000a12c
+    [UNCONDITIONAL_CALL] from 14000bc79 in KmclpStartChannelAndUnlock@14000bbb4
+    [UNCONDITIONAL_CALL] from 14000bdbe in KmclpStartChannelAndUnlock@14000bbb4
+    [UNCONDITIONAL_CALL] from 14000c93f in KmclpClientOpenChannel@14000c3dc
+    [UNCONDITIONAL_CALL] from 14000cc0f in KmclpContinueChannelRundownAndUnlock@14000cae8
+    [UNCONDITIONAL_CALL] from 14000cd05 in KmclpContinueChannelRundownAndUnlock@14000cae8
+    [UNCONDITIONAL_CALL] from 14000cdf1 in KmclpContinueChannelRundownAndUnlock@14000cae8
+    [UNCONDITIONAL_CALL] from 14000cee8 in KmclpContinueChannelRundownAndUnlock@14000cae8
+    [UNCONDITIONAL_CALL] from 14000d095 in KmclpContinueChannelRundownAndUnlock@14000cae8
+    [UNCONDITIONAL_CALL] from 14000d4ce in KmclpContinueChannelRundownAndUnlock@14000cae8
+    [UNCONDITIONAL_CALL] from 14000d5d2 in KmclpContinueChannelRundownAndUnlock@14000cae8
+    [UNCONDITIONAL_CALL] from 14000d6d4 in KmclpContinueChannelRundownAndUnlock@14000cae8
+    [UNCONDITIONAL_CALL] from 14000d7dd in KmclpContinueChannelRundownAndUnlock@14000cae8
+    [UNCONDITIONAL_CALL] from 14000d9b5 in KmclpContinueChannelRundownAndUnlock@14000cae8
+    [UNCONDITIONAL_CALL] from 14000dabd in KmclpContinueChannelRundownAndUnlock@14000cae8
+    [UNCONDITIONAL_CALL] from 14000dc02 in KmclpContinueChannelRundownAndUnlock@14000cae8
+    [UNCONDITIONAL_CALL] from 14000e098 in KmclpContinueChannelRundownAndUnlock@14000cae8
+    [UNCONDITIONAL_CALL] from 14000e393 in KmclpDisableChannel@14000e26c
+    [UNCONDITIONAL_CALL] from 14000e4d2 in KmclpDisableChannel@14000e26c
+    [UNCONDITIONAL_CALL] from 14000e5ef in KmclpDisableChannel@14000e26c
+    [UNCONDITIONAL_CALL] from 14000e751 in KmclpDisableChannel@14000e26c
+    [UNCONDITIONAL_CALL] from 14000eaba in KmclpDisableClosedChannel@14000e8f4
+    [UNCONDITIONAL_CALL] from 14000ed33 in KmclpFinishSuspendProcessAndUnlock@14000ec38
+    [UNCONDITIONAL_CALL] from 140012b0c in InPauseQueue@1400129b8
+    [UNCONDITIONAL_CALL] from 1400163f8 in KmclpPauseChannel@1400162a4
+    [UNCONDITIONAL_CALL] from 1400164fe in KmclpPauseChannel@1400162a4
+    [UNCONDITIONAL_CALL] from 140016669 in KmclpPauseChannel@1400162a4
+    [UNCONDITIONAL_CALL] from 1400167d2 in KmclpPauseChannel@1400162a4
+    [UNCONDITIONAL_CALL] from 14002a7aa in KmclpServerOfferChannel@14002a1e4
+    [UNCONDITIONAL_CALL] from 14002ad58 in KmclpServerOpenChannel@14002a8f4
+    [UNCONDITIONAL_CALL] from 14000b937 in KmclpWaitForActionWorkerRoutine@14000b7e0
+    [UNCONDITIONAL_CALL] from 14000b9fc in KmclpWaitForActionWorkerRoutine@14000b7e0
+    [UNCONDITIONAL_CALL] from 14000f790 in KmclpRundownCountZero@14000f450
+    [UNCONDITIONAL_CALL] from 14000f8eb in KmclpRundownCountZero@14000f450
+    [UNCONDITIONAL_CALL] from 14000f998 in KmclpRundownCountZero@14000f450
+    [UNCONDITIONAL_CALL] from 1400170ac in VmbChannelSetServicingState@140016fc0
+    [UNCONDITIONAL_CALL] from 1400171f2 in VmbChannelSetServicingState@140016fc0
+    [UNCONDITIONAL_CALL] from 140028b3c in VmbChannelPurge@140028a10
+==== PART 2: 0x3EC0xx CONSTANTS ====
+    14000c12c MOV dword ptr [RCX + -0x30],0x3ec008   in KmclpStartWaitForAction@14000c070
+    14000c49b MOV EDX,0x3ec024   in KmclpClientOpenChannel@14000c3dc
+    14000c6a4 MOV EDX,0x3ec02e   in KmclpClientOpenChannel@14000c3dc
+    14000c7da MOV EDX,0x3ec034   in KmclpClientOpenChannel@14000c3dc
+    140016cc6 MOV EDX,0x3ec024   in KmclpVmbusArrivalNotification@1400169f0
+    14002a6bf MOV EDX,0x3ec01c   in KmclpServerOfferChannel@14002a1e4
+==== PART 3: INTERNAL CALLERS OF EXPORTS ====
+--- export VmbChannelCleanup @14000b250 called internally by: [KmclInitializeChannel@14000af2c]
+--- export VmbPacketAllocate @14000b6e0 called internally by: [OutRestorePacket@140027de4]
+--- export VmbPacketFree @14000c330 called internally by: [KmclpFreeCompletionRoutine@140015db0]
+--- export VmbPacketSendWithExternalMdl @140015fc0 called internally by: [VmbPacketSendWithExternalPfns@140016060]

@@ -1,0 +1,330 @@
+========== vmbus.sys entry analysis ==========
+[EntryPoint] 14000c7b0  entry
+[DriverEntry] 14003003c
+[STAT] total functions: 541, named (PDB?): 541
+--- import xrefs ---
+[MISS] WdfDriverCreate
+[MISS] WdfDeviceInitSetPnpPowerEventCallbacks
+[MISS] WdfDeviceInitSetFileObjectConfig
+[MISS] WdfDeviceInitSetIoInCallerContextCallback
+[MISS] WdfIoQueueCreate
+[MISS] WdfInterruptCreate
+[MISS] WdfControlDeviceInitAllocate
+[MISS] WdfDeviceCreate
+[MISS] WdfDeviceInitAssignSDDLString
+[MISS] WdfDeviceInitSetExclusive
+[MISS] WdfDeviceInitSetRequestAttributes
+[MISS] WdfDeviceInitSetPowerPolicyEventCallbacks
+[MISS] WdfDeviceInitSetPowerPolicyOwnership
+[MISS] WdfFdoInitSetFilter
+[MISS] WdfDeviceInitSetDeviceInterfaceState
+[MISS] WdfDeviceSetSpecialFileSupport
+[XREF] HvlRegisterInterruptCallback  <-  ?  (at 140023258)
+[XREF] HvlRegisterInterruptCallback  <-  RootDevicePrepareHardwareChild@14002b510  (at 14002b789)
+[XREF] HvlUnregisterInterruptCallback  <-  ?  (at 140023230)
+[XREF] HvlUnregisterInterruptCallback  <-  RootDeviceReleaseHardwareChild@14002b950  (at 14002ba54)
+[XREF] HvlSchedulerAssistAcknowledgeEvents  <-  ?  (at 140023388)
+[XREF] HvlSchedulerAssistAcknowledgeEvents  <-  PncScanEventFlagsCore@140015670  (at 1400157c0)
+[XREF] HvlIsSchedulerAssistAvailable  <-  ?  (at 140023398)
+[XREF] HvlIsSchedulerAssistAvailable  <-  PncInit@14002f074  (at 14002f15a)
+[XREF] HvlPerformEndOfInterrupt  <-  ?  (at 1400233a8)
+[XREF] HvlPerformEndOfInterrupt  <-  XPartEnlightenedIsr@140001350  (at 140001384)
+[XREF] HvlInvokeHypercall  <-  ?  (at 1400232e0)
+[XREF] WinHvGetSintMessage2  <-  ?  (at 140023768)
+[XREF] WinHvGetSintMessage2  <-  ChildConfigureSynic@140015b60  (at 140015be3)
+[XREF] WinHvGetSintMessage2  <-  ChildConfigureSynic@140015b60  (at 140015c17)
+[XREF] WinHvGetSintEventFlags  <-  ?  (at 140023778)
+[XREF] WinHvGetSintEventFlags  <-  ChildConfigureSynic@140015b60  (at 140015cbf)
+[XREF] WinHvGetSintEventFlags2  <-  ?  (at 1400237a0)
+[XREF] WinHvGetSintEventFlags2  <-  PncScanEventFlagsCore@140015670  (at 14001569b)
+[XREF] WinHvSetSint2  <-  ?  (at 140023788)
+[XREF] WinHvSetSint2  <-  XPartPncPreInterruptsDisabledChild@14002f434  (at 14002f4b1)
+[XREF] WinHvSetSint2  <-  ChildConfigureSynic@140015b60  (at 140015cf0)
+[XREF] WinHvSetEndOfMessage2  <-  ?  (at 140023798)
+[XREF] WinHvSetEndOfMessage2  <-  PncPullMessage@1400153e0  (at 1400154a8)
+[XREF] WinHvPostMessage2  <-  ?  (at 1400237c0)
+[XREF] WinHvPostMessage2  <-  PncSendMessage@1400157f0  (at 14001584b)
+[XREF] WinHvSignalEvent  <-  ?  (at 1400237b0)
+[XREF] WinHvSignalEvent  <-  BusChSendInterrupt@140001120  (at 140001186)
+[XREF] WinHvReconnectSynic  <-  ?  (at 1400237b8)
+[XREF] WinHvReconnectSynic  <-  RootDeviceSelfManagedIoRestart@140006430  (at 140006461)
+[XREF] WinHvAllocateOverlayPages  <-  ?  (at 140023770)
+[XREF] WinHvAllocateOverlayPages  <-  ChildAllocateMonitorPages@1400159ac  (at 1400159bf)
+[XREF] WinHvFreeOverlayPages  <-  ?  (at 140023780)
+[XREF] WinHvFreeOverlayPages  <-  ChildFreeMonitorPages@140015d68  (at 140015d7d)
+[XREF] WinHvModifySparseGpaPageHostVisibility  <-  ?  (at 140023790)
+[XREF] WinHvModifySparseGpaPageHostVisibility  <-  XPartVisMakeMdlHostVisible@1400160e8  (at 1400161fe)
+[XREF] WinHvNtProcessorToVpIndex  <-  ?  (at 1400237a8)
+[XREF] WinHvNtProcessorToVpIndex  <-  PncProcessorIndexToVpIndex@1400153b0  (at 1400153b9)
+[XREF] HvSocketProviderStart  <-  ?  (at 140023040)
+[XREF] HvSocketProviderStart  <-  RootSetupHvSocketPartition@14002bffc  (at 14002c09f)
+[XREF] HvSocketProviderStop  <-  ?  (at 140023050)
+[XREF] HvSocketProviderStop  <-  PowerDeviceCleanup@140029ce0  (at 140029db6)
+[XREF] HvSocketFillInterface  <-  ?  (at 140023048)
+[XREF] HvSocketFillInterface  <-  RootSetupHvSocketPartition@14002bffc  (at 14002c069)
+[XREF] IoWMIRegistrationControl  <-  ?  (at 140023118)
+[XREF] IoWMIRegistrationControl  <-  WppInitKm@140027400  (at 140027477)
+[XREF] IoWMIRegistrationControl  <-  VmBusDriverCleanup@1400272f0  (at 140027339)
+[XREF] IoConnectInterrupt  <-  ?  (at 140023338)
+[XREF] IoConnectInterrupt  <-  IoIntConnectInterruptEx@14002d830  (at 14002d89e)
+[XREF] IoDisconnectInterrupt  <-  ?  (at 140023348)
+[XREF] IoDisconnectInterrupt  <-  IoIntDisconnectInterruptEx@14002d8c0  (at 14002d8f1)
+[XREF] IoQueueWorkItem  <-  ?  (at 1400233c8)
+[XREF] IoQueueWorkItem  <-  XPartDestroyp@1400138f0  (at 14001398a)
+[XREF] IoAllocateWorkItem  <-  ?  (at 140023448)
+[XREF] IoAllocateWorkItem  <-  XPartInit@14002e94c  (at 14002eb91)
+[XREF] IoAllocateWorkItem  <-  ChInitializePartition@14002dbb8  (at 14002dca4)
+[XREF] IoFreeWorkItem  <-  ?  (at 140023428)
+[XREF] IoFreeWorkItem  <-  XPartFlush@14002e808  (at 14002e8d5)
+[XREF] IoFreeWorkItem  <-  ChDestroyPartition@140010e44  (at 140010eb1)
+[XREF] KeInitializeDpc  <-  ?  (at 140023410)
+[XREF] KeInitializeDpc  <-  XPartInit@14002e94c  (at 14002eada)
+[XREF] KeInitializeDpc  <-  ChpAllocateChannelOffer@140010f88  (at 140011081)
+[XREF] KeInitializeDpc  <-  XPartPncPostInterruptsEnabledChild@140015fcc  (at 140015ffe)
+[XREF] KeInsertQueueDpc  <-  ?  (at 140023418)
+[XREF] KeInsertQueueDpc  <-  ChildResumeMessages@140015ed0  (at 140015f10)
+[XREF] KeInsertQueueDpc  <-  XPartEnlightenedIsr@140001350  (at 14000136e)
+[XREF] KeInsertQueueDpc  <-  ChRegisterIsr@140012fe8  (at 14001308c)
+[XREF] KeSetTargetProcessorDpcEx  <-  ?  (at 140023380)
+[XREF] KeSetTargetProcessorDpcEx  <-  ChildResumeMessages@140015ed0  (at 140015ef8)
+[XREF] KeInitializeTimer  <-  ?  (at 1400233f0)
+[XREF] KeInitializeTimer  <-  XPartInit@14002e94c  (at 14002eabd)
+[XREF] KeSetTimer  <-  ?  (at 140023400)
+[XREF] KeSetTimer  <-  XPartPendPartitionMessage@140013c44  (at 140013cc2)
+[XREF] KeSetTimer  <-  XPartSendMessageDpc@1400145b0  (at 140014734)
+[XREF] KeCancelTimer  <-  ?  (at 1400233d8)
+[XREF] KeCancelTimer  <-  XPartFlush@14002e808  (at 14002e8e8)
+[XREF] ExRegisterCallback  <-  ?  (at 140023220)
+[XREF] ExRegisterCallback  <-  RootDeviceAdd@14002aa00  (at 14002aeb4)
+[XREF] ExCreateCallback  <-  ?  (at 140023238)
+[XREF] ExCreateCallback  <-  RootDeviceAdd@14002aa00  (at 14002ae93)
+[XREF] PsCreateSystemThread  <-  ?  (at 140023440)
+[XREF] PsCreateSystemThread  <-  ChOfferCacheInit@14002dd60  (at 14002ddbc)
+[XREF] PsCreateSystemThread  <-  XPartCreatePartition@14002e2f4  (at 14002e60c)
+[XREF] PsCreateSystemThreadEx  <-  ?  (at 140023098)
+[XREF] PsCreateSystemThreadEx  <-  AwInitializeSingleQueue@140027008  (at 1400270f4)
+[XREF] IoGetDeviceObjectPointer  <-  ?  (at 140023248)
+[XREF] IoGetDeviceObjectPointer  <-  VmChannelArrival@140006bc8  (at 140006d0d)
+[XREF] MmMapMemoryDumpMdlEx  <-  ?  (at 1400232b0)
+[XREF] MmMapMemoryDumpMdlEx  <-  MvmUnmapPage@14000bc38  (at 14000bc61)
+[XREF] MmMapMemoryDumpMdlEx  <-  MvmMapPage@14000bb5c  (at 14000bba9)
+[XREF] DbgkWerCaptureLiveKernelDump  <-  ?  (at 1400234e0)
+[XREF] DbgkWerCaptureLiveKernelDump  <-  BusChSendInterrupt@140001120  (at 140001216)
+[XREF] DbgkWerCaptureLiveKernelDump  <-  MicrosoftTelemetryAssertTriggeredWorker@14000d558  (at 14000da6f)
+[XREF] PoSetHiberRange  <-  ?  (at 1400232d0)
+[XREF] PoSetHiberRange  <-  CrashMarkMdl@14000ae54  (at 14000ae7c)
+[XREF] PoSetHiberRange  <-  CrashMarkMdl@14000ae54  (at 14000aed6)
+[XREF] PoSetHiberRange  <-  CrashMarkMemoryForHibernate@14000af00  (at 14000af8b)
+[XREF] PoSetHiberRange  <-  CrashMarkMemoryForHibernate@14000af00  (at 14000b013)
+[XREF] PoSetHiberRange  <-  CrashMarkMemoryForHibernate@14000af00  (at 14000afe6)
+[XREF] PoSetHiberRange  <-  CrashMarkMemoryForHibernate@14000af00  (at 14000af3a)
+[XREF] KeInitializeQueue  <-  ?  (at 140023368)
+[XREF] KeInitializeQueue  <-  AwInitializeSingleQueue@140027008  (at 14002704f)
+[XREF] KeInsertQueue  <-  ?  (at 1400234d0)
+[XREF] KeInsertQueue  <-  AwQueueWorkItem@140001698  (at 1400016f3)
+[XREF] KeRemoveQueue  <-  ?  (at 140023370)
+[XREF] KeRemoveQueue  <-  AwWorkerThread@140001710  (at 1400017aa)
+[XREF] KeRundownQueue  <-  ?  (at 140023078)
+[XREF] KeRundownQueue  <-  AwRundownSingleQueue@1400271fc  (at 14002720b)
+[XREF] VmbChannelAllocate  <-  ?  (at 140023600)
+[XREF] VmbChannelAllocate  <-  PipeAccept@14002a600  (at 14002a653)
+[XREF] VmbChannelInitSetProcessPacketCallbacks  <-  ?  (at 1400236f8)
+[XREF] VmbChannelInitSetProcessPacketCallbacksEx  <-  ?  (at 140023680)
+[XREF] VmbChannelInitSetStateChangeCallbacks  <-  ?  (at 1400235c0)
+[XREF] VmbChannelInitSetStateChangeCallbacks  <-  PipeStartChannel@14000527c  (at 1400052da)
+[XREF] VmbChannelEnable  <-  ?  (at 1400235f0)
+[XREF] VmbChannelEnable  <-  InstancePdoSelfManagedIORestart@140003060  (at 1400030c0)
+[XREF] VmbChannelEnable  <-  PipeStartChannel@14000527c  (at 14000532e)
+[XREF] VmbChannelStart  <-  ?  (at 140023728)
+[XREF] VmbChannelInitialize  <-  ?  (at 140023520)
+[XREF] VmbChannelInitSetFriendlyName  <-  ?  (at 1400235e8)
+[XREF] VmbChannelInitSetFriendlyName  <-  PipeAccept@14002a600  (at 14002a68d)
+[XREF] VmbChannelCleanup  <-  ?  (at 1400235d0)
+[XREF] VmbChannelCleanup  <-  PipeClose@140003b90  (at 140003bbc)
+[XREF] VmbChannelGetVMBusInterface  <-  ?  (at 140023500)
+[XREF] VmbChannelCreateGpadlFromMdl  <-  ?  (at 140023670)
+[XREF] VmbChannelCreateGpadlFromBuffer  <-  ?  (at 1400236d8)
+[XREF] VmbChannelCreateGpadlFromPfnList  <-  ?  (at 140023678)
+[XREF] VmbChannelGetInterfaceInstance  <-  ?  (at 140023588)
+[XREF] VmbChannelGetOfferData  <-  ?  (at 140023738)
+[XREF] VmbChannelGetOfferData  <-  PipeEvtChannelOpened@140004030  (at 140004135)
+--- ALL external functions and their callers ---
+[EXT] ExAcquireRundownProtection  callers(4): 140023060; AwInitializeSingleQueue@140027008; XPartReceiveInterrupt@140001240; XPartReceiveInterrupt@140001240
+[EXT] KeSetActualBasePriorityThread  callers(2): 140023068; AwWorkerThread@140001710
+[EXT] ObfReferenceObject  callers(3): 140023070; RootNotifyDeviceInterfaceArrival@14002be50; AwWorkerThread@140001710
+[EXT] KeRundownQueue  callers(2): 140023078; AwRundownSingleQueue@1400271fc
+[EXT] ExFreePoolWithTag  callers(64): 140023080; XPartFlush@14002e808; RootDeviceContextDestroy@14002b420; RootDeviceContextDestroy@14002b420; InstancePdoGetLocationStrings@140029840; DirectOfferAllocateAndInitialize@14000c440; VMBusRegisterOfferArrival@14000a480; VMBusRegisterOfferArrival@14000a480; VMBusRegisterOfferArrival@14000a480; XPartPartitionsRemoveWorkerRoutine@14002ecb0; XPartPartitionsRemoveWorkerRoutine@14002ecb0; XPartPartitionsRemoveWorkerRoutine@14002ecb0; XPartPartitionsRemoveWorkerRoutine@14002ecb0; ChpDestroyChannel@1400110dc; ChFreeSendMessage@140011ce0; XPartRelIdReallocateTable@140014118; PipeFreeAndDeferCompletionList@14000453c; RootDeviceSelfManagedIoSuspend@140006550; CrashFreeBuffer@14002d168; VMBusUnregisterOfferArrival@14000a960; VMBusUnregisterOfferArrival@14000a960; AwRundownQueues@140027198; ChCreateGpadl@14000f988; UninitializeTelemetryAssertsKM@14000dd84; UninitializeTelemetryAssertsKM@14000dd84; ChpConnectToParent@14001298c; ChildReleaseInterruptResources@140015db0; GpadlTableFreeRoutine@140012dd0; CrashFreeChannel@14002d1ec; CrashFreeChannel@14002d1ec; XPartCreateInterrupt@1400135ec; CrashUninitialize@14002d644; ChDestroyPartition@140010e44; ChDestroyPartition@140010e44; CrashUninitialize@14002d644; CrashUninitialize@14002d644; CrashUninitialize@14002d644; VMBusDirectOfferWorkerRoutine@14000a240; InstanceContextDestroy@140001e78; RootOnDeviceInterfaceClose@140006680; XPartFreeSendMessageCB@140013a80; PipeProcessDeferredReadWrite@140004aa8; InstanceCleanupNuma@1400282d8; InstanceCleanupNuma@1400282d8; XPartFreeSendMessage@140003ed0; XPartCreatePartition@14002e2f4; XPartCreatePartition@14002e2f4; ChpDestroyGpadlLocked@1400102e4; ChpDestroyGpadlLocked@1400102e4; ChpDestroyGpadlLocked@1400102e4; VMBusDirectOfferStartInterface@140009f18; VMBusDirectOfferStartInterface@140009f18; PipeEvtChannelClosed@140003f00; PipeTeardownGpaRange@14000535c; PipeTeardownGpaRange@14000535c; DvpReallocateTable@14000cf44; DirectInterfaceDereference@14000bf40; InitializeTelemetryAssertsKMByDriverObject@14000d340; ChpSendEstablishGpadlPacket@140010760; ChpSendEstablishGpadlPacket@140010760; PipeSetupGpaRange@140004f98; BusChDestroyAwWorkItem@1400077b0; RootRemoveDeviceInterfaceLockedAndUnlock@1400067ec; ChildDestroyPartition@14002f3e0
+[EXT] ZwClose  callers(8): 140023088; InstancePdoWritePipeInformation@140029c18; AwInitializeSingleQueue@140027008; AwInitializeSingleQueue@140027008; RootStartDeviceInterfaceByContext@1400068fc; ChOfferCacheInit@14002dd60; XPartGetAllowedDevicesWhenIsolatedValue@140013aa4; XPartCreatePartition@14002e2f4
+[EXT] PsTerminateSystemThread  callers(4): 140023090; ChLocalOfferRemoveThreadEntry@140010ee0; AwWorkerThread@140001710; XPartReceiveMessageThread@140013f20
+[EXT] PsCreateSystemThreadEx  callers(2): 140023098; AwInitializeSingleQueue@140027008
+[EXT] KeQueryActiveProcessorCountEx  callers(4): 1400230a0; InstanceSelectDefaultProcessorIndex@140003210; AwpInitializeQueues@140027240; ChildConfigureSynic@140015b60
+[EXT] ExReleaseRundownProtection  callers(4): 1400230a8; AwInitializeSingleQueue@140027008; XPartReceiveInterrupt@140001240; AwWorkerThread@140001710
+[EXT] RtlRegisterFeatureUsageProvider  callers(2): 1400230b0; wil_InitializeFeatureStaging@14003026c
+[EXT] RtlRegisterFeatureConfigurationChangeNotification  callers(2): 1400230b8; wil_InitializeFeatureStaging@14003026c
+[EXT] RtlQueryFeatureConfiguration  callers(4): 1400230c0; wil_details_PopulateInitialConfiguredFeatureStates@14003035c; wil_details_UpdateFeatureConfiguredStates@140027b6c; wil_RtlStagingConfig_QueryFeatureState@14002efa8
+[EXT] RtlArmFeatureUsageProviderFlushNotification  callers(2): 1400230c8; wil_details_RecordFeatureUsageReporting@140001bf0
+[EXT] RtlInitUnicodeString  callers(11): 1400230d0; WppLoadTracingSupport@140027490; WppLoadTracingSupport@140027490; WppLoadTracingSupport@140027490; WppLoadTracingSupport@140027490; WppLoadTracingSupport@140027490; RootDeviceAdd@14002aa00; WdmlibIointexInit@14002d73c; WdmlibIointexInit@14002d73c; WdmlibIointexInit@14002d73c; InitializeTelemetryAssertsKMByDriverObject@14000d340
+[EXT] RtlQueryFeatureConfigurationChangeStamp  callers(2): 1400230d8; wil_InitializeFeatureStaging@14003026c
+[EXT] RtlUnregisterFeatureUsageProvider  callers(2): 1400230e0; wil_UninitializeFeatureStaging@140027868
+[EXT] RtlGetVersion  callers(2): 1400230e8; DriverEntry@14003003c
+[EXT] RtlUnregisterFeatureConfigurationChangeNotification  callers(2): 1400230f0; wil_UninitializeFeatureStaging@140027868
+[EXT] EtwUnregister  callers(5): 1400230f8; UninitializeTelemetryAssertsKM@14000dd84; UninitializeTelemetryAssertsKM@14000dd84; UninitializeTelemetryAssertsKM@14000dd84; McGenEventUnregister_EtwUnregister@140001980
+[EXT] RtlRecordFeatureUsage  callers(3): 140023100; wil_details_RecordCachedUsage@140001a90; wil_details_RecordFeatureUsageReporting@140001bf0
+[EXT] MmGetSystemRoutineAddress  callers(9): 140023108; WppLoadTracingSupport@140027490; WppLoadTracingSupport@140027490; WppLoadTracingSupport@140027490; WppLoadTracingSupport@140027490; WppLoadTracingSupport@140027490; WdmlibIointexInit@14002d73c; WdmlibIointexInit@14002d73c; WdmlibIointexInit@14002d73c
+[EXT] EtwRegister  callers(3): 140023110; TraceLoggingRegisterEx_EtwRegister_EtwSetInformation@14002d90c; McGenEventRegister_EtwRegister@140001940
+[EXT] IoWMIRegistrationControl  callers(3): 140023118; WppInitKm@140027400; VmBusDriverCleanup@1400272f0
+[EXT] ExReleaseFastMutex  callers(39): 140023120; XPartDestroyInterrupt@14001381c; DirectInterfaceOpenChannel@14000c010; XPartInsertPartition@14002ec0c; ChTeardownGpadl@14000fc78; FreeEventFlag@140015088; XPartPartitionsRemoveWorkerRoutine@14002ecb0; ChCleanupGpadls@14000f8a8; ChClientOpenResult@1400118a4; ChDestroyChannelWorkItem@140010cec; ChmVersionResponse@1400128ec; ChClientCloseChannel@14001119c; XPartEnableInterrupt@1400139dc; ChmGpadlTorndown@1400121d4; ChClientOpenChannel@1400115d4; ChClientRescindChannel@1400119cc; ChpNotifyAndDestroyGpadlLocked@1400105ec; XPartCreateInterrupt@1400135ec; ChClientModifyChannel@14002de4c; ChClientModifyChannel@14002de4c; ChpCreateGpadlFromNtmdl@14000fe78; ChClientOfferChannel@140011268; ChClientOfferChannel@140011268; ChClientOfferChannel@140011268; ChReferenceClientChannel@140011e80; ChReferenceClientChannel@140011e80; InstancePdoReleaseHardware@140029aa0; ChGetSystemAddressForGpadl@14000fad8; XPartRemovePartition@1400142e4; InstanceIoctlOpenChannel@140002708; ClaimEventFlag@140015f28; ChpSendVersionRequest@140012b58; ChpSendVersionRequest@140012b58; InstanceSetProcessorAffinity@140003360; InstanceSetProcessorAffinity@140003360; ChpGpadlCreatedLocked@1400103b8; ChmAllOffersDelivered@140011fb8; ChGpadlCreated@14000fbd8; ChmUnloadComplete@1400127cc
+[EXT] KeEnterCriticalRegion  callers(22): 140023128; ChRegisterConnectResultNotificationCallback@14002e024; RootDeviceRegisterArrivalNotifications@14002b884; VMBusRegisterOfferArrival@14000a480; RootStartDeviceInterfaceByContext@1400068fc; RootDeviceSelfManagedIoSuspend@140006550; VMBusUnregisterOfferArrival@14000a960; CrashFreeChannel@14002d1ec; RootNotifyDeviceInterfaceArrival@14002be50; VMBusDirectOfferWorkerRoutine@14000a240; RootAddDeviceInterface@140005e68; RootAddDeviceInterface@140005e68; ChmTlConnectRequestResult@14002e264; RootOnDeviceInterfaceClose@140006680; VmChannelDeparture@140006ea8; RootFileCleanup@14002c2a0; VMBusDirectOfferStartInterface@140009f18; CrashAllocateChannel@14002cf04; RootRemoveDeviceInterface@140006734; RootFileCreate@14002c380; InstanceWaitLockAcquire@140002bac; CrashLazyInitialize@14002d3f4
+[EXT] KeSetEvent  callers(23): 140023130; ChildInterruptDpc@140001420; ChDereferenceChannelInternal@140010c44; PipeCompleteIndication@140003c90; DirectInterfaceBufferCreatedSync@14000bc80; XPartPartitionsRemoveWorkerRoutine@14002ecb0; XPartPartitionsRemoveWorkerRoutine@14002ecb0; PipeIndicationWorkItemRoutine@1400048a0; ChOfferCacheCleanup@14002dcd8; ChmVersionResponse@1400128ec; DvpRemoveWorkQueueRunningDown@1400170ec; BusChGpadlCreated@140007930; ChmModifyChannelResponse@14002e140; BusChGpadlTorndown@140007960; VMBusDirectOfferWorkerRoutine@14000a240; ChpRemoveGpadlLocked@1400106a8; XPartCreatePartition@14002e2f4; XPartCreatePartition@14002e2f4; InstanceIoctlGpadlTorndown@1400026e0; VMBusDirectOfferStartInterface@140009f18; ChmAllOffersDelivered@140011fb8; ChmUnloadComplete@1400127cc; InstanceWaitLockRelease@140002bec
+[EXT] ExAcquireFastMutex  callers(34): 140023138; XPartDestroyInterrupt@14001381c; DirectInterfaceOpenChannel@14000c010; XPartInsertPartition@14002ec0c; ChTeardownGpadl@14000fc78; FreeEventFlag@140015088; XPartPartitionsRemoveWorkerRoutine@14002ecb0; ChCleanupGpadls@14000f8a8; ChClientOpenResult@1400118a4; ChDestroyChannelWorkItem@140010cec; ChmVersionResponse@1400128ec; ChClientCloseChannel@14001119c; XPartEnableInterrupt@1400139dc; ChClientOpenChannel@1400115d4; ChmGpadlTorndown@1400121d4; ChClientRescindChannel@1400119cc; ChpNotifyAndDestroyGpadlLocked@1400105ec; XPartCreateInterrupt@1400135ec; ChClientModifyChannel@14002de4c; ChpCreateGpadlFromNtmdl@14000fe78; ChClientOfferChannel@140011268; ChReferenceClientChannel@140011e80; InstancePdoReleaseHardware@140029aa0; ChGetSystemAddressForGpadl@14000fad8; XPartRemovePartition@1400142e4; InstanceIoctlOpenChannel@140002708; ClaimEventFlag@140015f28; ChpSendVersionRequest@140012b58; ChpSendVersionRequest@140012b58; InstanceSetProcessorAffinity@140003360; ChpGpadlCreatedLocked@1400103b8; ChmAllOffersDelivered@140011fb8; ChGpadlCreated@14000fbd8; ChmUnloadComplete@1400127cc
+[EXT] KeInitializeEvent  callers(32): 140023140; PipeEvtChannelSuspend@140004400; DriverEntry@14003003c; XPartUnloadChild@140016050; PncInit@14002f074; BusChCreateGpadlFromPfnList@14002cc60; VMBusRegisterOfferArrival@14000a480; ChCleanupGpadls@14000f8a8; InstanceInitializeNuma@1400294f4; DvRundownWorkQueue@14002f504; BusChTeardownGpadl@14002cd30; DirectInterfaceCreateRingBuffer@14000bd00; XPartInit@14002e94c; XPartInit@14002e94c; InstanceCloseChannel@140001d40; ChOfferCacheInit@14002dd60; BusChCreateGpadl@14002ca30; RootDeviceAdd@14002aa00; ChClientModifyChannel@14002de4c; InstanceIoctlCreateRingBuffer@140002290; XPartCreatePartition@14002e2f4; XPartCreatePartition@14002e2f4; XPartCreatePartition@14002e2f4; BusChCreateGpadlFromBuffer@14002cae0; XPartRemovePartition@1400142e4; ChpSendVersionRequest@140012b58; RootFileCreate@14002c380; ChInitializePartition@14002dbb8; ChInitializePartition@14002dbb8; ChInitializePartition@14002dbb8; InstanceContextInitAllocations@140001fac; BusChCreateGpadlFromNtmdl@14002cba0
+[EXT] KeWaitForSingleObject  callers(23): 140023148; PipeEvtChannelSuspend@140004400; XPartUnloadChild@140016050; BusChCreateGpadlFromPfnList@14002cc60; XPartPartitionsRemoveWorkerRoutine@14002ecb0; ChCleanupGpadls@14000f8a8; ChOfferCacheCleanup@14002dcd8; DvRundownWorkQueue@14002f504; DirectInterfaceCreateRingBuffer@14000bd00; BusChTeardownGpadl@14002cd30; InstanceCloseChannel@140001d40; VMBusUnregisterOfferArrival@14000a960; BusChCreateGpadl@14002ca30; ChClientModifyChannel@14002de4c; ChInitIOStarted@140011af4; XPartCreatePartition@14002e2f4; BusChCreateGpadlFromBuffer@14002cae0; XPartRemovePartition@1400142e4; ChLocalOfferRemoveThreadEntry@140010ee0; XPartReceiveMessageThread@140013f20; ChpSendVersionRequest@140012b58; InstanceWaitLockAcquire@140002bac; BusChCreateGpadlFromNtmdl@14002cba0
+[EXT] KeLeaveCriticalRegion  callers(26): 140023150; ChRegisterConnectResultNotificationCallback@14002e024; RootDeviceRegisterArrivalNotifications@14002b884; VMBusRegisterOfferArrival@14000a480; VMBusRegisterOfferArrival@14000a480; RootStartDeviceInterfaceByContext@1400068fc; RootDeviceSelfManagedIoSuspend@140006550; VMBusUnregisterOfferArrival@14000a960; CrashFreeChannel@14002d1ec; RootNotifyDeviceInterfaceArrival@14002be50; RootNotifyDeviceInterfaceArrival@14002be50; VMBusDirectOfferWorkerRoutine@14000a240; RootAddDeviceInterface@140005e68; RootAddDeviceInterface@140005e68; ChmTlConnectRequestResult@14002e264; RootOnDeviceInterfaceClose@140006680; VmChannelDeparture@140006ea8; RootFileCleanup@14002c2a0; VMBusDirectOfferStartInterface@140009f18; VMBusDirectOfferStartInterface@140009f18; CrashAllocateChannel@14002cf04; RootRemoveDeviceInterface@140006734; RootFileCreate@14002c380; CrashLazyInitialize@14002d3f4; InstanceWaitLockRelease@140002bec; RootRemoveDeviceInterfaceLockedAndUnlock@1400067ec
+[EXT] _vsnwprintf  callers(3): 140023158; RtlStringCchPrintfExW@1400034a8; RtlUnicodeStringPrintf@140003748
+[EXT] KeQueryNodeActiveAffinity  callers(2): 140023160; InstanceInitializeNuma@1400294f4
+[EXT] RtlCmDecodeMemIoResource  callers(2): 140023168; InstancePdoPrepareHardware@140029980
+[EXT] KeQueryMaximumProcessorCountEx  callers(6): 140023170; InstanceInitializeNuma@1400294f4; RootDevicePrepareHardwareChild@14002b510; RootDeviceReleaseHardwareChild@14002b950; XPartInit@14002e94c; RootDeviceAdd@14002aa00
+[EXT] RtlFreeUnicodeString  callers(3): 140023178; InstancePdoGetLocationStrings@140029840; InstancePdoGetLocationStrings@140029840
+[EXT] IoOpenDeviceRegistryKey  callers(2): 140023180; InstancePdoWritePipeInformation@140029c18
+[EXT] IoSetDevicePropertyData  callers(2): 140023188; InstanceSetProcessorAffinity@140003360
+[EXT] KeGetProcessorIndexFromNumber  callers(3): 140023190; InstanceInitializeNuma@1400294f4; InstanceSelectDefaultProcessorIndex@140003210
+[EXT] KeQueryHighestNodeNumber  callers(2): 140023198; InstanceInitializeNuma@1400294f4
+[EXT] RtlStringFromGUID  callers(3): 1400231a0; InstancePdoGetLocationStrings@140029840; InstancePdoGetLocationStrings@140029840
+[EXT] IofCompleteRequest  callers(9): 1400231a8; RootFileReadWritePreprocess@140007400; XPartPartitionsRemoveWorkerRoutine@14002ecb0; BusQueryFdoInterfaceIrpPreprocess@140007cc0; PipeCompleteIrpList@140003e2c; PipeCancelRoutine@140003ad0; RootFileRdmaIoctlPreprocess@140007330; InstancePdoReadWritePreprocess@140002fd0; VmBusQueryInterfaceIrpPreprocess@1400037f0
+[EXT] ZwSetValueKey  callers(4): 1400231b0; InstancePdoWritePipeInformation@140029c18; RootStartDeviceInterfaceByContext@1400068fc; RootStartDeviceInterfaceByContext@1400068fc
+[EXT] KeAcquireSpinLockRaiseToDpc  callers(28): 1400231b8; XPartDestroyInterrupt@14001381c; PipeEvtChannelSuspend@140004400; PipeEvtChannelOpened@140004030; XPartSendMessageCore@140014464; PipeCompleteIndication@140003c90; PipeWrite@140005cb0; PipeIndicationWorkItemRoutine@1400048a0; XPartDestroyp@1400138f0; PncCreatePartition@140015104; XPartCleanupMessages@14001352c; MicrosoftTelemetryAssertTriggeredWorker@14000d558; MicrosoftTelemetryAssertTriggeredWorker@14000d558; PipeRead@140004d60; UninitializeTelemetryAssertsKM@14000dd84; XPartSendMessageDpc@1400145b0; PipePollForIndications@1400049d0; XPartCreateInterrupt@1400135ec; XPartReceiveInterrupt@140001240; PipeCancelRoutine@140003ad0; PipeIndicatePackets@1400046fc; ChildCleanupPartition@140015ae0; PipeEvtChannelClosed@140003f00; PipeEvtChannelStarted@140004300; PipeTeardownGpaRange@14000535c; PipeSetupGpaRange@140004f98; PipeClose@140003b90; ChReceiveChannelInterrupt@1400013a0
+[EXT] ExUnblockOnAddressPushLockEx  callers(2): 1400231c0; PipeCompleteChannelHold@140003c44
+[EXT] RtlEqualUnicodeString  callers(8): 1400231c8; PipeParseFilename@14002a818; PipeParseFilename@14002a818; RootFileParseFilename@14002c870; RootFileParseFilename@14002c870; RootFileParseFilename@14002c870; RootFileParseFilename@14002c870; RootFileParseFilename@14002c870
+[EXT] ExQueueWorkItem  callers(2): 1400231d0; PipePollForIndicationsLocked@140004a18
+[EXT] KeReleaseSpinLock  callers(26): 1400231d8; XPartDestroyInterrupt@14001381c; PipeEvtChannelSuspend@140004400; PipeEvtChannelSuspend@140004400; PipeEvtChannelOpened@140004030; XPartSendMessageCore@140014464; PipeIndicationWorkItemRoutine@1400048a0; XPartDestroyp@1400138f0; PncCreatePartition@140015104; XPartCleanupMessages@14001352c; MicrosoftTelemetryAssertTriggeredWorker@14000d558; MicrosoftTelemetryAssertTriggeredWorker@14000d558; UninitializeTelemetryAssertsKM@14000dd84; XPartSendMessageDpc@1400145b0; PipePollForIndications@1400049d0; XPartCreateInterrupt@1400135ec; XPartReceiveInterrupt@140001240; PipeCancelRoutine@140003ad0; PipeIndicatePackets@1400046fc; PipeUnlockAndSendInterrupt@140005af0; PipeUnlockAndSendInterrupt@140005af0; ChildCleanupPartition@140015ae0; PipeEvtChannelClosed@140003f00; PipeEvtChannelStarted@140004300; PipeClose@140003b90; ChReceiveChannelInterrupt@1400013a0
+[EXT] RtlUnicodeStringToInteger  callers(3): 1400231e0; PipeParseFilename@14002a818; PipeParseFilename@14002a818
+[EXT] KeAcquireSpinLockAtDpcLevel  callers(3): 1400231e8; PipeEvtChannelSignalArrived@140004220; PipeUnlockAndSendInterrupt@140005af0
+[EXT] ExBlockOnAddressPushLock  callers(2): 1400231f0; PipeEvtChannelSuspend@140004400
+[EXT] KeReleaseSpinLockFromDpcLevel  callers(3): 1400231f8; PipeEvtChannelSignalArrived@140004220; PipeUnlockAndSendInterrupt@140005af0
+[EXT] MmMapLockedPagesSpecifyCache  callers(10): 140023200; PipeWrite@140005cb0; XPartVisMakeMdlHostVisible@1400160e8; PipeMapChainedMdl@140004964; PipeRead@140004d60; CrashMarkMdl@14000ae54; CrashAllocateBuffer@14002ce48; ChpCreateGpadlFromNtmdl@14000fe78; ChGetSystemAddressForGpadl@14000fad8; PkpDoubleMapBuffer@140016f14
+[EXT] IoReleaseCancelSpinLock  callers(2): 140023208; PipeCancelRoutine@140003ad0
+[EXT] RtlCompareUnicodeString  callers(2): 140023210; RootDeviceFindDeviceInterfaceLocked@1400063ac
+[EXT] KeQueryMaximumGroupCount  callers(2): 140023218; RootFilterAddResourceRequirements@14002bb40
+[EXT] ExRegisterCallback  callers(2): 140023220; RootDeviceAdd@14002aa00
+[EXT] ExAcquireFastMutexUnsafe  callers(21): 140023228; ChRegisterConnectResultNotificationCallback@14002e024; RootDeviceRegisterArrivalNotifications@14002b884; VMBusRegisterOfferArrival@14000a480; RootStartDeviceInterfaceByContext@1400068fc; RootDeviceSelfManagedIoSuspend@140006550; VMBusUnregisterOfferArrival@14000a960; CrashFreeChannel@14002d1ec; RootNotifyDeviceInterfaceArrival@14002be50; VMBusDirectOfferWorkerRoutine@14000a240; RootAddDeviceInterface@140005e68; RootAddDeviceInterface@140005e68; ChmTlConnectRequestResult@14002e264; RootOnDeviceInterfaceClose@140006680; VmChannelDeparture@140006ea8; RootFileCleanup@14002c2a0; VMBusDirectOfferStartInterface@140009f18; CrashAllocateChannel@14002cf04; RootRemoveDeviceInterface@140006734; RootFileCreate@14002c380; CrashLazyInitialize@14002d3f4
+[EXT] HvlUnregisterInterruptCallback  callers(2): 140023230; RootDeviceReleaseHardwareChild@14002b950
+[EXT] ExCreateCallback  callers(2): 140023238; RootDeviceAdd@14002aa00
+[EXT] IoOpenDeviceInterfaceRegistryKey  callers(2): 140023240; RootStartDeviceInterfaceByContext@1400068fc
+[EXT] IoGetDeviceObjectPointer  callers(2): 140023248; VmChannelArrival@140006bc8
+[EXT] KeQueryGroupAffinity  callers(2): 140023250; RootFilterAddResourceRequirements@14002bb40
+[EXT] HvlRegisterInterruptCallback  callers(2): 140023258; RootDevicePrepareHardwareChild@14002b510
+[EXT] ExReleaseFastMutexUnsafe  callers(25): 140023260; ChRegisterConnectResultNotificationCallback@14002e024; RootDeviceRegisterArrivalNotifications@14002b884; VMBusRegisterOfferArrival@14000a480; VMBusRegisterOfferArrival@14000a480; RootStartDeviceInterfaceByContext@1400068fc; RootDeviceSelfManagedIoSuspend@140006550; VMBusUnregisterOfferArrival@14000a960; CrashFreeChannel@14002d1ec; RootNotifyDeviceInterfaceArrival@14002be50; RootNotifyDeviceInterfaceArrival@14002be50; VMBusDirectOfferWorkerRoutine@14000a240; RootAddDeviceInterface@140005e68; RootAddDeviceInterface@140005e68; ChmTlConnectRequestResult@14002e264; RootOnDeviceInterfaceClose@140006680; VmChannelDeparture@140006ea8; RootFileCleanup@14002c2a0; VMBusDirectOfferStartInterface@140009f18; VMBusDirectOfferStartInterface@140009f18; CrashAllocateChannel@14002cf04; RootRemoveDeviceInterface@140006734; RootFileCreate@14002c380; CrashLazyInitialize@14002d3f4; RootRemoveDeviceInterfaceLockedAndUnlock@1400067ec
+[EXT] RtlGUIDFromString  callers(2): 140023268; RootFileCreate@14002c380
+[EXT] IoGetDmaAdapter  callers(2): 140023270; BusPdoGetDmaAdapter@14002cdb0
+[EXT] KeGetCurrentIrql  callers(6): 140023278; BusChCreateGpadlFromPfnList@14002cc60; BusChSendInterrupt@140001120; MicrosoftTelemetryAssertTriggeredWorker@14000d558; MicrosoftTelemetryAssertTriggeredWorker@14000d558; MicrosoftTelemetryAssertTriggeredWorker@14000d558
+[EXT] ExAllocatePool2  callers(34): 140023280; InitializeTelemetryAssertsKMWorkerInternal@14000d444; InstancePdoGetLocationStrings@140029840; DirectOfferAllocateAndInitialize@14000c440; XPartAllocateSendMessage@140013488; VMBusRegisterOfferArrival@14000a480; InstanceInitializeNuma@1400294f4; InstanceInitializeNuma@1400294f4; XPartRelIdReallocateTable@140014118; XPartInit@14002e94c; MicrosoftTelemetryAssertTriggeredWorker@14000d558; ChpCreateGpaRanges@14000fd94; GpadlTableAllocateRoutine@140012d80; ChildCreateParentPartition@14002f1b0; CrashSetupHypercallBuffers@14000b9c0; CrashSetupHypercallBuffers@14000b9c0; XPartCreateInterrupt@1400135ec; RootDeviceAdd@14002aa00; RootDeviceAdd@14002aa00; AwpInitializeQueues@140027240; ChpCreateGpadlFromNtmdl@14000fe78; RootAddDeviceInterface@140005e68; XPartCreatePartition@14002e2f4; XPartCreatePartition@14002e2f4; CrashAllocateChannel@14002cf04; CrashAllocateChannel@14002cf04; DvpReallocateTable@14000cf44; BusChCreateAwWorkItem@140007740; ChpSendEstablishGpadlPacket@140010760; PipeSetupGpaRange@140004f98; ChpAllocateChannelOffer@140010f88; PipeCreate@14002a7a0; CrashLazyInitialize@14002d3f4; CrashLazyInitialize@14002d3f4
+[EXT] RtlCopyUnicodeString  callers(3): 140023288; BusChGetVmName@1400078a0; FxDriverEntryWorker@14000c7e4
+[EXT] MmAllocatePagesForMdlEx  callers(3): 140023290; ChCreateGpadl@14000f988; CrashAllocateBuffer@14002ce48
+[EXT] MmBuildMdlForNonPagedPool  callers(3): 1400232a0; CrashSetupHypercallBuffers@14000b9c0; ChpCreateGpadlFromNtmdl@14000fe78
+[EXT] IoAllocateMdl  callers(6): 1400232a8; ChCreateGpadlFromBuffer@14002d9bc; ChpCreateGpadlFromNtmdl@14000fe78; ChCreateGpadlFromPfnList@14002dab0; PkpDoubleMapBuffer@140016f14; CrashAllocateChannel@14002cf04
+[EXT] MmMapMemoryDumpMdlEx  callers(3): 1400232b0; MvmUnmapPage@14000bc38; MvmMapPage@14000bb5c
+[EXT] DbgBreakPointWithStatus  callers(2): 1400232b8; MvmStall@14000bbec
+[EXT] MmUnmapIoSpace  callers(2): 1400232c0; MvmUnmapPage@14000bc38
+[EXT] MmGetPhysicalAddress  callers(7): 1400232c8; ChpSendVersionRequest@140012b58; ChpSendVersionRequest@140012b58; ChpSendVersionRequest@140012b58; CrashLazyInitialize@14002d3f4; CrashLazyInitialize@14002d3f4; CrashLazyInitialize@14002d3f4
+[EXT] PoSetHiberRange  callers(7): 1400232d0; CrashMarkMdl@14000ae54; CrashMarkMdl@14000ae54; CrashMarkMemoryForHibernate@14000af00; CrashMarkMemoryForHibernate@14000af00; CrashMarkMemoryForHibernate@14000af00; CrashMarkMemoryForHibernate@14000af00
+[EXT] MmAllocateMappingAddress  callers(3): 1400232d8; CrashSetupHypercallBuffers@14000b9c0; CrashLazyInitialize@14002d3f4
+[EXT] IoFreeMdl  callers(8): 1400232e8; PkpFreeDoubleMappedBuffer@14001704c; ChpMakeGpadlHostInvisible@140010568; ChCreateGpadlFromBuffer@14002d9bc; CrashFreeChannel@14002d1ec; ChCreateGpadlFromPfnList@14002dab0; ChpDestroyGpadlLocked@1400102e4; PkpDoubleMapBuffer@140016f14
+[EXT] MmMapIoSpaceEx  callers(2): 1400232f0; MvmMapPage@14000bb5c
+[EXT] KdPollBreakIn  callers(2): 1400232f8; MvmStall@14000bbec
+[EXT] MmFreeMappingAddress  callers(3): 140023300; CrashUninitialize@14002d644; CrashUninitialize@14002d644
+[EXT] MmFreePagesFromMdl  callers(4): 140023308; CrashFreeBuffer@14002d168; ChCreateGpadl@14000f988; ChpDestroyGpadlLocked@1400102e4
+[EXT] MmUnmapLockedPages  callers(6): 140023310; PkpFreeDoubleMappedBuffer@14001704c; CrashFreeBuffer@14002d168; ChpMakeGpadlHostInvisible@140010568; ChCreateGpadl@14000f988; ChpDestroyGpadlLocked@1400102e4
+[EXT] RtlRunOnceExecuteOnce  callers(2): 140023318; RootDeviceAdd@14002aa00
+[EXT] ExInitializeRundownProtection  callers(3): 140023320; AwInitializeSingleQueue@140027008; XPartCreateInterrupt@1400135ec
+[EXT] ExWaitForRundownProtectionRelease  callers(4): 140023328; XPartDisableInterruptCallbacks@1400139a4; AwRundownSingleQueue@1400271fc; XPartCreateInterrupt@1400135ec
+[EXT] DbgPrintEx  callers(9): 140023330; FxStubInitTypes@14000cc20; FxStubInitTypes@14000cc20; FxStubBindClasses@14000c9a4; FxStubBindClasses@14000c9a4; FxStubBindClasses@14000c9a4; FxStubBindClasses@14000c9a4; FxStubUnbindClasses@14000cb04; FxDriverEntryWorker@14000c7e4
+[EXT] IoConnectInterrupt  callers(2): 140023338; IoIntConnectInterruptEx@14002d830
+[EXT] KeBugCheckEx  callers(3): 140023340; IoIntDisconnectInterruptEx@14002d8c0; ChmAllOffersDelivered@140011fb8
+[EXT] IoDisconnectInterrupt  callers(2): 140023348; IoIntDisconnectInterruptEx@14002d8c0
+[EXT] KeQueryActiveProcessors  callers(2): 140023350; IoIntGetAffinityInterrupt@14000ccf0
+[EXT] KeSetSystemGroupAffinityThread  callers(6): 140023358; ChildReleaseInterruptResources@140015db0; AwWorkerThread@140001710; XPartReceiveMessageThread@140013f20; ChildConfigureSynic@140015b60; ChildConfigureSynic@140015b60
+[EXT] ObfDereferenceObject  callers(7): 140023360; XPartPartitionsRemoveWorkerRoutine@14002ecb0; ChOfferCacheCleanup@14002dcd8; RootNotifyDeviceInterfaceArrival@14002be50; XPartCreatePartition@14002e2f4; AwWorkerThread@140001710; RootRemoveDeviceInterfaceLockedAndUnlock@1400067ec
+[EXT] KeInitializeQueue  callers(2): 140023368; AwInitializeSingleQueue@140027008
+[EXT] KeRemoveQueue  callers(2): 140023370; AwWorkerThread@140001710
+[EXT] KeQueryActiveGroupCount  callers(2): 140023378; XPartPncPreInterruptsDisabledChild@14002f434
+[EXT] KeSetTargetProcessorDpcEx  callers(2): 140023380; ChildResumeMessages@140015ed0
+[EXT] HvlSchedulerAssistAcknowledgeEvents  callers(2): 140023388; PncScanEventFlagsCore@140015670
+[EXT] KfRaiseIrql  callers(3): 140023390; ChildReleaseInterruptResources@140015db0; PncPullMessage@1400153e0
+[EXT] HvlIsSchedulerAssistAvailable  callers(2): 140023398; PncInit@14002f074
+[EXT] KeLowerIrql  callers(3): 1400233a0; ChildReleaseInterruptResources@140015db0; PncPullMessage@1400153e0
+[EXT] HvlPerformEndOfInterrupt  callers(2): 1400233a8; XPartEnlightenedIsr@140001350
+[EXT] RtlNotifyFeatureUsage  callers(2): 1400233b0; wil_details_FeatureReporting_ReportUsageToServiceDirect@140014ba8
+[EXT] ZwOpenKey  callers(2): 1400233b8; XPartGetAllowedDevicesWhenIsolatedValue@140013aa4
+[EXT] KeFlushQueuedDpcs  callers(4): 1400233c0; XPartFlush@14002e808; XPartRelIdReallocateTable@140014118; ChildReleaseInterruptResources@140015db0
+[EXT] IoQueueWorkItem  callers(2): 1400233c8; XPartDestroyp@1400138f0
+[EXT] ZwQueryValueKey  callers(2): 1400233d0; XPartGetAllowedDevicesWhenIsolatedValue@140013aa4
+[EXT] KeCancelTimer  callers(2): 1400233d8; XPartFlush@14002e808
+[EXT] KeRevertToUserGroupAffinityThread  callers(5): 1400233e0; ChildReleaseInterruptResources@140015db0; XPartReceiveMessageThread@140013f20; ChildConfigureSynic@140015b60; ChildConfigureSynic@140015b60
+[EXT] KeGetProcessorNumberFromIndex  callers(6): 1400233e8; AwInitializeSingleQueue@140027008; ChildReleaseInterruptResources@140015db0; ChildResumeMessages@140015ed0; AwWorkerThread@140001710; ChildConfigureSynic@140015b60
+[EXT] KeInitializeTimer  callers(2): 1400233f0; XPartInit@14002e94c
+[EXT] ExReInitializeRundownProtection  callers(2): 1400233f8; ChRegisterIsr@140012fe8
+[EXT] KeSetTimer  callers(3): 140023400; XPartPendPartitionMessage@140013c44; XPartSendMessageDpc@1400145b0
+[EXT] ExRundownCompleted  callers(3): 140023408; XPartDisableInterruptCallbacks@1400139a4; XPartCreateInterrupt@1400135ec
+[EXT] KeInitializeDpc  callers(4): 140023410; XPartInit@14002e94c; ChpAllocateChannelOffer@140010f88; XPartPncPostInterruptsEnabledChild@140015fcc
+[EXT] KeInsertQueueDpc  callers(4): 140023418; ChildResumeMessages@140015ed0; XPartEnlightenedIsr@140001350; ChRegisterIsr@140012fe8
+[EXT] KeResetEvent  callers(2): 140023420; ChmUnloadComplete@1400127cc
+[EXT] IoFreeWorkItem  callers(3): 140023428; XPartFlush@14002e808; ChDestroyPartition@140010e44
+[EXT] ObReferenceObjectByHandle  callers(3): 140023430; ChOfferCacheInit@14002dd60; XPartCreatePartition@14002e2f4
+[EXT] PsCreateSystemThread  callers(3): 140023440; ChOfferCacheInit@14002dd60; XPartCreatePartition@14002e2f4
+[EXT] IoAllocateWorkItem  callers(3): 140023448; XPartInit@14002e94c; ChInitializePartition@14002dbb8
+[EXT] MmProbeAndLockPages  callers(3): 140023450; ChCreateGpadlFromBuffer@14002d9bc; PkpDoubleMapBuffer@140016f14
+[EXT] MmUnlockPages  callers(6): 140023458; PkpFreeDoubleMappedBuffer@14001704c; ChCreateGpadlFromBuffer@14002d9bc; ChpNotifyAndDestroyGpadlLocked@1400105ec; ChpDestroyGpadlLocked@1400102e4; PkpDoubleMapBuffer@140016f14
+[EXT] __C_specific_handler  callers(2): 140023460; __C_specific_handler@1400015b6
+[EXT] KeInitializeSpinLock  callers(2): 140023468; InitializeTelemetryAssertsKMWorkerInternal@14000d444
+[EXT] KeQueryTimeIncrement  callers(3): 140023470; MicrosoftTelemetryAssertTriggeredWorker@14000d558; MicrosoftTelemetryAssertTriggeredWorker@14000d558
+[EXT] RtlInitAnsiString  callers(2): 140023478; InitializeTelemetryAssertsKMByDriverObject@14000d340
+[EXT] RtlUnicodeStringToAnsiString  callers(2): 140023480; InitializeTelemetryAssertsKMByDriverObject@14000d340
+[EXT] EtwWriteTransfer  callers(3): 140023488; _tlgWriteTransfer_EtwWriteTransfer@140001068; McGenEventWrite_EtwWriteTransfer@140012df4
+[EXT] EtwSetInformation  callers(2): 140023490; TraceLoggingRegisterEx_EtwRegister_EtwSetInformation@14002d90c
+[EXT] RtlFreeAnsiString  callers(2): 140023498; InitializeTelemetryAssertsKMByDriverObject@14000d340
+[EXT] IoQueryFullDriverPath  callers(2): 1400234a0; InitializeTelemetryAssertsKMByDriverObject@14000d340
+[EXT] RtlEnumerateGenericTableWithoutSplayingAvl  callers(2): 1400234a8; DvGetNextHandleEntry@14000cde0
+[EXT] RtlLookupElementGenericTableAvl  callers(3): 1400234b0; DvGetNextHandleEntry@14000cde0; DvLookupHandleEntry@14000cec0
+[EXT] RtlDeleteElementGenericTableAvl  callers(2): 1400234b8; DvFreeHandleEntry@14000cd94
+[EXT] RtlInitializeGenericTableAvl  callers(2): 1400234c0; ChInitializePartition@14002dbb8
+[EXT] ZwSetInformationThread  callers(2): 1400234c8; AwInitializeSingleQueue@140027008
+[EXT] KeInsertQueue  callers(2): 1400234d0; AwQueueWorkItem@140001698
+[EXT] ZwQuerySystemInformation  callers(2): 1400234d8; InstanceInitializeNuma@1400294f4
+[EXT] DbgkWerCaptureLiveKernelDump  callers(3): 1400234e0; BusChSendInterrupt@140001120; MicrosoftTelemetryAssertTriggeredWorker@14000d558
+[EXT] KeStallExecutionProcessor  callers(2): 140023000; MvmStall@14000bbec
+[EXT] VmbChannelInitSetFlags  callers(2): 1400235b8; PipeAccept@14002a600
+[EXT] VmbChannelInitSetStateChangeCallbacks  callers(2): 1400235c0; PipeStartChannel@14000527c
+[EXT] VmbClientChannelInitSetTargetFile  callers(2): 1400235c8; PipeAccept@14002a600
+[EXT] VmbChannelCleanup  callers(2): 1400235d0; PipeClose@140003b90
+[EXT] VmbChannelSetPointer  callers(2): 1400235d8; PipeStartChannel@14000527c
+[EXT] VmbChannelInitSuppressQueueManagement  callers(2): 1400235e0; PipeStartChannel@14000527c
+[EXT] VmbChannelInitSetFriendlyName  callers(2): 1400235e8; PipeAccept@14002a600
+[EXT] VmbChannelEnable  callers(3): 1400235f0; InstancePdoSelfManagedIORestart@140003060; PipeStartChannel@14000527c
+[EXT] VmbChannelSendInterrupt  callers(5): 1400235f8; PipeEvtChannelSignalArrived@140004220; PipeUnlockAndSendInterrupt@140005af0; PipeUnlockAndSendInterrupt@140005af0; PipeEvtChannelStarted@140004300
+[EXT] VmbChannelAllocate  callers(2): 140023600; PipeAccept@14002a600
+[EXT] VmbChannelGetRingBuffer  callers(2): 140023608; PipeEvtChannelOpened@140004030
+[EXT] VmbClientChannelInitSetRingBufferPageCount  callers(2): 140023618; PipeAccept@14002a600
+[EXT] VmbChannelGetPointer  callers(6): 140023730; PipeEvtChannelSuspend@140004400; PipeEvtChannelOpened@140004030; PipeEvtChannelSignalArrived@140004220; PipeEvtChannelClosed@140003f00; PipeEvtChannelStarted@140004300
+[EXT] VmbChannelGetOfferData  callers(2): 140023738; PipeEvtChannelOpened@140004030
+[EXT] VmbChannelDisable  callers(3): 140023740; InstancePdoSelfManagedIOSuspend@140003100; PipeClose@140003b90
+[EXT] VmbChannelGetClientStatsBuffer  callers(2): 140023750; PipeStartChannel@14000527c
+[EXT] WinHvGetSintMessage2  callers(3): 140023768; ChildConfigureSynic@140015b60; ChildConfigureSynic@140015b60
+[EXT] WinHvAllocateOverlayPages  callers(2): 140023770; ChildAllocateMonitorPages@1400159ac
+[EXT] WinHvGetSintEventFlags  callers(2): 140023778; ChildConfigureSynic@140015b60
+[EXT] WinHvFreeOverlayPages  callers(2): 140023780; ChildFreeMonitorPages@140015d68
+[EXT] WinHvSetSint2  callers(3): 140023788; XPartPncPreInterruptsDisabledChild@14002f434; ChildConfigureSynic@140015b60
+[EXT] WinHvModifySparseGpaPageHostVisibility  callers(2): 140023790; XPartVisMakeMdlHostVisible@1400160e8
+[EXT] WinHvSetEndOfMessage2  callers(2): 140023798; PncPullMessage@1400153e0
+[EXT] WinHvGetSintEventFlags2  callers(2): 1400237a0; PncScanEventFlagsCore@140015670
+[EXT] WinHvNtProcessorToVpIndex  callers(2): 1400237a8; PncProcessorIndexToVpIndex@1400153b0
+[EXT] WinHvSignalEvent  callers(2): 1400237b0; BusChSendInterrupt@140001120
+[EXT] WinHvReconnectSynic  callers(2): 1400237b8; RootDeviceSelfManagedIoRestart@140006430
+[EXT] WinHvPostMessage2  callers(2): 1400237c0; PncSendMessage@1400157f0
+[EXT] HvSocketProviderStart  callers(2): 140023040; RootSetupHvSocketPartition@14002bffc
+[EXT] HvSocketFillInterface  callers(2): 140023048; RootSetupHvSocketPartition@14002bffc
+[EXT] HvSocketProviderStop  callers(2): 140023050; PowerDeviceCleanup@140029ce0
+[EXT] WdfVersionBind  callers(2): 140023010; FxDriverEntryWorker@14000c7e4
+[EXT] WdfVersionUnbind  callers(2): 140023018; FxStubDriverUnloadCommon@14000c770
+[EXT] WdfLdrQueryInterface  callers(2): 140023020; FxDriverEntryWorker@14000c7e4
+[EXT] WdfVersionBindClass  callers(2): 140023028; FxStubBindClasses@14000c9a4
+[EXT] WdfVersionUnbindClass  callers(2): 140023030; FxStubUnbindClasses@14000cb04

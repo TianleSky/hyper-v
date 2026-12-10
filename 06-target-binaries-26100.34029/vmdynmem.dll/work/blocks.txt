@@ -1,0 +1,9 @@
+180000000 - 180000fff	Headers	init=true
+180001000 - 180038fff	.text	init=true
+180039000 - 180039fff	fothk	init=true
+18003a000 - 18004dfff	.rdata	init=true
+18004e000 - 18005949f	.data	init=true
+18005a000 - 18005cfff	.pdata	init=true
+18005d000 - 180060fff	.rsrc	init=true
+180061000 - 180061fff	.reloc	init=true
+ff00000000 - ff0000184f	tdb	init=true

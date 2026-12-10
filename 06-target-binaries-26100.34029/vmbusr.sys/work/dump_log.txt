@@ -1,0 +1,65 @@
+INFO  Using log config file: jar:file:/D:/Tools/AI/Msrc/lab/tools/re-suite/ghidra-home/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (784 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (2080 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\vmbusr.sys\work
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\vmbusr.sys\ghidra-proj\HVEntry (HeadlessAnalyzer)  
+INFO  Opening project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\vmbusr.sys\ghidra-proj\HVEntry (HeadlessProject)  
+INFO  REPORT: Processing project file: /vmbusr.sys (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DumpEntry.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\vmbusr.sys\work\DumpEntry.java (HeadlessAnalyzer)  
+INFO  DumpEntry.java> === Program: vmbusr.sys  ImageBase: 140000000 (GhidraScript)  
+INFO  DumpEntry.java> === Metadata: {Program Name=vmbusr.sys, Language ID=x86:LE:64:default (4.9), Compiler ID=windows, Processor=x86, Endian=Little, Address Size=64, Minimum Address=140000000, Maximum Address=ff0000184f, # of Bytes=333144, # of Memory Blocks=15, # of Instructions=51259, # of Defined Data=5237, # of Functions=1020, # of Symbols=7335, # of Data Types=163, # of Data Type Categories=14, Analyzed=true, Compiler=visualstudio:unknown, Created With Ghidra Version=12.1.4, Date Created=Thu Dec 10 02:15:26 CST 2026, Executable Format=Portable Executable (PE), Executable Location=/D:/Tools/AI/Msrc/hyper-v/06-target-binaries-26100.34029/vmbusr.sys/vmbusr.sys, Executable MD5=81ef32834361ed0c823df9643edb439a, Executable SHA256=46063832b5ff2451a7e5e8b1452cb16eeaffa4246ff52cc90a7c0fb6f87e02ba, FSRL=file:///D:/Tools/AI/Msrc/hyper-v/06-target-binaries-26100.34029/vmbusr.sys/vmbusr.sys?MD5=81ef32834361ed0c823df9643edb439a, PDB Age=1, PDB File=vmbusr.pdb, PDB GUID=118004ec-a31a-b25f-25d6-449f4f97604b, PDB Loaded=true, PDB Version=RSDS, PE Property[CompanyName]=Microsoft Corporation, PE Property[FileDescription]=Microsoft Hyper-V Virtual Machine Bus Root Driver, PE Property[FileVersion]=10.0.26100.34029 (WinBuild.160101.0800), PE Property[InternalName]=vmbusr.sys, PE Property[LegalCopyright]=© Microsoft Corporation. All rights reserved., PE Property[OriginalFilename]=vmbusr.sys, PE Property[ProductName]=Microsoft® Windows® Operating System, PE Property[ProductVersion]=10.0.26100.34029, PE Property[Translation]=4b00409, Preferred Root Namespace Category=, RTTI Found=false, Relocatable=true, SectionAlignment=4096, Should Ask To Analyze=false} (GhidraScript)  
+INFO  DumpEntry.java> [STAT] total_functions=799 named=799 (GhidraScript)  
+INFO  DumpEntry.java> [PE-EP] 140015da0  entry (GhidraScript)  
+INFO  DumpEntry.java> [IMPORTS] external functions known: 0 (GhidraScript)  
+INFO  DumpEntry.java> [TABLE] @ 0x1400280e0  (16 slots) (GhidraScript)  
+INFO  DumpEntry.java>     slot 1400280e0 (.data, PipeInterface) -> PipeCreate @ 0x140048c20 (GhidraScript)  
+INFO  DumpEntry.java>     slot 1400280e8 (.data) -> PipeDestroy @ 0x1400109d0 (GhidraScript)  
+INFO  DumpEntry.java>     slot 1400280f0 (.data) -> PipeSetContext @ 0x140038ad0 (GhidraScript)  
+INFO  DumpEntry.java>     slot 1400280f8 (.data) -> PipeSetIndicateMode @ 0x140038ae0 (GhidraScript)  
+INFO  DumpEntry.java>     slot 140028100 (.data) -> PipeSetStateChangeCallbacks @ 0x140048ea0 (GhidraScript)  
+INFO  DumpEntry.java>     slot 140028108 (.data) -> PipePollForIndications @ 0x140006ba0 (GhidraScript)  
+INFO  DumpEntry.java>     slot 140028110 (.data) -> PipeRead @ 0x140001db0 (GhidraScript)  
+INFO  DumpEntry.java>     slot 140028118 (.data) -> PipeWrite @ 0x140003520 (GhidraScript)  
+INFO  DumpEntry.java>     slot 140028120 (.data) -> PipeCompleteIndication @ 0x140004a90 (GhidraScript)  
+INFO  DumpEntry.java>     slot 140028128 (.data) -> PipeAccept @ 0x140038740 (GhidraScript)  
+INFO  DumpEntry.java>     slot 140028130 (.data) -> PipeClose @ 0x140007440 (GhidraScript)  
+INFO  DumpEntry.java>     slot 140028138 (.data) -> PipeOffer @ 0x140046d50 (GhidraScript)  
+INFO  DumpEntry.java>     slot 140028140 (.data) -> PipeConnect @ 0x140007630 (GhidraScript)  
+INFO  DumpEntry.java>     slot 140028148 (.data) -> PipePause @ 0x140038a70 (GhidraScript)  
+INFO  DumpEntry.java>     slot 140028150 (.data) -> PipeResume @ 0x140038aa0 (GhidraScript)  
+INFO  DumpEntry.java>     slot 140028158 (.data, handler) -> gsl::details::default_terminate_handler @ 0x14001ae40 (GhidraScript)  
+INFO  DumpEntry.java> [DONE] callback tables written (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /vmbusr.sys (HeadlessAnalyzer)  

@@ -1,0 +1,62 @@
+--- InpParseGpaDirectPacket @ 140008cf0
+    [DATA] at 140022804 in ?
+    [UNCONDITIONAL_CALL] at 140027975 in InChangeClientContextSize@1400277e8
+--- InCompletePacket @ 140003ea0
+    [DATA] at 140022330 in ?
+    [DATA] at 14001e960 in ?
+    [DATA] at 14001e970 in ?
+    [DATA] at 14001e984 in ?
+    [UNCONDITIONAL_CALL] at 140004c10 in VmbChannelPacketComplete@140004c00
+--- PkInitializeRingBuffer @ 14001a0f0
+    [DATA] at 140023524 in ?
+    [UNCONDITIONAL_CALL] at 14000c745 in KmclpClientOpenChannel@14000c3dc
+    [UNCONDITIONAL_CALL] at 14002ab26 in KmclpServerOpenChannel@14002a8f4
+--- InpPreprocessCompletionPacketLocked @ 140007d50
+    [DATA] at 140022744 in ?
+    [UNCONDITIONAL_CALL] at 140002808 in InpFillQueue@140002690
+--- InpBuildDataPacket @ 14001341c
+    [DATA] at 140022df8 in ?
+    [UNCONDITIONAL_CALL] at 140027ad0 in InRestorePacket@140027a54
+--- KmclpServerOpenChannel @ 14002a8f4
+    [DATA] at 1400238d8 in ?
+    [UNCONDITIONAL_CALL] at 14002a893 in KmclpServerOfferChannel@14002a1e4
+    [UNCONDITIONAL_CALL] at 14000bb3e in KmclpWaitForActionWorkerRoutine@14000b7e0
+--- InpFillAndProcessQueue @ 140002140
+    [DATA] at 1400221a4 in ?
+    [DATA] at 14001e678 in ?
+    [DATA] at 14001e6bc in ?
+    [DATA] at 14001e6d8 in ?
+    [DATA] at 14001e6ec in ?
+    [DATA] at 14001e708 in ?
+    [DATA] at 14001e720 in ?
+    [DATA] at 14001e73c in ?
+    [DATA] at 14001e754 in ?
+    [DATA] at 14001e76c in ?
+    [UNCONDITIONAL_CALL] at 1400019a2 in InInterruptArrived@140001530
+    [UNCONDITIONAL_CALL] at 14000209f in InpRunQueueAtDpcLevel@140001c80
+--- InpRunQueueAtDpcLevel @ 140001c80
+    [DATA] at 140022120 in ?
+    [DATA] at 14001e59c in ?
+    [DATA] at 14001e5b0 in ?
+    [DATA] at 14001e5c4 in ?
+    [DATA] at 14001e5dc in ?
+    [DATA] at 14001e5f0 in ?
+    [DATA] at 14001e608 in ?
+    [DATA] at 14001e618 in ?
+    [DATA] at 14001e630 in ?
+    [DATA] at 14001e640 in ?
+    [DATA] at 14001e658 in ?
+    [UNCONDITIONAL_CALL] at 140001b58 in InpProcessingDpcRoutine@140001ad0
+--- OutCompletePacketToClient @ 1400092f0
+    [DATA] at 1400228a0 in ?
+    [UNCONDITIONAL_CALL] at 140014714 in OutCancelPacket@140014670
+    [UNCONDITIONAL_CALL] at 140012dd2 in InPurgeCompletions@140012d88
+    [UNCONDITIONAL_CALL] at 1400154d1 in OutpCompletePacketListToClient@14001548c
+--- InpMapPacketMdlComplete @ 1400135b0
+    [DATA] at 140022e34 in ?
+    [DATA] at 14002f0f0 in ?
+    [DATA] at 1400090df in VmbChannelPacketGetExternalData@140009020
+--- InpUnmapPacketMdl @ 140009450
+    [DATA] at 1400228d0 in ?
+    [UNCONDITIONAL_CALL] at 140013746 in InpProcessCompletedDeferredPackets@1400136f0
+    [UNCONDITIONAL_CALL] at 140012e49 in InPurgeQueue@140012dfc

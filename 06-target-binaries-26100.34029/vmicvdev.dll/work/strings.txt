@@ -1,0 +1,1794 @@
+0x000004d [A] !This program cannot be run in DOS mode.
+0x00000f0 [A] Rich,QE
+0x0000208 [A] .text
+0x000022f [A] `fothk
+0x0000257 [A] `.rdata
+0x000027f [A] @.data
+0x00002a8 [A] .pdata
+0x00002cf [A] @.rsrc
+0x00002f7 [A] @.reloc
+0x00010a3 [A] L$0H3
+0x00011f5 [A] L$HH3
+0x00014c4 [A] @USVWAVH
+0x000157a [A] fA9<@u
+0x00015f4 [A] fA9<@u
+0x00016af [A] fA9<@u
+0x00017c9 [A] A^_^[]
+0x00017d8 [A] @USVWAWH
+0x0001888 [A] f9<Bu
+0x0001901 [A] f9<Bu
+0x00019bb [A] f9<Bu
+0x0001ac2 [A] A__^[]
+0x0001e0f [A] s8VLH
+0x0001fe4 [A] |$ AVH
+0x000218a [A] VWAVH
+0x00022a2 [A] @A^_^
+0x000282b [A] SVWAVH
+0x000287c [A] 8A^_^[
+0x000289b [A] WAVAWH
+0x00028b4 [A] \$8H;
+0x00028e6 [A] A_A^_
+0x0002d28 [A] @SVWH
+0x0002dfd [A] ntelA
+0x0002e04 [A] ineID
+0x00032df [A] WAVAWH
+0x0003331 [A] 0A_A^_
+0x00035c2 [A] \$ UVWATAVH
+0x0003625 [A] fD9$Hu
+0x000366a [A] D$XD9d$P}PH
+0x00036bb [A] A^A\_^]
+0x0003a5a [A] \$ UVWATAUAVAWH
+0x0003b01 [A] fD9)H
+0x0003be3 [A] D9l$(|
+0x0003bf9 [A] D$,D8-
+0x0003c3b [A] tyD8-
+0x0003c68 [A] D8-qY
+0x0003cee [A] \$ UVWATAUAVAWH
+0x0003d9d [A] fD9)H
+0x0003e84 [A] D9l$(|
+0x0003ede [A] t}D8-
+0x0003f64 [A] D8-UV
+0x0003fcc [A] @USVWATAVAWH
+0x0004082 [A] fD9!H
+0x0004164 [A] D9d$(
+0x000416f [A] D8%:T
+0x00041ae [A] tyD8%)T
+0x0004268 [A] A_A^A\_^[]
+0x000428c [A] @SUVWATAUAVAW
+0x0004385 [A] A_A^A]A\_^][
+0x000443c [A] t:fA9(t4H
+0x000444b [A] fA9,@u
+0x0004522 [A] \$ UVWH
+0x0004584 [A] @SUVWATAVAWH
+0x00046a4 [A] 0A_A^A\_^][
+0x00046c5 [A] UVWATAUAVAWH
+0x0004707 [A] H9P s
+0x000473f [A] vb'vb'v
+0x00047da [A] PA_A^A]A\_^]
+0x0004829 [A] L$(H3
+0x0004853 [A] t$ WH
+0x0005061 [A] p AWH
+0x00053de [A] VWAVH
+0x0005478 [A]  A^_^
+0x0005731 [A] UVWAVAWH
+0x00059f3 [A] D$HH!\$@H!\$HD
+0x0005a95 [A] A_A^_^]
+0x0005b31 [A] UVWAVAWH
+0x0005df6 [A] H!\$@H!\$HH
+0x0005e39 [A] H!^(H
+0x0005e3f [A] L$@H!^0H!^8H!^@I
+0x0005eaa [A] A_A^_^]
+0x00060dd [A] \$0E3
+0x000619c [A] L$8H3
+0x0006237 [A] L$XH3
+0x000626b [A] l$ VWAVH
+0x00062ab [A] L$0E3
+0x00062f0 [A] L$0fD
+0x0006500 [A] L$(H3
+0x000664b [A] fA94Fu
+0x000670b [A] L$@H3
+0x000679c [A] t$ WH
+0x00069d4 [A] D$ E3
+0x00069ec [A] L$(H3
+0x0006b28 [A] @USVWATAUAVAWH
+0x0006c6b [A] 9>vWH
+0x0006cd8 [A] xA_A^A]A\_^[]
+0x0006ce7 [A] D96tOA
+0x0006d98 [A] A8~8t
+0x0006e81 [A] x AVH
+0x0007046 [A] \$ UVWAVAWH
+0x0007095 [A] t!D8=B%
+0x000723b [A] L9{Hu
+0x00072fc [A] A_A^_^]
+0x0007423 [A] 90tEH
+0x00074bd [A] \$ H95a%
+0x000750f [A] H9x s
+0x000752c [A] H;yHr
+0x0007547 [A] tg@8q
+0x0007595 [A] P(H;xHr
+0x00075df [A] H95B$
+0x0007666 [A] GT$0A
+0x00078ab [A] T$8H!|$8
+0x00079d9 [A] D$ E3
+0x0007ace [A] L$(H3
+0x0007d52 [A] VWAVH
+0x0007e17 [A] 0A^_^
+0x0007e26 [A] \$ VWAVH
+0x0007ee8 [A] D$0H;
+0x0007f76 [A] UVWATAUAVAWH
+0x00081d3 [A] tc@8=
+0x0008215 [A] fA9>u
+0x0008264 [A] @A_A^A]A\_^]
+0x0008287 [A] L$ SUVWH
+0x00082a6 [A] L$xH+
+0x00082ef [A] f9,Cu
+0x00082fe [A] L$(H3
+0x000830c [A] 8_^][
+0x000831e [A] \$ VWATAVAWH
+0x000839f [A] D$0H9
+0x00083f5 [A] L$HH3
+0x000840b [A] PA_A^A\_^
+0x000842c [A] |$ UH
+0x00085bd [A] UVWAVAWH
+0x00085df [A] }0H+}(H
+0x00086bc [A]  A_A^_^]
+0x00088c4 [A] @SUVWAVAWH
+0x0008963 [A] @utM9>u@H
+0x00089f1 [A] L$0H3
+0x00089ff [A] HA_A^_^][
+0x0008a10 [A] @SVWH
+0x0008aaf [A] l$ VWATAVAWH
+0x0008bc5 [A] L$(H3
+0x0008bdd [A] 0A_A^A\_^
+0x0008d58 [A] t$ WAVAWH
+0x0008e99 [A] D$0L+
+0x0008ef4 [A] L$`H3
+0x0008f13 [A] A_A^_
+0x0008f56 [A] \$ UVWAVAWH
+0x000907d [A]  A_A^_^]
+0x000913f [A] L$@H3
+0x0009197 [A] L$@H3
+0x0009274 [A] @SUVWATAUAVAWH
+0x0009308 [A] T$0E3
+0x00093cc [A] L$PH3
+0x00093da [A] hA_A^A]A\_^][
+0x00093f5 [A] UVWATAUAVAWH
+0x0009760 [A] C D8U
+0x00097f2 [A] A_A^A]A\_^]
+0x000980d [A] UVWATAUAVAWH
+0x0009a94 [A] D8ehtqD
+0x0009a9c [A] EPD+EH
+0x0009aef [A] EPD+EHD
+0x0009ba4 [A] A_A^A]A\_^]
+0x0009bcc [A] t$ WH
+0x0009d68 [A] t$ WH
+0x0009f23 [A] SVWAVAWH
+0x0009fdd [A] `A_A^_^[
+0x000a19f [A] WATAUAVAWH
+0x000a245 [A] fE9,Pu
+0x000a25d [A] ~HL9n@t
+0x000a265 [A] H9/s@H
+0x000a2cf [A] t1E8(t,I
+0x000a2dc [A] E8,(u
+0x000a31e [A] t4E8(t/I
+0x000a328 [A] G8,0u
+0x000a392 [A]  A_A^A]A\_
+0x000a3b3 [A] WAVAWH
+0x000a424 [A] fD9?w
+0x000a438 [A] C9fD9?u,
+0x000a4b1 [A]  A_A^_
+0x000a4e4 [A] t$ WATAUAVAWH
+0x000a573 [A] f94Au
+0x000a653 [A] fA94@u
+0x000a691 [A] fF9<Fu
+0x000a6cd [A] tF9)u
+0x000a980 [A] t4E8 t/H
+0x000a98a [A] E8$8u
+0x000a9f3 [A]  A_A^A]A\_
+0x000aa0f [A] l$ VWAVH
+0x000aa27 [A] uPH9i
+0x000aaee [A]  A^_^
+0x000abab [A] L$ SVWAVH
+0x000ac16 [A] L$(H3
+0x000ac24 [A] 8A^_^[
+0x000ac3b [A] t$ WH
+0x000acdc [A] @SUVWAVAWH
+0x000adc3 [A] 8A_A^_^][
+0x000add6 [A] \$ UVWAVAWH
+0x000aed8 [A]  A_A^_^]
+0x000b0f1 [A] x UAVAWH
+0x000b124 [A] T$0H+
+0x000b169 [A] L$0fD
+0x000b29d [A] HcD$$HcL$ H
+0x000b341 [A] A_A^]
+0x000b433 [A] t}SVWH
+0x000b6a2 [A] D$ E3
+0x000b8ac [A] tvf;53S
+0x000b94b [A] l$ VWATAVAWH
+0x000ba94 [A]  A_A^A\_^
+0x000babc [A] t$ WATAUAVAWH
+0x000bc1b [A] fE94Bu
+0x000bc2b [A] fF9tB
+0x000bc52 [A] fD94Bu
+0x000bc6f [A] fD94Bu
+0x000bcaf [A] fD94Bu
+0x000bcc6 [A] fD94Ju
+0x000bd1a [A] t$(sFeH
+0x000bd85 [A] fD9-[N
+0x000be5a [A] A_A^A]A\_
+0x000c07f [A] L$XH3
+0x000c100 [A] D$@OAUW
+0x000c2c8 [A] L$(H3
+0x000c537 [A] WAVAWH
+0x000c5ae [A] fD96u)L
+0x000c623 [A]  A_A^_
+0x000cabd [A] x AVH
+0x000cb5f [A] WAVAWH
+0x000cc32 [A]  A_A^_
+0x000cf1b [A] UATAVH
+0x000d01b [A] L$PH;
+0x000d074 [A] T$PL;
+0x000d0e1 [A] A^A\]
+0x000d194 [A] u*9Q<|%
+0x000d1a4 [A] HcA<H
+0x000d1e4 [A] L$ SVWH
+0x000d240 [A] T$peH
+0x000d292 [A] L$8H3
+0x000d2b8 [A] L$ SVWH
+0x000d3a7 [A] L$HH3
+0x000d3cb [A] L$ SVWATAVAWH
+0x000d4a3 [A] \$ E3
+0x000d59b [A] L$hH3
+0x000d5a9 [A] xA_A^A\_^[
+0x000d72d [A] UVWAVAWH
+0x000d86e [A] L$HH3
+0x000d884 [A] PA_A^_^]
+0x000d9bc [A] D$(E3
+0x000daaa [A] \$ UVWAVAWH
+0x000db0d [A] fD9<Hu
+0x000db5f [A] D$XD9|$P}XH
+0x000dbb8 [A] A_A^_^]
+0x000e1ad [A] L$(E#
+0x000e1eb [A] D$8I;
+0x000e1fc [A] l$<u&D
+0x000e306 [A] L$(A#
+0x000e344 [A] D$8I;
+0x000e351 [A] t$<u-D
+0x000e3da [A] WAVAWH
+0x000e4e6 [A] L$0H3
+0x000e4fe [A] @A_A^_
+0x000e56a [A] WAVAWH
+0x000e657 [A] \$(E3
+0x000e674 [A] L$0H3
+0x000e68c [A] @A_A^_
+0x000eb3e [A] L$4A#
+0x000ec9c [A] t$ WH
+0x000ed35 [A] L$(E#
+0x000ed73 [A] D$0I;
+0x000ed84 [A] l$4u&D
+0x000ee89 [A] L$(A#
+0x000eec3 [A] D$0I;
+0x000eed0 [A] t$4u&D
+0x000f24b [A] D$0A#
+0x000f555 [A] 9\$P})
+0x000f6a1 [A] 9\$P})
+0x000f8a6 [A] L$@E3
+0x000f8c0 [A] L$HH3
+0x000fd01 [A] f9<Au
+0x0010181 [A] f9<Au
+0x0010732 [A] L$`H3
+0x0010b32 [A] L$`H3
+0x00110e5 [A] (L$Pf
+0x00111dc [A] @SVWH
+0x0011272 [A] (D$0f
+0x00112af [A] L$XH3
+0x0011494 [A] (t$0H
+0x00115a5 [A] [ VWAVH
+0x00115cf [A] \$@E3
+0x00116c5 [A] \$hD8
+0x00117b9 [A] (D$@f
+0x00118f1 [A] (D$@H
+0x001190b [A] (L$PI
+0x0011944 [A] @SVWH
+0x00119a1 [A] D$Pf9
+0x00119d5 [A] L$XH3
+0x0011a5c [A] D$0H;
+0x0011ae5 [A] (|$pI
+0x0011b04 [A] @SVWH
+0x0011b61 [A] D$Pf9
+0x0011b95 [A] L$XH3
+0x0011bdb [A] WAVAWH
+0x0011c2a [A] (D$0f
+0x0011c35 [A] (L$@f
+0x0011c87 [A] (D$@f
+0x0011c92 [A] (L$0f
+0x0011cd5 [A] A_A^_
+0x0011e3d [A] x AVH
+0x0011f94 [A] @SUVWAV
+0x0011fee [A] D$PE3
+0x001202d [A] A^_^][
+0x001203c [A] @SUVWAV
+0x0012186 [A] H!T$(
+0x00121b0 [A] D$ H;
+0x001223c [A] u<H!T$0H
+0x001224e [A] D$ H;
+0x00122b7 [A] t$ UWATAVAWH
+0x001230c [A] fF9$Bu
+0x00123f8 [A] (D$@f
+0x00124e0 [A] A_A^A\_]
+0x001262c [A] (D$0H
+0x0012649 [A] (L$@H
+0x001277f [A] WAVAWH
+0x00127b0 [A] t$ E3
+0x00127dc [A] 0A_A^_
+0x00128bc [A] t$ WH
+0x0012972 [A] \$ UVWH
+0x0012ab3 [A] t$ WATAUAVAWH
+0x0012c9b [A] A_A^A]A\_
+0x0012cc8 [A] @SVWATAUAVAWH
+0x0012cf3 [A] gfffffffI
+0x0012d2a [A] fffffff
+0x0012d9b [A] L$'I;
+0x0012ff4 [A] PA_A^A]A\_^[
+0x0013024 [A] @SUVWAVH
+0x001309d [A]  A^_^][
+0x00130ac [A] @SUVWAVH
+0x0013104 [A]  A^_^][
+0x0013120 [A] t$ WAVAWH
+0x0013234 [A] 0A_A^_
+0x001324d [A] UVWATAUAVAWH
+0x001337d [A] 0A_A^A]A\_^]
+0x001343a [A] UWAVH
+0x0013549 [A] SUVWAVH
+0x00136cb [A] @A^_^][
+0x00138b4 [A] |$ AVH
+0x0013c4e [A] UWATAVAWH
+0x0013dd9 [A] A_A^A\_]
+0x0014089 [A] fB94Bu
+0x00140a7 [A] L$(H3
+0x00140fc [A] |$ AVH
+0x00144ed [A] x AVH
+0x001458d [A] L$HfD
+0x00145b6 [A] GT$8H
+0x00145d3 [A] GD$8H
+0x0014620 [A] @USWATAUAVAWH
+0x00148f7 [A] |$8E3
+0x001495d [A] A_A^A]A\_[]
+0x0014985 [A] UVWATAUAVAWH
+0x0014b89 [A] pA_A^A]A\_^]
+0x0014ba5 [A] VWAVH
+0x0014c6d [A]  A^_^
+0x0014c80 [A] @SUVWATAUAVAWH
+0x0014d95 [A] xA_A^A]A\_^][
+0x0014e52 [A] @8r0tVH
+0x0014f9e [A] UWAVH
+0x00154a0 [A] @SUVWATAUAVAWH
+0x0015642 [A] L$0H3
+0x0015650 [A] HA_A^A]A\_^][
+0x0015668 [A] @SVWH
+0x001576b [A] L$pH3
+0x0015800 [A] @SVWAVH
+0x0015ae4 [A] hA^_^[
+0x0015c87 [A] L$HH3
+0x0015d9c [A] L$HH3
+0x0015e1c [A] |$ AVH
+0x0015ec8 [A] L$8H3
+0x0015efa [A] UWATAUAVH
+0x001645c [A] !t$8H
+0x001668a [A] A^A]A\_]
+0x001689a [A] VWAVH
+0x0016978 [A] 0A^_^
+0x00169cd [A] UVWATAUAVAWH
+0x0016d24 [A] fD9$Au
+0x0016e82 [A] A_A^A]A\_^]
+0x0016f09 [A] UVWATAUAVAWH
+0x0016fca [A] f9<Au
+0x001707c [A] fB9<@u
+0x00170c7 [A] pA_A^A]A\_^]
+0x0017270 [A] @SVWATAUAVAWH
+0x00172d7 [A] fG9,Gu
+0x001743b [A] L$xH3
+0x001744d [A] A_A^A]A\_^[
+0x001748f [A] l$ E3
+0x001752e [A] UWAVH
+0x0017648 [A] t$ WH
+0x0017750 [A] @SUVWATAUAVAWH
+0x001789c [A] hA_A^A]A\_^][
+0x00178c0 [A] @SVWATAUAVAWH
+0x0017940 [A] fC94Gu
+0x001796a [A] fA94~u
+0x00179e7 [A] L$HH;
+0x00179fc [A] GT$HM
+0x0017b65 [A] A_A^A]A\_^[
+0x0017bc4 [A] T$ E3
+0x0017c86 [A] VWAVH
+0x0017dad [A] L$`H3
+0x0017e4e [A] L$(H3
+0x0017f7c [A] (fB9,
+0x00181b6 [A] L$@H3
+0x0018258 [A] @SUVWATAUAVAWH
+0x00182a2 [A] D$HI;Y
+0x0018410 [A] XA_A^A]A\_^][
+0x0018696 [A] u)A8q
+0x0018c28 [A] @SUVWAVH
+0x0018d1f [A] 0A^_^][
+0x0018df0 [A] t$ WATAUAVAWH
+0x0018fe3 [A] u{E8_
+0x0019054 [A] 0A_A^A]A\_
+0x00191b9 [A] [ UVWATAUAVAWH
+0x0019342 [A] 0A_A^A]A\_^]
+0x00194d4 [A] @SVWATAUAVAWH
+0x0019571 [A] L$'I;
+0x00196a7 [A] t:L+|$(L+
+0x00196ef [A] I9>t@I
+0x0019752 [A] PA_A^A]A\_^[
+0x0019780 [A] @SUVWAVH
+0x00197d8 [A]  A^_^][
+0x00198e0 [A] L$8H3
+0x0019a68 [A] |$ AVH
+0x0019e31 [A] UVWAVAWH
+0x0019e53 [A] D$@A8h
+0x0019f4c [A] PA_A^_^]
+0x001a10d [A] L$8H3
+0x001a1ac [A] @SUVWAVH
+0x001a23d [A] |$QL+
+0x001a33e [A] A^_^][
+0x001a43a [A] \$ UVWATAUAVAWH
+0x001a688 [A] A_A^A]A\_^]
+0x001a6a9 [A] x UATAUAVAWH
+0x001a890 [A] A_A^A]A\]
+0x001a9a3 [A] t$ WH
+0x001aa78 [A] L$0H3
+0x001aaa3 [A] l$ VWAWH
+0x001ac06 [A] L$(H3
+0x001ac1e [A] 0A__^
+0x001ac33 [A] t$ WH
+0x001ad08 [A] L$0H3
+0x001ad33 [A] l$ VWAWH
+0x001ae96 [A] L$(H3
+0x001aeae [A] 0A__^
+0x001aec3 [A] l$ VWAWH
+0x001b026 [A] L$(H3
+0x001b03e [A] 0A__^
+0x001b053 [A] t$ WH
+0x001b128 [A] L$0H3
+0x001b153 [A] t$ UWAVH
+0x001b255 [A] |$(D#
+0x001b2b8 [A] |$(D#
+0x001b423 [A] l$ VWAVH
+0x001b53e [A] |$(D#
+0x001b58c [A] L$XH3
+0x001b5b4 [A] @SVWATAUAVAW
+0x001b82a [A] A_A^A]A\_^[
+0x001b984 [A] @SUVWAVH
+0x001baa5 [A] L$0H3
+0x001bab3 [A] @A^_^][
+0x001bb43 [A] L$PH3
+0x001bbe3 [A] L$PH3
+0x001bc7f [A] L$PH3
+0x001bdc5 [A] UVWAVAWH
+0x001be95 [A] uq@85
+0x001bf70 [A] pA_A^_^]
+0x001c07b [A] C(H9D
+0x001c0ff [A] L$HH3
+0x001c324 [A] @USVWATAUAVAWH
+0x001c4e2 [A] A_A^A]A\_^[]
+0x001c4f8 [A] @SVWATAVAWH
+0x001c534 [A] L$@E3
+0x001c548 [A] L$hfD
+0x001c570 [A] fF9$Bu
+0x001c5c2 [A] fD9$^u
+0x001c615 [A] D$0H;
+0x001c62a [A] GT$0L
+0x001c68a [A] L$xH3
+0x001c69c [A] A_A^A\_^[
+0x001c7ef [A] t$ WAVAW
+0x001c8f5 [A] |$ E3
+0x001ca0f [A] A_A^_
+0x001ca8b [A] SVWAVAWH
+0x001cbab [A] D$xE3
+0x001cd22 [A] A_A^_^[
+0x001cdf7 [A] l$ VWAVH
+0x001cf7e [A] @A^_^
+0x001d08e [A] WAVAWH
+0x001d0fb [A]  A_A^_
+0x001d1bd [A] x AV3
+0x001d485 [A] |$(A^
+0x001d5c1 [A] (L$Pf
+0x001d6b8 [A] @SVWH
+0x001d74e [A] (D$0f
+0x001d78b [A] L$XH3
+0x001daa0 [A] @SUVWAVAWH
+0x001dc2a [A] H!T$0H!T$(H!T$ 
+0x001dc65 [A] L$PH3
+0x001dc73 [A] hA_A^_^][
+0x001dc92 [A] \$ UVWATAUAVAWH
+0x001dcc2 [A] t$@E3
+0x001dee3 [A] l$(E3
+0x001df12 [A] l$8E3
+0x001df55 [A] L$XH3
+0x001df6b [A] `A_A^A]A\_^]
+0x001df80 [A] @SUVWATAVAWH
+0x001e11e [A] H!T$0H!T$(H!T$ 
+0x001e159 [A] L$PH3
+0x001e167 [A] `A_A^A\_^][
+0x001e183 [A] l$ VWAWH
+0x001e313 [A] L$(H3
+0x001e32b [A] 0A__^
+0x001e345 [A] VWAVH
+0x001e3d4 [A]  A^_^
+0x001e3f7 [A] l$ VWAVH
+0x001e5c1 [A] H!T$0H!T$(H!T$ 
+0x001e5fc [A] L$XH3
+0x001e7a7 [A] H!T$0H!T$(H!T$ 
+0x001e7e2 [A] L$PH3
+0x001e804 [A] @SUVWATAUAVAWH
+0x001e9a6 [A] L$0H3
+0x001e9b4 [A] HA_A^A]A\_^][
+0x001e9cc [A] @SVWH
+0x001ead2 [A] L$pH3
+0x001eb7c [A] |$ AVH
+0x001ef5a [A] H!T$0H!T$(H!T$ 
+0x001ef95 [A] L$PH3
+0x001f0f7 [A] L$PH3
+0x001f304 [A] H!T$0H!T$(H!T$ 
+0x001f33f [A] L$PH3
+0x001f5df [A] VATAUAVAWH
+0x001f60d [A] fD9l$ps)
+0x001f673 [A] fD9l$puO
+0x001f78c [A] A_A^A]A\^
+0x001f8a0 [A] f9T$Ps(
+0x001f9a5 [A] p WAVAWH
+0x001f9d2 [A] fD9|$`s(
+0x001face [A] @A_A^_
+0x001fb7b [A] |$ UAVAWH
+0x001fd02 [A] A_A^]
+0x001fd34 [A] f9T$Ps%
+0x001fe23 [A] L$XH3
+0x0020098 [A] L$XH3
+0x0020169 [A] L$HH3
+0x00203f8 [A] L$XH3
+0x0020599 [A] L$8H3
+0x00205f4 [A] L$HH3
+0x00206e5 [A] L$XH3
+0x00206fe [A] \$ UVW
+0x0020833 [A] l$ VWAVH
+0x0020914 [A] 0A^_^
+0x002093c [A] t$ WH
+0x0020b88 [A] |$ AVH
+0x0020bc0 [A] @8x s
+0x0020bda [A] u}@:{ rwH;
+0x0020c90 [A] t$ WH
+0x0020ca4 [A] D$8E3
+0x0020dbf [A] L$8H3
+0x0020eda [A] \$ UVWATAUAVAWH
+0x0021208 [A] A_A^A]A\_^]
+0x0021302 [A] L$PH3
+0x0021381 [A] UVWATAUAVAWH
+0x002172d [A] pA_A^A]A\_^]
+0x0021845 [A] H;_0tYH
+0x002193c [A] @USVWATAUAVAWH
+0x00219af [A] uUA94$uUf
+0x0021a06 [A] A94$u
+0x0021adf [A] L$8fD
+0x0021c64 [A] D8q s
+0x0021c80 [A] D:r s
+0x0021cd0 [A] tRx-H
+0x0021d87 [A] A_A^A]A\_^[]
+0x0021dda [A] L$XH3
+0x0021e26 [A] VWAVH
+0x0021f06 [A]  A^_^
+0x0022008 [A] L$HH3
+0x002202f [A] l$ VWATAVAWH
+0x00220f6 [A] A_A^A\_^
+0x002210a [A] \$ UVWATAUAVAWH
+0x00221f4 [A] T$@E3
+0x00222d9 [A] A_A^A]A\_^]
+0x002233e [A] L$0H9D
+0x002234b [A] L$HH3
+0x00224e9 [A] x ATAVAWH
+0x00224f3 [A] t$@E3
+0x002251a [A] s@fD;
+0x00225a1 [A] |$8A_A^A\
+0x00225d8 [A] D$PE3
+0x0022634 [A] @SVWH
+0x0022715 [A] UVWATAUAVAWH
+0x0022839 [A] UUUUUUU
+0x00228b7 [A] D$ E3
+0x00228de [A] `A_A^A]A\_^]
+0x0022902 [A] VWAVH
+0x0022938 [A] @8q s
+0x0022952 [A] uV@:s rPH;
+0x00229ba [A] @A^_^H
+0x0022b4b [A] t$ WH
+0x0022be3 [A] L$(H3
+0x0022c1f [A] WAVAWH
+0x0022cef [A]  A_A^_
+0x0022dac [A] t$ WH
+0x0022f5c [A] @USVWATAUAVAWH
+0x002328d [A] hA_A^A]A\_^[]
+0x0023470 [A] L$0H3
+0x0023497 [A] WAVAWH
+0x002356d [A]  A_A^_
+0x002358d [A] x AVH
+0x00236c1 [A] L$PH3
+0x0023d91 [A] L$0H3
+0x0023eb5 [A] L$8H3
+0x0023f9f [A] L$8xrH
+0x0023ffa [A] L$(H3
+0x0024054 [A] t$ WH
+0x00240fb [A] t$ WH
+0x00241a5 [A] UVWATAUAVAWH
+0x002425b [A] pA_A^A]A\_^]
+0x0024277 [A] |$ UH
+0x0024837 [A] |$ ATAVAWH
+0x0024ab2 [A] A87t<I
+0x0024b54 [A] L$hH3
+0x0024b6f [A] A_A^A\
+0x0024d80 [A] L$0H3
+0x00250c5 [A] VWAVH
+0x00252bf [A] L$`H3
+0x00252d5 [A] pA^_^
+0x00253b2 [A] UWATAVAWH
+0x00254ce [A] fD9$Fu
+0x0025585 [A] A_A^A\_]
+0x0025be6 [A] UWATAVAWH
+0x0025cb7 [A] A_A^A\_]
+0x0025cd2 [A] UWATAVAWH
+0x0025dc2 [A] A_A^A\_]
+0x0025dd9 [A] UVWAVAWH
+0x0025f6a [A] A_A^_^]
+0x00260f8 [A] L$XH3
+0x0026126 [A] UWATAVAWH
+0x00262a0 [A] d$Q@8t$Pt
+0x00263e5 [A] @8t$PuII
+0x0026408 [A] T$ E3
+0x0026440 [A] )I9vht
+0x00264a1 [A] A_A^A\_]
+0x00266aa [A] UWATAVAWH
+0x0026867 [A] A_A^A\_]
+0x002688a [A] UWAVH
+0x0026b93 [A] uTH9Y
+0x0026c68 [A] L$0H3
+0x0026cb6 [A] =XbnvE
+0x0026d0e [A] D$ =Hv#1
+0x0026d1b [A] L$0H3
+0x0026e3f [A] UVWATAUAVAWH
+0x002732b [A] pA_A^A]A\_^]
+0x002734f [A] UAVAWH
+0x0027641 [A] A_A^]
+0x00278f7 [A] t$ WATAUAVAWH
+0x0027a7d [A] A_A^A]A\_
+0x0027aa8 [A] @SVWATAUAVAWH
+0x0027aff [A] UUUUUUU
+0x0027cb8 [A] @A_A^A]A\_^[
+0x0027e40 [A] L$8H3
+0x0027e5a [A] \$ UVWAVAWH
+0x0027ee1 [A]  A_A^_^]
+0x0027f9f [A] WATAUAVAWH
+0x0027fc9 [A] fB94Bu
+0x0028134 [A] 0A_A^A]A\_
+0x0028201 [A] UVWATAUAVAWH
+0x0028243 [A] fF9|B
+0x002853b [A] PA_A^A]A\_^]
+0x0028741 [A] UVWATAUAVAWH
+0x002899b [A] pA_A^A]A\_^]
+0x00289b5 [A] UVWATAWH
+0x0028bb6 [A] A_A\_^]
+0x0028bd8 [A] @USVWATAUAVAWH
+0x0028e10 [A] A_A^A]A\_^[]
+0x0028e99 [A] UVWATAUAVAWH
+0x0028f40 [A] {@D9s$H
+0x0028f95 [A] C`H+CXH
+0x0028fa8 [A] CxH+CpH
+0x0029282 [A] A_A^A]A\_^]
+0x0029535 [A] UVWATAUAVAWH
+0x002960e [A] fE9,Du
+0x0029646 [A] fE9,Ou
+0x0029682 [A] L$0H+
+0x00296f3 [A] fF9,Bu
+0x002970a [A] T$HH+
+0x0029723 [A] fF9,Bu
+0x0029792 [A] L$0H+
+0x00297ee [A] A_A^A]A\_^]
+0x0029861 [A] ` UAVAWH
+0x0029941 [A] D$ H;S
+0x00299aa [A] A_A^]
+0x00299c2 [A] UWATAVAWH
+0x0029ab8 [A] fF94@u
+0x0029ad2 [A] D$ H;S
+0x0029b37 [A] A_A^A\_]
+0x0029b4f [A] t$ WH
+0x0029ba8 [A] D$ f9
+0x0029bda [A] D$ f9
+0x0029bf3 [A] L$(H3
+0x0029cb4 [A] L$0H3
+0x0029f11 [A] x AVH
+0x0029f99 [A] x AVH
+0x002b7c5 [A] D$ E3
+0x002ed70 [A] Unknown exception
+0x002ed88 [A] bad array new length
+0x002eda0 [A] string too long
+0x002edb0 [A] Exception
+0x002edc0 [A] ReturnNt
+0x002edd0 [A] ReturnHr
+0x002eddc [A] LogNt
+0x002ede4 [A] LogHr
+0x002edf0 [A] FailFast
+0x002ee00 [W] %hs(%u)\%hs!%p: 
+0x002ee28 [W] %hs!%p: 
+0x002ee40 [W] (caller: %p) 
+0x002ee60 [W] %hs(%d) tid(%x) %08X %ws
+0x002eea8 [W] Msg:[%ws] 
+0x002eec0 [W] CallContext:[%hs] 
+0x002eee8 [W] [%hs(%hs)]
+0x002ef00 [W] [%hs]
+0x002ef18 [W] ntdll.dll
+0x002ef30 [A] RtlDisownModuleHeapAllocation
+0x002ef50 [W] kernelbase.dll
+0x002ef70 [A] RaiseFailFastException
+0x002ef88 [A] WIL Exception
+0x002efa0 [W] std::exception: %hs
+0x002efc8 [A] onecore\internal\sdk\inc\wil\opensource\wil\resource.h
+0x002f010 [A] WilError_03
+0x002f020 [A] onecore\internal\sdk\inc\wil\opensource\wil\win32_helpers.h
+0x002f060 [A] RtlNtStatusToDosErrorNoTeb
+0x002f080 [A] RtlDllShutdownInProgress
+0x002f0a0 [A] WilFailureNotifyWatchers
+0x002f0c0 [A] onecore\vm\common\vml\VmModuleUtils.h
+0x002f0e8 [W] TraceFlags
+0x002f100 [W] StopLevel
+0x002f118 [W] DebugBreakEnabled
+0x002f140 [W] TraceLevel
+0x002f158 [W] TraceLevelsEnabled
+0x002f180 [W] Trace%i
+0x002f190 [W] [%hs()@%d] %ls
+0x002f1b0 [W] unknown error
+0x002f1d0 [W] [%hs()@%d] %ls: %ls (0x%08x)
+0x002f210 [A] RtlQueryFeatureConfiguration
+0x002f230 [A] RtlRegisterFeatureConfigurationChangeNotification
+0x002f268 [A] RtlUnregisterFeatureConfigurationChangeNotification
+0x002f2a0 [A] RtlNotifyFeatureUsage
+0x002f2b8 [A] LogStagedFeatureUsage
+0x002f2d0 [A] NtQueryWnfStateData
+0x002f2e8 [A] NtUpdateWnfStateData
+0x002f300 [A] onecore\internal\sdk\inc\wil\Staging.h
+0x002f328 [A] WilStaging_02
+0x002f338 [W] LeakWaitSeconds
+0x002f358 [A] Vml::VmSharableObject::WaitUntilAllocatedObjectCountIsZero
+0x002f3a0 [W] %hs is taking a long time - giving up on module: %ws
+0x002f410 [W] Detected a leaked instance - this leak should be fixed ASAP - terminating process rather than waiting forever or risking crash during module cleanup due to invalid state.
+0x002f568 [A] map/set too long
+0x002f580 [A] onecore\vm\common\vml\VmRegistry.h
+0x002f5a8 [A] onecore\vm\common\vml\VmCom.h
+0x002f5c8 [W] Local\SM0:%lu:%lu:%hs
+0x002f5f8 [W] InprocHandler32
+0x002f618 [W] InprocServer32
+0x002f648 [W] ThreadingModel
+0x002f688 [W] ClientAssertMask
+0x002f6b0 [W] SOFTWARE\Microsoft\Windows NT\CurrentVersion\Virtualization\VML
+0x002f730 [W] SOFTWARE\Microsoft\Windows NT\CurrentVersion\Virtualization
+0x002f910 [W] Caught exception
+0x002f940 [W] %hs(%u) : unexpected integer value : %hs == %d
+0x002f9a0 [A] onecore\vm\common\vml\VmSharableObject.h
+0x002f9d0 [A] lifecycleState
+0x002f9e0 [W] A derivative of VmModuleBase has not been constructed!
+0x002fa4e [W]    This usually occurs because a portion of the VML has been
+0x002fac8 [W]    used in a component that is not built from one of the VML
+0x002fb42 [W]    module classes.
+0x002fb70 [A] onecore\vm\common\vml\VmModules.h
+0x002fba0 [W] Reference count on COM object bounced!
+0x002fbf0 [W] Reference count on COM object underflowed!
+0x002fc48 [W] VDEVVersion
+0x002fc60 [W] version
+0x002fc70 [W] Enabled
+0x002fc80 [W] adapter_id
+0x002fc98 [W] address_family
+0x002fcb8 [W] dhcp_enabled
+0x002fcd8 [W] ip_address
+0x002fcf0 [W] subnet
+0x002fd00 [W] gateway
+0x002fd10 [W] dns_server
+0x002fd30 [W] value
+0x002fd40 [W] DisableHostKVPItems
+0x002fd70 [W] guest_vNIC
+0x002fd88 [W] ICKvpExchangeVdevDevice.1
+0x002fdc0 [W] ICKvpExchangeVdevDevice
+0x002fdf0 [W] ICVssVdevDevice.1
+0x002fe18 [W] ICVssVdevDevice
+0x002fe38 [W] SOFTWARE\Classes
+0x002fe60 [W] CLSID
+0x002fe70 [W] ProgID
+0x002fe80 [W] VersionIndependentProgID
+0x002feb8 [W] CurVer
+0x002fec8 [W] LocalServer32
+0x002fef0 [A] Vml::VmSingletonObject<class Vml::VmComClassObject<class ICKvpExchangeVdevDevice>,class Vml::VmComClassObject<class ICKvpExchangeVdevDevice> >::OpenSharedInternal
+0x002ff98 [W] %hs failed!
+0x002ffc0 [A] Vml::VmSingletonObject<class Vml::VmComClassObject<class ICVssVdevDevice>,class Vml::VmComClassObject<class ICVssVdevDevice> >::OpenSharedInternal
+0x00301c5 [A] NV\d?
+0x00301f8 [A] bad allocation
+0x0030228 [W] OSBuildNumber
+0x0030248 [W] OSMinorVersion
+0x0030278 [W] OSSignature
+0x0030298 [W] OSKernelVersion
+0x00302b8 [W] OSDistributionName
+0x0030340 [W] OSMajorVersion
+0x0030360 [W] ServicePackMajor
+0x00303b8 [W] OSPlatformId
+0x00303d8 [W] OSDistributionData
+0x0030400 [W] OSVendor
+0x0030418 [W] HostName
+0x0030430 [W] PhysicalHostName
+0x0030458 [W] PhysicalHostNameFullyQualified
+0x00304b8 [W] false
+0x00304c8 [A] OneCore\Internal\VM\inc\MarshalXml.h
+0x00304f0 [W] string
+0x0030500 [W] integer
+0x0030520 [W] UTF-16
+0x0030540 [A] OneCore\Internal\VM\inc\MarshalVirtualDeviceRepository.h
+0x0030580 [A] onecore\vm\dv\inc\VirtualDevice.h
+0x00305b0 [A] onecore\vm\ic\features\kvpexchange\vdev\ickvpexchangevdevdevice.cpp
+0x0030600 [W] [ICKvpExchangeVdevDevice::Initialize] VDEV Initialize (Plugin) - PartitionId:  0x%I64X
+0x00306b0 [A] %ls:%ls
+0x00306c0 [W] [ICKvpExchangeVdevDevice::StageKvpItems] Enter
+0x0030720 [W] [ICKvpExchangeVdevDevice::StageKvpItems] Leave: 0x%x
+0x0030790 [W] [ICKvpExchangeVdevDevice::EnumerateKvpItem] VDEV is not online
+0x0030810 [A] valueType
+0x0030820 [A] GetComputerNameEx(%d) failed
+0x0030840 [W] HypervisorBuildNumber
+0x0030870 [W] HypervisorMinorVersion
+0x00308a0 [W] HypervisorMajorVersion
+0x00308d0 [W] HypervisorServicePack
+0x0030900 [W] HypervisorServiceNumber
+0x0030930 [W] HypervisorServiceBranch
+0x0030960 [A] GetVersionEx failed
+0x0030978 [W] HostingSystemOsMajor
+0x00309a8 [W] HostingSystemOsMinor
+0x00309d8 [W] HostingSystemSpMajor
+0x0030a08 [W] HostingSystemSpMinor
+0x0030a38 [A] GetProductInfo failed
+0x0030a50 [W] HostingSystemEditionId
+0x0030a80 [W] HostingSystemProcessorArchitecture
+0x0030ac8 [W] HostingSystemNestedLevel
+0x0030b00 [W] HostingSystemProcessorThrottleMin
+0x0030b50 [W] HostingSystemProcessorThrottleMax
+0x0030ba0 [W] HostingSystemProcessorIdleStateMax
+0x0030bf0 [W] VirtualMachineDynamicMemoryBalancingEnabled
+0x0030c48 [W] VirtualMachineName
+0x0030c70 [W] VirtualMachineId
+0x0030c98 [A] onecore\vm\ic\vdev\common\ICVdevDevice.h
+0x0030cc8 [A] onecore\vm\dv\inc\VirtualDeviceServices.h
+0x0030cf8 [A] invalid string position
+0x0030d10 [A] onecore\internal\sdk\inc\wil\opensource\wil\wrl.h
+0x0030d48 [A] vector too long
+0x0030d56 [W] gUnexpected error.
+0x0030d80 [W] [ICKvpExchangeParent::Initialize] Enter
+0x0030de0 [W] [ICKvpExchangeParent::Initialize] Transport creation failed
+0x0030e60 [W] [ICKvpExchangeParent::Initialize] Failed to initialize parent
+0x0030ee0 [W] [ICKvpExchangeParent::Delete] Invalid pool and/or operation, or invalid combination
+0x0030f90 [W] [ICKvpExchangeParent::Delete] Invalid key
+0x0030ff0 [W] [ICKvpExchangeParent::Delete] Potential buffer overflow thwarted
+0x0031080 [W] [ICKvpExchangeParent::EnumerateUsingChild] Invalid pool and/or operation, or invalid combination
+0x0031150 [W] [ICKvpExchangeParent::EnumerateUsingChild] KVP transaction failed: 0x%X
+0x00311f0 [W] [ICKvpExchangeParent::EnumerateUsingChild] Invalid response data: invalid key
+0x0031290 [W] [ICKvpExchangeParent::EnumerateUsingChild] Invalid response data: invalid type or value
+0x0031350 [W] [ICKvpExchangeParent::Set] Invalid pool and/or operation, or invalid combination
+0x0031400 [W] [ICKvpExchangeParent::Set] Invalid key
+0x0031450 [W] [ICKvpExchangeParent::Set] Invalid value data
+0x00314b0 [W] [ICKvpExchangeParent::GetGuestIpAddressInformation] Invalid MAC address size
+0x0031550 [A] onecore\vm\ic\features\kvpexchange\vdev\ickvpexchangeparent.cpp
+0x003158e [W] p[ICKvpExchangeParent::GetGuestIpAddressInformation] Get IP Address version mismatch!
+0x0031640 [W] [ICKvpExchangeParent::SetGuestIpAddressInformationInternal] Get IP Address version mismatch!
+0x0031700 [W] [ICKvpExchangeParent::SetGuestIpAddressInformationInternal] KVP SetIpAddressInfo transaction failed. Error = 0x%08X
+0x00317f0 [W] %%%%%u
+0x0031800 [W] 0x%08X
+0x0031810 [W] [ICKvpExchangeParent::Run] Enter
+0x0031860 [W] [ICKvpExchangeParent::Run] Leave: 0x%x
+0x00318b0 [W] [ICKvpExchangePairTable::SetEntry] Staging KVP
+0x0031910 [W] [ICKvpExchangePairTable::SetEntry] Staged count: %Id
+0x0031980 [W] [ICKvpExchangeParent::StageValueSend] Staged KVP sent
+0x00319f0 [W] [ICKvpExchangeParent::StageValueSend] Failed to send staged KVP
+0x0031a78 [A] ICKvpExchangeParent::StageGuestIpInformation
+0x0031ab0 [A] ICKvpExchangeParent::SendStagedGuestIpInformation
+0x0031af0 [W] [ICKvpExchangeParent::SendStagedGuestIpInformation] Failed to set IP address information
+0x0031ba8 [A] ICKvpExchangeParent::ClearGuestIpInformation
+0x0031be0 [W] [ICKvpExchangeParent::ClearGuestIpInformation] Failed to clear Guest IP address information
+0x0031cae [A] dPonecore\vm\ic\features\vss\vdev\icvssvdevdevice.cpp
+0x0031cf0 [W] [ICVssVdevDevice::Initialize] VDEV Initialize (Plugin) - PartitionId:  0x%I64X
+0x0031d90 [W] [ICVssVdevDevice::CheckHotBackupSupport] Requesting check for hot backup support
+0x0031e40 [W] [ICVssVdevDevice::CheckHotBackupSupport] SendRqstCheckHotBackupSupport call failed, (HRESULT = 0x%08lX)
+0x0031f20 [W] [ICVssVdevDevice::CheckHotBackupSupport] Hot backup support for this VM is %d
+0x0031fc0 [W] [ICVssVdevDevice::CheckHotBackupSupport] Invalid value for hotbackup: 0x%X
+0x0032060 [W] [ICVssVdevDevice::GetDirectMappedDevicesInfo] ICVssVdevDevice::GetDirectMappedDevicesInfo: Invalid Parameter DirectMapInfo
+0x0032160 [W] [ICVssVdevDevice::GetDirectMappedDevicesInfo] Requesting Direct Mapped Devices Info
+0x0032210 [W] [ICVssVdevDevice::GetDirectMappedDevicesInfo] SendRqstGetDirectMappedDevicesInfo call failed, (HRESULT = 0x%08lX)
+0x0032300 [W] [ICVssVdevDevice::IndicateHostBackupComplete] Requesting guest to backup complete
+0x00323b0 [W] [ICVssVdevDevice::IndicateHostBackupComplete] SendRqstBackupComplete call failed, (HRESULT = 0x%08lX)
+0x0032480 [W] [ICVssVdevDevice::QueryGuestClusterInformation] Querying the guest for cluster information
+0x0032540 [W] [ICVssVdevDevice::QueryGuestClusterInformation] SendRqstQueryGuestClusterInformation call failed, (HRESULT = 0x%08lX)
+0x0032630 [W] [ICVssVdevDevice::FreezeApplications] Requesting the guest to freeze applications
+0x00326e0 [W] [ICVssVdevDevice::FreezeApplications] SendRqstFreezeApplications call failed, (HRESULT = 0x%08lX)
+0x00327b0 [W] [ICVssVdevDevice::ThawApplications] Requesting the guest to thaw applications
+0x0032850 [W] [ICVssVdevDevice::ThawApplications] SendRqstThawApplications call failed, (HRESULT = 0x%08lX)
+0x0032910 [W] [ICVssVdevDevice::AutoRecover] Requesting the guest to auto recover
+0x00329a0 [W] [ICVssVdevDevice::AutoRecover] SendRqstAutoRecover call failed, (HRESULT = 0x%08lX)
+0x0032a90 [W] [ICVssParent::Initialize] Enter
+0x0032ae0 [W] [ICVssParent::Initialize] Transport creation failed
+0x0032b50 [W] [ICVssParent::Initialize] Failed to initialize parent
+0x0032bc0 [W] [ICVssParent::Initialize] Failed to allocate VSS request message
+0x0032c50 [W] [ICVssParent::Initialize] Failed to allocate VSS response message
+0x0032ce0 [W] [ICVssParent::Initialize] Failed to allocate VSS request message type 2
+0x0032d80 [W] [ICVssParent::SendRqstCheckHotBackupSupport] Talking to a guest with message version < 5.0
+0x0032e40 [W] [ICVssParent::SendRqstCheckHotBackupSupport] Client returns illegal value %d for CheckHotBackup
+0x0032f08 [A] onecore\vm\ic\features\vss\vdev\icvssparent.cpp
+0x0032f40 [W] [ICVssParent::SendRqstBackupComplete] Talking to a guest with message version < 4.0
+0x0032ff0 [W] [ICVssParent::SendRqstFreezeApplications] ICVssOperationFreezeApplications is not supported by a guest with message version < 5.0
+0x0033100 [W] [ICVssParent::SendRqstThawApplications] ICVssOperationThawApplications is not supported by a guest with message version < 5.0
+0x0033200 [W] [ICVssParent::SendRqstAutoRecover] ICVssOperationAutoRecover is not supported by a guest with message version < 5.0
+0x00332f0 [W] [ICVssParent::SendRqstAutoRecover] Sending ICVssOperationAutoRecover to a Blue guest
+0x00333a0 [W] [ICVssParent::SendRqstAutoRecover] Sending ICVssOperationAutoRecover to a Threshold guest
+0x0033460 [W] [ICVssParent::SendRqstQueryGuestClusterInformation] ICVssOperationQueryGuestClusterInformation is not supported by a guest with message version < 6.0
+0x00335b0 [A] onecore\vm\ic\framework\icfeaturetransport.cpp
+0x00335e0 [A] GUID lookup failed for TypeGuid
+0x0033600 [A] GUID lookup failed for InstanceGuid
+0x0033628 [A] Failed to allocate transport
+0x0033648 [A] Failed to initialize transport
+0x0033668 [A] IC alrady initialized
+0x0033680 [A] onecore\vm\ic\framework\ic.cpp
+0x00336a0 [A] No transport set
+0x00336b8 [A] Endpoint initialization failed
+0x00336d8 [A] Failed to create pause/resume event
+0x0033708 [A] Wait failed
+0x0033718 [A] onecore\vm\ic\framework\ICUtilMisc.h
+0x0033740 [A] Failed to create thread
+0x0033760 [A] Message validation failed for struct: %hs, field: %hs, reason: %hs
+0x00337a8 [A] onecore\vm\ic\framework\icendpoint.cpp
+0x00337d0 [A] Wait for thread failed
+0x00337e8 [A] Request message body buffer is nullptr or 0-sized.
+0x0033820 [A] Request message body size exceeds max.
+0x0033848 [A] Resp message body buffer or size is invalid.
+0x0033878 [A] Resp message body size is exeeds the max.
+0x00338a8 [A] Failed to add a transaction to the message transaction table.
+0x00338e8 [A] Invalid transaction status code: status = 0x%X
+0x0033918 [A] Failed to allocate message buffer
+0x0033940 [A] Truncated or partial message header
+0x0033968 [A] Invalid message header
+0x0033980 [A] Invalid message header size
+0x00339a0 [A] Invalid message header for version negotiation.
+0x00339d0 [A] Invalid message header with incorrect version.
+0x0033a00 [A] No registered message handler, msgtype = %d
+0x0033a30 [A] No supported message versions
+0x0033a50 [A] Failed to allocate request message buffer
+0x0033a80 [A] Failed to allocate response message buffer
+0x0033ab0 [A] MsgTransactRequest failed
+0x0033ad0 [A] Received invalid negotiate message
+0x0033b00 [A] Version negotiation reply contains an unsupported framework version: %u.%u
+0x0033b50 [A] Version negotiation reply contains an unsupported message version: %u.%u
+0x0033ba0 [A] onecore\vm\ic\framework\iceventmonitor.cpp
+0x0033bd0 [A] Unexpected wait status, sts=0x%X
+0x0033bf8 [A] Initialization failed
+0x0033c10 [A] Failed to initialize async control
+0x0033c38 [A] onecore\vm\ic\framework\ictransportvmbus.cpp
+0x0033c70 [A] Out of memory while allocating message transaction
+0x0033ca8 [A] onecore\vm\ic\framework\icmsgtransactiontbl.cpp
+0x0033cd8 [A] CancelIo failed
+0x0033ce6 [W] dWrite
+0x0033cf8 [A] onecore\vm\ic\framework\ictransport.cpp
+0x0033d20 [A] Failed to initialize async control. IOOperation: %ws
+0x0033d68 [A] The IO operation failed. IOOperation: %ws
+0x0033d98 [A] Failed to start the IO operation. IOOperation: %ws
+0x0033dd0 [A] Getting the overlapped result from IO failed. IOOperation: %ws
+0x0033e10 [A] PowerOff
+0x0033e20 [A] onecore\vm\ic\vdev\common\icvdevdevice.cpp
+0x0033e50 [W] [ICVdevDeviceBase::Initialize] Vdev Initialize (Plugin)
+0x0033ed0 [W] [ICVdevDeviceBase::PowerOnCold] Failed to offer VMBus channel.
+0x0033f50 [W] [ICVdevDeviceBase::PowerOnCold] Enter
+0x0033fa0 [W] [ICVdevDeviceBase::PowerOnRestore] Saved state information not found in an older saved state.
+0x0034060 [W] [ICVdevDeviceBase::PowerOnRestore] Enter
+0x00340c0 [W] [ICVdevDeviceBase::PowerOnRestore] Transport state info not found
+0x0034148 [W] VMBusStateInfo
+0x0034170 [W] [ICVdevDeviceBase::PowerOnRestore] Reading state info from repository, bytes=%Iu
+0x0034220 [W] [ICVdevDeviceBase::PowerOnRestore] Failed to offer VMBus channel.
+0x00342b0 [W] [ICVdevDeviceBase::PowerOnRestore] Failed to restore state information: 0x%X
+0x0034350 [W] [ICVdevDeviceBase::PowerOnRestore] Unable to offer VMBus channel and restore VMBus state.
+0x0034430 [W] [ICVdevDeviceBase::Resume] Enter
+0x0034478 [W] close
+0x0034490 [W] [ICVdevDeviceBase::Save] Enter
+0x00344d0 [W] [ICVdevDeviceBase::Pause] Enter
+0x0034520 [W] [ICVdevDeviceBase::Save] Failed to save state information: 0x%X
+0x00345b0 [W] [ICVdevDeviceBase::Save] Writing state info to repository, bytes=%Iu
+0x0034640 [W] [ICVdevDeviceBase::ChangeState] Requested enabled state: %d
+0x00346c0 [A] onecore\internal\sdk\inc\wil\opensource\wil\result.h
+0x0034718 [W] [ICParent::Run] Enter
+0x0034750 [W] [ICUtilTimeTrace] Time:  %04u/%02u/%02u %02u:%02u:%02u.%0u, 0x%016I64X
+0x00347e0 [W] [ICParent::ConnectSafe] Connecting endpoint
+0x0034840 [W] [ICParent::Run] Leave: 0x%x
+0x0034880 [W] Negotiated (%d.%d) - Expected (%d.%d)
+0x00348d0 [W] [ICParent::ConnectSafe] Connected
+0x0034920 [W] [ICParent::ConnectSafe] Protocol version is negotiated to the most recent version
+0x00349c8 [A] onecore\vm\ic\vdev\common\ictransportvmbusserver.cpp
+0x0034a00 [A] Failed to save VMBus state info
+0x0034a20 [A] Failed in attempt to connect pipe
+0x0034a48 [A] VmbusPipeServerOfferChannel failed
+0x0034a70 [A] GetVmbusHandle failed
+0x0034ac8 [A] generic error
+0x0034ad8 [A] impossible
+0x0034ae8 [A] not enough data
+0x0034af8 [A] action failed
+0x0034b08 [A] list size not multiple of element size
+0x0034b30 [A] unexpected padding
+0x0034b48 [A] constraint failed
+0x0034b60 [A] unspecified
+0x0034b70 [A] _IC_VERSION
+0x0034b7c [A] Major
+0x0034b88 [A] ICVerFramework
+0x0034b98 [A] Minor
+0x0034ba0 [A] ICVerMessage
+0x0034bb0 [A] _IC_MSG_HDR
+0x0034bbc [A] Status
+0x0034bc8 [A] ICMsgSize
+0x0034bd8 [A] RESERVED.element
+0x0034bf0 [A] ICTransactionId
+0x0034c00 [A] ICMsgPayload.element
+0x0034c18 [A] RESERVED
+0x0034c28 [A] ICMsgPayload
+0x0034c40 [A] _IC_MSG_NEGOTIATE
+0x0034c58 [A] Reserved
+0x0034c68 [A] ICVersionData
+0x0034c78 [A] ICVersionData.element
+0x0034ca0 [A] onecore\vm\ic\features\kvpexchange\common\ickvpipaddressinformation.cpp
+0x003804f [A] VmGuestOSInfo
+0x0038063 [A] guestOSInfo
+0x003807f [A] GetVmGuestOSInfoFailed
+0x00380ab [A] ActivityStoppedAutomatically
+0x00380d7 [A] ActivityIntermediateStop
+0x00380f0 [A] PartA_PrivTags
+0x0038100 [A] wilActivity
+0x003810e [A] hresult
+0x0038117 [A] threadId
+0x0038130 [A] ActivityError
+0x003813e [A] PartA_PrivTags
+0x003814e [A] wilActivity
+0x003815c [A] hresult
+0x0038165 [A] fileName
+0x003816f [A] lineNumber
+0x003817b [A] module
+0x0038183 [A] failureType
+0x0038190 [A] message
+0x0038199 [A] threadId
+0x00381a3 [A] callContext
+0x00381b0 [A] originatingContextId
+0x00381c6 [A] originatingContextName
+0x00381de [A] originatingContextMessage
+0x00381f9 [A] currentContextId
+0x003820b [A] currentContextName
+0x003821f [A] currentContextMessage
+0x0038236 [A] failureId
+0x0038241 [A] failureCount
+0x003824f [A] function
+0x0038268 [A] PowerOff
+0x0038271 [A] PartA_PrivTags
+0x0038281 [A] wilActivity
+0x003828f [A] threadId
+0x003829f [A] FeatureId
+0x00382aa [A] Action
+0x00382c1 [A] PowerOff
+0x00382ca [A] PartA_PrivTags
+0x00382da [A] wilActivity
+0x00382e8 [A] hresult
+0x00382f1 [A] threadId
+0x003830a [A] PowerOff
+0x0038313 [A] PartA_PrivTags
+0x0038323 [A] PartA_PrivTags
+0x0038333 [A] wilActivity
+0x0038341 [A] hresult
+0x003834a [A] fileName
+0x0038354 [A] lineNumber
+0x0038360 [A] module
+0x0038368 [A] failureType
+0x0038375 [A] message
+0x003837e [A] threadId
+0x0038388 [A] callContext
+0x0038395 [A] originatingContextId
+0x00383ab [A] originatingContextName
+0x00383c3 [A] originatingContextMessage
+0x00383de [A] currentContextId
+0x00383f0 [A] currentContextName
+0x0038404 [A] currentContextMessage
+0x003841b [A] failureId
+0x0038426 [A] failureCount
+0x0038434 [A] function
+0x003844d [A] FallbackError
+0x003845b [A] PartA_PrivTags
+0x003846b [A] PartA_PrivTags
+0x003847b [A] wilResult
+0x0038487 [A] hresult
+0x0038490 [A] fileName
+0x003849a [A] lineNumber
+0x00384a6 [A] module
+0x00384ae [A] failureType
+0x00384bb [A] message
+0x00384c4 [A] threadId
+0x00384ce [A] callContext
+0x00384db [A] originatingContextId
+0x00384f1 [A] originatingContextName
+0x0038509 [A] originatingContextMessage
+0x0038524 [A] currentContextId
+0x0038536 [A] currentContextName
+0x003854a [A] currentContextMessage
+0x0038570 [A] FallbackError
+0x003857e [A] PartA_PrivTags
+0x003858e [A] wilResult
+0x003859a [A] hresult
+0x00385a3 [A] fileName
+0x00385ad [A] lineNumber
+0x00385b9 [A] module
+0x00385c1 [A] failureType
+0x00385ce [A] message
+0x00385d7 [A] threadId
+0x00385e1 [A] callContext
+0x00385ee [A] originatingContextId
+0x0038604 [A] originatingContextName
+0x003861c [A] originatingContextMessage
+0x0038637 [A] currentContextId
+0x0038649 [A] currentContextName
+0x003865d [A] currentContextMessage
+0x0038674 [A] failureId
+0x003867f [A] failureCount
+0x003868d [A] function
+0x003869d [A] NV\d?
+0x00386aa [A] Microsoft.Windows.HyperV.KvpExchange
+0x00386f5 [A] Microsoft.Windows.HyperV.VmIcCoreTrace
+0x0038730 [A] RSDSR
+0x0038748 [A] vmicvdev.pdb
+0x0038764 [A] .text
+0x0038774 [A] .text$di
+0x0038788 [A] .text$mn
+0x003879c [A] .text$mn$00
+0x00387b0 [A] .text$x
+0x00387c0 [A] .text$yd
+0x00387d4 [A] fogrp
+0x00387e4 [A] .rdata$brc
+0x00387f8 [A] .rdata$T$brc
+0x0038810 [A] .idata$5
+0x0038824 [A] .00cfg
+0x0038834 [A] .CRT$XCA
+0x0038848 [A] .CRT$XCU
+0x003885c [A] .CRT$XCZ
+0x0038870 [A] .CRT$XDA
+0x0038884 [A] .CRT$XDU
+0x0038898 [A] .CRT$XDZ
+0x00388ac [A] .CRT$XIA
+0x00388c0 [A] .CRT$XIC
+0x00388d4 [A] .CRT$XIZ
+0x00388e8 [A] .CRT$XLA
+0x00388fc [A] .CRT$XLC
+0x0038910 [A] .CRT$XLZ
+0x0038924 [A] .CRT$XPA
+0x0038938 [A] .CRT$XPZ
+0x003894c [A] .CRT$XTA
+0x0038960 [A] .CRT$XTZ
+0x0038974 [A] .gehcont
+0x0038988 [A] .gfids
+0x0038998 [A] .rdata
+0x00389a8 [A] .rdata$CastGuardVftablesA
+0x00389cc [A] .rdata$CastGuardVftablesB
+0x00389f0 [A] .rdata$CastGuardVftablesC
+0x0038a14 [A] .rdata$r
+0x0038a28 [A] .rdata$voltmd
+0x0038a40 [A] .rdata$zETW0
+0x0038a58 [A] .rdata$zETW1
+0x0038a70 [A] .rdata$zETW2
+0x0038a88 [A] .rdata$zETW9
+0x0038aa0 [A] .rdata$zzzdbg
+0x0038ab8 [A] .rtc$IAA
+0x0038acc [A] .rtc$IZZ
+0x0038ae0 [A] .rtc$TAA
+0x0038af4 [A] .rtc$TZZ
+0x0038b18 [A] .tls$
+0x0038b28 [A] .tls$ZZZ
+0x0038b3c [A] .xdata
+0x0038b4c [A] .xdata$x
+0x0038b60 [A] .edata
+0x0038b70 [A] .idata$2
+0x0038b84 [A] .idata$3
+0x0038b98 [A] .idata$4
+0x0038bac [A] .idata$6
+0x0038bc0 [A] .data$brc
+0x0038bd4 [A] .data$r$brc
+0x0038be8 [A] .data$rs$brc
+0x0038c00 [A] .data
+0x0038c20 [A] .pdata
+0x0038c30 [A] .rsrc$01
+0x0038c44 [A] .rsrc$02
+0x003b36d [A] 08NF0
+0x003d450 [A] ICVdevDevice.dll
+0x003d461 [A] DllCanUnloadNow
+0x003d471 [A] DllGetClassObject
+0x003d483 [A] DllRegisterServer
+0x003d495 [A] DllUnregisterServer
+0x003ddd2 [A] _initterm
+0x003ddde [A] _initterm_e
+0x003ddea [A] api-ms-win-crt-runtime-l1-1-0.dll
+0x003de0e [A] __CxxFrameHandler4
+0x003de24 [A] __C_specific_handler
+0x003de3c [A] __std_terminate
+0x003de4e [A] _o___std_exception_copy
+0x003de68 [A] _o___std_exception_destroy
+0x003de86 [A] _o___std_type_info_destroy_list
+0x003dea8 [A] _o___stdio_common_vsnwprintf_s
+0x003deca [A] _o___stdio_common_vswprintf
+0x003dee8 [A] _o___stdio_common_vswprintf_s
+0x003df08 [A] _o__beginthreadex
+0x003df1c [A] _o__callnewh
+0x003df2c [A] _o__cexit
+0x003df38 [A] _o__configure_narrow_argv
+0x003df54 [A] _o__crt_atexit
+0x003df66 [A] _o__errno
+0x003df72 [A] _o__execute_onexit_table
+0x003df8e [A] _o__initialize_narrow_environment
+0x003dfb2 [A] _o__initialize_onexit_table
+0x003dfd0 [A] _o__invalid_parameter_noinfo
+0x003dff0 [A] _o__invalid_parameter_noinfo_noreturn
+0x003e018 [A] _o__purecall
+0x003e028 [A] _o__register_onexit_function
+0x003e048 [A] _o__resetstkoflw
+0x003e05c [A] _o__seh_filter_dll
+0x003e072 [A] _o__ui64tow_s
+0x003e082 [A] _o__ultow_s
+0x003e090 [A] _o__wcsicmp
+0x003e09e [A] _o__wtoi
+0x003e0aa [A] _o_free
+0x003e0b4 [A] _o_malloc
+0x003e0c0 [A] _o_terminate
+0x003e0d0 [A] _o_wcscpy_s
+0x003e0de [A] _o_wcstok_s
+0x003e0ec [A] _o_wcstoull
+0x003e0fa [A] __CxxFrameHandler3
+0x003e110 [A] __current_exception
+0x003e126 [A] __current_exception_context
+0x003e144 [A] memset
+0x003e14e [A] _CxxThrowException
+0x003e162 [A] api-ms-win-crt-private-l1-1-0.dll
+0x003e184 [A] api-ms-win-crt-string-l1-1-0.dll
+0x003e1a8 [A] GetModuleFileNameA
+0x003e1be [A] InitializeSRWLock
+0x003e1d2 [A] InitOnceBeginInitialize
+0x003e1ec [A] CreateSemaphoreExW
+0x003e202 [A] HeapFree
+0x003e20e [A] SetLastError
+0x003e21e [A] EnterCriticalSection
+0x003e236 [A] GetCurrentProcess
+0x003e24a [A] ReleaseSemaphore
+0x003e25e [A] GetModuleHandleExW
+0x003e274 [A] RtlPcToFileHeader
+0x003e288 [A] GetModuleFileNameW
+0x003e29e [A] EventUnregister
+0x003e2b0 [A] RegGetValueW
+0x003e2c0 [A] RegOpenKeyExW
+0x003e2d0 [A] LeaveCriticalSection
+0x003e2e8 [A] InitializeCriticalSectionEx
+0x003e306 [A] WaitForThreadpoolTimerCallbacks
+0x003e328 [A] WaitForSingleObject
+0x003e33e [A] EventEnabled
+0x003e34e [A] GetCurrentThreadId
+0x003e364 [A] RegSetValueExW
+0x003e376 [A] ReleaseMutex
+0x003e386 [A] RtlCaptureStackBackTrace
+0x003e3a2 [A] EventSetInformation
+0x003e3b8 [A] FormatMessageW
+0x003e3ca [A] GetLastError
+0x003e3da [A] ReleaseSRWLockExclusive
+0x003e3f4 [A] OutputDebugStringW
+0x003e40a [A] RegCreateKeyExW
+0x003e41c [A] RaiseFailFastException
+0x003e436 [A] CloseThreadpoolTimer
+0x003e44e [A] InitOnceComplete
+0x003e462 [A] AcquireSRWLockExclusive
+0x003e47c [A] WaitForSingleObjectEx
+0x003e494 [A] OpenSemaphoreW
+0x003e4a6 [A] CloseHandle
+0x003e4b4 [A] SetThreadpoolTimer
+0x003e4ca [A] ReleaseSRWLockShared
+0x003e4e2 [A] K32GetModuleInformation
+0x003e4fc [A] CreateThreadpoolTimer
+0x003e514 [A] HeapAlloc
+0x003e520 [A] EventRegister
+0x003e530 [A] GetProcAddress
+0x003e542 [A] CreateMutexExW
+0x003e554 [A] AcquireSRWLockShared
+0x003e56c [A] DeleteCriticalSection
+0x003e584 [A] GetCurrentProcessId
+0x003e59a [A] GetProcessHeap
+0x003e5ac [A] GetModuleHandleW
+0x003e5c0 [A] WideCharToMultiByte
+0x003e5d6 [A] RegCloseKey
+0x003e5e4 [A] SleepConditionVariableSRW
+0x003e600 [A] DebugBreak
+0x003e60e [A] EventWrite
+0x003e61c [A] GetTickCount
+0x003e62c [A] IsDebuggerPresent
+0x003e640 [A] StringFromCLSID
+0x003e652 [A] WakeAllConditionVariable
+0x003e66e [A] InitializeCriticalSection
+0x003e68a [A] CoTaskMemFree
+0x003e69a [A] SetEvent
+0x003e6a6 [A] ResetEvent
+0x003e6b4 [A] RegDeleteKeyExW
+0x003e6c6 [A] QueryPerformanceCounter
+0x003e6e0 [A] GetSystemTimeAsFileTime
+0x003e6fa [A] InitializeSListHead
+0x003e710 [A] RtlCaptureContext
+0x003e724 [A] RtlLookupFunctionEntry
+0x003e73e [A] RtlVirtualUnwind
+0x003e752 [A] UnhandledExceptionFilter
+0x003e76e [A] SetUnhandledExceptionFilter
+0x003e78c [A] IsProcessorFeaturePresent
+0x003e7a8 [A] TerminateProcess
+0x003e7ba [A] api-ms-win-core-libraryloader-l1-2-0.dll
+0x003e7e4 [A] api-ms-win-core-synch-l1-1-0.dll
+0x003e806 [A] api-ms-win-core-synch-l1-2-0.dll
+0x003e828 [A] api-ms-win-core-heap-l1-1-0.dll
+0x003e848 [A] api-ms-win-core-errorhandling-l1-1-0.dll
+0x003e872 [A] api-ms-win-core-processthreads-l1-1-0.dll
+0x003e89c [A] api-ms-win-core-rtlsupport-l1-1-0.dll
+0x003e8c2 [A] api-ms-win-eventing-provider-l1-1-0.dll
+0x003e8ea [A] api-ms-win-core-registry-l1-1-0.dll
+0x003e90e [A] api-ms-win-core-threadpool-l1-2-0.dll
+0x003e934 [A] api-ms-win-core-localization-l1-2-0.dll
+0x003e95c [A] api-ms-win-core-debug-l1-1-0.dll
+0x003e97e [A] api-ms-win-core-errorhandling-l1-1-2.dll
+0x003e9a8 [A] api-ms-win-core-handle-l1-1-0.dll
+0x003e9ca [A] api-ms-win-core-psapi-l1-1-0.dll
+0x003e9ec [A] api-ms-win-core-string-l1-1-0.dll
+0x003ea0e [A] api-ms-win-core-sysinfo-l1-1-0.dll
+0x003ea32 [A] api-ms-win-core-com-l1-1-0.dll
+0x003ea52 [A] api-ms-win-core-profile-l1-1-0.dll
+0x003ea76 [A] api-ms-win-core-interlocked-l1-1-0.dll
+0x003ea9e [A] api-ms-win-core-processthreads-l1-1-1.dll
+0x003eaca [A] SetVmErrInfo
+0x003ead8 [A] vmprox.dll
+0x003eae6 [A] wcsnlen
+0x003eaf0 [A] CreateXmlReaderInputWithEncodingName
+0x003eb18 [A] CoTaskMemAlloc
+0x003eb2a [A] GetProductInfo
+0x003eb3c [A] PowerReadACValueIndex
+0x003eb54 [A] GetVersionExW
+0x003eb64 [A] GetComputerNameExW
+0x003eb7a [A] PowerGetActiveScheme
+0x003eb92 [A] GetSystemInfo
+0x003eba2 [A] CreateXmlReader
+0x003ebb4 [A] EventWriteTransfer
+0x003ebca [A] CreateEventW
+0x003ebda [A] CompareFileTime
+0x003ebec [A] WaitForMultipleObjects
+0x003ec06 [A] ReadFile
+0x003ec12 [A] CancelIo
+0x003ec1e [A] WriteFile
+0x003ec2a [A] CancelIoEx
+0x003ec38 [A] GetOverlappedResult
+0x003ec4e [A] EventActivityIdControl
+0x003ec68 [A] CoCreateInstance
+0x003ec7c [A] FileTimeToSystemTime
+0x003ec92 [A] XmlLite.dll
+0x003ec9e [A] OLEAUT32.dll
+0x003ecac [A] api-ms-win-core-sysinfo-l1-2-0.dll
+0x003ecd0 [A] POWRPROF.dll
+0x003ecde [A] api-ms-win-power-setting-l1-1-0.dll
+0x003ed02 [A] api-ms-win-core-file-l1-1-0.dll
+0x003ed22 [A] api-ms-win-core-synch-l1-2-1.dll
+0x003ed44 [A] api-ms-win-core-io-l1-1-1.dll
+0x003ed62 [A] api-ms-win-core-io-l1-1-0.dll
+0x003ed80 [A] api-ms-win-core-timezone-l1-1-0.dll
+0x003eda6 [A] VmbusPipeServerConnectPipe
+0x003edc4 [A] VmbusPipeServerOfferChannel
+0x003ede0 [A] vmbuspiper.dll
+0x003edf2 [A] RtlIpv6StringToAddressW
+0x003ee0c [A] InetNtopW
+0x003ee18 [A] RtlIpv4StringToAddressW
+0x003ee30 [A] ntdll.dll
+0x003ee3a [A] WS2_32.dll
+0x003ee48 [A] memcmp
+0x003ee52 [A] memcpy
+0x003ee5c [A] memmove
+0x003f3d0 [A] .?AVbad_alloc@std@@
+0x003f3f8 [A] .?AVResultException@wil@@
+0x003f428 [A] .?AVexception@std@@
+0x003f450 [A] .?AVbad_array_new_length@std@@
+0x003f480 [A] .?AUIsWeaklyUsedQualifier@?$WhileQualifier@PEAVVmSharableObject@Vml@@@Vml@@
+0x003f4e0 [A] .?AVlength_error@std@@
+0x003f508 [A] .?AVlogic_error@std@@
+0x003f530 [A] .?AVout_of_range@std@@
+0x003f558 [A] .?AW4UnmarshalError@Marshal@@
+0x003f590 [A] .?AVtype_info@@
+0x003f5b0 [A] .?AV?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@
+0x003f600 [A] .?AV?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@
+0x003f670 [A] .?AUIClassFactory@@
+0x003f6a0 [A] .?AV?$VmComClassObject@VICVssVdevDevice@@@Vml@@
+0x003f6e0 [A] .?AV?$VmModule@VICVdevDeviceModule@@@Vml@@
+0x003f720 [A] .?AV?$VmComSingletonObject@V?$VmComClassObject@VICVssVdevDevice@@@Vml@@@Vml@@
+0x003f780 [A] .?AUIVmInnerUnknown@@
+0x003f7a8 [A] .?AUIUnknown@@
+0x003f7d0 [A] .?AV?$VmComSingletonObject@V?$VmComClassObject@VICKvpExchangeVdevDevice@@@Vml@@@Vml@@
+0x003f840 [A] .?AV?$VmComObjectBase@V?$VmComClassObject@VICKvpExchangeVdevDevice@@@Vml@@V?$VmComSingletonObject@V?$VmComClassObject@VICKvpExchangeVdevDevice@@@Vml@@@2@$00@Vml@@
+0x003f900 [A] .?AV?$VmSingletonObject@V?$VmComClassObject@VICKvpExchangeVdevDevice@@@Vml@@V12@@Vml@@
+0x003f968 [A] .?AVVmModuleBase@Vml@@
+0x003f990 [A] .?AV?$VmComClassObject@VICKvpExchangeVdevDevice@@@Vml@@
+0x003f9d8 [A] .?AV?$VmComLockServerImp@$00@Vml@@
+0x003fa10 [A] .?AVVmComObject@Vml@@
+0x003fa38 [A] .?AVICVdevDeviceModule@@
+0x003fa70 [A] .?AV?$VmComObjectBase@V?$VmComClassObject@VICVssVdevDevice@@@Vml@@V?$VmComSingletonObject@V?$VmComClassObject@VICVssVdevDevice@@@Vml@@@2@$00@Vml@@
+0x003fb20 [A] .?AV?$VmComDllModule@VICVdevDeviceModule@@V?$VmDllModule@VICVdevDeviceModule@@@Vml@@@Vml@@
+0x003fb90 [A] .?AV?$VmSingletonObject@V?$VmComClassObject@VICVssVdevDevice@@@Vml@@V12@@Vml@@
+0x003fbf0 [A] .?AVVmSharableObject@Vml@@
+0x003fc20 [A] .?AV?$VmDllModule@VICVdevDeviceModule@@@Vml@@
+0x003fc60 [A] .?AV?$Mixin@V?$Mixin@VICVdevDeviceBase@@@?$ConfigurationSchema@UKvpExchangeIc@IC@Devices@Config@@$0BAA@$0BAA@$0PPPPPPPP@@@@?$ServiceDependencies@UISecurityManager@@UIVmbusServices@@UIVmManagementAccess@@UIVmMemoryManagement@@UIVmPartitionServices@@@@
+0x003fd70 [A] .?AV?$RuntimeClass@U?$RuntimeClassFlags@$05@WRL@Microsoft@@UISequentialStream@@@WRL@Microsoft@@
+0x003fde0 [A] .?AVICKvpExchangeVdevDevice@@
+0x003fe10 [A] .?AVUnmarshalContext@Marshal@@
+0x003fe40 [A] .?AUISequentialStream@@
+0x003fe68 [A] .?AVRuntimeClassBase@Details@WRL@Microsoft@@
+0x003fea8 [A] .?AVUTF16StringWriter@Details@Marshal@@
+0x003fee0 [A] .?AV?$VmComObjectBase@VICKvpExchangeVdevDevice@@V?$VmComMultiInstanceObject@VICKvpExchangeVdevDevice@@@Vml@@$0A@@Vml@@
+0x003ff68 [A] .?AUIIcDevice@@
+0x003ff88 [A] .?AUICEventLogger@@
+0x003ffb0 [A] .?AV?$RuntimeClassImpl@U?$RuntimeClassFlags@$05@WRL@Microsoft@@$0A@$0A@$0A@UISequentialStream@@@Details@WRL@Microsoft@@
+0x0040040 [A] .?AV?$Mixin@VICVdevDeviceBase@@@?$ConfigurationSchema@UKvpExchangeIc@IC@Devices@Config@@$0BAA@$0BAA@$0PPPPPPPP@@@
+0x00400c8 [A] .?AVUnmarshalFieldContext@Details@Marshal@@
+0x0040108 [A] .?AV?$VmComLockServerImp@$0A@@Vml@@
+0x0040140 [A] .?AU?$ImplementsHelper@U?$RuntimeClassFlags@$05@WRL@Microsoft@@$0A@UISequentialStream@@@Details@WRL@Microsoft@@
+0x00401c0 [A] .?AVByteArrayReader@Details@Marshal@@
+0x00401f8 [A] .?AUIKvpExchangePriv@@
+0x0040220 [A] .?AV?$RuntimeClassBaseT@$05@Details@WRL@Microsoft@@
+0x0040268 [A] .?AU?$RuntimeClassFlags@$03@WRL@Microsoft@@
+0x00402b0 [A] .?AU?$ImplementsHelper@U?$RuntimeClassFlags@$05@WRL@Microsoft@@$00$$V@Details@WRL@Microsoft@@
+0x0040320 [A] .?AV?$ICVdevDevice@U?$ConfigurationSchema@UKvpExchangeIc@IC@Devices@Config@@$0BAA@$0BAA@$0PPPPPPPP@@@U?$ServiceDependencies@UISecurityManager@@UIVmbusServices@@UIVmManagementAccess@@UIVmMemoryManagement@@UIVmPartitionServices@@@@@@
+0x0040418 [A] .?AVDontUseNewUseMake@Details@WRL@Microsoft@@
+0x0040458 [A] .?AUIVirtualDevice@@
+0x0040480 [A] .?AVICVdevDeviceBase@@
+0x00404b0 [A] .?AV?$VmComMultiInstanceObject@VICKvpExchangeVdevDevice@@@Vml@@
+0x0040500 [A] .?AVIC@@
+0x0040520 [A] .?AVICParent@@
+0x0040540 [A] .?AV?$_Ref_count_obj2@VICKvpIPAddressInformation@@@std@@
+0x0040590 [A] .?AV_Ref_count_base@std@@
+0x00405c0 [A] .?AVICKvpExchangeParent@@
+0x00405f0 [A] .?AV?$Mixin@V?$Mixin@VICVdevDeviceBase@@@?$ConfigurationSchema@UIntegrationComponent@IC@Devices@Config@@$0BAA@$0CAA@$0PPPPPPPP@@@@?$ServiceDependencies@UIVmbusServices@@@@
+0x00406b0 [A] .?AUIVssAppConsistency@@
+0x00406e0 [A] .?AV?$ICVdevDevice@U?$ConfigurationSchema@UIntegrationComponent@IC@Devices@Config@@$0BAA@$0CAA@$0PPPPPPPP@@@U?$ServiceDependencies@UIVmbusServices@@@@@@
+0x0040790 [A] .?AUIVssSnapshot@@
+0x00407b8 [A] .?AVICVssVdevDevice@@
+0x00407e0 [A] .?AV?$VmComMultiInstanceObject@VICVssVdevDevice@@@Vml@@
+0x0040830 [A] .?AV?$VmComObjectBase@VICVssVdevDevice@@V?$VmComMultiInstanceObject@VICVssVdevDevice@@@Vml@@$0A@@Vml@@
+0x00408b0 [A] .?AV?$Mixin@VICVdevDeviceBase@@@?$ConfigurationSchema@UIntegrationComponent@IC@Devices@Config@@$0BAA@$0CAA@$0PPPPPPPP@@@
+0x0040940 [A] .?AVICVssParent@@
+0x0040968 [A] .?AVICTransport@@
+0x0040990 [A] .?AVICTransportVMBus@@
+0x00409c0 [A] .?AV?$ActivityBase@VVmIcCoreTraceProvider@Diagnostics@IcCore@@$0A@$00$03$0A@U_TlgReflectorTag_Param0IsProviderType@@@wil@@
+0x0040a50 [A] .?AVPowerOff@VmIcCoreTraceProvider@Diagnostics@IcCore@@
+0x0040a98 [A] .?AVVmIcCoreTraceProvider@Diagnostics@IcCore@@
+0x0040ad8 [A] .?AVTraceLoggingProvider@wil@@
+0x0040b08 [A] .?AUIFailureCallback@details@wil@@
+0x0040b40 [A] .?AVICTransportVMBusServer@@
+0x004c0ea [W] WEVT_TEMPLATE
+0x004c116 [W] VS_VERSION_INFO
+0x004c172 [W] StringFileInfo
+0x004c196 [W] 040904B0
+0x004c1ae [W] CompanyName
+0x004c1c8 [W] Microsoft Corporation
+0x004c1fa [W] FileDescription
+0x004c21c [W] Virtual Machine Integration Service Devices
+0x004c27a [W] FileVersion
+0x004c294 [W] 10.0.26100.33822 (WinBuild.160101.0800)
+0x004c2ea [W] InternalName
+0x004c304 [W] vmicvdev.dll
+0x004c326 [W] LegalCopyright
+0x004c346 [W]  Microsoft Corporation. All rights reserved.
+0x004c3a6 [W] OriginalFilename
+0x004c3c8 [W] vmicvdev.dll
+0x004c3ea [W] ProductName
+0x004c404 [W] Microsoft
+0x004c418 [W]  Windows
+0x004c42a [W]  Operating System
+0x004c456 [W] ProductVersion
+0x004c474 [W] 10.0.26100.33822
+0x004c49e [W] VarFileInfo
+0x004c4be [W] Translation
+0x004c4e0 [A] CRIM(
+0x004c4f2 [A] t+s8VL
+0x004c584 [W] Microsoft-Windows-Hyper-V-Worker-Admin
+0x004c5d8 [W] Microsoft-Windows-Hyper-V-Worker-Analytic
+0x004c66f [W] VmlDebugTrace
+0x004c694 [W] xmlns
+0x004c6a2 [W] 6http://www.microsoft.com/Windows/Virtualization/Events
+0x004c71c [W] TraceData
+0x004c741 [W] VmName
+0x004c77b [W] StackFrameCount
+0x004c7ac [W] StackFrame
+0x004c7d3 [W] ModuleCount
+0x004c7fc [W] Module
+0x004c8f4 [W] TraceData
+0x004c90c [W] VmName
+0x004c930 [W] StackFrameCount
+0x004c954 [W] StackFrame
+0x004c970 [W] ModuleCount
+0x004c98c [W] Module
+0x004c9b0 [W] BaseAddress
+0x004c9cc [W] SizeOfImage
+0x004c9e8 [W] TimeDateStamp
+0x004ca3b [W] VmlEventLog
+0x004ca5c [W] xmlns
+0x004ca6a [W] 6http://www.microsoft.com/Windows/Virtualization/Events
+0x004cae4 [W] VmName
+0x004cb1e [W] String
+0x004cb3d [W] ErrorCodeString
+0x004cb6e [W] ErrorCode
+0x004cb93 [W] Param1
+0x004cbb2 [W] Param2
+0x004cc58 [W] VmName
+0x004cc7c [W] String
+0x004cc90 [W] ErrorCodeString
+0x004ccb4 [W] ErrorCode
+0x004cccc [W] Param1
+0x004cce0 [W] Param2
+0x004ccf0 [A] TEMP4
+0x004cd27 [W] VmlEventLog
+0x004cd48 [W] xmlns
+0x004cd56 [W] 6http://www.microsoft.com/Windows/Virtualization/Events
+0x004cdd0 [W] VmName
+0x004ce0a [W] Param1
+0x004ce29 [W] Param2
+0x004ce48 [W] Param3
+0x004cec8 [W] VmName
+0x004ceec [W] Param1
+0x004cf00 [W] Param2
+0x004cf14 [W] Param3
+0x004cf5b [W] VmlEventLog
+0x004cf7c [W] xmlns
+0x004cf8a [W] 6http://www.microsoft.com/Windows/Virtualization/Events
+0x004d004 [W] VmName
+0x004d03e [W] String
+0x004d094 [W] VmName
+0x004d0b8 [W] String
+0x004d0c8 [A] PRVA`
+0x004d0dc [W] Microsoft-Windows-Hyper-V-Integration
+0x004d174 [W] win:Critical
+0x004d194 [W] win:Error
+0x004d1ac [W] win:Warning
+0x004d1c8 [W] win:Informational
+0x004d698 [W] WEVT_TEMPLATE
+0x004d6e8 [W] en-US
+0x004f0e0 [A] Microsoft Corporation1=0;
+0x004f0ff [A] 4Microsoft Windows Production PCA 2026 RSA2048-SHA2560
+0x004f138 [A] 260806174920Z
+0x004f147 [A] 270805174920Z0p1
+0x004f16e [A] Washington1
+0x004f183 [A] Redmond1
+0x004f195 [A] Microsoft Corporation1
+0x004f1b5 [A] Microsoft Windows0
+0x004f34e [A] Microsoft Corporation1
+0x004f36e [A] 229879+5089770
+0x004f3a4 [A] p0n0l
+0x004f3ae [A] fhttp://www.microsoft.com/pkiops/crl/Microsoft%20Windows%20Production%20PCA%202026%20RSA2048-SHA256.crl0
+0x004f423 [A] x0v0t
+0x004f433 [A] hhttp://www.microsoft.com/pkiops/certs/Microsoft%20Windows%20Production%20PCA%202026%20RSA2048-SHA256.crt0
+0x004f4f4 [A] 8LKf+
+0x004f60a [A] Washington1
+0x004f61f [A] Redmond1
+0x004f631 [A] Microsoft Corporation1200
+0x004f650 [A] )Microsoft Root Certificate Authority 20100
+0x004f67e [A] 260804193915Z
+0x004f68d [A] 310804194915Z0l1
+0x004f6b4 [A] Microsoft Corporation1=0;
+0x004f6d3 [A] 4Microsoft Windows Production PCA 2026 RSA2048-SHA2560
+0x004f8c9 [A] O0M0K
+0x004f8d3 [A] Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+0x004f926 [A] N0L0J
+0x004f936 [A] >http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+0x004fa14 [A] .srx5
+0x004fa37 [A] 6$$,j
+0x004fa79 [A] ;Wg4s
+0x004fae3 [A] DO>0s
+0x004fb7f [A] * ]~e
+0x004fbb1 [A] Microsoft Corporation1=0;
+0x004fbd0 [A] 4Microsoft Windows Production PCA 2026 RSA2048-SHA256
+0x004fc89 [A] @8030769720272C94A1C33CC9F18AF2FFB21E44F82A481C204F21C7465E0B61AD0Z
+0x004fcdf [W] "Microsoft Window
+0x004fd05 [A]  http://www.microsoft.com/windows0
+0x004fee5 [A] 20261108232556.042Z0
+0x004ff1f [A] Washington1
+0x004ff34 [A] Redmond1
+0x004ff46 [A] Microsoft Corporation1%0#
+0x004ff66 [A] Microsoft America Operations1'0%
+0x004ff8d [A] nShield TSS ESN:E002-05E0-D9471%0#
+0x004ffb6 [A] Microsoft Time-Stamp Service
+0x0050021 [A] Washington1
+0x0050036 [A] Redmond1
+0x0050048 [A] Microsoft Corporation1&0$
+0x0050068 [A] Microsoft Time-Stamp PCA 20100
+0x0050089 [A] 260219194007Z
+0x0050098 [A] 270517194007Z0
+0x00500c0 [A] Washington1
+0x00500d5 [A] Redmond1
+0x00500e7 [A] Microsoft Corporation1%0#
+0x0050107 [A] Microsoft America Operations1'0%
+0x005012e [A] nShield TSS ESN:E002-05E0-D9471%0#
+0x0050157 [A] Microsoft Time-Stamp Service0
+0x00501fc [A] ZxkX[
+0x0050239 [A] K9&hM
+0x0050275 [A] 7rY-]
+0x00503e9 [A] X0V0T
+0x00503f3 [A] Nhttp://www.microsoft.com/pkiops/crl/Microsoft%20Time-Stamp%20PCA%202010(1).crl0l
+0x005044f [A] `0^0\
+0x005045f [A] Phttp://www.microsoft.com/pkiops/certs/Microsoft%20Time-Stamp%20PCA%202010(1).crt0
+0x005062e [A] 3YC@C
+0x0050679 [A] ?m$V V
+0x00506bc [A] iBanB
+0x0050746 [A] Washington1
+0x005075b [A] Redmond1
+0x005076d [A] Microsoft Corporation1200
+0x005078c [A] )Microsoft Root Certificate Authority 20100
+0x00507ba [A] 210930182225Z
+0x00507c9 [A] 300930183225Z0|1
+0x00507f0 [A] Washington1
+0x0050805 [A] Redmond1
+0x0050817 [A] Microsoft Corporation1&0$
+0x0050837 [A] Microsoft Time-Stamp PCA 20100
+0x00508db [A] q\Q17
+0x00508e9 [A] &S|9a
+0x0050a18 [A] !]_0t
+0x0050ae2 [A] U0S0Q
+0x0050b04 [A] 3http://www.microsoft.com/pkiops/Docs/Repository.htm0
+0x0050baf [A] O0M0K
+0x0050bb9 [A] Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+0x0050c0c [A] N0L0J
+0x0050c1c [A] >http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+0x0050c88 [A] >NGdx
+0x0050cb2 [A] fg:SM
+0x0050ce8 [A] xSu$W
+0x0050d38 [A] as.,k{n?,
+0x0050d55 [A] J>f;O
+0x0050dbc [A] !TkjE
+0x0050e9e [A] Washington1
+0x0050eb3 [A] Redmond1
+0x0050ec5 [A] Microsoft Corporation1%0#
+0x0050ee5 [A] Microsoft America Operations1'0%
+0x0050f0c [A] nShield TSS ESN:E002-05E0-D9471%0#
+0x0050f35 [A] Microsoft Time-Stamp Service
+0x0050f98 [A] Washington1
+0x0050fad [A] Redmond1
+0x0050fbf [A] Microsoft Corporation1&0$
+0x0050fdf [A] Microsoft Time-Stamp PCA 20100
+0x0051016 [A] 20261108141127Z
+0x0051027 [A] 20261109141127Z0w0=
+0x0051046 [A] 1/0-0
+0x0051085 [A] 1(0&0
+0x00511eb [A] Washington1
+0x0051200 [A] Redmond1
+0x0051212 [A] Microsoft Corporation1&0$
+0x0051232 [A] Microsoft Time-Stamp PCA 2010
+0x00512fa [A] S.z_h:
+0x0051324 [A] Washington1
+0x0051339 [A] Redmond1
+0x005134b [A] Microsoft Corporation1&0$
+0x005136b [A] Microsoft Time-Stamp PCA 2010
+0x0051587 [A] IeipF
+0x00516c0 [A] Microsoft Corporation1$0"
+0x00516e0 [A] Windows Production PCA 20230
+0x00516ff [A] 260618184012Z
+0x005170e [A] 270617184012Z0p1
+0x0051735 [A] Washington1
+0x005174a [A] Redmond1
+0x005175c [A] Microsoft Corporation1
+0x005177c [A] Microsoft Windows0
+0x00517ba [A] W)-td
+0x0051915 [A] Microsoft Corporation1
+0x0051935 [A] 229879+5086510
+0x005196b [A] S0Q0O
+0x0051975 [A] Ihttp://www.microsoft.com/pkiops/crl/Windows%20Production%20PCA%202023.crl0g
+0x00519cc [A] [0Y0W
+0x00519dc [A] Khttp://www.microsoft.com/pkiops/certs/Windows%20Production%20PCA%202023.crt0
+0x0051bcc [A] KMT``x
+0x0051c96 [A] Washington1
+0x0051cab [A] Redmond1
+0x0051cbd [A] Microsoft Corporation1200
+0x0051cdc [A] )Microsoft Root Certificate Authority 20100
+0x0051d0a [A] 230613183415Z
+0x0051d19 [A] 350613184415Z0S1
+0x0051d40 [A] Microsoft Corporation1$0"
+0x0051d60 [A] Windows Production PCA 20230
+0x0051e97 [A] x(Lii
+0x0051efe [A] 5?QI^
+0x0051f12 [A] lzp0H}q
+0x005203f [A] O0M0K
+0x0052049 [A] Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+0x005209c [A] N0L0J
+0x00520ac [A] >http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+0x00522f8 [A] okPy/
+0x005230a [A] 0j0S1
+0x0052326 [A] Microsoft Corporation1$0"
+0x0052346 [A] Windows Production PCA 2023
+0x00523f9 [A] @8030769720272C94A1C33CC9F18AF2FFB21E44F82A481C204F21C7465E0B61AD0Z
+0x005244f [W] "Microsoft Window
+0x0052475 [A]  http://www.microsoft.com/windows0
+0x00525a4 [A] H9Cr+
+0x0052642 [A] B.>?Oo
+0x0052655 [A] 20261108232558.139Z0
+0x005268f [A] Washington1
+0x00526a4 [A] Redmond1
+0x00526b6 [A] Microsoft Corporation1%0#
+0x00526d6 [A] Microsoft America Operations1'0%
+0x00526fd [A] nShield TSS ESN:9200-05E0-D9471%0#
+0x0052726 [A] Microsoft Time-Stamp Service
+0x0052791 [A] Washington1
+0x00527a6 [A] Redmond1
+0x00527b8 [A] Microsoft Corporation1&0$
+0x00527d8 [A] Microsoft Time-Stamp PCA 20100
+0x00527f9 [A] 260219193957Z
+0x0052808 [A] 270517193957Z0
+0x0052830 [A] Washington1
+0x0052845 [A] Redmond1
+0x0052857 [A] Microsoft Corporation1%0#
+0x0052877 [A] Microsoft America Operations1'0%
+0x005289e [A] nShield TSS ESN:9200-05E0-D9471%0#
+0x00528c7 [A] Microsoft Time-Stamp Service0
+0x0052997 [A] \D#+*{
+0x0052a05 [A] 'ADb2p
+0x0052a8b [A] o?Ub_w
+0x0052b59 [A] X0V0T
+0x0052b63 [A] Nhttp://www.microsoft.com/pkiops/crl/Microsoft%20Time-Stamp%20PCA%202010(1).crl0l
+0x0052bbf [A] `0^0\
+0x0052bcf [A] Phttp://www.microsoft.com/pkiops/certs/Microsoft%20Time-Stamp%20PCA%202010(1).crt0
+0x0052d9c [A] 7)WE(
+0x0052de9 [A] q%]Hb
+0x0052eb6 [A] Washington1
+0x0052ecb [A] Redmond1
+0x0052edd [A] Microsoft Corporation1200
+0x0052efc [A] )Microsoft Root Certificate Authority 20100
+0x0052f2a [A] 210930182225Z
+0x0052f39 [A] 300930183225Z0|1
+0x0052f60 [A] Washington1
+0x0052f75 [A] Redmond1
+0x0052f87 [A] Microsoft Corporation1&0$
+0x0052fa7 [A] Microsoft Time-Stamp PCA 20100
+0x005304b [A] q\Q17
+0x0053059 [A] &S|9a
+0x0053188 [A] !]_0t
+0x0053252 [A] U0S0Q
+0x0053274 [A] 3http://www.microsoft.com/pkiops/Docs/Repository.htm0
+0x005331f [A] O0M0K
+0x0053329 [A] Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+0x005337c [A] N0L0J
+0x005338c [A] >http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+0x00533f8 [A] >NGdx
+0x0053422 [A] fg:SM
+0x0053458 [A] xSu$W
+0x00534a8 [A] as.,k{n?,
+0x00534c5 [A] J>f;O
+0x005352c [A] !TkjE
+0x005360e [A] Washington1
+0x0053623 [A] Redmond1
+0x0053635 [A] Microsoft Corporation1%0#
+0x0053655 [A] Microsoft America Operations1'0%
+0x005367c [A] nShield TSS ESN:9200-05E0-D9471%0#
+0x00536a5 [A] Microsoft Time-Stamp Service
+0x0053708 [A] Washington1
+0x005371d [A] Redmond1
+0x005372f [A] Microsoft Corporation1&0$
+0x005374f [A] Microsoft Time-Stamp PCA 20100
+0x0053786 [A] 20261108124458Z
+0x0053797 [A] 20261109124458Z0t0:
+0x00537b6 [A] 1,0*0
+0x00537f2 [A] 1(0&0
+0x005390f [A] ;b+@#
+0x0053958 [A] Washington1
+0x005396d [A] Redmond1
+0x005397f [A] Microsoft Corporation1&0$
+0x005399f [A] Microsoft Time-Stamp PCA 2010
+0x0053a19 [A] }>`>x
+0x0053a91 [A] Washington1
+0x0053aa6 [A] Redmond1
+0x0053ab8 [A] Microsoft Corporation1&0$
+0x0053ad8 [A] Microsoft Time-Stamp PCA 2010
+0x0053b17 [A] &&an<
+0x0053b48 [A] wT+2Z
+0x0053c08 [A] iX]C75

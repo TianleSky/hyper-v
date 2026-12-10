@@ -1,0 +1,58 @@
+INFO  Using log config file: jar:file:/D:/Tools/AI/Msrc/lab/tools/re-suite/ghidra-home/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (801 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (2221 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\hvax64.exe\work (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\hvax64.exe\ghidra-proj\HVEntry (HeadlessAnalyzer)  
+INFO  Opening project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\hvax64.exe\ghidra-proj\HVEntry (HeadlessProject)  
+INFO  REPORT: Processing project file: /hvax64.exe (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ScanEntry.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\hvax64.exe\work\ScanEntry.java (HeadlessAnalyzer)  
+INFO  ScanEntry.java> IMAGE BASE=0xfffff80000000000 SIZE=0xfffff70100415000 (GhidraScript)  
+INFO  ScanEntry.java> BLOCK tdb 0xff00000000 - 0xff0000184f exec=false init=true size=0x1850 (GhidraScript)  
+INFO  ScanEntry.java> BLOCK Headers 0xfffff80000000000 - 0xfffff80000000fff exec=false init=true size=0x1000 (GhidraScript)  
+INFO  ScanEntry.java> BLOCK .rdata 0xfffff80000001000 - 0xfffff80000020fff exec=false init=true size=0x20000 (GhidraScript)  
+INFO  ScanEntry.java> BLOCK .idata 0xfffff80000021000 - 0xfffff80000021fff exec=false init=true size=0x1000 (GhidraScript)  
+INFO  ScanEntry.java> BLOCK .data 0xfffff80000022000 - 0xfffff8000012293f exec=false init=true size=0x100940 (GhidraScript)  
+INFO  ScanEntry.java> BLOCK Pad1 0xfffff80000123000 - 0xfffff800001fffff exec=false init=false size=0xdd000 (GhidraScript)  
+INFO  ScanEntry.java> BLOCK .text 0xfffff80000200000 - 0xfffff800003a0fff exec=true init=true size=0x1a1000 (GhidraScript)  
+INFO  ScanEntry.java> BLOCK Pad2 0xfffff800003a1000 - 0xfffff800003fffff exec=true init=false size=0x5f000 (GhidraScript)  
+INFO  ScanEntry.java> BLOCK .pdata 0xfffff80000400000 - 0xfffff80000410fff exec=false init=true size=0x11000 (GhidraScript)  
+INFO  ScanEntry.java> BLOCK .edata 0xfffff80000411000 - 0xfffff80000411fff exec=false init=true size=0x1000 (GhidraScript)  
+INFO  ScanEntry.java> BLOCK GFIDS 0xfffff80000412000 - 0xfffff80000412fff exec=false init=true size=0x1000 (GhidraScript)  
+INFO  ScanEntry.java> BLOCK .rsrc 0xfffff80000413000 - 0xfffff80000413fff exec=false init=true size=0x1000 (GhidraScript)  
+INFO  ScanEntry.java> BLOCK .reloc 0xfffff80000414000 - 0xfffff80000414fff exec=false init=true size=0x1000 (GhidraScript)  
+INFO  ScanEntry.java> TOTAL TABLES: 0 (GhidraScript)  
+INFO  ScanEntry.java> FUNCTIONS: 5219 (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /hvax64.exe (HeadlessAnalyzer)  

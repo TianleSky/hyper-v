@@ -1,0 +1,270 @@
+[g_ObjectMap] 18002c010
+--- g_ObjectMap dump (8 entries x 6 qwords) ---
+entry 0:
+  +0 = 0x180024320 -> DATA VTPM_DEVICE_ID
+  +8 = 0x0
+  +16 = 0x180014500 -> FUNC CreateUnknown
+  +24 = 0x180009490 -> FUNC ReleaseInstance
+  +32 = 0x180014c60 -> FUNC _RegisterClass
+  +40 = 0x180015170 -> FUNC _UnregisterClass
+entry 1:
+  +48 = 0x0
+  +56 = 0x0
+  +64 = 0x0
+  +72 = 0x0
+  +80 = 0x0
+  +88 = 0x0
+entry 2:
+  +96 = 0x18002c070 -> DATA gm_AllocatedObjectList
+  +104 = 0x18002c070 -> DATA gm_AllocatedObjectList
+  +112 = 0x0
+  +120 = 0x180021088 -> DATA s_WilStaging_02
+  +128 = 0x0
+  +136 = 0x0
+entry 3:
+  +144 = 0x0
+  +152 = 0x0
+  +160 = 0x0
+  +168 = 0x0
+  +176 = 0x0
+  +184 = 0x0
+entry 4:
+  +192 = 0x0
+  +200 = 0x0
+  +208 = 0x0
+  +216 = 0x0
+  +224 = 0x0
+  +232 = 0x0
+entry 5:
+  +240 = 0x0
+  +248 = 0x0
+  +256 = 0x0
+  +264 = 0x0
+  +272 = 0x0
+  +280 = 0x0
+entry 6:
+  +288 = 0x0
+  +296 = 0x0
+  +304 = 0x0
+  +312 = 0x0
+  +320 = 0x0
+  +328 = 0x0
+entry 7:
+  +336 = 0x0
+  +344 = 0x0
+  +352 = 0x0
+  +360 = 0x0
+  +368 = 0x0
+  +376 = 0x180020e30 -> DATA s_WilError_03
+
+--- raw qwords 18001f090..18001f190 ---
+  18001f090 = 0x180009490 -> FUNC ReleaseInstance
+  18001f098 = 0x180003dd0 -> FUNC operator()
+  18001f0a0 = 0x180025988 -> DATA RTTI_Complete_Object_Locator
+  18001f0a8 = 0x180003e40 -> FUNC `scalar_deleting_destructor'
+  18001f0b0 = 0x1800026a0 -> FUNC _o__purecall
+  18001f0b8 = 0x1800026a0 -> FUNC _o__purecall
+  18001f0c0 = 0x1800026a0 -> FUNC _o__purecall
+  18001f0c8 = 0x1800026a0 -> FUNC _o__purecall
+  18001f0d0 = 0x180025a18 -> DATA RTTI_Complete_Object_Locator
+  18001f0d8 = 0x180003ec0 -> FUNC `scalar_deleting_destructor'
+  18001f0e0 = 0x180009750 -> FUNC what
+  18001f0e8 = 0x180002870 -> FUNC NdrServerCall2
+  18001f0f0 = 0x0
+  18001f0f8 = 0x1800137f0 -> FUNC RpcPersistVTpmDataCallback
+  18001f100 = 0x180002860 -> FUNC NdrServerCallAll
+  18001f108 = 0x0
+  18001f110 = 0x18001fc40 -> DATA DAT_18001fc40
+  18001f118 = 0x1800137a0 -> FUNC MIDL_user_allocate
+  18001f120 = 0x1800137c0 -> FUNC MIDL_user_free
+  18001f128 = 0x180035a40 -> DATA DAT_180035a40
+  18001f130 = 0x0
+  18001f138 = 0x0
+  18001f140 = 0x0
+  18001f148 = 0x0
+  18001f150 = 0x180021422 -> DATA DAT_180021422
+  18001f158 = 0xa000c00000001
+  18001f160 = 0x0
+  18001f168 = 0x8010274
+  18001f170 = 0x0
+  18001f178 = 0x0
+  18001f180 = 0x0
+  18001f188 = 0x2000001
+
+--- raw qwords 18001f9d0..18001fa50 ---
+  18001f9d0 = 0x100000041
+  18001f9d8 = 0x180021648 -> DATA null
+  18001f9e0 = 0x1
+  18001f9e8 = 0x1800218f8 -> DATA null
+  18001f9f0 = 0x2021
+  18001f9f8 = 0x18001f6e0 -> DATA null
+  18001fa00 = 0x2021
+  18001fa08 = 0x18001f780 -> DATA null
+  18001fa10 = 0x18001f110 -> DATA PTR_DAT_18001f110
+  18001fa18 = 0x1800216a2 -> DATA DAT_1800216a2
+  18001fa20 = 0x180021900 -> DATA DAT_180021900
+  18001fa28 = 0x1800215f8 -> DATA _RpcTransferSyntax_2_0
+  18001fa30 = 0x2
+  18001fa38 = 0x18001f5f0 -> DATA DAT_18001f5f0
+  18001fa40 = 0x18001fa50 -> DATA DAT_18001fa50
+  18001fa48 = 0x0
+
+--- raw qwords 180020760..1800207d0 ---
+  180020760 = 0x17f0000000
+  180020768 = 0x1cc00000001840
+  180020770 = 0x8000000022100000
+  180020778 = 0x26a000000025
+  180020780 = 0x2870000000286000
+  180020788 = 0x2920000000
+  180020790 = 0x29800000002950
+  180020798 = 0xd00000002a000000
+  1800207a0 = 0x3e400000003d
+  1800207a8 = 0x3ec00000003e8000
+  1800207b0 = 0x3f00000000
+  1800207b8 = 0x4da00000004930
+  1800207c0 = 0xc00000004e500000
+  1800207c8 = 0x5ec00000004f
+
+--- raw qwords 180020900..180020960 ---
+  180020900 = 0x5000000125700000
+  180020908 = 0x12b3000000129
+  180020910 = 0x30100000012d0000
+  180020918 = 0x130f0000001
+  180020920 = 0x137a00000013690
+  180020928 = 0xf000000137c00000
+  180020930 = 0x13a6000000137
+  180020938 = 0x3cc00000013ba000
+  180020940 = 0x13db0000001
+  180020948 = 0x141100000013f50
+  180020950 = 0x8000000141300000
+  180020958 = 0x141c000000141
+
+--- labels in .rdata 0x18001f000-0x18001fa50 ---
+  18001f000  __dyn_tls_init_callback  (pointer)
+  18001f008  vftable_meta_ptr  (pointer)
+  18001f010  vftable  (pointer[1])
+  18001f018  PTR_DAT_18001f018  (undefined *)
+  18001f020  null  (undefined *)
+  18001f028  vftable_meta_ptr  (pointer)
+  18001f030  vftable  (pointer[2])
+  18001f040  vftable_meta_ptr  (pointer)
+  18001f048  vftable  (pointer[2])
+  18001f058  vftable_meta_ptr  (pointer)
+  18001f060  vftable  (pointer[2])
+  18001f070  vftable_meta_ptr  (pointer)
+  18001f078  vftable  (pointer[5])
+  18001f0a0  vftable_meta_ptr  (pointer)
+  18001f0a8  vftable  (pointer[5])
+  18001f0d0  vftable_meta_ptr  (pointer)
+  18001f0d8  vftable  (pointer[3])
+  18001f0f0  null  (pointer)
+  18001f0f8  PTR_RpcPersistVTpmDataCallback_18001f0f8  (undefined *)
+  18001f100  null  (undefined *)
+  18001f110  PTR_DAT_18001f110  (pointer)
+  18001f118  null  (undefined *)
+  18001f120  null  (undefined *)
+  18001f128  null  (undefined *)
+  18001f1a8  vftable_meta_ptr  (pointer)
+  18001f1b0  vftable{for_Vml::VmSharableObject}  (pointer[6])
+  18001f1e0  vftable_meta_ptr  (pointer)
+  18001f1e8  vftable{for_Vml::VmComObject}  (pointer[7])
+  18001f220  vftable_meta_ptr  (pointer)
+  18001f228  vftable  (pointer[1])
+  18001f230  vftable_meta_ptr  (pointer)
+  18001f238  vftable{for_Vml::VmSingletonObject<Vml::VmComClassObject<VTpmDevice>,Vml::VmComClassObject<class_VTpmDevice>_>}  (pointer[6])
+  18001f268  vftable_meta_ptr  (pointer)
+  18001f270  vftable{for_Vml::VmComObject}  (pointer[6])
+  18001f2a0  vftable_meta_ptr  (pointer)
+  18001f2a8  vftable  (pointer[7])
+  18001f2e0  vftable_meta_ptr  (pointer)
+  18001f2e8  vftable  (pointer[2])
+  18001f2f8  vftable_meta_ptr  (pointer)
+  18001f300  vftable  (pointer[2])
+  18001f310  vftable_meta_ptr  (pointer)
+  18001f318  vftable  (pointer[2])
+  18001f328  `vftable'  (undefined *)
+  18001f330  null  (undefined *)
+  18001f338  null  (undefined *)
+  18001f340  null  (undefined *)
+  18001f348  null  (undefined *)
+  18001f350  null  (undefined *)
+  18001f358  `vftable'  (undefined *)
+  18001f360  null  (undefined *)
+  18001f368  null  (undefined *)
+  18001f370  null  (undefined *)
+  18001f378  null  (undefined *)
+  18001f380  null  (undefined *)
+  18001f388  `vftable'  (undefined *)
+  18001f390  null  (undefined *)
+  18001f398  null  (undefined *)
+  18001f3a0  null  (undefined *)
+  18001f3a8  null  (undefined *)
+  18001f3b0  `vftable'  (undefined *)
+  18001f3b8  null  (undefined *)
+  18001f3c0  null  (undefined *)
+  18001f3c8  null  (undefined *)
+  18001f3d0  null  (undefined *)
+  18001f3d8  `vftable'  (undefined *)
+  18001f3e0  null  (undefined *)
+  18001f3e8  null  (undefined *)
+  18001f3f0  PTR_Clear_18001f3f0  (pointer)
+  18001f3f8  null  (undefined *)
+  18001f400  `vftable'  (undefined *)
+  18001f408  null  (undefined *)
+  18001f410  null  (undefined *)
+  18001f418  null  (undefined *)
+  18001f420  null  (undefined *)
+  18001f428  null  (undefined *)
+  18001f430  `vftable'  (pointer)
+  18001f438  null  (undefined *)
+  18001f440  `vftable'  (pointer)
+  18001f448  `vftable'  (undefined *)
+  18001f450  null  (undefined *)
+  18001f458  null  (undefined *)
+  18001f460  null  (undefined *)
+  18001f468  null  (undefined *)
+  18001f470  null  (undefined *)
+  18001f478  `vftable'  (undefined *)
+  18001f480  null  (undefined *)
+  18001f488  null  (undefined *)
+  18001f490  null  (undefined *)
+  18001f498  null  (undefined *)
+  18001f4a0  null  (undefined *)
+  18001f4a8  `vftable'  (undefined *)
+  18001f4b0  null  (undefined *)
+  18001f4b8  null  (undefined *)
+  18001f4c0  null  (undefined *)
+  18001f4c8  null  (undefined *)
+  18001f4d0  `vftable'  (undefined *)
+  18001f4d8  null  (undefined *)
+  18001f4e0  null  (undefined *)
+  18001f4e8  null  (undefined *)
+  18001f4f0  null  (undefined *)
+  18001f4f8  null  (undefined *)
+  18001f500  `vftable'  (undefined *)
+  18001f508  null  (undefined *)
+  18001f510  null  (undefined *)
+  18001f518  null  (undefined *)
+  18001f520  null  (undefined *)
+  18001f528  null  (undefined *)
+  18001f610  null  (undefined *)
+  18001f618  null  (undefined *)
+  18001f620  null  (undefined *)
+  18001f7c8  null  (undefined *)
+  18001f7d0  null  (undefined *)
+  18001f830  null  (undefined *)
+  18001f838  null  (undefined *)
+  18001f840  null  (undefined *)
+  18001f848  null  (undefined *)
+  18001f850  null  (undefined *)
+  18001f858  null  (undefined *)
+  18001f860  null  (undefined *)
+  18001f868  null  (undefined *)
+  18001f870  null  (undefined *)
+  18001f878  null  (undefined *)
+  18001fa10  PTR_PTR_18001fa10  (undefined *)
+  18001fa18  null  (undefined *)
+  18001fa20  null  (undefined *)
+  18001fa28  null  (undefined *)
+  18001fa38  null  (undefined *)
+  18001fa40  null  (undefined *)

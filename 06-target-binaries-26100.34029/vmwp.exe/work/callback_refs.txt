@@ -1,0 +1,131 @@
+
+##### VmbComMsrHandlerAdapter::ReadCallback @ 14022b980 #####
+  DATA from 14037e70c  <- data:null @ 14037e70c (_IMAGE_RUNTIME_FUNCTION_ENTRY)
+  DATA from 14027b104  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 14022bf18  <- code:RegisterMsrHandler @ 14022be60
+
+##### VmbComMsrHandlerAdapter::WriteCallback @ 14022bff0 #####
+  DATA from 14037e760  <- data:null @ 14037e760 (_IMAGE_RUNTIME_FUNCTION_ENTRY)
+  DATA from 14027b124  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 14022bf11  <- code:RegisterMsrHandler @ 14022be60
+
+##### VmbComExceptionHandlerAdapter::NotifyCallback @ 14022b8c0 #####
+  DATA from 14037e700  <- data:null @ 14037e700 (_IMAGE_RUNTIME_FUNCTION_ENTRY)
+  DATA from 14027b0f0  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 140216aaf  <- code:CreateExceptionHandler @ 1402169dc
+  DATA from 140216ab6  <- code:CreateExceptionHandler @ 1402169dc
+
+##### VmbComApicEoiHandlerAdapter::ApicEoiCallback @ 14022b6d0 #####
+  DATA from 14027b0e0  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 14021b708  <- code:RegisterApicEoiHandler @ 14021b6a4
+  DATA from 14021b713  <- code:RegisterApicEoiHandler @ 14021b6a4
+
+##### GuestCrashManager::ReadMsrCallback @ 1400b2c50 #####
+  DATA from 14036b764  <- data:null @ 14036b764 (_IMAGE_RUNTIME_FUNCTION_ENTRY)
+  DATA from 140278508  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 1400b297a  <- code:Initialize @ 1400b28a8
+  DATA from 1400b29d5  <- code:Initialize @ 1400b28a8
+
+##### GuestCrashManager::WriteMsrCallback @ 1400b3d90 #####
+  DATA from 14036b788  <- data:null @ 14036b788 (_IMAGE_RUNTIME_FUNCTION_ENTRY)
+  DATA from 140278514  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 1400b2973  <- code:Initialize @ 1400b28a8
+  DATA from 1400b29ce  <- code:Initialize @ 1400b28a8
+
+##### VND_HANDLER_CONTEXT::NotifyIoPortRead @ 14003cbb0 #####
+  DATA from 140363484  <- data:null @ 140363484 (_IMAGE_RUNTIME_FUNCTION_ENTRY)
+  DATA from 140277444  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 14025c218  <- data:vftable{for_IIoPortHandlerContext} @ 14025c1e0 (pointer[9])
+
+##### VND_HANDLER_CONTEXT::NotifyIoPortWrite @ 140033b20 #####
+  DATA from 140362ddc  <- data:null @ 140362ddc (_IMAGE_RUNTIME_FUNCTION_ENTRY)
+  DATA from 1402773b4  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 14025c220  <- data:vftable{for_IIoPortHandlerContext} @ 14025c1e0 (pointer[9])
+
+##### VND_HANDLER_CONTEXT::NotifyMmioRead @ 140040410 #####
+  DATA from 1403637d8  <- data:null @ 1403637d8 (_IMAGE_RUNTIME_FUNCTION_ENTRY)
+  DATA from 1402774ac  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  UNCONDITIONAL_CALL from 14000cdb0  <- code:HandleExecutionRequest @ 14000c470
+  DATA from 14025c0e0  <- data:vftable{for_IMmioHandlerContext} @ 14025c0b0 (pointer[9])
+
+##### VND_HANDLER_CONTEXT::NotifyMmioWrite @ 14002d530 #####
+  DATA from 14036292c  <- data:null @ 14036292c (_IMAGE_RUNTIME_FUNCTION_ENTRY)
+  DATA from 140277348  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  UNCONDITIONAL_CALL from 14000cd81  <- code:HandleExecutionRequest @ 14000c470
+  DATA from 14025c0e8  <- data:vftable{for_IMmioHandlerContext} @ 14025c0b0 (pointer[9])
+
+##### VmbCallback::NotifyIoPortRead @ 140039fd0 #####
+  DATA from 140277410  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 14026a340  <- data:vftable{for_IVndCallback} @ 14026a330 (pointer[7])
+
+##### VmbCallback::NotifyIoPortWrite @ 14002ffa0 #####
+  DATA from 140362b60  <- data:null @ 140362b60 (_IMAGE_RUNTIME_FUNCTION_ENTRY)
+  DATA from 14027737c  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 14026a348  <- data:vftable{for_IVndCallback} @ 14026a330 (pointer[7])
+
+##### VmbCallback::NotifyMmioRead @ 14003d2e0 #####
+  DATA from 1403634d8  <- data:null @ 1403634d8 (_IMAGE_RUNTIME_FUNCTION_ENTRY)
+  DATA from 140277460  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 14026a350  <- data:vftable{for_IVndCallback} @ 14026a330 (pointer[7])
+
+##### VmbCallback::NotifyMmioWrite @ 140030000 #####
+  DATA from 140362b78  <- data:null @ 140362b78 (_IMAGE_RUNTIME_FUNCTION_ENTRY)
+  DATA from 140277384  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 14026a358  <- data:vftable{for_IVndCallback} @ 14026a330 (pointer[7])
+
+##### VmbComMmioHandlerAdapter ctor @ 14002b95c #####
+  DATA from 140362788  <- data:null @ 140362788 (_IMAGE_RUNTIME_FUNCTION_ENTRY)
+  UNCONDITIONAL_CALL from 14002b91c  <- code:CreateInstance<Vml::VmReferencePtr<VirtualMotherboard,Vml::VmUserReferenceTraits>&___ptr64,IVndMmioHandler*___ptr64&___ptr64> @ 14002b8dc
+
+##### VmbComIoPortHandlerAdapter ctor @ 14005b7f8 #####
+  DATA from 14036544c  <- data:null @ 14036544c (_IMAGE_RUNTIME_FUNCTION_ENTRY)
+  UNCONDITIONAL_CALL from 14005b7b8  <- code:CreateInstance<Vml::VmReferencePtr<VirtualMotherboard,Vml::VmUserReferenceTraits>&___ptr64,IVndIoPortHandler*___ptr64&___ptr64> @ 14005b778
+
+##### make_unique<EmulationOnMemoryWriteHandler> @ 1401792ac #####
+  DATA from 140375d6c  <- data:null @ 140375d6c (_IMAGE_RUNTIME_FUNCTION_ENTRY)
+  UNCONDITIONAL_CALL from 14017ef66  <- code:CreateRam @ 14017e740
+
+##### RegisterIoPortHandler(a) @ 14003e790 #####
+  DATA from 1403635c8  <- data:null @ 1403635c8 (_IMAGE_RUNTIME_FUNCTION_ENTRY)
+  DATA from 140277474  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 14026b938  <- data:vftable @ 14026b908 (pointer[9])
+
+##### VidPartitionManager::RegisterIoPortHandler @ 14020c140 #####
+  DATA from 14027ac04  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 140269ed8  <- data:vftable{for_IVidPartitionHandlers} @ 140269ec0 (pointer[9])
+
+##### VidPartitionManager::RegisterMmioHandler @ 14020c170 #####
+  DATA from 14027ac10  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 140269ec8  <- data:vftable{for_IVidPartitionHandlers} @ 140269ec0 (pointer[9])
+
+##### VidPartitionManager::RegisterMsrHandler @ 14020c180 #####
+  DATA from 14027ac14  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 140269ee0  <- data:vftable{for_IVidPartitionHandlers} @ 140269ec0 (pointer[9])
+
+##### VidPartitionManager::RegisterExceptionHandler @ 14020c120 #####
+  DATA from 14027abfc  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 140269ef0  <- data:vftable{for_IVidPartitionHandlers} @ 140269ec0 (pointer[9])
+
+##### VidPartitionManager::RegisterApicEoiHandler @ 14020c0a0 #####
+  DATA from 14027abf0  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 140269ee8  <- data:vftable{for_IVidPartitionHandlers} @ 140269ec0 (pointer[9])
+
+##### VidPartitionManager::RegisterCpuidNotificationHandler @ 14020c0b0 #####
+  DATA from 14027abf4  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 140269ff0  <- data:vftable{for_IEmulationCallbacks} @ 140269f30 (pointer[45])
+
+##### VidPartitionManager::RegisterTripleFaultHandler @ 14020c190 #####
+  DATA from 14027ac18  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 140269fd8  <- data:vftable{for_IEmulationCallbacks} @ 140269f30 (pointer[45])
+
+##### VidPartitionManager::RegisterHypervisorRestartHandler @ 14020c130 #####
+  DATA from 14027ac00  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 140269fe0  <- data:vftable{for_IEmulationCallbacks} @ 140269f30 (pointer[45])
+
+##### VidPartitionManager::RegisterMemoryBlockNotificationHandler @ 140048b30 #####
+  DATA from 1402775b0  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 140269fe8  <- data:vftable{for_IEmulationCallbacks} @ 140269f30 (pointer[45])
+
+##### VidPartitionManager::RegisterMmioDoorbell @ 14020c160 #####
+  DATA from 14027ac0c  <- data:GuardCFFunctionTable @ 140277184 (GuardCfgTableEntry[4236])
+  DATA from 140269ec0  <- data:vftable{for_IVidPartitionHandlers} @ 140269ec0 (pointer[9])

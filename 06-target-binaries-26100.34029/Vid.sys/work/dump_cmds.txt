@@ -1,0 +1,5 @@
+D:/Tools/AI/Msrc/hyper-v/06-target-binaries-26100.34029/Vid.sys/work/stageC2.txt
+M:0x140037070:42
+F:0x14002f9f0:0
+F:0x14000f2e0:0
+F:0x140008840:0

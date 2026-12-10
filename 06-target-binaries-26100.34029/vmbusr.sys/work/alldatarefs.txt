@@ -1,0 +1,2310 @@
+_tlgKeywordOn @ 140001008
+    at 14002d000 blk=.pdata fn=(data) sym=_IMAGE_RUNTIME_FUNCTION_ENTRY_14002d000 [DATA]
+_tlgCreate1Sz_char @ 140001034
+    at 14002d00c blk=.pdata fn=(data) [DATA]
+_tlgWriteTransfer_EtwWriteTransfer @ 140001068
+    at 14002d018 blk=.pdata fn=(data) [DATA]
+BusChSendInterrupt @ 140001110
+    at 14002d024 blk=.pdata fn=(data) [DATA]
+    at 140025920 blk=.rdata fn=(data) [DATA]
+    at 140025934 blk=.rdata fn=(data) [DATA]
+    at 140025948 blk=.rdata fn=(data) [DATA]
+    at 140025958 blk=.rdata fn=(data) [DATA]
+    at 14002596c blk=.rdata fn=(data) [DATA]
+    at 14002597c blk=.rdata fn=(data) [DATA]
+    at 14004c000 blk=GFIDS fn=(data) sym=GuardCFFunctionTable [DATA]
+    at 140014040 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 140014047 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+ChSendChannelInterrupt @ 1400012f0
+    at 14002d078 blk=.pdata fn=(data) [DATA]
+    at 14002599c blk=.rdata fn=(data) [DATA]
+    at 1400259b0 blk=.rdata fn=(data) [DATA]
+    at 1400259c4 blk=.rdata fn=(data) [DATA]
+    at 1400259d4 blk=.rdata fn=(data) [DATA]
+    at 1400259e8 blk=.rdata fn=(data) [DATA]
+    at 1400259f8 blk=.rdata fn=(data) [DATA]
+ParentInterruptDpc @ 1400014a0
+    at 14002d0cc blk=.pdata fn=(data) [DATA]
+    at 14004c004 blk=GFIDS fn=(data) [DATA]
+    at 1400453a8 blk=PAGE fn=XPartPncPostInterruptsEnabledParent @ 140045364 [DATA]
+XPartParentClearEventsAllCpus @ 140001554
+    at 14002d0d8 blk=.pdata fn=(data) [DATA]
+ParentProcessEventRing @ 1400016a0
+    at 14002d0e4 blk=.pdata fn=(data) [DATA]
+PncScanEventFlags @ 140001868
+    at 14002d0f0 blk=.pdata fn=(data) [DATA]
+XPartReceiveMessage @ 140001880
+    at 14002d0fc blk=.pdata fn=(data) [DATA]
+ParentRingInterruptDpc @ 140001920
+    at 14002d108 blk=.pdata fn=(data) [DATA]
+    at 14004c008 blk=GFIDS fn=(data) [DATA]
+    at 14004539c blk=PAGE fn=XPartPncPostInterruptsEnabledParent @ 140045364 [DATA]
+PipeEvtChannelSuspend @ 140001af0
+    at 14002d114 blk=.pdata fn=(data) [DATA]
+    at 14004c00c blk=GFIDS fn=(data) [DATA]
+    at 140009190 blk=.text fn=PipeStartChannel @ 140009148 [DATA]
+    at 140009197 blk=.text fn=PipeStartChannel @ 140009148 [DATA]
+PipeMapChainedMdl @ 140001c80
+    at 14002d120 blk=.pdata fn=(data) [DATA]
+PipeTryReadMultiple @ 140001cf0
+    at 14002d12c blk=.pdata fn=(data) [DATA]
+PipeCompleteChannelHold @ 140001d68
+    at 14002d138 blk=.pdata fn=(data) [DATA]
+PipeRead @ 140001db0
+    at 14002d144 blk=.pdata fn=(data) [DATA]
+    at 14004c010 blk=GFIDS fn=(data) [DATA]
+    at 140028110 blk=.data fn=(data) [DATA]
+PipeTryReadSingle @ 140002100
+    at 14002d150 blk=.pdata fn=(data) [DATA]
+RootFileReadWritePreprocess @ 140002610
+    at 14002d15c blk=.pdata fn=(data) [DATA]
+    at 14004c014 blk=GFIDS fn=(data) [DATA]
+    at 14003a1ac blk=PAGE fn=RootFileInit @ 14003a0a4 [DATA]
+    at 14003a1e2 blk=PAGE fn=RootFileInit @ 14003a0a4 [DATA]
+PipeTryWriteDeferred @ 140003250
+    at 14002d168 blk=.pdata fn=(data) [DATA]
+PipeWrite @ 140003520
+    at 14002d174 blk=.pdata fn=(data) [DATA]
+    at 14004c018 blk=GFIDS fn=(data) [DATA]
+    at 140028118 blk=.data fn=(data) [DATA]
+PipeTryWriteIrp @ 140003e10
+    at 14002d180 blk=.pdata fn=(data) [DATA]
+    at 140025bb4 blk=.rdata fn=(data) [DATA]
+    at 140025c00 blk=.rdata fn=(data) [DATA]
+    at 140025c1c blk=.rdata fn=(data) [DATA]
+    at 140025c34 blk=.rdata fn=(data) [DATA]
+    at 140025c50 blk=.rdata fn=(data) [DATA]
+    at 140025c68 blk=.rdata fn=(data) [DATA]
+    at 140025c84 blk=.rdata fn=(data) [DATA]
+    at 140025c9c blk=.rdata fn=(data) [DATA]
+    at 140025cb8 blk=.rdata fn=(data) [DATA]
+PkGetSendBuffer @ 1400043c0
+    at 14002d21c blk=.pdata fn=(data) [DATA]
+PipeProcessDeferredReadWrite @ 1400045a0
+    at 14002d228 blk=.pdata fn=(data) [DATA]
+PipeEvtChannelSignalArrived @ 140004890
+    at 14002d234 blk=.pdata fn=(data) [DATA]
+    at 140025d14 blk=.rdata fn=(data) [DATA]
+    at 140025d4c blk=.rdata fn=(data) [DATA]
+    at 140025d64 blk=.rdata fn=(data) [DATA]
+    at 140025d78 blk=.rdata fn=(data) [DATA]
+    at 140025d90 blk=.rdata fn=(data) [DATA]
+    at 140025da0 blk=.rdata fn=(data) [DATA]
+    at 14004c01c blk=GFIDS fn=(data) [DATA]
+    at 1400091b2 blk=.text fn=PipeStartChannel @ 140009148 [DATA]
+PkpExpectedInterruptCount @ 1400049c4
+    at 14002d2a0 blk=.pdata fn=(data) [DATA]
+PkCompleteRemoval @ 1400049dc
+    at 14002d2ac blk=.pdata fn=(data) [DATA]
+PipeCompleteIndication @ 140004a90
+    at 14002d2b8 blk=.pdata fn=(data) [DATA]
+    at 14004c020 blk=GFIDS fn=(data) [DATA]
+    at 140028120 blk=.data fn=(data) [DATA]
+PkpExpectInterrupt @ 140004f84
+    at 14002d2c4 blk=.pdata fn=(data) [DATA]
+PipeIndicatePackets @ 140004fc0
+    at 14002d2d0 blk=.pdata fn=(data) [DATA]
+PipeDequeueIrpForCompletion @ 140005370
+    at 14002d2dc blk=.pdata fn=(data) [DATA]
+PkpInitRingBufferControl @ 1400053bc
+    at 14002d2e8 blk=.pdata fn=(data) [DATA]
+PkCompleteInsertion @ 140005490
+    at 14002d2f4 blk=.pdata fn=(data) [DATA]
+PkInitializeDoubleMappedRingBuffer @ 1400054ec
+    at 14002d300 blk=.pdata fn=(data) [DATA]
+PkpValidatePointer @ 140005580
+    at 14002d30c blk=.pdata fn=(data) [DATA]
+XPartReceiveInterrupt @ 1400055a0
+    at 14002d318 blk=.pdata fn=(data) [DATA]
+    at 140025e48 blk=.rdata fn=(data) [DATA]
+    at 140025e5c blk=.rdata fn=(data) [DATA]
+ChMapGpadlView @ 1400056cc
+    at 14002d33c blk=.pdata fn=(data) [DATA]
+PkParseGpaRanges @ 140005b14
+    at 14002d348 blk=.pdata fn=(data) [DATA]
+XPartLockChildPagesSynchronous @ 140005c0c
+    at 14002d354 blk=.pdata fn=(data) [DATA]
+BusChUnmapGpadlView @ 140005d10
+    at 14002d360 blk=.pdata fn=(data) [DATA]
+    at 14004c024 blk=GFIDS fn=(data) [DATA]
+    at 1400140d7 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 1400140de blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+ChUnmapGpadlView @ 140005d28
+    at 14002d36c blk=.pdata fn=(data) [DATA]
+ChDeleteGpadlViewIfUnreferenced @ 140005f18
+    at 14002d378 blk=.pdata fn=(data) [DATA]
+RootIoctlRdmaFileIoComplete @ 140006030
+    at 14002d384 blk=.pdata fn=(data) [DATA]
+    at 14004c028 blk=GFIDS fn=(data) [DATA]
+    at 140047159 blk=PAGE fn=RootIoctlRdmaFileIo @ 1400470dc [DATA]
+    at 14004717e blk=PAGE fn=RootIoctlRdmaFileIo @ 1400470dc [DATA]
+RootIoctlReleaseRdmaFileIoContext @ 140006104
+    at 14002d390 blk=.pdata fn=(data) [DATA]
+XPartUnlockChildPages @ 1400061c0
+    at 14002d39c blk=.pdata fn=(data) [DATA]
+    at 140025f34 blk=.rdata fn=(data) [DATA]
+    at 140025f48 blk=.rdata fn=(data) [DATA]
+    at 140025f60 blk=.rdata fn=(data) [DATA]
+XPartLockChildPages @ 140006260
+    at 14002d3cc blk=.pdata fn=(data) [DATA]
+XPartUnlockChildPagesVid @ 1400062f0
+    at 14002d3d8 blk=.pdata fn=(data) [DATA]
+    at 14004c02c blk=GFIDS fn=(data) [DATA]
+    at 14004acb7 blk=PAGEP fn=XPartVidSetupPartition @ 14004ab3c [DATA]
+    at 14004acbe blk=PAGEP fn=XPartVidSetupPartition @ 14004ab3c [DATA]
+BusChGpaDirectTeardownMdl @ 1400063f0
+    at 14002d3e4 blk=.pdata fn=(data) [DATA]
+    at 140025fb4 blk=.rdata fn=(data) [DATA]
+    at 140025fc8 blk=.rdata fn=(data) [DATA]
+    at 140025fe0 blk=.rdata fn=(data) [DATA]
+    at 14004c030 blk=GFIDS fn=(data) [DATA]
+    at 140013fdf blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 140013fed blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 14001414f blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+XPartLockChildPagesVid @ 140006490
+    at 14002d414 blk=.pdata fn=(data) [DATA]
+    at 14004c034 blk=GFIDS fn=(data) [DATA]
+    at 14004aca9 blk=PAGEP fn=XPartVidSetupPartition @ 14004ab3c [DATA]
+    at 14004acb0 blk=PAGEP fn=XPartVidSetupPartition @ 14004ab3c [DATA]
+ChReceiveChannelInterrupt @ 1400065d0
+    at 14002d420 blk=.pdata fn=(data) [DATA]
+    at 140026018 blk=.rdata fn=(data) [DATA]
+    at 14002602c blk=.rdata fn=(data) [DATA]
+BusChLockChildPages @ 140006670
+    at 14002d444 blk=.pdata fn=(data) [DATA]
+    at 14004c038 blk=GFIDS fn=(data) [DATA]
+    at 1400140fb blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 140014102 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+XPartEnlightenedIsr @ 140006700
+    at 14002d450 blk=.pdata fn=(data) [DATA]
+    at 14004c03c blk=GFIDS fn=(data) [DATA]
+    at 1400398b6 blk=PAGE fn=RootDeviceReleaseHardwareParent @ 140039870 [DATA]
+    at 1400395f7 blk=PAGE fn=RootDevicePrepareHardwareParent @ 140039590 [DATA]
+XPartAcquireRundownInterrupt @ 140006760
+    at 14002d45c blk=.pdata fn=(data) [DATA]
+XPartThrottleWorkItem @ 1400067e0
+    at 14002d468 blk=.pdata fn=(data) [DATA]
+    at 14004c040 blk=GFIDS fn=(data) [DATA]
+    at 1400092fe blk=.text fn=XPartThrottleDpc @ 1400092f0 [DATA]
+ParentThrottleTimerWorker @ 140006830
+    at 14002d474 blk=.pdata fn=(data) [DATA]
+XPartStartThrottleTimer @ 140006a74
+    at 14002d480 blk=.pdata fn=(data) [DATA]
+VmbusThreadStartRoutine @ 140006b00
+    at 14002d48c blk=.pdata fn=(data) [DATA]
+    at 14004c044 blk=GFIDS fn=(data) [DATA]
+    at 14000938f blk=.text fn=VmbusCreateThreadWorkItem @ 140009324 [DATA]
+    at 14000939e blk=.text fn=VmbusCreateThreadWorkItem @ 140009324 [DATA]
+PipePollForIndications @ 140006ba0
+    at 14002d498 blk=.pdata fn=(data) [DATA]
+    at 14004c048 blk=GFIDS fn=(data) [DATA]
+    at 140028108 blk=.data fn=(data) [DATA]
+PipePollForIndicationsLocked @ 140006bf0
+    at 14002d4a4 blk=.pdata fn=(data) [DATA]
+XPartPullAndDeliverMessages @ 140006ca4
+    at 14002d4b0 blk=.pdata fn=(data) [DATA]
+ChReceiveChannelMessage @ 140006e8c
+    at 14002d4bc blk=.pdata fn=(data) [DATA]
+PipeClose @ 140007440
+    at 14002d4c8 blk=.pdata fn=(data) [DATA]
+    at 14004c04c blk=GFIDS fn=(data) [DATA]
+    at 140028130 blk=.data fn=(data) [DATA]
+PipeCompleteIrpList @ 1400074f4
+    at 14002d4d4 blk=.pdata fn=(data) [DATA]
+PipeFreeAndDeferCompletionList @ 140007548
+    at 14002d4e0 blk=.pdata fn=(data) [DATA]
+PipeConnect @ 140007630
+    at 14002d4ec blk=.pdata fn=(data) [DATA]
+    at 14004c050 blk=GFIDS fn=(data) [DATA]
+    at 140028140 blk=.data fn=(data) [DATA]
+PipeQueueIrp @ 1400076f4
+    at 14002d4f8 blk=.pdata fn=(data) [DATA]
+ChpDestroyChannel @ 140007760
+    at 14002d504 blk=.pdata fn=(data) [DATA]
+XPartDestroyInterrupt @ 1400078c8
+    at 14002d510 blk=.pdata fn=(data) [DATA]
+XPartDeref @ 14000799c
+    at 14002d51c blk=.pdata fn=(data) [DATA]
+XPartRelIdFree @ 1400079d4
+    at 14002d528 blk=.pdata fn=(data) [DATA]
+XPartDisableInterruptCallbacks @ 140007a64
+    at 14002d534 blk=.pdata fn=(data) [DATA]
+ChpAcquireFinalPreallocatedMessage @ 140007a9c
+    at 14002d540 blk=.pdata fn=(data) [DATA]
+ChpAcquirePreallocatedMessage @ 140007adc
+    at 14002d54c blk=.pdata fn=(data) [DATA]
+ChFreeSendMessage @ 140007b20
+    at 14002d558 blk=.pdata fn=(data) [DATA]
+BusChCancelInterrupt @ 140007b50
+    at 14002d564 blk=.pdata fn=(data) [DATA]
+    at 14004c054 blk=GFIDS fn=(data) [DATA]
+    at 14001404e blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 140014055 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+XPartCreateInterrupt @ 140007bc8
+    at 14002d570 blk=.pdata fn=(data) [DATA]
+XPartRelIdAllocate @ 140007dd8
+    at 14002d57c blk=.pdata fn=(data) [DATA]
+PncPullMessage @ 140007e90
+    at 14002d588 blk=.pdata fn=(data) [DATA]
+    at 14004c058 blk=GFIDS fn=(data) [DATA]
+    at 14001f2c8 blk=.text fn=PncCreatePartition @ 14001f1d0 [DATA]
+    at 14001f2cf blk=.text fn=PncCreatePartition @ 14001f1d0 [DATA]
+ChAllocateSendMessageSized @ 140008014
+    at 14002d594 blk=.pdata fn=(data) [DATA]
+XPartAllocateSendMessage @ 140008048
+    at 14002d5a0 blk=.pdata fn=(data) [DATA]
+VmbusFastIoDeviceControl @ 140008140
+    at 14002d5ac blk=.pdata fn=(data) [DATA]
+    at 14004c05c blk=GFIDS fn=(data) [DATA]
+RootIoctlDeviceControlPreprocess @ 140008190
+    at 14002d5b8 blk=.pdata fn=(data) [DATA]
+    at 14004c060 blk=GFIDS fn=(data) [DATA]
+    at 140038e94 blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+RootOfferIsr @ 140008470
+    at 14002d5c4 blk=.pdata fn=(data) [DATA]
+    at 14004c064 blk=GFIDS fn=(data) [DATA]
+    at 14003a78b blk=PAGE fn=RootOfferOpenedLocked @ 14003a760 [DATA]
+BusChQueueThreadWorkItem @ 140008510
+    at 14002d5d0 blk=.pdata fn=(data) [DATA]
+    at 14004c068 blk=GFIDS fn=(data) [DATA]
+    at 14000ce10 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000ce17 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+ChInsertGpadlView @ 140008554
+    at 14002d5dc blk=.pdata fn=(data) [DATA]
+XPartChargeQuota @ 1400088d8
+    at 14002d5e8 blk=.pdata fn=(data) [DATA]
+XPartAllocateWithQuota @ 140008924
+    at 14002d5f4 blk=.pdata fn=(data) [DATA]
+PipeIndicationWorkItemRoutine @ 1400089c0
+    at 14002d600 blk=.pdata fn=(data) [DATA]
+    at 14004c06c blk=GFIDS fn=(data) [DATA]
+    at 140008cf8 blk=.text fn=PipeEvtChannelOpened @ 140008c20 [DATA]
+    at 140008cff blk=.text fn=PipeEvtChannelOpened @ 140008c20 [DATA]
+ChRemoveGpadlViewsForChannel @ 140008a68
+    at 14002d60c blk=.pdata fn=(data) [DATA]
+XPartReleasePartitionLock @ 140008b10
+    at 14002d618 blk=.pdata fn=(data) [DATA]
+ChGpadlViewCompareRoutine @ 140008b50
+    at 14002d624 blk=.pdata fn=(data) [DATA]
+    at 14004c070 blk=GFIDS fn=(data) [DATA]
+    at 14003d548 blk=PAGE fn=ChInitializePartition @ 14003d448 [DATA]
+XPartFreeSendMessageCB @ 140008b90
+    at 14002d630 blk=.pdata fn=(data) [DATA]
+    at 14004c074 blk=GFIDS fn=(data) [DATA]
+    at 140008122 blk=.text fn=XPartAllocateSendMessage @ 140008048 sym=LAB_140008122 [DATA]
+    at 1400080ee blk=.text fn=XPartAllocateSendMessage @ 140008048 sym=LAB_1400080ee [DATA]
+XPartFreeSendMessage @ 140008bb4
+    at 14002d63c blk=.pdata fn=(data) [DATA]
+XPartFreeWithQuota @ 140008bd8
+    at 14002d648 blk=.pdata fn=(data) [DATA]
+PipeEvtChannelOpened @ 140008c20
+    at 14002d654 blk=.pdata fn=(data) [DATA]
+    at 14004c078 blk=GFIDS fn=(data) [DATA]
+    at 140009159 blk=.text fn=PipeStartChannel @ 140009148 [DATA]
+    at 140009181 blk=.text fn=PipeStartChannel @ 140009148 [DATA]
+PkInitializeRingBuffer @ 140008e14
+    at 14002d660 blk=.pdata fn=(data) [DATA]
+PkpDoubleMapBuffer @ 140008f10
+    at 14002d66c blk=.pdata fn=(data) [DATA]
+ChDereferenceChannelInternal @ 140009048
+    at 14002d678 blk=.pdata fn=(data) [DATA]
+XPartGetLockChildPagesParams @ 1400090fc
+    at 14002d684 blk=.pdata fn=(data) [DATA]
+PipeStartChannel @ 140009148
+    at 14002d690 blk=.pdata fn=(data) [DATA]
+RootIoctlWaitForActionCancelRoutine @ 140009240
+    at 14002d69c blk=.pdata fn=(data) [DATA]
+    at 14004c07c blk=GFIDS fn=(data) [DATA]
+    at 14000d1ad blk=.text fn=RootIoctlCompleteWaitForAction @ 14000d070 sym=LAB_14000d1ad [DATA]
+    at 14000d1b4 blk=.text fn=RootIoctlCompleteWaitForAction @ 14000d070 [DATA]
+    at 14003d158 blk=PAGE fn=RootIoctlWaitForOpenChannel @ 14003d09c [DATA]
+    at 14003d15f blk=PAGE fn=RootIoctlWaitForOpenChannel @ 14003d09c [DATA]
+    at 140047eb6 blk=PAGE fn=RootIoctlWaitForAction @ 140047e50 [DATA]
+    at 140047ebd blk=PAGE fn=RootIoctlWaitForAction @ 140047e50 [DATA]
+XPartThrottleDpc @ 1400092f0
+    at 14002d6a8 blk=.pdata fn=(data) [DATA]
+    at 14004c080 blk=GFIDS fn=(data) [DATA]
+    at 1400456da blk=PAGE fn=PncInit @ 140045630 [DATA]
+VmbusCreateThreadWorkItem @ 140009324
+    at 14002d6b4 blk=.pdata fn=(data) [DATA]
+XPartAcquirePartitionLock @ 140009424
+    at 14002d6c0 blk=.pdata fn=(data) [DATA]
+XPartIsSubPartition @ 14000945c
+    at 14002d6cc blk=.pdata fn=(data) [DATA]
+PncDisableInterrupt @ 140009470
+    at 14002d6d8 blk=.pdata fn=(data) [DATA]
+ChpValidateMessage @ 1400094bc
+    at 14002d6e4 blk=.pdata fn=(data) [DATA]
+XPartGetLockChildPagesContextSizeVid @ 140009520
+    at 14002d6f0 blk=.pdata fn=(data) [DATA]
+    at 14004c084 blk=GFIDS fn=(data) [DATA]
+    at 14004ac99 blk=PAGEP fn=XPartVidSetupPartition @ 14004ab3c sym=LAB_14004ac99 [DATA]
+    at 14004aca2 blk=PAGEP fn=XPartVidSetupPartition @ 14004ab3c [DATA]
+GpadlTableCompareRoutine @ 140009540
+    at 14002d6fc blk=.pdata fn=(data) [DATA]
+    at 14004c088 blk=GFIDS fn=(data) [DATA]
+    at 14003d500 blk=PAGE fn=ChInitializePartition @ 14003d448 [DATA]
+XPartRef @ 140009560
+    at 14002d708 blk=.pdata fn=(data) [DATA]
+ChServerIsChannelReserved @ 140009588
+    at 14002d714 blk=.pdata fn=(data) [DATA]
+BusQueryFdoInterfaceIrpPreprocess @ 1400095a0
+    at 14002d720 blk=.pdata fn=(data) [DATA]
+    at 14004c08c blk=GFIDS fn=(data) [DATA]
+    at 140014175 blk=.text fn=AddFdoSupportedInterfaces @ 140014160 [DATA]
+XPartDisableInterrupt @ 14000cf50
+    at 14002d72c blk=.pdata fn=(data) [DATA]
+BusChUnregisterIsr @ 14000cfc0
+    at 14002d738 blk=.pdata fn=(data) [DATA]
+    at 14004c090 blk=GFIDS fn=(data) [DATA]
+    at 140014032 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 140014039 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+ChUnregisterIsr @ 14000cfd8
+    at 14002d744 blk=.pdata fn=(data) [DATA]
+VmCompleteWaitForAction @ 14000d054
+    at 14002d750 blk=.pdata fn=(data) [DATA]
+RootIoctlCompleteWaitForAction @ 14000d070
+    at 14002d75c blk=.pdata fn=(data) [DATA]
+ChpRevokeChannelFromSubPartitions @ 14000d238
+    at 14002d768 blk=.pdata fn=(data) [DATA]
+ChReferenceChannelInternal @ 14000d2c0
+    at 14002d774 blk=.pdata fn=(data) [DATA]
+ChpOfferChannelToSubPartitions @ 14000d310
+    at 14002d780 blk=.pdata fn=(data) [DATA]
+RootFindFileContextAndLock @ 14000d370
+    at 14002d78c blk=.pdata fn=(data) [DATA]
+ChSetInterruptPreferredProcessor @ 14000d414
+    at 14002d798 blk=.pdata fn=(data) [DATA]
+ChpReuseSentMessage @ 14000d450
+    at 14002d7a4 blk=.pdata fn=(data) [DATA]
+    at 14004c094 blk=GFIDS fn=(data) [DATA]
+    at 140045ee1 blk=PAGE fn=ChpAllocateServerChannel @ 140045e44 [DATA]
+    at 140045f33 blk=PAGE fn=ChpAllocateServerChannel @ 140045e44 [DATA]
+VmAcquireFileContextLock @ 14000d47c
+    at 14002d7b0 blk=.pdata fn=(data) [DATA]
+RootFileClose @ 14000d4a0
+    at 14002d7bc blk=.pdata fn=(data) [DATA]
+    at 14004c098 blk=GFIDS fn=(data) [DATA]
+    at 14003a116 blk=PAGE fn=RootFileInit @ 14003a0a4 [DATA]
+    at 14003a11d blk=PAGE fn=RootFileInit @ 14003a0a4 [DATA]
+ChDestroyChannelWorkItem @ 14000d910
+    at 14002d7c8 blk=.pdata fn=(data) [DATA]
+    at 14004c09c blk=GFIDS fn=(data) [DATA]
+    at 1400090da blk=.text fn=ChDereferenceChannelInternal @ 140009048 [DATA]
+ChpAllocateChannelOffer @ 14000dab0
+    at 14002d7d4 blk=.pdata fn=(data) [DATA]
+OfferLogEvent @ 14000dc30
+    at 14002d7e0 blk=.pdata fn=(data) [DATA]
+ChSendMessage @ 14000de00
+    at 14002d7ec blk=.pdata fn=(data) [DATA]
+XPartSendMessage @ 14000de1c
+    at 14002d7f8 blk=.pdata fn=(data) [DATA]
+PncSendMessage @ 14000de60
+    at 14002d804 blk=.pdata fn=(data) [DATA]
+    at 14004c0a0 blk=GFIDS fn=(data) [DATA]
+    at 14001f2b3 blk=.text fn=PncCreatePartition @ 14001f1d0 [DATA]
+    at 14001f2c1 blk=.text fn=PncCreatePartition @ 14001f1d0 [DATA]
+PkpFreeDoubleMappedBuffer @ 14000df40
+    at 14002d810 blk=.pdata fn=(data) [DATA]
+MicrosoftTelemetryAssertTriggeredNoArgsKM @ 14000df8c
+    at 14002d81c blk=.pdata fn=(data) [DATA]
+XPartRelIdSet @ 14000dfbc
+    at 14002d828 blk=.pdata fn=(data) [DATA]
+XPartGetPartitionOutOfMemoryMessage @ 14000e098
+    at 14002d834 blk=.pdata fn=(data) [DATA]
+DvRemoveWorkQueue @ 14000e0dc
+    at 14002d840 blk=.pdata fn=(data) [DATA]
+DvpRemoveWorkQueueRunningDown @ 14000e124
+    at 14002d84c blk=.pdata fn=(data) [DATA]
+ChLookupGpadlView @ 14000e168
+    at 14002d858 blk=.pdata fn=(data) [DATA]
+ParentGetChildEventPortId @ 14000e1d4
+    at 14002d864 blk=.pdata fn=(data) [DATA]
+BusChSetInterruptPreferredProcessor @ 14000e200
+    at 14002d870 blk=.pdata fn=(data) [DATA]
+    at 14004c0a4 blk=GFIDS fn=(data) [DATA]
+    at 140014086 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 14001408d blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+PkCalculateMdlOffsets @ 14000e218
+    at 14002d87c blk=.pdata fn=(data) [DATA]
+VmbusTraceInterruptError @ 14000e2b0
+    at 14002d888 blk=.pdata fn=(data) [DATA]
+PipeFail @ 14000e3a8
+    at 14002d894 blk=.pdata fn=(data) [DATA]
+PipeSetupWithType @ 14000e3f8
+    at 14002d8a0 blk=.pdata fn=(data) [DATA]
+XPartGetVaBackingProcess @ 14000e430
+    at 14002d8ac blk=.pdata fn=(data) [DATA]
+VmReleaseFileContextLock @ 14000e44c
+    at 14002d8b8 blk=.pdata fn=(data) [DATA]
+PipeIndicationsDone @ 14000e46c
+    at 14002d8c4 blk=.pdata fn=(data) [DATA]
+DvAppendList @ 14000e490
+    at 14002d8d0 blk=.pdata fn=(data) [DATA]
+VmReplaceChannelHandle @ 14000e4fc
+    at 14002d8dc blk=.pdata fn=(data) [DATA]
+ChpSetServerOfferState @ 14000e508
+    at 14002d8e8 blk=.pdata fn=(data) [DATA]
+__report_gsfailure @ 14000e520
+    at 14002d8f4 blk=.pdata fn=(data) [DATA]
+    at 14004c0a8 blk=GFIDS fn=(data) [DATA]
+__cpu_features_init @ 14000e550
+    at 14002d90c blk=.pdata fn=(data) [DATA]
+    at 14004c0ac blk=GFIDS fn=(data) [DATA]
+AwWorkerThread @ 14000e620
+    at 14002d918 blk=.pdata fn=(data) [DATA]
+    at 14004c0b0 blk=GFIDS fn=(data) [DATA]
+    at 140035992 blk=PAGE fn=AwInitializeSingleQueue @ 1400358c8 [DATA]
+    at 14003599e blk=PAGE fn=AwInitializeSingleQueue @ 1400358c8 [DATA]
+McGenControlCallbackV2 @ 14000e740
+    at 14002d924 blk=.pdata fn=(data) [DATA]
+    at 14004c0b4 blk=GFIDS fn=(data) [DATA]
+    at 14000e869 blk=.text fn=McGenEventRegister_EtwRegister @ 14000e850 [DATA]
+McGenEventRegister_EtwRegister @ 14000e850
+    at 14002d930 blk=.pdata fn=(data) [DATA]
+McGenEventUnregister_EtwUnregister @ 14000e890
+    at 14002d93c blk=.pdata fn=(data) [DATA]
+VmBusReadRegistryValueUINT32 @ 14000e8c4
+    at 14002d948 blk=.pdata fn=(data) [DATA]
+WPP_SF_ @ 14000e948
+    at 14002d954 blk=.pdata fn=(data) [DATA]
+WPP_SF_D @ 14000e974
+    at 14002d960 blk=.pdata fn=(data) [DATA]
+WppClassicProviderCallback @ 14000e9c0
+    at 14002d96c blk=.pdata fn=(data) [DATA]
+    at 14004c0b8 blk=GFIDS fn=(data) [DATA]
+    at 140035feb blk=PAGE fn=WppInitKm @ 140035fb4 [DATA]
+_tlgDefineProvider_annotation__Tlgmtakm_hTelemetryAssertProv @ 14000e9f4
+    at 14002d978 blk=.pdata fn=(data) [DATA]
+wil_details_FeatureDescriptors_SkipPadding @ 14000ea00
+    at 14002d984 blk=.pdata fn=(data) [DATA]
+wil_details_RecordCachedUsage @ 14000ea2c
+    at 14002d990 blk=.pdata fn=(data) [DATA]
+wil_details_RecordFeatureUsageReporting @ 14000eb80
+    at 14002d99c blk=.pdata fn=(data) [DATA]
+    at 14004c0bc blk=GFIDS fn=(data) [DATA]
+    at 14004b499 blk=INIT fn=wil_InitializeFeatureStaging @ 14004b3fc sym=LAB_14004b499 [DATA]
+InstanceDeviceControl @ 14000ec10
+    at 14002d9a8 blk=.pdata fn=(data) [DATA]
+    at 14004c0c0 blk=GFIDS fn=(data) [DATA]
+    at 140036ba0 blk=PAGE fn=InstanceIoctlInit @ 140036b40 [DATA]
+    at 140036ba7 blk=PAGE fn=InstanceIoctlInit @ 140036b40 [DATA]
+BufferCreated @ 14000ec80
+    at 14002d9b4 blk=.pdata fn=(data) [DATA]
+    at 14004c0c4 blk=GFIDS fn=(data) [DATA]
+    at 14000f3d9 blk=.text fn=InstanceIoctlCreateRingBuffer @ 14000f208 [DATA]
+InstanceCloseChannel @ 14000ecd0
+    at 14002d9c0 blk=.pdata fn=(data) [DATA]
+InstanceContextDestroy @ 14000ee08
+    at 14002d9cc blk=.pdata fn=(data) [DATA]
+InstanceContextInit @ 14000ee74
+    at 14002d9d8 blk=.pdata fn=(data) [DATA]
+InstanceContextInitAllocations @ 14000ef38
+    at 14002d9e4 blk=.pdata fn=(data) [DATA]
+InstanceIoctlCreateRingBuffer @ 14000f208
+    at 14002d9f0 blk=.pdata fn=(data) [DATA]
+InstanceIoctlDispatch @ 14000f47c
+    at 14002d9fc blk=.pdata fn=(data) [DATA]
+InstanceIoctlGpadlTorndown @ 14000f650
+    at 14002da08 blk=.pdata fn=(data) [DATA]
+    at 14004c0c8 blk=GFIDS fn=(data) [DATA]
+    at 14000ed8e blk=.text fn=InstanceCloseChannel @ 14000ecd0 [DATA]
+InstanceIoctlOpenChannel @ 14000f678
+    at 14002da14 blk=.pdata fn=(data) [DATA]
+InstanceIoctlPullActionLockedAndUnlock @ 14000f75c
+    at 14002da20 blk=.pdata fn=(data) [DATA]
+InstanceIoctlQueryChannel @ 14000f884
+    at 14002da2c blk=.pdata fn=(data) [DATA]
+InstanceOpenComplete @ 14000f970
+    at 14002da38 blk=.pdata fn=(data) [DATA]
+    at 14004c0cc blk=GFIDS fn=(data) [DATA]
+    at 140017f30 blk=.text fn=ChClientOpenChannel @ 140017d9c [DATA]
+    at 140017f37 blk=.text fn=ChClientOpenChannel @ 140017d9c [DATA]
+InstanceWaitForActionWorker @ 14000f9e0
+    at 14002da44 blk=.pdata fn=(data) [DATA]
+    at 14004c0d0 blk=GFIDS fn=(data) [DATA]
+    at 14000f01d blk=.text fn=InstanceContextInitAllocations @ 14000ef38 [DATA]
+    at 14000f024 blk=.text fn=InstanceContextInitAllocations @ 14000ef38 [DATA]
+InstanceWaitLockAcquire @ 14000fa68
+    at 14002da50 blk=.pdata fn=(data) [DATA]
+InstanceWaitLockRelease @ 14000faa8
+    at 14002da5c blk=.pdata fn=(data) [DATA]
+WPP_SF_L_guid_ @ 14000fadc
+    at 14002da68 blk=.pdata fn=(data) [DATA]
+WPP_SF__guid_ @ 14000fb3c
+    at 14002da74 blk=.pdata fn=(data) [DATA]
+WPP_SF_qL @ 14000fb78
+    at 14002da80 blk=.pdata fn=(data) [DATA]
+InstanceDeviceListIdentificationDescriptionCleanup @ 14000fbd0
+    at 14002da8c blk=.pdata fn=(data) [DATA]
+    at 14004c0d4 blk=GFIDS fn=(data) [DATA]
+    at 140038d9b blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+    at 140038da2 blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+InstanceDeviceListIdentificationDescriptionCompare @ 14000fc40
+    at 14002da98 blk=.pdata fn=(data) [DATA]
+    at 14004c0d8 blk=GFIDS fn=(data) [DATA]
+    at 140038d90 blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+    at 140038d97 blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+InstanceDeviceListIdentificationDescriptionDuplicate @ 14000fc60
+    at 14002daa4 blk=.pdata fn=(data) [DATA]
+    at 14004c0dc blk=GFIDS fn=(data) [DATA]
+    at 140038d7e blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+    at 140038d8c blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+InstancePdoHasRequestedDedicatedProcessor @ 14000fd38
+    at 14002dab0 blk=.pdata fn=(data) [DATA]
+InstancePdoReadWritePreprocess @ 14000fe10
+    at 14002dabc blk=.pdata fn=(data) [DATA]
+    at 14004c0e0 blk=GFIDS fn=(data) [DATA]
+    at 140037617 blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+    at 140037654 blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+InstancePdoSelfManagedIORestart @ 14000fea0
+    at 14002dac8 blk=.pdata fn=(data) [DATA]
+    at 14004c0e4 blk=GFIDS fn=(data) [DATA]
+    at 1400375a8 blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+    at 1400375af blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+InstancePdoSelfManagedIOSuspend @ 14000ff40
+    at 14002dad4 blk=.pdata fn=(data) [DATA]
+    at 14004c0e8 blk=GFIDS fn=(data) [DATA]
+    at 14003759a blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+    at 1400375a1 blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+InstancePdoUpdateTargetProcessor @ 14000ffb0
+    at 14002dae0 blk=.pdata fn=(data) [DATA]
+InstanceSelectDefaultProcessorIndex @ 140010050
+    at 14002daec blk=.pdata fn=(data) [DATA]
+InstanceSetProcessorAffinity @ 1400101a0
+    at 14002daf8 blk=.pdata fn=(data) [DATA]
+RtlStringCchPrintfExW @ 1400102e8
+    at 14002db04 blk=.pdata fn=(data) [DATA]
+RtlStringExHandleOtherFlagsW @ 1400104c8
+    at 14002db10 blk=.pdata fn=(data) [DATA]
+RtlUnicodeStringPrintf @ 140010588
+    at 14002db1c blk=.pdata fn=(data) [DATA]
+VmBusQueryInterfaceIrpPreprocess @ 140010630
+    at 14002db28 blk=.pdata fn=(data) [DATA]
+    at 14004c0ec blk=GFIDS fn=(data) [DATA]
+    at 1400376dc blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+WPP_SF__guid__guid_D @ 1400107a0
+    at 14002db34 blk=.pdata fn=(data) [DATA]
+WPP_SF__guid__guid_q @ 140010804
+    at 14002db40 blk=.pdata fn=(data) [DATA]
+WPP_SF_i @ 140010868
+    at 14002db4c blk=.pdata fn=(data) [DATA]
+WPP_SF_qD @ 1400108ac
+    at 14002db58 blk=.pdata fn=(data) [DATA]
+PipeCancelRoutine @ 140010910
+    at 14002db64 blk=.pdata fn=(data) [DATA]
+    at 14004c0f0 blk=GFIDS fn=(data) [DATA]
+    at 140001edc blk=.text fn=PipeRead @ 140001db0 [DATA]
+    at 140001eee blk=.text fn=PipeRead @ 140001db0 [DATA]
+    at 140002bb6 blk=.text fn=RootFileReadWritePreprocess @ 140002610 [DATA]
+    at 140002bc8 blk=.text fn=RootFileReadWritePreprocess @ 140002610 [DATA]
+    at 1400076fc blk=.text fn=PipeQueueIrp @ 1400076f4 [DATA]
+    at 14000770a blk=.text fn=PipeQueueIrp @ 1400076f4 [DATA]
+PipeDestroy @ 1400109d0
+    at 14002db70 blk=.pdata fn=(data) [DATA]
+    at 14004c0f4 blk=GFIDS fn=(data) [DATA]
+    at 1400280e8 blk=.data fn=(data) [DATA]
+PipeEvtChannelClosed @ 140010a00
+    at 14002db7c blk=.pdata fn=(data) [DATA]
+    at 14004c0f8 blk=GFIDS fn=(data) [DATA]
+    at 140009185 blk=.text fn=PipeStartChannel @ 140009148 [DATA]
+    at 14000918c blk=.text fn=PipeStartChannel @ 140009148 [DATA]
+PipeEvtChannelStarted @ 140010be0
+    at 14002db88 blk=.pdata fn=(data) [DATA]
+    at 14004c0fc blk=GFIDS fn=(data) [DATA]
+    at 14000919b blk=.text fn=PipeStartChannel @ 140009148 [DATA]
+    at 1400091a2 blk=.text fn=PipeStartChannel @ 140009148 [DATA]
+PipeGpadChildIrpCompletion @ 140010ce0
+    at 14002db94 blk=.pdata fn=(data) [DATA]
+    at 14004c100 blk=GFIDS fn=(data) [DATA]
+    at 140011a69 blk=.text fn=PipeRdmaFileIo @ 140011778 [DATA]
+    at 140011a8a blk=.text fn=PipeRdmaFileIo @ 140011778 [DATA]
+PipeGpadCompleteIrp @ 140010d24
+    at 14002dba0 blk=.pdata fn=(data) [DATA]
+PipeGpadInsertServerRange @ 140010e18
+    at 14002dbac blk=.pdata fn=(data) [DATA]
+PipeGpadIrpCancelRoutine @ 140010fe0
+    at 14002dbb8 blk=.pdata fn=(data) [DATA]
+    at 14004c104 blk=GFIDS fn=(data) [DATA]
+    at 140011c40 blk=.text fn=PipeRdmaFileIo @ 140011778 [DATA]
+    at 140011c47 blk=.text fn=PipeRdmaFileIo @ 140011778 [DATA]
+PipeGpadIrpForwardCancelRoutine @ 140011070
+    at 14002dbc4 blk=.pdata fn=(data) [DATA]
+    at 14004c108 blk=GFIDS fn=(data) [DATA]
+    at 1400112a0 blk=.text fn=PipeGpadMappingCompleted @ 1400110c0 sym=LAB_1400112a0 [DATA]
+    at 1400112a7 blk=.text fn=PipeGpadMappingCompleted @ 1400110c0 [DATA]
+    at 140011dd9 blk=.text fn=PipeRdmaFileIo @ 140011778 sym=LAB_140011dd9 [DATA]
+    at 140011de0 blk=.text fn=PipeRdmaFileIo @ 140011778 [DATA]
+PipeGpadMappingCompleted @ 1400110c0
+    at 14002dbd0 blk=.pdata fn=(data) [DATA]
+    at 14004c10c blk=GFIDS fn=(data) [DATA]
+    at 140011ba7 blk=.text fn=PipeRdmaFileIo @ 140011778 [DATA]
+PipeGpadProcessSetupPacket @ 140011310
+    at 14002dbdc blk=.pdata fn=(data) [DATA]
+PipeGpadProcessTeardownPacket @ 1400113fc
+    at 14002dbe8 blk=.pdata fn=(data) [DATA]
+PipeGpadSaveRange @ 1400114e8
+    at 14002dbf4 blk=.pdata fn=(data) [DATA]
+PipeGpadServerInitialize @ 14001157c
+    at 14002dc00 blk=.pdata fn=(data) [DATA]
+PipeGpadServerRangeDestroy @ 140011630
+    at 14002dc0c blk=.pdata fn=(data) [DATA]
+PipeGpadTryWritePacket @ 1400116a0
+    at 14002dc18 blk=.pdata fn=(data) [DATA]
+PipeRdmaFileIo @ 140011778
+    at 14002dc24 blk=.pdata fn=(data) [DATA]
+PipeRestore @ 140011ee4
+    at 14002dc30 blk=.pdata fn=(data) [DATA]
+PipeSave @ 140012054
+    at 14002dc3c blk=.pdata fn=(data) [DATA]
+WPP_SF_dqq @ 140012280
+    at 14002dc48 blk=.pdata fn=(data) [DATA]
+WPP_SF_qq @ 1400122e8
+    at 14002dc54 blk=.pdata fn=(data) [DATA]
+RootAddDeviceInterface @ 140012338
+    at 14002dc60 blk=.pdata fn=(data) [DATA]
+RootDeviceD0Entry @ 1400126b0
+    at 14002dc6c blk=.pdata fn=(data) [DATA]
+    at 14004c110 blk=GFIDS fn=(data) [DATA]
+    at 140038cd8 blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+    at 140038cdf blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+RootDeviceFindDeviceInterfaceLocked @ 140012758
+    at 14002dc78 blk=.pdata fn=(data) [DATA]
+RootOnDeviceInterfaceClose @ 1400127d4
+    at 14002dc84 blk=.pdata fn=(data) [DATA]
+RootRemoveDeviceInterface @ 140012888
+    at 14002dc90 blk=.pdata fn=(data) [DATA]
+RootRemoveDeviceInterfaceLockedAndUnlock @ 140012940
+    at 14002dc9c blk=.pdata fn=(data) [DATA]
+RootStartDeviceInterfaceByContext @ 140012a48
+    at 14002dca8 blk=.pdata fn=(data) [DATA]
+VmChannelArrival @ 140012cc4
+    at 14002dcb4 blk=.pdata fn=(data) [DATA]
+VmChannelDeparture @ 140012f7c
+    at 14002dcc0 blk=.pdata fn=(data) [DATA]
+Feature_4034791736__private_IsEnabledDeviceUsageNoInline @ 14001328c
+    at 14002dccc blk=.pdata fn=(data) [DATA]
+Feature_4034791736__private_IsEnabledFallback @ 1400132c4
+    at 14002dcd8 blk=.pdata fn=(data) [DATA]
+RootFindAndLockPartition @ 1400132e0
+    at 14002dce4 blk=.pdata fn=(data) [DATA]
+RootFindFileAndLockPartition @ 1400133dc
+    at 14002dcf0 blk=.pdata fn=(data) [DATA]
+RootInsertFileContextIfUnique @ 1400134b0
+    at 14002dcfc blk=.pdata fn=(data) [DATA]
+RootIoctlInit @ 140013570
+    at 14002dd08 blk=.pdata fn=(data) [DATA]
+WPP_SF__guid_q @ 140013670
+    at 14002dd14 blk=.pdata fn=(data) [DATA]
+WPP_SF_qdq @ 1400136bc
+    at 14002dd20 blk=.pdata fn=(data) [DATA]
+wil_details_FeatureReporting_IncrementOpportunityInCache @ 14001371c
+    at 14002dd2c blk=.pdata fn=(data) [DATA]
+wil_details_FeatureReporting_IncrementUsageInCache @ 1400137f4
+    at 14002dd38 blk=.pdata fn=(data) [DATA]
+wil_details_FeatureReporting_RecordUsageInCache @ 1400138d8
+    at 14002dd44 blk=.pdata fn=(data) [DATA]
+wil_details_FeatureReporting_ReportUsageToService @ 140013a58
+    at 14002dd50 blk=.pdata fn=(data) [DATA]
+wil_details_FeatureReporting_ReportUsageToServiceDirect @ 140013adc
+    at 14002dd5c blk=.pdata fn=(data) [DATA]
+wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState @ 140013bcc
+    at 14002dd68 blk=.pdata fn=(data) [DATA]
+wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath @ 140013cdc
+    at 14002dd74 blk=.pdata fn=(data) [DATA]
+wil_details_GetCurrentFeatureEnabledState @ 140013d40
+    at 14002dd80 blk=.pdata fn=(data) [DATA]
+wil_details_IsEnabledFallback @ 140013ea0
+    at 14002dd8c blk=.pdata fn=(data) [DATA]
+wil_details_MapReportingKind @ 140013f34
+    at 14002dd98 blk=.pdata fn=(data) [DATA]
+SharedIoctlFillOutDeviceInterface @ 140013fd4
+    at 14002dda4 blk=.pdata fn=(data) [DATA]
+AddFdoSupportedInterfaces @ 140014160
+    at 14002ddb0 blk=.pdata fn=(data) [DATA]
+BusChCreateAwWorkItem @ 1400141b0
+    at 14002ddbc blk=.pdata fn=(data) [DATA]
+    at 14004c114 blk=GFIDS fn=(data) [DATA]
+    at 14001406a blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 140014071 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+BusChDestroyAwWorkItem @ 140014230
+    at 14002ddc8 blk=.pdata fn=(data) [DATA]
+    at 14004c118 blk=GFIDS fn=(data) [DATA]
+    at 140014078 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 14001407f blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+BusChGetLockChildPagesParams @ 140014270
+    at 14002ddd4 blk=.pdata fn=(data) [DATA]
+    at 14004c11c blk=GFIDS fn=(data) [DATA]
+    at 1400140ed blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 1400140f4 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+BusChGetNumaNodeMap @ 140014290
+    at 14002dde0 blk=.pdata fn=(data) [DATA]
+    at 14004c120 blk=GFIDS fn=(data) [DATA]
+    at 140014094 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 14001409b blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+BusChGetSystemAddressForGpadl @ 140014320
+    at 14002ddec blk=.pdata fn=(data) [DATA]
+    at 14004c124 blk=GFIDS fn=(data) [DATA]
+    at 14001400e blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 140014015 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+BusChGetVaBackingProcess @ 140014340
+    at 14002ddf8 blk=.pdata fn=(data) [DATA]
+    at 14004c128 blk=GFIDS fn=(data) [DATA]
+    at 140014133 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 14001413a blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+BusChGetVmName @ 140014360
+    at 14002de04 blk=.pdata fn=(data) [DATA]
+    at 14004c12c blk=GFIDS fn=(data) [DATA]
+    at 1400140a2 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 1400140a9 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+BusChGpaDirectToMdl @ 1400143f0
+    at 14002de10 blk=.pdata fn=(data) [DATA]
+    at 14004c130 blk=GFIDS fn=(data) [DATA]
+    at 1400140e2 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 1400140e9 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+BusChGpadlCreated @ 140014420
+    at 14002de1c blk=.pdata fn=(data) [DATA]
+    at 14004c134 blk=GFIDS fn=(data) [DATA]
+    at 14003a99d blk=PAGE fn=BusChCreateGpadl @ 14003a950 [DATA]
+    at 140016a47 blk=.text fn=ChCreateGpadlFromNtmdl @ 140016a34 [DATA]
+    at 140016a4e blk=.text fn=ChCreateGpadlFromNtmdl @ 140016a34 [DATA]
+    at 14003d2bb blk=PAGE fn=ChCreateGpadlFromBuffer @ 14003d248 [DATA]
+    at 14003d2c2 blk=PAGE fn=ChCreateGpadlFromBuffer @ 14003d248 [DATA]
+    at 14003d39e blk=PAGE fn=ChCreateGpadlFromPfnList @ 14003d320 [DATA]
+    at 14003d3a8 blk=PAGE fn=ChCreateGpadlFromPfnList @ 14003d320 [DATA]
+BusChGpadlTorndown @ 140014450
+    at 14002de28 blk=.pdata fn=(data) [DATA]
+    at 14004c138 blk=GFIDS fn=(data) [DATA]
+    at 14003acac blk=PAGE fn=BusChTeardownGpadl @ 14003ac70 [DATA]
+BusChMapChildMmioSpace @ 140014480
+    at 14002de34 blk=.pdata fn=(data) [DATA]
+    at 14004c13c blk=GFIDS fn=(data) [DATA]
+    at 140014109 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 140014110 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+BusChMapChildVaSpace @ 1400144c0
+    at 14002de40 blk=.pdata fn=(data) [DATA]
+    at 14004c140 blk=GFIDS fn=(data) [DATA]
+    at 140014125 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 14001412c blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+BusChMapGpadlView @ 140014550
+    at 14002de4c blk=.pdata fn=(data) [DATA]
+    at 14004c144 blk=GFIDS fn=(data) [DATA]
+    at 1400140cc blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 1400140d3 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+BusChQueueAwWorkItem @ 140014570
+    at 14002de58 blk=.pdata fn=(data) [DATA]
+    at 14004c148 blk=GFIDS fn=(data) [DATA]
+    at 14001405c blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 140014063 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+BusChRegisterIsr @ 1400145f0
+    at 14002de64 blk=.pdata fn=(data) [DATA]
+    at 14004c14c blk=GFIDS fn=(data) [DATA]
+    at 140014024 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 14001402b blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+BusChSetInterruptLatency @ 140014610
+    at 14002de70 blk=.pdata fn=(data) [DATA]
+    at 14004c150 blk=GFIDS fn=(data) [DATA]
+    at 1400140b0 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 1400140b7 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+BusChUnmapChildMmioSpace @ 140014630
+    at 14002de7c blk=.pdata fn=(data) [DATA]
+    at 14004c154 blk=GFIDS fn=(data) [DATA]
+    at 140014117 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 14001411e blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+BusChUpdateInterruptProcessor @ 140014660
+    at 14002de88 blk=.pdata fn=(data) [DATA]
+    at 14004c158 blk=GFIDS fn=(data) [DATA]
+    at 1400140be blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 1400140c5 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+BusPdoCloseChannel @ 140014680
+    at 14002de94 blk=.pdata fn=(data) [DATA]
+    at 14004c15c blk=GFIDS fn=(data) [DATA]
+    at 14000cd5e blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000cd6c blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 1400106dd blk=.text fn=VmBusQueryInterfaceIrpPreprocess @ 140010630 [DATA]
+    at 1400106e4 blk=.text fn=VmBusQueryInterfaceIrpPreprocess @ 140010630 [DATA]
+BusPdoDereferenceInterface @ 1400146a0
+    at 14002dea0 blk=.pdata fn=(data) [DATA]
+    at 14004c160 blk=GFIDS fn=(data) [DATA]
+    at 140037aa0 blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+    at 140037aae blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+    at 140037bac blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+    at 140037bba blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+    at 1400106d2 blk=.text fn=VmBusQueryInterfaceIrpPreprocess @ 140010630 [DATA]
+    at 1400106d9 blk=.text fn=VmBusQueryInterfaceIrpPreprocess @ 140010630 [DATA]
+BusPdoSetBusData @ 140014790
+    at 14002deac blk=.pdata fn=(data) [DATA]
+    at 14004c164 blk=GFIDS fn=(data) [DATA]
+    at 14001f9ca blk=.text fn=XPartInitLoopbackPartition @ 14001f944 [DATA]
+    at 14001f9d1 blk=.text fn=XPartInitLoopbackPartition @ 14001f944 [DATA]
+    at 14001f9e9 blk=.text fn=XPartInitLoopbackPartition @ 14001f944 [DATA]
+    at 14001f9f0 blk=.text fn=XPartInitLoopbackPartition @ 14001f944 [DATA]
+    at 140037ac8 blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+    at 140037acf blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+    at 140037ad3 blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+    at 140037ada blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+BusPdoReferenceInterface @ 1400147a0
+    at 14002deb8 blk=.pdata fn=(data) [DATA]
+    at 14004c168 blk=GFIDS fn=(data) [DATA]
+    at 140037a8e blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+    at 140037a95 blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+    at 140037b9e blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+    at 140037ba8 blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+    at 1400106c7 blk=.text fn=VmBusQueryInterfaceIrpPreprocess @ 140010630 [DATA]
+    at 1400106ce blk=.text fn=VmBusQueryInterfaceIrpPreprocess @ 140010630 [DATA]
+BusPdoTranslateBusAddress @ 140014890
+    at 14002dec4 blk=.pdata fn=(data) [DATA]
+    at 14004c16c blk=GFIDS fn=(data) [DATA]
+    at 140037ab2 blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+    at 140037ab9 blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+Feature_3847357752__private_IsEnabledDeviceUsageNoInline @ 14001489c
+    at 14002ded0 blk=.pdata fn=(data) [DATA]
+Feature_3847357752__private_IsEnabledFallback @ 1400148d4
+    at 14002dedc blk=.pdata fn=(data) [DATA]
+KmclInterfaceDereference @ 1400148f0
+    at 14002dee8 blk=.pdata fn=(data) [DATA]
+    at 14004c170 blk=GFIDS fn=(data) [DATA]
+    at 140009631 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000963c blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000a210 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000a21b blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000a58f blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000a59a blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 140009aa3 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 140009aae blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 140009e6b blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 140009e76 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000a8fc blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000a907 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000aee3 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000aeee blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000b43b blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000b446 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000b9b6 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000b9c1 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000be24 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000be2f blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000c603 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000c60e blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+KmclInterfaceReference @ 140014980
+    at 14002def4 blk=.pdata fn=(data) [DATA]
+    at 14004c174 blk=GFIDS fn=(data) [DATA]
+    at 140009612 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000962d blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000a1f9 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000a20c blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000a570 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000a58b blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 140009a8c blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 140009a9f blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 140009e4c blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 140009e67 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000a8de blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000a8f8 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000aec5 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000aedf blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000b41d blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000b437 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000b998 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000b9b2 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000be06 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000be20 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000c5e5 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000c5ff blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+WPP_SF_DDq @ 140014a08
+    at 14002df00 blk=.pdata fn=(data) [DATA]
+WPP_SF_dq @ 140014a70
+    at 14002df0c blk=.pdata fn=(data) [DATA]
+_guard_check_icall @ 140014ad0
+    at 14002df18 blk=.pdata fn=(data) [DATA]
+    at 1400309c0 blk=.idata fn=(data) sym=__guard_check_icall_fptr [DATA]
+    at 14004c178 blk=GFIDS fn=(data) [DATA]
+    at 14001fa21 blk=.text fn=XPartInitLoopbackPartition @ 14001f944 [DATA]
+    at 14001fa28 blk=.text fn=XPartInitLoopbackPartition @ 14001f944 [DATA]
+    at 14001f2e4 blk=.text fn=PncCreatePartition @ 14001f1d0 [DATA]
+    at 14001f2eb blk=.text fn=PncCreatePartition @ 14001f1d0 [DATA]
+    at 14000cd2b blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000cd37 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000cd3b blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000cd42 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 1400309d0 blk=.idata fn=(data) sym=__guard_xfg_check_icall_fptr [DATA]
+Feature_2822636858__private_IsEnabledDeviceUsageNoInline @ 140014adc
+    at 14002df24 blk=.pdata fn=(data) [DATA]
+Feature_2822636858__private_IsEnabledFallback @ 140014b14
+    at 14002df30 blk=.pdata fn=(data) [DATA]
+Feature_3965846841__private_IsEnabledDeviceUsageNoInline @ 140014b30
+    at 14002df3c blk=.pdata fn=(data) [DATA]
+Feature_3965846841__private_IsEnabledFallback @ 140014b68
+    at 14002df48 blk=.pdata fn=(data) [DATA]
+RootIoctlCancelWaitForConnect @ 140014b90
+    at 14002df54 blk=.pdata fn=(data) [DATA]
+    at 14004c17c blk=GFIDS fn=(data) [DATA]
+    at 14001514d blk=.text fn=RootIoctlVdevWaitForConnect @ 14001503c sym=LAB_14001514d [DATA]
+    at 140015154 blk=.text fn=RootIoctlVdevWaitForConnect @ 14001503c [DATA]
+RootIoctlConnectNotification @ 140014c80
+    at 14002df60 blk=.pdata fn=(data) [DATA]
+    at 14004c180 blk=GFIDS fn=(data) [DATA]
+    at 140015094 blk=.text fn=RootIoctlVdevWaitForConnect @ 14001503c [DATA]
+    at 14001509b blk=.text fn=RootIoctlVdevWaitForConnect @ 14001503c [DATA]
+RootIoctlFreeWaitForConnect @ 140014da4
+    at 14002df6c blk=.pdata fn=(data) [DATA]
+RootIoctlRdmaCopyChildPagesHandleMappingComplete @ 140014de4
+    at 14002df78 blk=.pdata fn=(data) [DATA]
+RootIoctlRdmaCopyChildPagesMappingComplete @ 140014e50
+    at 14002df84 blk=.pdata fn=(data) [DATA]
+    at 14004c184 blk=GFIDS fn=(data) [DATA]
+    at 14003c277 blk=PAGE fn=RootIoctlRdmaCopyChildPages @ 14003c21c [DATA]
+RootIoctlRdmaFileIoCancel @ 140014e90
+    at 14002df90 blk=.pdata fn=(data) [DATA]
+    at 14004c188 blk=GFIDS fn=(data) [DATA]
+    at 140014f29 blk=.text fn=RootIoctlRdmaFileIoHandleMappingComplete @ 140014ee8 sym=LAB_140014f29 [DATA]
+    at 140014f34 blk=.text fn=RootIoctlRdmaFileIoHandleMappingComplete @ 140014ee8 [DATA]
+RootIoctlRdmaFileIoHandleMappingComplete @ 140014ee8
+    at 14002df9c blk=.pdata fn=(data) [DATA]
+RootIoctlRdmaFileIoMappingComplete @ 140015010
+    at 14002dfa8 blk=.pdata fn=(data) [DATA]
+    at 14004c18c blk=GFIDS fn=(data) [DATA]
+    at 140047182 blk=PAGE fn=RootIoctlRdmaFileIo @ 1400470dc [DATA]
+RootIoctlVdevWaitForConnect @ 14001503c
+    at 14002dfb4 blk=.pdata fn=(data) [DATA]
+WPP_SF_L @ 140015214
+    at 14002dfc0 blk=.pdata fn=(data) [DATA]
+WPP_SF__guid__guid_ @ 140015260
+    at 14002dfcc blk=.pdata fn=(data) [DATA]
+WPP_SF_qdd @ 1400152b4
+    at 14002dfd8 blk=.pdata fn=(data) [DATA]
+WPP_SF_qqDd @ 14001531c
+    at 14002dfe4 blk=.pdata fn=(data) [DATA]
+VmbusDestroyThreadWorkItem @ 140015390
+    at 14002dff0 blk=.pdata fn=(data) [DATA]
+VmbusTraceBadVm @ 140015408
+    at 14002dffc blk=.pdata fn=(data) [DATA]
+VmbusTraceBadVmRelId @ 1400154b0
+    at 14002e008 blk=.pdata fn=(data) [DATA]
+VmbusTraceChannelEventError @ 140015574
+    at 14002e014 blk=.pdata fn=(data) [DATA]
+VmbusTraceChannelEventInfo @ 140015674
+    at 14002e020 blk=.pdata fn=(data) [DATA]
+VmbusTraceChannelEventVerb @ 140015774
+    at 14002e02c blk=.pdata fn=(data) [DATA]
+VmbusTraceError @ 140015878
+    at 14002e038 blk=.pdata fn=(data) [DATA]
+VmbusTraceErrorGuid @ 140015918
+    at 14002e044 blk=.pdata fn=(data) [DATA]
+VmbusTraceErrorGuidPort @ 1400159c0
+    at 14002e050 blk=.pdata fn=(data) [DATA]
+VmbusTracePortAndConnectionError @ 140015a80
+    at 14002e05c blk=.pdata fn=(data) [DATA]
+VmbusTracePortAndConnectionInfo @ 140015b58
+    at 14002e068 blk=.pdata fn=(data) [DATA]
+VmbusTraceRedirectConflictError @ 140015c28
+    at 14002e074 blk=.pdata fn=(data) [DATA]
+operator_delete @ 140015d08
+    at 14002e080 blk=.pdata fn=(data) [DATA]
+OnFailure @ 140015d2c
+    at 14002e08c blk=.pdata fn=(data) [DATA]
+FxStubDriverUnloadCommon @ 140015d60
+    at 14002e098 blk=.pdata fn=(data) [DATA]
+entry @ 140015da0
+    at 140000118 blk=Headers fn=(data) [DATA]
+    at 14002e0a4 blk=.pdata fn=(data) [DATA]
+    at 14004c190 blk=GFIDS fn=(data) [DATA]
+    at Entry Point blk=? fn=(data) [EXTERNAL]
+FxDriverEntryWorker @ 140015dd4
+    at 14002e0b0 blk=.pdata fn=(data) [DATA]
+FxStubDriverUnload @ 140015f60
+    at 14002e0bc blk=.pdata fn=(data) [DATA]
+    at 14004c194 blk=GFIDS fn=(data) [DATA]
+    at 140015f47 blk=.text fn=FxDriverEntryWorker @ 140015dd4 sym=LAB_140015f47 [DATA]
+    at 140015f4e blk=.text fn=FxDriverEntryWorker @ 140015dd4 [DATA]
+    at 140015f70 blk=.text fn=FxStubDriverUnload @ 140015f60 [DATA]
+FxStubBindClasses @ 140015f94
+    at 14002e0c8 blk=.pdata fn=(data) [DATA]
+FxStubUnbindClasses @ 1400160f4
+    at 14002e0d4 blk=.pdata fn=(data) [DATA]
+FxGetNextClassBindInfo @ 1400161b4
+    at 14002e0e0 blk=.pdata fn=(data) [DATA]
+FxStubInitTypes @ 140016210
+    at 14002e0ec blk=.pdata fn=(data) [DATA]
+DvReadRegistryValueUINT32 @ 1400162d8
+    at 14002e0f8 blk=.pdata fn=(data) [DATA]
+DvAllocateHandleEntry @ 1400163f0
+    at 14002e104 blk=.pdata fn=(data) [DATA]
+DvFreeHandleEntry @ 140016464
+    at 14002e110 blk=.pdata fn=(data) [DATA]
+DvGetNextHandleEntry @ 1400164b0
+    at 14002e11c blk=.pdata fn=(data) [DATA]
+DvInitializeHandleTable @ 140016558
+    at 14002e128 blk=.pdata fn=(data) [DATA]
+DvLookupHandleEntry @ 140016590
+    at 14002e134 blk=.pdata fn=(data) [DATA]
+DvpPushFreeEntries @ 1400165f4
+    at 14002e140 blk=.pdata fn=(data) [DATA]
+DvpReallocateTable @ 140016614
+    at 14002e14c blk=.pdata fn=(data) [DATA]
+HviGetEnlightenmentInformation @ 140016714
+    at 14002e158 blk=.pdata fn=(data) [DATA]
+HviGetHypervisorFeatures @ 140016754
+    at 14002e164 blk=.pdata fn=(data) [DATA]
+HviIsAnyHypervisorPresent @ 140016794
+    at 14002e170 blk=.pdata fn=(data) [DATA]
+HviIsHypervisorMicrosoftCompatible @ 1400167f0
+    at 14002e17c blk=.pdata fn=(data) [DATA]
+ChCleanupGpadls @ 140016848
+    at 14002e188 blk=.pdata fn=(data) [DATA]
+ChCreateGpadl @ 140016914
+    at 14002e194 blk=.pdata fn=(data) [DATA]
+ChCreateGpadlFromNtmdl @ 140016a34
+    at 14002e1a0 blk=.pdata fn=(data) [DATA]
+ChGetSystemAddressForGpadl @ 140016a64
+    at 14002e1ac blk=.pdata fn=(data) [DATA]
+ChTeardownGpadl @ 140016b50
+    at 14002e1b8 blk=.pdata fn=(data) [DATA]
+ChpCreateGpaRanges @ 140016c4c
+    at 14002e1c4 blk=.pdata fn=(data) [DATA]
+ChpCreateGpadlFromNtmdl @ 140016d30
+    at 14002e1d0 blk=.pdata fn=(data) [DATA]
+ChpDestroyGpadlLocked @ 140017044
+    at 14002e1dc blk=.pdata fn=(data) [DATA]
+ChpGpadlCreatedLocked @ 140017118
+    at 14002e1e8 blk=.pdata fn=(data) [DATA]
+ChpLookupGpadlByHandleLocked @ 1400171dc
+    at 14002e1f4 blk=.pdata fn=(data) [DATA]
+ChpNotifyAndDestroyGpadlLocked @ 14001722c
+    at 14002e200 blk=.pdata fn=(data) [DATA]
+ChpRemoveGpadlLocked @ 1400172c0
+    at 14002e20c blk=.pdata fn=(data) [DATA]
+ChpSendEstablishGpadlPacket @ 140017378
+    at 14002e218 blk=.pdata fn=(data) [DATA]
+ChpSendTeardownGpadlPacket @ 1400175d4
+    at 14002e224 blk=.pdata fn=(data) [DATA]
+ChpTeardownGpadlContextLocked @ 14001760c
+    at 14002e230 blk=.pdata fn=(data) [DATA]
+WPP_SF_DL @ 1400176dc
+    at 14002e23c blk=.pdata fn=(data) [DATA]
+WPP_SF_Ld @ 140017734
+    at 14002e248 blk=.pdata fn=(data) [DATA]
+WPP_SF__guid_iD @ 14001778c
+    at 14002e254 blk=.pdata fn=(data) [DATA]
+WPP_SF__guid_iDD @ 1400177e8
+    at 14002e260 blk=.pdata fn=(data) [DATA]
+ChDestroyPartition @ 140017860
+    at 14002e26c blk=.pdata fn=(data) [DATA]
+ChTryReferenceOfferInListInternal @ 1400178f0
+    at 14002e278 blk=.pdata fn=(data) [DATA]
+ChClientCloseChannel @ 140017960
+    at 14002e284 blk=.pdata fn=(data) [DATA]
+ChClientOfferChannel @ 140017a24
+    at 14002e290 blk=.pdata fn=(data) [DATA]
+ChClientOpenChannel @ 140017d9c
+    at 14002e29c blk=.pdata fn=(data) [DATA]
+ChClientOpenResult @ 140018044
+    at 14002e2a8 blk=.pdata fn=(data) [DATA]
+ChClientRescindChannel @ 140018158
+    at 14002e2b4 blk=.pdata fn=(data) [DATA]
+ChpReleaseOpenChannelState @ 140018274
+    at 14002e2c0 blk=.pdata fn=(data) [DATA]
+WPP_SF_qd @ 1400182c0
+    at 14002e2cc blk=.pdata fn=(data) [DATA]
+ChAddPagesGpadlViewTree @ 14001831c
+    at 14002e2d8 blk=.pdata fn=(data) [DATA]
+ChGpadlViewAddTriageDataCallback @ 1400183f0
+    at 14002e2e4 blk=.pdata fn=(data) [DATA]
+    at 14004c198 blk=GFIDS fn=(data) [DATA]
+    at 140005a43 blk=.text fn=ChMapGpadlView @ 1400056cc [DATA]
+GpadlTableAllocateRoutine @ 140018490
+    at 14002e2f0 blk=.pdata fn=(data) [DATA]
+    at 14004c19c blk=GFIDS fn=(data) [DATA]
+    at 14003d4f5 blk=PAGE fn=ChInitializePartition @ 14003d448 [DATA]
+    at 14003d541 blk=PAGE fn=ChInitializePartition @ 14003d448 [DATA]
+GpadlTableFreeRoutine @ 1400184c0
+    at 14002e2fc blk=.pdata fn=(data) [DATA]
+    at 14004c1a0 blk=GFIDS fn=(data) [DATA]
+    at 14003d4e7 blk=PAGE fn=ChInitializePartition @ 14003d448 [DATA]
+    at 14003d53a blk=PAGE fn=ChInitializePartition @ 14003d448 [DATA]
+ChRemoveGpadlView @ 1400184e4
+    at 14002e308 blk=.pdata fn=(data) [DATA]
+ChRestoreGpadlInfo @ 14001860c
+    at 14002e314 blk=.pdata fn=(data) [DATA]
+ChSaveGpadlViewInfo @ 1400188ac
+    at 14002e320 blk=.pdata fn=(data) [DATA]
+WPP_SF__guid_iDDd @ 140018a80
+    at 14002e32c blk=.pdata fn=(data) [DATA]
+WPP_SF__guid_iDDdd @ 140018b10
+    at 14002e338 blk=.pdata fn=(data) [DATA]
+WPP_SF__guid_iDDddd @ 140018bb4
+    at 14002e344 blk=.pdata fn=(data) [DATA]
+WPP_SF__guid_iDDdddd @ 140018c4c
+    at 14002e350 blk=.pdata fn=(data) [DATA]
+ChIsrDpc @ 140018d00
+    at 14002e35c blk=.pdata fn=(data) [DATA]
+    at 14004c1a4 blk=GFIDS fn=(data) [DATA]
+    at 14000dba2 blk=.text fn=ChpAllocateChannelOffer @ 14000dab0 [DATA]
+ChRegisterIsr @ 140018d18
+    at 14002e368 blk=.pdata fn=(data) [DATA]
+ChGetChannelActionLocked @ 140018e2c
+    at 14002e374 blk=.pdata fn=(data) [DATA]
+ChGetChannelNodeNumber @ 140018e80
+    at 14002e380 blk=.pdata fn=(data) [DATA]
+ChRevokeAllChannelsLocked @ 140018ea4
+    at 14002e38c blk=.pdata fn=(data) [DATA]
+ChSaveGetNextSubPartition @ 140018fb0
+    at 14002e398 blk=.pdata fn=(data) [DATA]
+ChServerOfferPendingChannelLocked @ 140018fe0
+    at 14002e3a4 blk=.pdata fn=(data) [DATA]
+ChServerReserveChannelLocked @ 140019094
+    at 14002e3b0 blk=.pdata fn=(data) [DATA]
+ChServerUnreserveAllChannelsLocked @ 140019124
+    at 14002e3bc blk=.pdata fn=(data) [DATA]
+ChServerUnreserveChannelLocked @ 140019168
+    at 14002e3c8 blk=.pdata fn=(data) [DATA]
+ChpChildConnectLocked @ 1400191b0
+    at 14002e3d4 blk=.pdata fn=(data) [DATA]
+ChpPartitionWaitChannelClosed @ 1400192b0
+    at 14002e3e0 blk=.pdata fn=(data) [DATA]
+ChpResetServerStateLocked @ 1400193c0
+    at 14002e3ec blk=.pdata fn=(data) [DATA]
+ChpRevokeChannelFromSubPartition @ 1400193d8
+    at 14002e3f8 blk=.pdata fn=(data) [DATA]
+Feature_2809790776__private_IsEnabledDeviceUsageNoInline @ 140019468
+    at 14002e404 blk=.pdata fn=(data) [DATA]
+Feature_2809790776__private_IsEnabledFallback @ 1400194a0
+    at 14002e410 blk=.pdata fn=(data) [DATA]
+Feature_3381538106__private_IsEnabledDeviceUsageNoInline @ 1400194bc
+    at 14002e41c blk=.pdata fn=(data) [DATA]
+Feature_3381538106__private_IsEnabledFallback @ 1400194f4
+    at 14002e428 blk=.pdata fn=(data) [DATA]
+Feature_4132569400__private_IsEnabledDeviceUsageNoInline @ 140019510
+    at 14002e434 blk=.pdata fn=(data) [DATA]
+Feature_4132569400__private_IsEnabledFallback @ 140019548
+    at 14002e440 blk=.pdata fn=(data) [DATA]
+WPP_SF__guid_iDL @ 140019564
+    at 14002e44c blk=.pdata fn=(data) [DATA]
+WPP_SF__guid_iDLL @ 1400195d4
+    at 14002e458 blk=.pdata fn=(data) [DATA]
+WPP_SF__guid_iDLd @ 140019658
+    at 14002e464 blk=.pdata fn=(data) [DATA]
+WPP_SF__guid_iD_guid__guid_ @ 1400196dc
+    at 14002e470 blk=.pdata fn=(data) [DATA]
+WPP_SF__guid_iD_guid__guid_d @ 140019774
+    at 14002e47c blk=.pdata fn=(data) [DATA]
+WPP_SF__guid_i_guid__guid_D @ 140019820
+    at 14002e488 blk=.pdata fn=(data) [DATA]
+WPP_SF_i_guid_ @ 1400198ac
+    at 14002e494 blk=.pdata fn=(data) [DATA]
+WPP_SF_s_guid_iDL @ 14001990c
+    at 14002e4a0 blk=.pdata fn=(data) [DATA]
+WPP_SF_s_guid_iDLd @ 1400199d8
+    at 14002e4ac blk=.pdata fn=(data) [DATA]
+ChReferenceClientChannel @ 140019ab8
+    at 14002e4b8 blk=.pdata fn=(data) [DATA]
+ChSendCloseReservedResponse @ 140019b6c
+    at 14002e4c4 blk=.pdata fn=(data) [DATA]
+ChSendMessageToReservedChannel @ 140019be4
+    at 14002e4d0 blk=.pdata fn=(data) [DATA]
+ChSendOpenResult @ 140019c60
+    at 14002e4dc blk=.pdata fn=(data) [DATA]
+ChmAllOffersDelivered @ 140019d7c
+    at 14002e4e8 blk=.pdata fn=(data) [DATA]
+ChmGpadlCreated @ 140019e4c
+    at 14002e4f4 blk=.pdata fn=(data) [DATA]
+ChmGpadlTorndown @ 140019f9c
+    at 14002e500 blk=.pdata fn=(data) [DATA]
+ChmIsOfferAllowed @ 14001a054
+    at 14002e50c blk=.pdata fn=(data) [DATA]
+ChmOfferChannel @ 14001a110
+    at 14002e518 blk=.pdata fn=(data) [DATA]
+ChmOfferChannelValidateSize @ 14001a310
+    at 14002e524 blk=.pdata fn=(data) [DATA]
+    at 14004c1a8 blk=GFIDS fn=(data) [DATA]
+    at 1400070da blk=.text fn=ChReceiveChannelMessage @ 140006e8c sym=LAB_1400070da [DATA]
+    at 1400070e4 blk=.text fn=ChReceiveChannelMessage @ 140006e8c [DATA]
+ChmOpenResult @ 14001a344
+    at 14002e530 blk=.pdata fn=(data) [DATA]
+ChmRescindOffer @ 14001a448
+    at 14002e53c blk=.pdata fn=(data) [DATA]
+ChmUnloadComplete @ 14001a540
+    at 14002e548 blk=.pdata fn=(data) [DATA]
+ChmVersionResponse @ 14001a634
+    at 14002e554 blk=.pdata fn=(data) [DATA]
+ChmVersionResponseValidateSize @ 14001a6c0
+    at 14002e560 blk=.pdata fn=(data) [DATA]
+    at 14004c1ac blk=GFIDS fn=(data) [DATA]
+    at 14000727f blk=.text fn=ChReceiveChannelMessage @ 140006e8c sym=LAB_14000727f [DATA]
+    at 140007289 blk=.text fn=ChReceiveChannelMessage @ 140006e8c [DATA]
+ChpIsVersionSupported @ 14001a6d0
+    at 14002e56c blk=.pdata fn=(data) [DATA]
+ChpReleasePreallocatedMessage @ 14001a72c
+    at 14002e578 blk=.pdata fn=(data) [DATA]
+Feature_3080323384__private_IsEnabledDeviceUsageNoInline @ 14001a750
+    at 14002e584 blk=.pdata fn=(data) [DATA]
+Feature_3080323384__private_IsEnabledFallback @ 14001a788
+    at 14002e590 blk=.pdata fn=(data) [DATA]
+Feature_3083744571__private_IsEnabledDeviceUsageNoInline @ 14001a7a4
+    at 14002e59c blk=.pdata fn=(data) [DATA]
+Feature_3083744571__private_IsEnabledFallback @ 14001a7dc
+    at 14002e5a8 blk=.pdata fn=(data) [DATA]
+WPP_SF_DI @ 14001a7f8
+    at 14002e5b4 blk=.pdata fn=(data) [DATA]
+WPP_SF__guid_i @ 14001a854
+    at 14002e5c0 blk=.pdata fn=(data) [DATA]
+WPP_SF__guid_iDDD @ 14001a8a8
+    at 14002e5cc blk=.pdata fn=(data) [DATA]
+WPP_SF__guid_iDDDD @ 14001a928
+    at 14002e5d8 blk=.pdata fn=(data) [DATA]
+WPP_SF__guid_iDDDDd @ 14001a9b4
+    at 14002e5e4 blk=.pdata fn=(data) [DATA]
+WPP_SF__guid_iDDDd @ 14001aa50
+    at 14002e5f0 blk=.pdata fn=(data) [DATA]
+WPP_SF__guid_iDdDD @ 14001aae0
+    at 14002e5fc blk=.pdata fn=(data) [DATA]
+WPP_SF__guid_iDddd @ 14001ab70
+    at 14002e608 blk=.pdata fn=(data) [DATA]
+WPP_SF__guid_id @ 14001ac20
+    at 14002e614 blk=.pdata fn=(data) [DATA]
+ReadFromUser @ 14001ac80
+    at 14002e620 blk=.pdata fn=(data) [DATA]
+util::DynamicArray<gsl::byte>::Reset @ 14001acec
+    at 14002e62c blk=.pdata fn=(data) [DATA]
+RtlULongLongMult @ 14001ada8
+    at 14002e638 blk=.pdata fn=(data) [DATA]
+WriteToUser @ 14001add0
+    at 14002e644 blk=.pdata fn=(data) [DATA]
+gsl::details::default_terminate_handler @ 14001ae40
+    at 14002e650 blk=.pdata fn=(data) [DATA]
+    at 14004c1b0 blk=GFIDS fn=(data) [DATA]
+    at 140028158 blk=.data fn=(data) sym=handler [DATA]
+gsl::details::terminate @ 14001ae4c
+    at 14002e65c blk=.pdata fn=(data) [DATA]
+VmbusRdmaCopyChildPages @ 14001ae68
+    at 14002e668 blk=.pdata fn=(data) [DATA]
+PkCalculateGpaRangesSize @ 14001b0f4
+    at 14002e674 blk=.pdata fn=(data) [DATA]
+PkCreateGpaRangesEx @ 14001b184
+    at 14002e680 blk=.pdata fn=(data) [DATA]
+PkUninitializeRingBuffer @ 14001b270
+    at 14002e68c blk=.pdata fn=(data) [DATA]
+LowResourcesMessageSent @ 14001b2b0
+    at 14002e698 blk=.pdata fn=(data) [DATA]
+    at 14004c1b4 blk=GFIDS fn=(data) [DATA]
+    at 1400416f2 blk=PAGE fn=XPartCreatePartition @ 1400415d4 [DATA]
+WPP_SF_iL @ 14001b2dc
+    at 14002e6a4 blk=.pdata fn=(data) [DATA]
+WPP_SF_iLd @ 14001b338
+    at 14002e6b0 blk=.pdata fn=(data) [DATA]
+WPP_SF_iLqd @ 14001b3a0
+    at 14002e6bc blk=.pdata fn=(data) [DATA]
+WPP_SF_iq @ 14001b414
+    at 14002e6c8 blk=.pdata fn=(data) [DATA]
+WPP_SF_qic @ 14001b46c
+    at 14002e6d4 blk=.pdata fn=(data) [DATA]
+XPartAttachPartition @ 14001b4d4
+    at 14002e6e0 blk=.pdata fn=(data) [DATA]
+XPartCleanupMessages @ 14001b4f8
+    at 14002e6ec blk=.pdata fn=(data) [DATA]
+XPartDbgID @ 14001b57c
+    at 14002e6f8 blk=.pdata fn=(data) [DATA]
+XPartDestroyIrpCancelled @ 14001b590
+    at 14002e704 blk=.pdata fn=(data) [DATA]
+    at 14004c1b8 blk=GFIDS fn=(data) [DATA]
+    at 14001bc9f blk=.text fn=XPartRemovePartition @ 14001bb7c [DATA]
+    at 14001bca8 blk=.text fn=XPartRemovePartition @ 14001bb7c [DATA]
+XPartDestroyp @ 14001b608
+    at 14002e710 blk=.pdata fn=(data) [DATA]
+XPartEnableInterrupt @ 14001b6bc
+    at 14002e71c blk=.pdata fn=(data) [DATA]
+XPartGetInterruptInfo @ 14001b754
+    at 14002e728 blk=.pdata fn=(data) [DATA]
+XPartGetPhysicalNodeFromVp @ 14001b780
+    at 14002e734 blk=.pdata fn=(data) [DATA]
+XPartGetVmName @ 14001b7b0
+    at 14002e740 blk=.pdata fn=(data) [DATA]
+XPartLockChildPagesSynchronousCompletionRoutine @ 14001b7d0
+    at 14002e74c blk=.pdata fn=(data) [DATA]
+    at 14004c1bc blk=GFIDS fn=(data) [DATA]
+    at 140005c98 blk=.text fn=XPartLockChildPagesSynchronous @ 140005c0c [DATA]
+XPartMyself @ 14001b7f8
+    at 14002e758 blk=.pdata fn=(data) [DATA]
+XPartPause @ 14001b82c
+    at 14002e764 blk=.pdata fn=(data) [DATA]
+XPartPendPartitionMessage @ 14001b8d8
+    at 14002e770 blk=.pdata fn=(data) [DATA]
+XPartProcessorIndexToVpIndex @ 14001b9fc
+    at 14002e77c blk=.pdata fn=(data) [DATA]
+XPartRelIdLookup @ 14001ba18
+    at 14002e788 blk=.pdata fn=(data) [DATA]
+XPartRelIdReallocateTable @ 14001ba8c
+    at 14002e794 blk=.pdata fn=(data) [DATA]
+XPartRemovePartition @ 14001bb7c
+    at 14002e7a0 blk=.pdata fn=(data) [DATA]
+XPartResume @ 14001bdc4
+    at 14002e7ac blk=.pdata fn=(data) [DATA]
+XPartSaveChannelMessages @ 14001be48
+    at 14002e7b8 blk=.pdata fn=(data) [DATA]
+XPartSendMessageCore @ 14001bfbc
+    at 14002e7c4 blk=.pdata fn=(data) [DATA]
+XPartSendMessageDpc @ 14001c100
+    at 14002e7d0 blk=.pdata fn=(data) [DATA]
+    at 14004c1c0 blk=GFIDS fn=(data) [DATA]
+    at 140041c66 blk=PAGE fn=XPartInit @ 140041af8 [DATA]
+XPartUnlinkPendedSendMessage @ 14001c2cc
+    at 14002e7dc blk=.pdata fn=(data) [DATA]
+XPartUpdateInterruptTargetVp @ 14001c348
+    at 14002e7e8 blk=.pdata fn=(data) [DATA]
+Feature_1984824633__private_IsEnabledDeviceUsageNoInline @ 14001c3d4
+    at 14002e7f4 blk=.pdata fn=(data) [DATA]
+Feature_1984824633__private_IsEnabledFallback @ 14001c40c
+    at 14002e800 blk=.pdata fn=(data) [DATA]
+Feature_4030596409__private_IsEnabledDeviceUsageNoInline @ 14001c428
+    at 14002e80c blk=.pdata fn=(data) [DATA]
+Feature_4030596409__private_IsEnabledFallback @ 14001c460
+    at 14002e818 blk=.pdata fn=(data) [DATA]
+ParentBugCheckAddPagesCallback @ 14001c480
+    at 14002e824 blk=.pdata fn=(data) [DATA]
+    at 14004c1c4 blk=GFIDS fn=(data) [DATA]
+    at 140044a38 blk=PAGE fn=ParentRegisterBugCheckCallback @ 140044a14 [DATA]
+ParentCleanupPartition @ 14001c4a0
+    at 14002e830 blk=.pdata fn=(data) [DATA]
+    at 14004c1c8 blk=GFIDS fn=(data) [DATA]
+    at 14001e5c2 blk=.text fn=XPartCreateSubPartition @ 14001e49c [DATA]
+    at 14001e5c9 blk=.text fn=XPartCreateSubPartition @ 14001e49c [DATA]
+    at 140044d51 blk=PAGE fn=XPartCreateVidPartition @ 140044cb4 [DATA]
+    at 140044d71 blk=PAGE fn=XPartCreateVidPartition @ 140044cb4 [DATA]
+ParentConnectDedicatedInterrupt @ 14001c530
+    at 14002e83c blk=.pdata fn=(data) [DATA]
+ParentDestroyPartition @ 14001c740
+    at 14002e848 blk=.pdata fn=(data) [DATA]
+    at 14004c1cc blk=GFIDS fn=(data) [DATA]
+    at 14001e5d0 blk=.text fn=XPartCreateSubPartition @ 14001e49c [DATA]
+    at 14001e5d7 blk=.text fn=XPartCreateSubPartition @ 14001e49c [DATA]
+    at 140044d78 blk=PAGE fn=XPartCreateVidPartition @ 140044cb4 [DATA]
+    at 140044d7f blk=PAGE fn=XPartCreateVidPartition @ 140044cb4 [DATA]
+ParentDisableInterrupt @ 14001cf10
+    at 14002e854 blk=.pdata fn=(data) [DATA]
+    at 14004c1d0 blk=GFIDS fn=(data) [DATA]
+    at 14001f300 blk=.text fn=PncCreatePartition @ 14001f1d0 [DATA]
+    at 14001f307 blk=.text fn=PncCreatePartition @ 14001f1d0 [DATA]
+ParentEnableInterrupt @ 14001d290
+    at 14002e860 blk=.pdata fn=(data) [DATA]
+    at 14004c1d4 blk=GFIDS fn=(data) [DATA]
+    at 14001f2f2 blk=.text fn=PncCreatePartition @ 14001f1d0 [DATA]
+    at 14001f2f9 blk=.text fn=PncCreatePartition @ 14001f1d0 [DATA]
+ParentGetChildMessageConnectionId @ 14001d654
+    at 14002e86c blk=.pdata fn=(data) [DATA]
+ParentGetChildMessagePortId @ 14001d698
+    at 14002e878 blk=.pdata fn=(data) [DATA]
+ParentGetChildMonitorConnectionId @ 14001d6ec
+    at 14002e884 blk=.pdata fn=(data) [DATA]
+ParentInitializeMonitorPage @ 14001d708
+    at 14002e890 blk=.pdata fn=(data) [DATA]
+ParentSetInterruptPreferredProcessor @ 14001d740
+    at 14002e89c blk=.pdata fn=(data) [DATA]
+    at 14004c1d8 blk=GFIDS fn=(data) [DATA]
+    at 14001e624 blk=.text fn=XPartCreateSubPartition @ 14001e49c [DATA]
+    at 14001e62b blk=.text fn=XPartCreateSubPartition @ 14001e49c [DATA]
+    at 140044dcc blk=PAGE fn=XPartCreateVidPartition @ 140044cb4 [DATA]
+    at 140044dd3 blk=PAGE fn=XPartCreateVidPartition @ 140044cb4 [DATA]
+ParentSuspendMessages @ 14001d8f0
+    at 14002e8a8 blk=.pdata fn=(data) [DATA]
+    at 14004c1dc blk=GFIDS fn=(data) [DATA]
+    at 14001f2d6 blk=.text fn=PncCreatePartition @ 14001f1d0 [DATA]
+    at 14001f2dd blk=.text fn=PncCreatePartition @ 14001f1d0 [DATA]
+ParentThrottle @ 14001d94c
+    at 14002e8b4 blk=.pdata fn=(data) [DATA]
+ParentUnthrottle @ 14001de00
+    at 14002e8c0 blk=.pdata fn=(data) [DATA]
+PncMarkSpuriousInterrupt @ 14001dfd4
+    at 14002e8cc blk=.pdata fn=(data) [DATA]
+WPP_SF_diD @ 14001e064
+    at 14002e8d8 blk=.pdata fn=(data) [DATA]
+WPP_SF_diDD @ 14001e0cc
+    at 14002e8e4 blk=.pdata fn=(data) [DATA]
+WPP_SF_diDDD @ 14001e140
+    at 14002e8f0 blk=.pdata fn=(data) [DATA]
+WPP_SF_iD @ 14001e1c4
+    at 14002e8fc blk=.pdata fn=(data) [DATA]
+WPP_SF_qi @ 14001e220
+    at 14002e908 blk=.pdata fn=(data) [DATA]
+WPP_SF_qiD @ 14001e278
+    at 14002e914 blk=.pdata fn=(data) [DATA]
+WPP_SF_qiDD @ 14001e2e0
+    at 14002e920 blk=.pdata fn=(data) [DATA]
+XPartChildModify @ 14001e354
+    at 14002e92c blk=.pdata fn=(data) [DATA]
+XPartCreateSubPartition @ 14001e49c
+    at 14002e938 blk=.pdata fn=(data) [DATA]
+XPartParentCreateNewMessageConnection @ 14001e8b0
+    at 14002e944 blk=.pdata fn=(data) [DATA]
+XPartParentDestroyNewMessageConnection @ 14001ee54
+    at 14002e950 blk=.pdata fn=(data) [DATA]
+XPartSetMessageTargetVp @ 14001f0c4
+    at 14002e95c blk=.pdata fn=(data) [DATA]
+FreeEventFlag @ 14001f154
+    at 14002e968 blk=.pdata fn=(data) [DATA]
+PncCreatePartition @ 14001f1d0
+    at 14002e974 blk=.pdata fn=(data) [DATA]
+PncEnableInterrupt @ 14001f3a8
+    at 14002e980 blk=.pdata fn=(data) [DATA]
+PncProcessorIndexToVpIndex @ 14001f490
+    at 14002e98c blk=.pdata fn=(data) [DATA]
+    at 14004c1e0 blk=GFIDS fn=(data) [DATA]
+    at 14001f323 blk=.text fn=PncCreatePartition @ 14001f1d0 [DATA]
+    at 14001f32a blk=.text fn=PncCreatePartition @ 14001f1d0 [DATA]
+PncReceiveSharedInterrupt @ 14001f4b4
+    at 14002e998 blk=.pdata fn=(data) [DATA]
+PncScanEventFlagsCore @ 14001f5d4
+    at 14002e9a4 blk=.pdata fn=(data) [DATA]
+WPP_SF_DD @ 14001f738
+    at 14002e9b0 blk=.pdata fn=(data) [DATA]
+XPartGetInterruptPages @ 14001f790
+    at 14002e9bc blk=.pdata fn=(data) [DATA]
+XPartQueryAutoEoiAvailability @ 14001f7b8
+    at 14002e9c8 blk=.pdata fn=(data) [DATA]
+XPartSetInterruptLatency @ 14001f7cc
+    at 14002e9d4 blk=.pdata fn=(data) [DATA]
+IsInterruptEnlightenmentAvailable @ 14001f85c
+    at 14002e9e0 blk=.pdata fn=(data) [DATA]
+XPartFillInMdlHeader @ 14001f86c
+    at 14002e9ec blk=.pdata fn=(data) [DATA]
+WPP_SF_qqd @ 14001f8dc
+    at 14002e9f8 blk=.pdata fn=(data) [DATA]
+XPartInitLoopbackPartition @ 14001f944
+    at 14002ea04 blk=.pdata fn=(data) [DATA]
+XPartLockChildPagesLoopback @ 14001faa0
+    at 14002ea10 blk=.pdata fn=(data) [DATA]
+    at 14004c1e4 blk=GFIDS fn=(data) [DATA]
+    at 14001f9db blk=.text fn=XPartInitLoopbackPartition @ 14001f944 [DATA]
+    at 14001f9e2 blk=.text fn=XPartInitLoopbackPartition @ 14001f944 [DATA]
+XPartMapChildMmioSpaceLoopback @ 14001fb50
+    at 14002ea1c blk=.pdata fn=(data) [DATA]
+    at 14004c1e8 blk=GFIDS fn=(data) [DATA]
+    at 14001fa13 blk=.text fn=XPartInitLoopbackPartition @ 14001f944 [DATA]
+    at 14001fa1a blk=.text fn=XPartInitLoopbackPartition @ 14001f944 [DATA]
+XPartProcessorIndexToVpIndexLoopback @ 14001fb60
+    at 14002ea28 blk=.pdata fn=(data) [DATA]
+    at 14004c1ec blk=GFIDS fn=(data) [DATA]
+    at 14001fa05 blk=.text fn=XPartInitLoopbackPartition @ 14001f944 [DATA]
+    at 14001fa0c blk=.text fn=XPartInitLoopbackPartition @ 14001f944 [DATA]
+XPartPullMessageLoopback @ 14001fb70
+    at 14002ea34 blk=.pdata fn=(data) [DATA]
+    at 14004c1f0 blk=GFIDS fn=(data) [DATA]
+    at 14001f9ab blk=.text fn=XPartInitLoopbackPartition @ 14001f944 [DATA]
+    at 14001f9b2 blk=.text fn=XPartInitLoopbackPartition @ 14001f944 [DATA]
+XPartSendMessageLoopback @ 14001fc90
+    at 14002ea40 blk=.pdata fn=(data) [DATA]
+    at 14004c1f4 blk=GFIDS fn=(data) [DATA]
+    at 14001f98c blk=.text fn=XPartInitLoopbackPartition @ 14001f944 [DATA]
+    at 14001f993 blk=.text fn=XPartInitLoopbackPartition @ 14001f944 [DATA]
+XPartSendMessageLoopbackDpc @ 14001fe20
+    at 14002ea4c blk=.pdata fn=(data) [DATA]
+    at 14004c1f8 blk=GFIDS fn=(data) [DATA]
+    at 14001f9b9 blk=.text fn=XPartInitLoopbackPartition @ 14001f944 [DATA]
+XPartGetVaBackingProcessVid @ 14001fee0
+    at 14002ea58 blk=.pdata fn=(data) [DATA]
+    at 14004c1fc blk=GFIDS fn=(data) [DATA]
+    at 14004acef blk=PAGEP fn=XPartVidSetupPartition @ 14004ab3c [DATA]
+    at 14004acf6 blk=PAGEP fn=XPartVidSetupPartition @ 14004ab3c [DATA]
+XPartLockChildPagesVidComplete @ 14001ffa0
+    at 14002ea64 blk=.pdata fn=(data) [DATA]
+    at 14004c200 blk=GFIDS fn=(data) [DATA]
+    at 14000650d blk=.text fn=XPartLockChildPagesVid @ 140006490 [DATA]
+    at 14000651c blk=.text fn=XPartLockChildPagesVid @ 140006490 [DATA]
+XPartMapChildMmioSpaceVid @ 14001ffd0
+    at 14002ea70 blk=.pdata fn=(data) [DATA]
+    at 14004c204 blk=GFIDS fn=(data) [DATA]
+    at 14004acc5 blk=PAGEP fn=XPartVidSetupPartition @ 14004ab3c [DATA]
+    at 14004accc blk=PAGEP fn=XPartVidSetupPartition @ 14004ab3c [DATA]
+XPartMapChildVaSpaceVid @ 1400201e0
+    at 14002ea7c blk=.pdata fn=(data) [DATA]
+    at 14004c208 blk=GFIDS fn=(data) [DATA]
+    at 14004ace1 blk=PAGEP fn=XPartVidSetupPartition @ 14004ab3c [DATA]
+    at 14004ace8 blk=PAGEP fn=XPartVidSetupPartition @ 14004ab3c [DATA]
+XPartUnmapChildMmioSpaceVid @ 140020360
+    at 14002ea88 blk=.pdata fn=(data) [DATA]
+    at 14004c20c blk=GFIDS fn=(data) [DATA]
+    at 14004acd3 blk=PAGEP fn=XPartVidSetupPartition @ 14004ab3c [DATA]
+    at 14004acda blk=PAGEP fn=XPartVidSetupPartition @ 14004ab3c [DATA]
+XPartVidEvtCleanupPartition @ 140020430
+    at 14002ea94 blk=.pdata fn=(data) [DATA]
+    at 14004c210 blk=GFIDS fn=(data) [DATA]
+    at 14004a15a blk=PAGEP fn=XPartVidAttachPartition @ 14004a008 [DATA]
+    at 14004a161 blk=PAGEP fn=XPartVidAttachPartition @ 14004a008 [DATA]
+XPartVidSynicEventCallback @ 1400204b0
+    at 14002eaa0 blk=.pdata fn=(data) [DATA]
+    at 14004c214 blk=GFIDS fn=(data) [DATA]
+    at 14004a387 blk=PAGEP fn=XPartVidAttachPartition @ 14004a008 [DATA]
+GetImageTuple @ 1400205ac
+    at 14002eaac blk=.pdata fn=(data) [DATA]
+InitializeTelemetryAssertsKMByDriverObject @ 1400205fc
+    at 14002eab8 blk=.pdata fn=(data) [DATA]
+InitializeTelemetryAssertsKMWorkerInternal @ 140020700
+    at 14002eac4 blk=.pdata fn=(data) [DATA]
+MicrosoftTelemetryAssertTriggeredArgsKM @ 1400207b4
+    at 14002ead0 blk=.pdata fn=(data) [DATA]
+MicrosoftTelemetryAssertTriggeredWorker @ 1400207e4
+    at 14002eadc blk=.pdata fn=(data) [DATA]
+UninitializeTelemetryAssertsKM @ 14002101c
+    at 14002eae8 blk=.pdata fn=(data) [DATA]
+DvInitializeWorkQueue @ 140021154
+    at 14002eaf4 blk=.pdata fn=(data) [DATA]
+__GSHandlerCheck @ 140021168
+    at 140025a2c blk=.rdata fn=(data) [DATA]
+    at 140025b40 blk=.rdata fn=(data) [DATA]
+    at 140025b84 blk=.rdata fn=(data) [DATA]
+    at 140025ba0 blk=.rdata fn=(data) [DATA]
+    at 140025eb8 blk=.rdata fn=(data) [DATA]
+    at 1400260ec blk=.rdata fn=(data) [DATA]
+    at 140026284 blk=.rdata fn=(data) [DATA]
+    at 1400264c0 blk=.rdata fn=(data) [DATA]
+    at 140026690 blk=.rdata fn=(data) [DATA]
+    at 140026730 blk=.rdata fn=(data) [DATA]
+    at 140026870 blk=.rdata fn=(data) [DATA]
+    at 1400268f0 blk=.rdata fn=(data) [DATA]
+    at 140026b38 blk=.rdata fn=(data) [DATA]
+    at 140026c98 blk=.rdata fn=(data) [DATA]
+    at 140026c74 blk=.rdata fn=(data) [DATA]
+    at 140026df0 blk=.rdata fn=(data) [DATA]
+    at 140027024 blk=.rdata fn=(data) [DATA]
+    at 14002700c blk=.rdata fn=(data) [DATA]
+    at 14002703c blk=.rdata fn=(data) [DATA]
+    at 140026ff4 blk=.rdata fn=(data) [DATA]
+    at 140026fdc blk=.rdata fn=(data) [DATA]
+    at 140027098 blk=.rdata fn=(data) [DATA]
+    at 1400270bc blk=.rdata fn=(data) [DATA]
+    at 1400270d0 blk=.rdata fn=(data) [DATA]
+    at 1400273f8 blk=.rdata fn=(data) [DATA]
+    at 1400278e4 blk=.rdata fn=(data) [DATA]
+    at 14002eb00 blk=.pdata fn=(data) [DATA]
+    at 140026710 blk=.rdata fn=(data) [DATA]
+    at 1400267b4 blk=.rdata fn=(data) [DATA]
+    at 140026744 blk=.rdata fn=(data) [DATA]
+    at 140026764 blk=.rdata fn=(data) [DATA]
+    at 14002682c blk=.rdata fn=(data) [DATA]
+    at 140026a08 blk=.rdata fn=(data) [DATA]
+    at 140026994 blk=.rdata fn=(data) [DATA]
+    at 140026a80 blk=.rdata fn=(data) [DATA]
+    at 140026cc0 blk=.rdata fn=(data) [DATA]
+    at 140026be4 blk=.rdata fn=(data) [DATA]
+    at 140026cd8 blk=.rdata fn=(data) [DATA]
+    at 140026d80 blk=.rdata fn=(data) [DATA]
+    at 140026f74 blk=.rdata fn=(data) [DATA]
+    at 140027568 blk=.rdata fn=(data) [DATA]
+    at 140027704 blk=.rdata fn=(data) [DATA]
+    at 1400276dc blk=.rdata fn=(data) [DATA]
+    at 1400276b0 blk=.rdata fn=(data) [DATA]
+    at 1400276c8 blk=.rdata fn=(data) [DATA]
+    at 140027780 blk=.rdata fn=(data) [DATA]
+    at 14002783c blk=.rdata fn=(data) [DATA]
+    at 140026328 blk=.rdata fn=(data) [DATA]
+    at 14002642c blk=.rdata fn=(data) [DATA]
+    at 14002645c blk=.rdata fn=(data) [DATA]
+    at 140026624 blk=.rdata fn=(data) [DATA]
+    at 140026798 blk=.rdata fn=(data) [DATA]
+    at 140026840 blk=.rdata fn=(data) [DATA]
+__GSHandlerCheckCommon @ 14002118c
+    at 14002eb0c blk=.pdata fn=(data) [DATA]
+__security_check_cookie @ 140021210
+    at 14002eb24 blk=.pdata fn=(data) [DATA]
+_guard_dispatch_icall @ 1400212c0
+    at 14002eb60 blk=.pdata fn=(data) [DATA]
+    at 1400309c8 blk=.idata fn=(data) sym=__guard_dispatch_icall_fptr [DATA]
+    at 140021290 blk=.text fn=_guard_dispatch_icall @ 140021290 sym=_guard_dispatch_icall [COMPUTED_JUMP]
+    at 1400212f0 blk=.text fn=_guard_xfg_dispatch_icall_nop @ 1400212f0 sym=_guard_xfg_dispatch_icall_nop [COMPUTED_JUMP]
+memmove @ 140021340
+    at 14002eb78 blk=.pdata fn=(data) [DATA]
+    at 14004c218 blk=GFIDS fn=(data) [DATA]
+    at 140021240 blk=.text fn=RtlCopyVolatileMemory @ 140021240 sym=RtlCopyVolatileMemory [UNCONDITIONAL_JUMP]
+    at 140021250 blk=.text fn=RtlMoveVolatileMemory @ 140021250 sym=RtlMoveVolatileMemory [UNCONDITIONAL_JUMP]
+memset @ 140021640
+    at 14002eb84 blk=.pdata fn=(data) [DATA]
+    at 14004c21c blk=GFIDS fn=(data) [DATA]
+    at 140021260 blk=.text fn=RtlSetVolatileMemory @ 140021260 sym=RtlSetVolatileMemory [UNCONDITIONAL_JUMP]
+    at 140022020 blk=fothk fn=memset$thunk$772440563353939046 @ 140022020 sym=memset$thunk$772440563353939046 [UNCONDITIONAL_JUMP]
+__memset_repmovs @ 140021780
+    at 14002eb90 blk=.pdata fn=(data) [DATA]
+    at 14004c220 blk=GFIDS fn=(data) [DATA]
+    at 140021672 blk=.text fn=memset @ 140021640 [CONDITIONAL_JUMP]
+__memset_query @ 140021800
+    at 14002eb9c blk=.pdata fn=(data) [DATA]
+    at 14004c224 blk=GFIDS fn=(data) [DATA]
+__memset_spec_ermsb @ 140021880
+    at 14002eba8 blk=.pdata fn=(data) [DATA]
+    at 14004c228 blk=GFIDS fn=(data) [DATA]
+__memset_spec_ermsb_repmovsb @ 1400219c0
+    at 14002ebb4 blk=.pdata fn=(data) [DATA]
+    at 14004c22c blk=GFIDS fn=(data) [DATA]
+    at 1400218a9 blk=.text fn=__memset_spec_ermsb @ 140021880 [CONDITIONAL_JUMP]
+__memset_spec_plain @ 140021a40
+    at 14002ebc0 blk=.pdata fn=(data) [DATA]
+    at 14004c230 blk=GFIDS fn=(data) [DATA]
+ChServerTryOpenChannel @ 140035008
+    at 14002ebcc blk=.pdata fn=(data) [DATA]
+ChServerChannelClosedLocked @ 140035248
+    at 14002ebd8 blk=.pdata fn=(data) [DATA]
+ParentInterruptFlushWorkerRoutine @ 1400354c0
+    at 14002ebe4 blk=.pdata fn=(data) [DATA]
+    at 14004c238 blk=GFIDS fn=(data) [DATA]
+    at 14004833d blk=PAGE fn=ParentReleaseInterruptResources @ 1400480b0 [DATA]
+    at 140012713 blk=.text fn=RootDeviceD0Entry @ 1400126b0 [DATA]
+ChpRevokeServerChannelLocked @ 1400355d8
+    at 14002ebf0 blk=.pdata fn=(data) [DATA]
+ChRevokeChannel @ 140035720
+    at 14002ebfc blk=.pdata fn=(data) [DATA]
+ChpInsertGpadlPacket @ 140035804
+    at 14002ec08 blk=.pdata fn=(data) [DATA]
+AwInitializeQueues @ 140035880
+    at 14002ec14 blk=.pdata fn=(data) [DATA]
+AwInitializeSingleQueue @ 1400358c8
+    at 14002ec20 blk=.pdata fn=(data) [DATA]
+AwRundownQueues @ 140035a58
+    at 14002ec2c blk=.pdata fn=(data) [DATA]
+AwRundownSingleQueue @ 140035abc
+    at 14002ec38 blk=.pdata fn=(data) [DATA]
+AwpInitializeQueues @ 140035b00
+    at 14002ec44 blk=.pdata fn=(data) [DATA]
+    at 14004c23c blk=GFIDS fn=(data) [DATA]
+    at 140035894 blk=PAGE fn=AwInitializeQueues @ 140035880 [DATA]
+TraceLoggingRegisterEx_EtwRegister_EtwSetInformation @ 140035bb0
+    at 14002ec50 blk=.pdata fn=(data) [DATA]
+VmBusDriverCleanup @ 140035c60
+    at 14002ec5c blk=.pdata fn=(data) [DATA]
+VmBusDriverUnload @ 140035d90
+    at 14002ec68 blk=.pdata fn=(data) [DATA]
+    at 14004c240 blk=GFIDS fn=(data) [DATA]
+    at 14004b337 blk=INIT fn=DriverEntry @ 14004b03c [DATA]
+    at 14004b33e blk=INIT fn=DriverEntry @ 14004b03c [DATA]
+VmBusInternalStatsCallback @ 140035e00
+    at 14002ec74 blk=.pdata fn=(data) [DATA]
+    at 14004c244 blk=GFIDS fn=(data) [DATA]
+    at 14004b212 blk=INIT fn=DriverEntry @ 14004b03c [DATA]
+    at 14004b21e blk=INIT fn=DriverEntry @ 14004b03c [DATA]
+VmBusPublicStatsCallback @ 140035ec0
+    at 14002ec80 blk=.pdata fn=(data) [DATA]
+    at 14004c248 blk=GFIDS fn=(data) [DATA]
+    at 14004b1a3 blk=INIT fn=DriverEntry @ 14004b03c [DATA]
+    at 14004b1af blk=INIT fn=DriverEntry @ 14004b03c [DATA]
+WppInitKm @ 140035fb4
+    at 14002ec8c blk=.pdata fn=(data) [DATA]
+WppLoadTracingSupport @ 140036044
+    at 14002ec98 blk=.pdata fn=(data) [DATA]
+WppTraceCallback @ 140036190
+    at 14002eca4 blk=.pdata fn=(data) [DATA]
+    at 14004c24c blk=GFIDS fn=(data) [DATA]
+    at 140036015 blk=PAGE fn=WppInitKm @ 140035fb4 [DATA]
+_tlgEnableCallback @ 140036420
+    at 14002ecb0 blk=.pdata fn=(data) [DATA]
+    at 14004c250 blk=GFIDS fn=(data) [DATA]
+    at 140035bf5 blk=PAGE fn=TraceLoggingRegisterEx_EtwRegister_EtwSetInformation @ 140035bb0 [DATA]
+wil_UninitializeFeatureStaging @ 14003649c
+    at 14002ecbc blk=.pdata fn=(data) [DATA]
+wil_details_BuildFeatureStateCacheFromQueryResults @ 1400364f4
+    at 14002ecc8 blk=.pdata fn=(data) [DATA]
+wil_details_EvaluateFeatureDependencies @ 14003655c
+    at 14002ecd4 blk=.pdata fn=(data) [DATA]
+wil_details_EvaluateFeatureDependencies_GetCachedFeatureEnabledState @ 140036614
+    at 14002ece0 blk=.pdata fn=(data) [DATA]
+wil_details_EvaluateFeatureDependencies_ReevaluateCachedFeatureEnabledState @ 14003664c
+    at 14002ecec blk=.pdata fn=(data) [DATA]
+wil_details_OnFeatureUsageProviderFlushNotification @ 140036720
+    at 14002ecf8 blk=.pdata fn=(data) [DATA]
+    at 14004c254 blk=GFIDS fn=(data) [DATA]
+    at 14004b4b0 blk=INIT fn=wil_InitializeFeatureStaging @ 14004b3fc [DATA]
+wil_details_ReevaluateOnFeatureConfigurationChange @ 140036780
+    at 14002ed04 blk=.pdata fn=(data) [DATA]
+    at 14004c258 blk=GFIDS fn=(data) [DATA]
+    at 14004b474 blk=INIT fn=wil_InitializeFeatureStaging @ 14004b3fc [DATA]
+wil_details_UpdateFeatureConfiguredStates @ 14003679c
+    at 14002ed10 blk=.pdata fn=(data) [DATA]
+InstanceClose @ 140036850
+    at 14002ed1c blk=.pdata fn=(data) [DATA]
+    at 14004c25c blk=GFIDS fn=(data) [DATA]
+    at 140036af6 blk=PAGE fn=InstanceFileInit @ 140036aa0 [DATA]
+    at 140036b05 blk=PAGE fn=InstanceFileInit @ 140036aa0 [DATA]
+InstanceCreate @ 140036920
+    at 14002ed28 blk=.pdata fn=(data) [DATA]
+    at 14004c260 blk=GFIDS fn=(data) [DATA]
+    at 140036ae5 blk=PAGE fn=InstanceFileInit @ 140036aa0 [DATA]
+    at 140036aec blk=PAGE fn=InstanceFileInit @ 140036aa0 [DATA]
+InstanceFileInit @ 140036aa0
+    at 14002ed34 blk=.pdata fn=(data) [DATA]
+InstanceIoctlInit @ 140036b40
+    at 14002ed40 blk=.pdata fn=(data) [DATA]
+InstanceIoctlClose @ 140036c44
+    at 14002ed4c blk=.pdata fn=(data) [DATA]
+InstanceIoctlSelfManagedIoCleanup @ 140036c9c
+    at 14002ed58 blk=.pdata fn=(data) [DATA]
+InstanceCleanupNuma @ 140036d50
+    at 14002ed64 blk=.pdata fn=(data) [DATA]
+InstanceCreatePdo @ 140036dac
+    at 14002ed70 blk=.pdata fn=(data) [DATA]
+InstanceDeviceResourceRequirementsQuery @ 140037cc0
+    at 14002ed7c blk=.pdata fn=(data) [DATA]
+    at 14004c264 blk=GFIDS fn=(data) [DATA]
+    at 14003702c blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+    at 14003703e blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+InstanceInitializeNuma @ 140037f64
+    at 14002ed88 blk=.pdata fn=(data) [DATA]
+InstanceInitializeResourceDescriptor @ 140038180
+    at 14002ed94 blk=.pdata fn=(data) [DATA]
+InstancePdoCleanup @ 140038230
+    at 14002eda0 blk=.pdata fn=(data) [DATA]
+    at 14004c268 blk=GFIDS fn=(data) [DATA]
+    at 1400376ec blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+    at 1400376f6 blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+InstancePdoGetLocationStrings @ 1400382b0
+    at 14002edac blk=.pdata fn=(data) [DATA]
+    at 14004c26c blk=GFIDS fn=(data) [DATA]
+    at 140037bc4 blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+    at 140037bcf blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+InstancePdoPrepareHardware @ 1400383f0
+    at 14002edb8 blk=.pdata fn=(data) [DATA]
+    at 14004c270 blk=GFIDS fn=(data) [DATA]
+    at 140037570 blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+    at 140037585 blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+InstancePdoReleaseHardware @ 140038510
+    at 14002edc4 blk=.pdata fn=(data) [DATA]
+    at 14004c274 blk=GFIDS fn=(data) [DATA]
+    at 14003758c blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+    at 140037593 blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+InstancePdoSelfManagedIoCleanup @ 1400385b0
+    at 14002edd0 blk=.pdata fn=(data) [DATA]
+    at 14004c278 blk=GFIDS fn=(data) [DATA]
+    at 1400375b6 blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+    at 1400375bd blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+InstancePdoWritePipeInformation @ 140038678
+    at 14002eddc blk=.pdata fn=(data) [DATA]
+PipeAccept @ 140038740
+    at 14002ede8 blk=.pdata fn=(data) [DATA]
+    at 14004c27c blk=GFIDS fn=(data) [DATA]
+    at 140028128 blk=.data fn=(data) [DATA]
+PipeParseFilename @ 1400388d8
+    at 14002edf4 blk=.pdata fn=(data) [DATA]
+PipePause @ 140038a70
+    at 14002ee00 blk=.pdata fn=(data) [DATA]
+    at 14004c280 blk=GFIDS fn=(data) [DATA]
+    at 140028148 blk=.data fn=(data) [DATA]
+PipeResume @ 140038aa0
+    at 14002ee0c blk=.pdata fn=(data) [DATA]
+    at 14004c284 blk=GFIDS fn=(data) [DATA]
+    at 140028150 blk=.data fn=(data) [DATA]
+PipeSetContext @ 140038ad0
+    at 14002ee18 blk=.pdata fn=(data) [DATA]
+    at 14004c288 blk=GFIDS fn=(data) [DATA]
+    at 1400280f0 blk=.data fn=(data) [DATA]
+PipeSetIndicateMode @ 140038ae0
+    at 14002ee24 blk=.pdata fn=(data) [DATA]
+    at 14004c28c blk=GFIDS fn=(data) [DATA]
+    at 1400280f8 blk=.data fn=(data) [DATA]
+RootDeviceAdd @ 140038b00
+    at 14002ee30 blk=.pdata fn=(data) [DATA]
+    at 14004c290 blk=GFIDS fn=(data) [DATA]
+    at 14004b31c blk=INIT fn=DriverEntry @ 14004b03c sym=LAB_14004b31c [DATA]
+    at 14004b32a blk=INIT fn=DriverEntry @ 14004b03c [DATA]
+RootDeviceContextCleanup @ 140039410
+    at 14002ee3c blk=.pdata fn=(data) [DATA]
+    at 14004c294 blk=GFIDS fn=(data) [DATA]
+    at 140038e1b blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+    at 140038e22 blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+RootDeviceContextDestroy @ 1400394b0
+    at 14002ee48 blk=.pdata fn=(data) [DATA]
+    at 14004c298 blk=GFIDS fn=(data) [DATA]
+    at 140038e27 blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+    at 140038e2e blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+RootDeviceListCreatePdo @ 140039560
+    at 14002ee54 blk=.pdata fn=(data) [DATA]
+    at 14004c29c blk=GFIDS fn=(data) [DATA]
+    at 140038d65 blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+    at 140038d77 blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+RootDevicePrepareHardwareParent @ 140039590
+    at 14002ee60 blk=.pdata fn=(data) [DATA]
+    at 14004c2a0 blk=GFIDS fn=(data) [DATA]
+    at 140038cb7 blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+    at 140038cc9 blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+RootDeviceQueryRemove @ 140039760
+    at 14002ee6c blk=.pdata fn=(data) [DATA]
+    at 14004c2a4 blk=GFIDS fn=(data) [DATA]
+    at 140038ce3 blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+    at 140038cea blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+RootDeviceRegisterArrivalNotifications @ 1400397b8
+    at 14002ee78 blk=.pdata fn=(data) [DATA]
+RootDeviceReleaseHardwareParent @ 140039870
+    at 14002ee84 blk=.pdata fn=(data) [DATA]
+    at 14004c2a8 blk=GFIDS fn=(data) [DATA]
+    at 140038ccd blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+    at 140038cd4 blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+RootGetVmIdFromVmbusHandle @ 1400398f0
+    at 14002ee90 blk=.pdata fn=(data) [DATA]
+    at 14004c2ac blk=GFIDS fn=(data) [DATA]
+    at 1400393a4 blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+    at 1400393af blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+RootNotifyDeviceInterfaceArrival @ 140039a00
+    at 14002ee9c blk=.pdata fn=(data) [DATA]
+    at 14004c2b0 blk=GFIDS fn=(data) [DATA]
+    at 14003902f blk=PAGE fn=RootDeviceAdd @ 140038b00 sym=LAB_14003902f [DATA]
+    at 14003903a blk=PAGE fn=RootDeviceAdd @ 140038b00 [DATA]
+RootAllocateRingBufferPartialMdl @ 140039ba0
+    at 14002eea8 blk=.pdata fn=(data) [DATA]
+RootCreateFilePipe @ 140039d08
+    at 14002eeb4 blk=.pdata fn=(data) [DATA]
+RootCreateFileVdev @ 140039e30
+    at 14002eec0 blk=.pdata fn=(data) [DATA]
+RootDeviceControl @ 140039f00
+    at 14002eecc blk=.pdata fn=(data) [DATA]
+    at 14004c2b4 blk=GFIDS fn=(data) [DATA]
+    at 1400135d0 blk=.text fn=RootIoctlInit @ 140013570 [DATA]
+    at 1400135d7 blk=.text fn=RootIoctlInit @ 140013570 [DATA]
+RootFileCleanup @ 140039f80
+    at 14002eed8 blk=.pdata fn=(data) [DATA]
+    at 14004c2b8 blk=GFIDS fn=(data) [DATA]
+    at 14003a121 blk=PAGE fn=RootFileInit @ 14003a0a4 [DATA]
+    at 14003a128 blk=PAGE fn=RootFileInit @ 14003a0a4 [DATA]
+RootFileInit @ 14003a0a4
+    at 14002eee4 blk=.pdata fn=(data) [DATA]
+RootFileVDevCleanup @ 14003a228
+    at 14002eef0 blk=.pdata fn=(data) [DATA]
+RootOfferCreateGpadlMappingLocked @ 14003a3e0
+    at 14002eefc blk=.pdata fn=(data) [DATA]
+RootOfferDestroyGpadlMappingLocked @ 14003a664
+    at 14002ef08 blk=.pdata fn=(data) [DATA]
+RootOfferOpenedLocked @ 14003a760
+    at 14002ef14 blk=.pdata fn=(data) [DATA]
+wil_RtlStagingConfig_QueryFeatureState @ 14003a7ac
+    at 14002ef20 blk=.pdata fn=(data) [DATA]
+BusChComparePartition @ 14003a880
+    at 14002ef2c blk=.pdata fn=(data) [DATA]
+    at 14004c2bc blk=GFIDS fn=(data) [DATA]
+    at 140014141 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 140014148 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+BusChCreateGpadl @ 14003a950
+    at 14002ef38 blk=.pdata fn=(data) [DATA]
+    at 14004c2c0 blk=GFIDS fn=(data) [DATA]
+    at 140013fd4 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 sym=SharedIoctlFillOutDeviceInterface [DATA]
+    at 140013fdb blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+BusChCreateGpadlFromBuffer @ 14003aa00
+    at 14002ef44 blk=.pdata fn=(data) [DATA]
+    at 14004c2c4 blk=GFIDS fn=(data) [DATA]
+    at 140013fe6 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 140013ff4 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+BusChCreateGpadlFromNtmdl @ 14003aac0
+    at 14002ef50 blk=.pdata fn=(data) [DATA]
+    at 14004c2c8 blk=GFIDS fn=(data) [DATA]
+    at 140014003 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 14001400a blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+BusChCreateGpadlFromPfnList @ 14003ab80
+    at 14002ef5c blk=.pdata fn=(data) [DATA]
+    at 14004c2cc blk=GFIDS fn=(data) [DATA]
+    at 140013ff8 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 140013fff blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+BusChDestroyThreadWorkItem @ 14003ac50
+    at 14002ef68 blk=.pdata fn=(data) [DATA]
+    at 14004c2d0 blk=GFIDS fn=(data) [DATA]
+    at 14000ce02 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000ce09 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+BusChTeardownGpadl @ 14003ac70
+    at 14002ef74 blk=.pdata fn=(data) [DATA]
+    at 14004c2d4 blk=GFIDS fn=(data) [DATA]
+    at 140014019 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+    at 140014020 blk=.text fn=SharedIoctlFillOutDeviceInterface @ 140013fd4 [DATA]
+BusFdoCloseChannel @ 14003acf0
+    at 14002ef80 blk=.pdata fn=(data) [DATA]
+    at 14004c2d8 blk=GFIDS fn=(data) [DATA]
+    at 14000cdc4 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000cdcb blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+BusFdoOpenChannel @ 14003ad50
+    at 14002ef8c blk=.pdata fn=(data) [DATA]
+    at 14004c2dc blk=GFIDS fn=(data) [DATA]
+    at 14000cdd3 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000cdde blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+BusFdoOpenResult @ 14003ad70
+    at 14002ef98 blk=.pdata fn=(data) [DATA]
+    at 14004c2e0 blk=GFIDS fn=(data) [DATA]
+    at 14000cde2 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000cde9 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+BusPdoGetDmaAdapter @ 14003adf0
+    at 14002efa4 blk=.pdata fn=(data) [DATA]
+    at 14004c2e4 blk=GFIDS fn=(data) [DATA]
+    at 140037abd blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+    at 140037ac4 blk=PAGE fn=InstanceCreatePdo @ 140036dac [DATA]
+RootIoctlChannelOffered @ 14003ae88
+    at 14002efb0 blk=.pdata fn=(data) [DATA]
+RootIoctlCloseChannel @ 14003b1c4
+    at 14002efbc blk=.pdata fn=(data) [DATA]
+RootIoctlCompleteOpen @ 14003b25c
+    at 14002efc8 blk=.pdata fn=(data) [DATA]
+RootIoctlCreatePipe @ 14003b31c
+    at 14002efd4 blk=.pdata fn=(data) [DATA]
+RootIoctlDispatch @ 14003b730
+    at 14002efe0 blk=.pdata fn=(data) [DATA]
+RootIoctlGetNumaNodeMap @ 14003bbc0
+    at 14002efec blk=.pdata fn=(data) [DATA]
+RootIoctlGetSaveInfo @ 14003bc44
+    at 14002eff8 blk=.pdata fn=(data) [DATA]
+RootIoctlGetVmName @ 14003bf38
+    at 14002f004 blk=.pdata fn=(data) [DATA]
+RootIoctlMapGpadlView @ 14003bfd8
+    at 14002f010 blk=.pdata fn=(data) [DATA]
+RootIoctlPutSaveInfo @ 14003c0a4
+    at 14002f01c blk=.pdata fn=(data) [DATA]
+RootIoctlRdmaCopyChildPages @ 14003c21c
+    at 14002f028 blk=.pdata fn=(data) [DATA]
+RootIoctlResetPartition @ 14003c300
+    at 14002f034 blk=.pdata fn=(data) [DATA]
+RootIoctlSetInterruptPreferredProcessor @ 14003c3fc
+    at 14002f040 blk=.pdata fn=(data) [DATA]
+RootIoctlUnmapGpadlView @ 14003c430
+    at 14002f04c blk=.pdata fn=(data) [DATA]
+RootIoctlVdevPowerOff @ 14003c500
+    at 14002f058 blk=.pdata fn=(data) [DATA]
+RootIoctlVdevReset @ 14003c68c
+    at 14002f064 blk=.pdata fn=(data) [DATA]
+RootIoctlVdevSetup @ 14003c8cc
+    at 14002f070 blk=.pdata fn=(data) [DATA]
+RootIoctlVmbusPause @ 14003cd64
+    at 14002f07c blk=.pdata fn=(data) [DATA]
+RootIoctlVmbusResume @ 14003ceec
+    at 14002f088 blk=.pdata fn=(data) [DATA]
+RootIoctlWaitForOpenChannel @ 14003d09c
+    at 14002f094 blk=.pdata fn=(data) [DATA]
+ChCreateGpadlFromBuffer @ 14003d248
+    at 14002f0a0 blk=.pdata fn=(data) [DATA]
+ChCreateGpadlFromPfnList @ 14003d320
+    at 14002f0ac blk=.pdata fn=(data) [DATA]
+ChCleanupPartition @ 14003d3e8
+    at 14002f0b8 blk=.pdata fn=(data) [DATA]
+ChInitializePartition @ 14003d448
+    at 14002f0c4 blk=.pdata fn=(data) [DATA]
+ChClientModifyChannel @ 14003d594
+    at 14002f0d0 blk=.pdata fn=(data) [DATA]
+ChInit @ 14003d764
+    at 14002f0dc blk=.pdata fn=(data) [DATA]
+ChCleanupOfferedChannelsLocked @ 14003d7bc
+    at 14002f0e8 blk=.pdata fn=(data) [DATA]
+ChCleanupOrphanChannelOffersLocked @ 14003d800
+    at 14002f0f4 blk=.pdata fn=(data) [DATA]
+ChFindLoopbackServerChannelLocked @ 14003d8bc
+    at 14002f100 blk=.pdata fn=(data) [DATA]
+ChOfferAllChannelsToSubPartition @ 14003d8e8
+    at 14002f10c blk=.pdata fn=(data) [DATA]
+ChResendAllOffersToPartition @ 14003d984
+    at 14002f118 blk=.pdata fn=(data) [DATA]
+ChResetPartition @ 14003da68
+    at 14002f124 blk=.pdata fn=(data) [DATA]
+ChRestoreChannelList @ 14003db34
+    at 14002f130 blk=.pdata fn=(data) [DATA]
+ChRestoreConnections @ 14003dc40
+    at 14002f13c blk=.pdata fn=(data) [DATA]
+ChRevokeDeferredChannelsLocked @ 14003dea8
+    at 14002f148 blk=.pdata fn=(data) [DATA]
+ChSaveChannelList @ 14003deec
+    at 14002f154 blk=.pdata fn=(data) [DATA]
+ChSaveConnections @ 14003e050
+    at 14002f160 blk=.pdata fn=(data) [DATA]
+ChSendOfferMessageLocked @ 14003e224
+    at 14002f16c blk=.pdata fn=(data) [DATA]
+ChServerChannelOfferedToClientLocked @ 14003e420
+    at 14002f178 blk=.pdata fn=(data) [DATA]
+ChServerCloseAllChannelsLocked @ 14003e470
+    at 14002f184 blk=.pdata fn=(data) [DATA]
+ChServerCloseChannel @ 14003e544
+    at 14002f190 blk=.pdata fn=(data) [DATA]
+ChServerCloseReservedChannel @ 14003e678
+    at 14002f19c blk=.pdata fn=(data) [DATA]
+ChServerOpenFailedRestorePrimaryLocked @ 14003e6ec
+    at 14002f1a8 blk=.pdata fn=(data) [DATA]
+ChServerOpenResult @ 14003e74c
+    at 14002f1b4 blk=.pdata fn=(data) [DATA]
+ChServerRegisterConnectNotificationCallback @ 14003e8c4
+    at 14002f1c0 blk=.pdata fn=(data) [DATA]
+ChServerTryOpenReservedChannel @ 14003e930
+    at 14002f1cc blk=.pdata fn=(data) [DATA]
+ChpAdoptOrphanedChannelLocked @ 14003ea04
+    at 14002f1d8 blk=.pdata fn=(data) [DATA]
+ChpOfferChannelToSubPartitionLocked @ 14003eae0
+    at 14002f1e4 blk=.pdata fn=(data) [DATA]
+ChpReofferRescindedChannelLocked @ 14003eb10
+    at 14002f1f0 blk=.pdata fn=(data) [DATA]
+ChpRestoreChannelLocked @ 14003eba8
+    at 14002f1fc blk=.pdata fn=(data) [DATA]
+ChpSaveChannelLocked @ 14003f0c4
+    at 14002f208 blk=.pdata fn=(data) [DATA]
+ChpSendConnectNotification @ 14003f2ec
+    at 14002f214 blk=.pdata fn=(data) [DATA]
+ChpServerCloseAllChannelsCompleteLocked @ 14003f318
+    at 14002f220 blk=.pdata fn=(data) [DATA]
+ChpServerCloseAllChannelsWorkerRoutine @ 14003f3a0
+    at 14002f22c blk=.pdata fn=(data) [DATA]
+    at 14004c2e8 blk=GFIDS fn=(data) [DATA]
+    at 14003e50f blk=PAGE fn=ChServerCloseAllChannelsLocked @ 14003e470 [DATA]
+ChpServerDecrementOpenChannelCountLocked @ 14003f540
+    at 14002f238 blk=.pdata fn=(data) [DATA]
+ChpServerResetRevokedChannelsLocked @ 14003f59c
+    at 14002f244 blk=.pdata fn=(data) [DATA]
+ChRestoreGpadlHeaders @ 14003f634
+    at 14002f250 blk=.pdata fn=(data) [DATA]
+ChSaveGpadlHeaders @ 14003f948
+    at 14002f25c blk=.pdata fn=(data) [DATA]
+ChSendUnloadComplete @ 14003fb2c
+    at 14002f268 blk=.pdata fn=(data) [DATA]
+ChmCloseReservedChannel @ 14003fb68
+    at 14002f274 blk=.pdata fn=(data) [DATA]
+ChmGpadlTeardown @ 14003fe3c
+    at 14002f280 blk=.pdata fn=(data) [DATA]
+ChmInitiateContact @ 14003ff8c
+    at 14002f28c blk=.pdata fn=(data) [DATA]
+ChmModifyChannel @ 14004043c
+    at 14002f298 blk=.pdata fn=(data) [DATA]
+ChmModifyConnection @ 1400405a0
+    at 14002f2a4 blk=.pdata fn=(data) [DATA]
+ChmOpenReservedChannel @ 1400405d0
+    at 14002f2b0 blk=.pdata fn=(data) [DATA]
+ChmRelIdReleased @ 1400408ac
+    at 14002f2bc blk=.pdata fn=(data) [DATA]
+ChmRequestOffers @ 1400409f0
+    at 14002f2c8 blk=.pdata fn=(data) [DATA]
+ChmTlConnectRequestValidateSize @ 140040a7c
+    at 14002f2d4 blk=.pdata fn=(data) [DATA]
+ChmUnload @ 140040a8c
+    at 14002f2e0 blk=.pdata fn=(data) [DATA]
+ChpNegotiateVersionLocked @ 140040bec
+    at 14002f2ec blk=.pdata fn=(data) [DATA]
+ChpNtStatusToConnectionState @ 140040d9c
+    at 14002f2f8 blk=.pdata fn=(data) [DATA]
+ChpSendModifyChannelResponse @ 140040dd4
+    at 14002f304 blk=.pdata fn=(data) [DATA]
+ChpSendModifyConnectionResponse @ 140040e6c
+    at 14002f310 blk=.pdata fn=(data) [DATA]
+VmbusRdmaCopyChildPagesParseInput @ 140040efc
+    at 14002f31c blk=.pdata fn=(data) [DATA]
+XPartCreatePartition @ 1400415d4
+    at 14002f328 blk=.pdata fn=(data) [DATA]
+XPartFlush @ 140041978
+    at 14002f334 blk=.pdata fn=(data) [DATA]
+XPartInit @ 140041af8
+    at 14002f340 blk=.pdata fn=(data) [DATA]
+XPartInsertPartition @ 140041edc
+    at 14002f34c blk=.pdata fn=(data) [DATA]
+XPartPartitionsRemoveWorkerRoutine @ 140041f90
+    at 14002f358 blk=.pdata fn=(data) [DATA]
+    at 14004c2ec blk=GFIDS fn=(data) [DATA]
+    at 14001b69b blk=.text fn=XPartDestroyp @ 14001b608 [DATA]
+XPartReferencePartitionByVtlAndSint @ 140042288
+    at 14002f364 blk=.pdata fn=(data) [DATA]
+XPartRestoreChannelMessages @ 140042320
+    at 14002f370 blk=.pdata fn=(data) [DATA]
+XPartUnload @ 140042428
+    at 14002f37c blk=.pdata fn=(data) [DATA]
+ParentAllocateMonitor @ 140042498
+    at 14002f388 blk=.pdata fn=(data) [DATA]
+ParentCreateChildEventConnection @ 1400424fc
+    at 14002f394 blk=.pdata fn=(data) [DATA]
+ParentCreateChildEventPort @ 1400426f8
+    at 14002f3a0 blk=.pdata fn=(data) [DATA]
+ParentCreateChildMessageConnection @ 1400428f8
+    at 14002f3ac blk=.pdata fn=(data) [DATA]
+ParentCreateMonitors @ 140042b04
+    at 14002f3b8 blk=.pdata fn=(data) [DATA]
+ParentCreateParentEventPort @ 14004350c
+    at 14002f3c4 blk=.pdata fn=(data) [DATA]
+ParentCreateParentMessagePort @ 1400436f8
+    at 14002f3d0 blk=.pdata fn=(data) [DATA]
+ParentCreatePortsAndConnections @ 1400438cc
+    at 14002f3dc blk=.pdata fn=(data) [DATA]
+ParentCreateSharedEvent @ 140043a00
+    at 14002f3e8 blk=.pdata fn=(data) [DATA]
+ParentDeleteMonitors @ 140043b6c
+    at 14002f3f4 blk=.pdata fn=(data) [DATA]
+ParentDisableMonitors @ 140044080
+    at 14002f400 blk=.pdata fn=(data) [DATA]
+ParentEnableMonitor @ 1400440c4
+    at 14002f40c blk=.pdata fn=(data) [DATA]
+ParentEnableMonitors @ 14004412c
+    at 14002f418 blk=.pdata fn=(data) [DATA]
+ParentFreeChildsBuffers @ 14004419c
+    at 14002f424 blk=.pdata fn=(data) [DATA]
+ParentIsGuestWindows @ 140044268
+    at 14002f430 blk=.pdata fn=(data) [DATA]
+ParentMapInterruptPage @ 140044314
+    at 14002f43c blk=.pdata fn=(data) [DATA]
+ParentOfferService @ 1400444a8
+    at 14002f448 blk=.pdata fn=(data) [DATA]
+ParentPartitionReset @ 140044770
+    at 14002f454 blk=.pdata fn=(data) [DATA]
+    at 14004c2f0 blk=GFIDS fn=(data) [DATA]
+    at 14001e5de blk=.text fn=XPartCreateSubPartition @ 14001e49c [DATA]
+    at 14001e5e5 blk=.text fn=XPartCreateSubPartition @ 14001e49c [DATA]
+    at 140044d86 blk=PAGE fn=XPartCreateVidPartition @ 140044cb4 [DATA]
+    at 140044d8d blk=PAGE fn=XPartCreateVidPartition @ 140044cb4 [DATA]
+ParentPausePartition @ 140044850
+    at 14002f460 blk=.pdata fn=(data) [DATA]
+    at 14004c2f4 blk=GFIDS fn=(data) [DATA]
+    at 14001e5ec blk=.text fn=XPartCreateSubPartition @ 14001e49c [DATA]
+    at 14001e5f3 blk=.text fn=XPartCreateSubPartition @ 14001e49c [DATA]
+    at 140044d94 blk=PAGE fn=XPartCreateVidPartition @ 140044cb4 [DATA]
+    at 140044d9b blk=PAGE fn=XPartCreateVidPartition @ 140044cb4 [DATA]
+ParentRegisterBugCheckCallback @ 140044a14
+    at 14002f46c blk=.pdata fn=(data) [DATA]
+ParentResumePartition @ 140044a70
+    at 14002f478 blk=.pdata fn=(data) [DATA]
+    at 14004c2f8 blk=GFIDS fn=(data) [DATA]
+    at 14001e5fa blk=.text fn=XPartCreateSubPartition @ 14001e49c [DATA]
+    at 14001e601 blk=.text fn=XPartCreateSubPartition @ 14001e49c [DATA]
+    at 140044da2 blk=PAGE fn=XPartCreateVidPartition @ 140044cb4 [DATA]
+    at 140044da9 blk=PAGE fn=XPartCreateVidPartition @ 140044cb4 [DATA]
+XPartChildConnect @ 140044afc
+    at 14002f484 blk=.pdata fn=(data) [DATA]
+XPartCreateVidPartition @ 140044cb4
+    at 14002f490 blk=.pdata fn=(data) [DATA]
+XPartPncPostInterruptsEnabledParent @ 140045364
+    at 14002f49c blk=.pdata fn=(data) [DATA]
+XPartPncPreInterruptsDisabledParent @ 140045454
+    at 14002f4a8 blk=.pdata fn=(data) [DATA]
+AllocateEventFlag @ 140045560
+    at 14002f4b4 blk=.pdata fn=(data) [DATA]
+PncInit @ 140045630
+    at 14002f4c0 blk=.pdata fn=(data) [DATA]
+PncUpdateInterruptTargetVp @ 140045860
+    at 14002f4cc blk=.pdata fn=(data) [DATA]
+    at 14004c2fc blk=GFIDS fn=(data) [DATA]
+    at 14001f30e blk=.text fn=PncCreatePartition @ 14001f1d0 [DATA]
+    at 14001f31c blk=.text fn=PncCreatePartition @ 14001f1d0 [DATA]
+XPartDestroyPartitionLoopback @ 140045920
+    at 14002f4d8 blk=.pdata fn=(data) [DATA]
+    at 14004c300 blk=GFIDS fn=(data) [DATA]
+    at 14001f9f7 blk=.text fn=XPartInitLoopbackPartition @ 14001f944 [DATA]
+    at 14001f9fe blk=.text fn=XPartInitLoopbackPartition @ 14001f944 [DATA]
+DvRundownWorkQueue @ 140045974
+    at 14002f4e4 blk=.pdata fn=(data) [DATA]
+ChpOfferChannelLocked @ 140045a08
+    at 14002f4f0 blk=.pdata fn=(data) [DATA]
+ChLookupServerChannelByInstanceGuidLocked @ 140045de0
+    at 14002f4fc blk=.pdata fn=(data) [DATA]
+ChpAllocateServerChannel @ 140045e44
+    at 14002f508 blk=.pdata fn=(data) [DATA]
+ChmCloseChannel @ 140045fc8
+    at 14002f514 blk=.pdata fn=(data) [DATA]
+ChmOpenChannel @ 140046178
+    at 14002f520 blk=.pdata fn=(data) [DATA]
+ChmGpadlHeader @ 140046458
+    at 14002f52c blk=.pdata fn=(data) [DATA]
+ChReferenceServerChannel @ 140046854
+    at 14002f538 blk=.pdata fn=(data) [DATA]
+RootIoctlSendInterrupt @ 140046910
+    at 14002f544 blk=.pdata fn=(data) [DATA]
+ChmGpadlBody @ 140046994
+    at 14002f550 blk=.pdata fn=(data) [DATA]
+ChpCreateGpadlFromHeader @ 140046bc8
+    at 14002f55c blk=.pdata fn=(data) [DATA]
+PipeOffer @ 140046d50
+    at 14002f568 blk=.pdata fn=(data) [DATA]
+    at 14004c304 blk=GFIDS fn=(data) [DATA]
+    at 140028138 blk=.data fn=(data) [DATA]
+PipeOfferInternal @ 140046e0c
+    at 14002f574 blk=.pdata fn=(data) [DATA]
+RootIoctlRdmaFileIo @ 1400470dc
+    at 14002f580 blk=.pdata fn=(data) [DATA]
+RootIoctlRdmaFileIoParseInput @ 140047200
+    at 14002f58c blk=.pdata fn=(data) [DATA]
+RootIoctlBuildRdmaIrp @ 14004759c
+    at 14002f598 blk=.pdata fn=(data) [DATA]
+RootFileCreate @ 1400476a0
+    at 14002f5a4 blk=.pdata fn=(data) [DATA]
+    at 14004c308 blk=GFIDS fn=(data) [DATA]
+    at 14003a104 blk=PAGE fn=RootFileInit @ 14003a0a4 [DATA]
+    at 14003a112 blk=PAGE fn=RootFileInit @ 14003a0a4 [DATA]
+RootFileParseFilename @ 140047c94
+    at 14002f5b0 blk=.pdata fn=(data) [DATA]
+RootIoctlWaitForAction @ 140047e50
+    at 14002f5bc blk=.pdata fn=(data) [DATA]
+ParentAffinitizeInterruptToPhysicalNumaNode @ 140047fd8
+    at 14002f5c8 blk=.pdata fn=(data) [DATA]
+ParentReleaseInterruptResources @ 1400480b0
+    at 14002f5d4 blk=.pdata fn=(data) [DATA]
+    at 14004c30c blk=GFIDS fn=(data) [DATA]
+    at 14001e616 blk=.text fn=XPartCreateSubPartition @ 14001e49c [DATA]
+    at 14001e61d blk=.text fn=XPartCreateSubPartition @ 14001e49c [DATA]
+    at 140044dbe blk=PAGE fn=XPartCreateVidPartition @ 140044cb4 [DATA]
+    at 140044dc5 blk=PAGE fn=XPartCreateVidPartition @ 140044cb4 [DATA]
+XPartReceiveMessageWorkItem @ 140048370
+    at 14002f5e0 blk=.pdata fn=(data) [DATA]
+    at 14004c310 blk=GFIDS fn=(data) [DATA]
+    at 1400018fb blk=.text fn=XPartReceiveMessage @ 140001880 [DATA]
+BusChCreateThreadWorkItem @ 1400483e0
+    at 14002f5ec blk=.pdata fn=(data) [DATA]
+    at 14004c314 blk=GFIDS fn=(data) [DATA]
+    at 14000cdf4 blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+    at 14000cdfb blk=.text fn=BusQueryFdoInterfaceIrpPreprocess @ 1400095a0 [DATA]
+ChTlConnectResult @ 1400484a0
+    at 14002f5f8 blk=.pdata fn=(data) [DATA]
+    at 14004c318 blk=GFIDS fn=(data) [DATA]
+    at 14003cb70 blk=PAGE fn=RootIoctlVdevSetup @ 14003c8cc [DATA]
+    at 14003cb7e blk=PAGE fn=RootIoctlVdevSetup @ 14003c8cc [DATA]
+ParentCreateParentEventConnection @ 14004851c
+    at 14002f604 blk=.pdata fn=(data) [DATA]
+ChpRevokeChannelLocked @ 140048738
+    at 14002f610 blk=.pdata fn=(data) [DATA]
+ChServerChannelReleasedByClientLocked @ 1400487b4
+    at 14002f61c blk=.pdata fn=(data) [DATA]
+ChCleanupGpadlHeadersForChannelLocked @ 14004882c
+    at 14002f628 blk=.pdata fn=(data) [DATA]
+RootCreateFileChannelOffer @ 1400488c8
+    at 14002f634 blk=.pdata fn=(data) [DATA]
+ChServerChannelOpened @ 140048944
+    at 14002f640 blk=.pdata fn=(data) [DATA]
+ChServerChannelOpenedLocked @ 1400489b0
+    at 14002f64c blk=.pdata fn=(data) [DATA]
+RootOfferClosedLocked @ 140048b9c
+    at 14002f658 blk=.pdata fn=(data) [DATA]
+PipeCreate @ 140048c20
+    at 14002f664 blk=.pdata fn=(data) [DATA]
+    at 14004c31c blk=GFIDS fn=(data) [DATA]
+    at 1400280e0 blk=.data fn=(data) sym=PipeInterface [DATA]
+ChmOpenChannelValidateSize @ 140048cb0
+    at 14002f670 blk=.pdata fn=(data) [DATA]
+ChpInitializeServerChannelLocked @ 140048cdc
+    at 14002f67c blk=.pdata fn=(data) [DATA]
+ParentDisableMonitor @ 140048e28
+    at 14002f688 blk=.pdata fn=(data) [DATA]
+PipeSetStateChangeCallbacks @ 140048ea0
+    at 14002f694 blk=.pdata fn=(data) [DATA]
+    at 14004c320 blk=GFIDS fn=(data) [DATA]
+    at 140028100 blk=.data fn=(data) [DATA]
+ChmTlConnectRequest @ 140048eb8
+    at 14002f6a0 blk=.pdata fn=(data) [DATA]
+ChpServerOpenChannel @ 140048fc8
+    at 14002f6ac blk=.pdata fn=(data) [DATA]
+ParentClaimInterruptResources @ 1400491f0
+    at 14002f6b8 blk=.pdata fn=(data) [DATA]
+    at 14004c324 blk=GFIDS fn=(data) [DATA]
+    at 14001e608 blk=.text fn=XPartCreateSubPartition @ 14001e49c [DATA]
+    at 14001e60f blk=.text fn=XPartCreateSubPartition @ 14001e49c [DATA]
+    at 140044db0 blk=PAGE fn=XPartCreateVidPartition @ 140044cb4 [DATA]
+    at 140044db7 blk=PAGE fn=XPartCreateVidPartition @ 140044cb4 [DATA]
+XPartVidAttachPartition @ 14004a008
+    at 14002f6c4 blk=.pdata fn=(data) [DATA]
+XPartVidCloseInterface @ 14004a4a4
+    at 14002f6d0 blk=.pdata fn=(data) [DATA]
+XPartVidConnectToVid @ 14004a538
+    at 14002f6dc blk=.pdata fn=(data) [DATA]
+XPartVidDetachPartitionInternal @ 14004a974
+    at 14002f6e8 blk=.pdata fn=(data) [DATA]
+XPartVidEvtQueryRemovePartition @ 14004aa40
+    at 14002f6f4 blk=.pdata fn=(data) [DATA]
+    at 14004c328 blk=GFIDS fn=(data) [DATA]
+    at 14004a2b5 blk=PAGEP fn=XPartVidAttachPartition @ 14004a008 [DATA]
+    at 14004a2c7 blk=PAGEP fn=XPartVidAttachPartition @ 14004a008 [DATA]
+XPartVidOpenInterface @ 14004aa80
+    at 14002f700 blk=.pdata fn=(data) [DATA]
+XPartVidSetupPartition @ 14004ab3c
+    at 14002f70c blk=.pdata fn=(data) [DATA]
+XPartVidTeardownPartition @ 14004ad14
+    at 14002f718 blk=.pdata fn=(data) [DATA]
+XPartVidGetPartitionPath @ 14004ad74
+    at 14002f724 blk=.pdata fn=(data) [DATA]
+__security_init_cookie @ 14004b008
+    at 14002f730 blk=.pdata fn=(data) [DATA]
+DriverEntry @ 14004b03c
+    at 14002f73c blk=.pdata fn=(data) [DATA]
+wil_InitializeFeatureStaging @ 14004b3fc
+    at 14002f748 blk=.pdata fn=(data) [DATA]
+wil_details_PopulateInitialConfiguredFeatureStates @ 14004b4ec
+    at 14002f754 blk=.pdata fn=(data) [DATA]

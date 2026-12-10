@@ -1,0 +1,125 @@
+
+==== DISASM fffff800003a4930 - fffff800003a4a20 ====
+fffff800003a4930  MOV  RCX,0x1f   [FUNC FUN_fffff800003a4930]
+fffff800003a4937  CALL  0xfffff800003a493f -> fffff800003a493f
+fffff800003a493c  LFENCE 
+fffff800003a493f  DEC  RCX   [FUNC FUN_fffff800003a493f]
+fffff800003a4942  JNZ  0xfffff800003a4937 -> fffff800003a4937
+fffff800003a4944  ADD  RSP,0xf8
+fffff800003a494b  LFENCE 
+fffff800003a494e  RET 
+fffff800003a494f  ??
+fffff800003a4950  ??
+fffff800003a4951  ??
+fffff800003a4952  ??
+fffff800003a4953  ??
+fffff800003a4954  ??
+fffff800003a4955  ??
+fffff800003a4956  ??
+fffff800003a4957  ??
+fffff800003a4958  ??
+fffff800003a4959  ??
+fffff800003a495a  ??
+fffff800003a495b  ??
+fffff800003a495c  ??
+fffff800003a495d  ??
+fffff800003a495e  ??
+fffff800003a495f  ??
+fffff800003a4960  MOV  RAX,qword ptr [0xfffff800000fe338] -> fffff800000fe338   [FUNC FUN_fffff800003a4960]
+fffff800003a4967  CALL  0xfffff800003a4973 -> fffff800003a4973
+fffff800003a496c  PAUSE 
+fffff800003a496e  LFENCE 
+fffff800003a4971  JMP  0xfffff800003a496c -> fffff800003a496c
+fffff800003a4973  MOV  qword ptr [RSP],RAX -> Stack[0x0]   [FUNC FUN_fffff800003a4973]
+fffff800003a4977  RET 
+fffff800003a4978  ??
+fffff800003a4979  ??
+fffff800003a497a  ??
+fffff800003a497b  ??
+fffff800003a497c  ??
+fffff800003a497d  ??
+fffff800003a497e  ??
+fffff800003a497f  ??
+fffff800003a4980  ??
+fffff800003a4981  ??
+fffff800003a4982  ??
+fffff800003a4983  ??
+fffff800003a4984  ??
+fffff800003a4985  ??
+fffff800003a4986  ??
+fffff800003a4987  ??
+fffff800003a4988  ??
+fffff800003a4989  ??
+fffff800003a498a  ??
+fffff800003a498b  ??
+fffff800003a498c  ??
+fffff800003a498d  ??
+fffff800003a498e  ??
+fffff800003a498f  ??
+fffff800003a4990  PUSH  RDI   [FUNC FUN_fffff800003a4990]
+fffff800003a4991  MOV  RDI,0x9c5a203a
+fffff800003a499b  RDMSR 
+fffff800003a499d  SHL  RDX,0x20
+fffff800003a49a1  OR  RAX,RDX
+fffff800003a49a4  POP  RDI
+fffff800003a49a5  RET 
+fffff800003a49a6  ??
+fffff800003a49a7  ??
+fffff800003a49a8  ??
+fffff800003a49a9  ??
+fffff800003a49aa  ??
+fffff800003a49ab  ??
+fffff800003a49ac  ??
+fffff800003a49ad  ??
+fffff800003a49ae  ??
+fffff800003a49af  ??
+fffff800003a49b0  PUSH  RDI   [FUNC FUN_fffff800003a49b0]
+fffff800003a49b1  MOV  EAX,EDX
+fffff800003a49b3  MOV  RDI,0x9c5a203a
+fffff800003a49bd  SHR  RDX,0x20
+fffff800003a49c1  WRMSR 
+fffff800003a49c3  POP  RDI
+fffff800003a49c4  RET 
+fffff800003a49c5  ??
+fffff800003a49c6  ??
+fffff800003a49c7  ??
+fffff800003a49c8  ??
+fffff800003a49c9  ??
+fffff800003a49ca  ??
+fffff800003a49cb  ??
+fffff800003a49cc  ??
+fffff800003a49cd  ??
+fffff800003a49ce  ??
+fffff800003a49cf  ??
+fffff800003a49d0  LEA  RAX,[RSP + 0x8] -> Stack[0x8]   [FUNC FUN_fffff800003a49d0]
+fffff800003a49d5  RET 
+fffff800003a49d6  ??
+fffff800003a49d7  ??
+fffff800003a49d8  ??
+fffff800003a49d9  ??
+fffff800003a49da  ??
+fffff800003a49db  ??
+fffff800003a49dc  ??
+fffff800003a49dd  ??
+fffff800003a49de  ??
+fffff800003a49df  ??
+fffff800003a49e0  SUB  RSP,0x38   [FUNC FUN_fffff800003a49e0]
+fffff800003a49e4  MOV  qword ptr [RSP + 0x50],R10 -> Stack[0x18]
+fffff800003a49e9  MOV  RAX,qword ptr [R10 + 0x30]
+fffff800003a49ed  MOV  qword ptr [RSP + 0x20],RAX -> Stack[-0x18]
+fffff800003a49f2  MOV  RAX,qword ptr [R10 + 0x38]
+fffff800003a49f6  MOV  qword ptr [RSP + 0x28],RAX -> Stack[-0x10]
+fffff800003a49fb  MOV  RAX,qword ptr [R10 + 0x40]
+fffff800003a49ff  CALL  0xfffff800003a61f0 -> fffff800003a61f0
+fffff800003a4a04  ADD  RSP,0x38
+fffff800003a4a08  RET 
+fffff800003a4a09  ??
+fffff800003a4a0a  ??
+fffff800003a4a0b  ??
+fffff800003a4a0c  ??
+fffff800003a4a0d  ??
+fffff800003a4a0e  ??
+fffff800003a4a0f  ??
+fffff800003a4a10  SUB  RSP,0x8   [FUNC FUN_fffff800003a4a10]
+fffff800003a4a14  MOV  R10,RSP
+fffff800003a4a17  MOV  RSP,qword ptr GS:[0x2a460] -> ff0002a460

@@ -1,0 +1,316 @@
+[IMPORT] ExInitializeRundownProtection @EXTERNAL:00000001  refs=2
+    from 1c0009028  caller=? type=DATA
+    from 1c0001927  caller=NVhdContextInitialize@1c00017b0 type=COMPUTED_CALL
+[IMPORT] IoFileObjectType @EXTERNAL:00000002  refs=1
+    from 1c0009030  caller=? type=DATA
+[IMPORT] ExAllocatePool2 @EXTERNAL:00000003  refs=14
+    from 1c0009038  caller=? type=DATA
+    from 1c000a338  caller=NVhdParserExtractVhd@1c000a300 type=COMPUTED_CALL
+    from 1c0001ef0  caller=DriverEntry@1c0001e30 type=COMPUTED_CALL
+    from 1c000b462  caller=NVhdParserPrepareMetaOperation@1c000b430 type=COMPUTED_CALL
+    from 1c000b2e9  caller=NVhdParserOpenDisk@1c000ae30 type=COMPUTED_CALL
+    from 1c000aeeb  caller=NVhdParserOpenDisk@1c000ae30 type=COMPUTED_CALL
+    from 1c000c4ed  caller=NVhdParserRestoreDiskAzure@1c000c45c type=COMPUTED_CALL
+    from 1c000a77e  caller=NVhdParserChangeTrackingStart@1c000a740 type=COMPUTED_CALL
+    from 1c000b73c  caller=NVhdParserQueryInformationDisk@1c000b540 type=COMPUTED_CALL
+    from 1c000a0d5  caller=NVhdIoInvokeMetaOpIoctl@1c000a070 type=COMPUTED_CALL
+    from 1c000a901  caller=NVhdParserChangeTrackingSwitchLogsInternal@1c000a8bc type=COMPUTED_CALL
+    from 1c000187c  caller=NVhdContextInitialize@1c00017b0 type=COMPUTED_CALL
+    from 1c000a206  caller=NVhdParserCdpSnapshot@1c000a1ac type=COMPUTED_CALL
+    from 1c000c0a2  caller=NVhdParserRegisterWithVhdmp@1c000bed0 type=COMPUTED_CALL
+[IMPORT] ObReferenceObjectByHandle @EXTERNAL:00000004  refs=4
+    from 1c0009040  caller=? type=DATA
+    from 1c000acdc  caller=NVhdParserIsDifferencingVhd@1c000ac98 type=COMPUTED_CALL
+    from 1c00017f6  caller=NVhdContextInitialize@1c00017b0 type=COMPUTED_CALL
+    from 1c000c1a3  caller=NVhdParserRegisterWithVhdmp@1c000bed0 type=COMPUTED_CALL
+[IMPORT] IoAllocateIrp @EXTERNAL:00000005  refs=6
+    from 1c0009048  caller=? type=DATA
+    from 1c000b4a3  caller=NVhdParserPrepareMetaOperation@1c000b430 type=COMPUTED_CALL
+    from 1c0001826  caller=NVhdContextInitialize@1c00017b0 type=COMPUTED_CALL
+    from 1c0001854  caller=NVhdContextInitialize@1c00017b0 type=COMPUTED_CALL
+    from 1c00018aa  caller=NVhdContextInitialize@1c00017b0 type=COMPUTED_CALL
+    from 1c0001901  caller=NVhdContextInitialize@1c00017b0 type=COMPUTED_CALL
+[IMPORT] IoFreeWorkItem @EXTERNAL:00000006  refs=2
+    from 1c0009050  caller=? type=DATA
+    from 1c0001cac  caller=NVhdContextCleanup@1c0001bd0 type=COMPUTED_CALL
+[IMPORT] ExFreePoolWithTag @EXTERNAL:00000007  refs=19
+    from 1c0009058  caller=? type=DATA
+    from 1c0002389  caller=NVhdParserDriverUnload@1c0002300 type=COMPUTED_CALL
+    from 1c0002362  caller=NVhdParserDriverUnload@1c0002300 type=COMPUTED_CALL
+    from 1c000a3a1  caller=NVhdParserExtractVhd@1c000a300 type=COMPUTED_CALL
+    from 1c00021cf  caller=DriverEntry@1c0001e30 type=COMPUTED_CALL
+    from 1c00021ec  caller=DriverEntry@1c0001e30 type=COMPUTED_CALL
+    from 1c000b3c5  caller=NVhdParserOpenDisk@1c000ae30 type=COMPUTED_CALL
+    from 1c000c539  caller=NVhdParserRestoreDiskAzure@1c000c45c type=COMPUTED_CALL
+    from 1c000a802  caller=NVhdParserChangeTrackingStart@1c000a740 type=COMPUTED_CALL
+    from 1c000b797  caller=NVhdParserQueryInformationDisk@1c000b540 type=COMPUTED_CALL
+    from 1c000b7ec  caller=NVhdParserQueryInformationDisk@1c000b540 type=COMPUTED_CALL
+    from 1c0002280  caller=NVhdParserCleanUpMetaOperation@1c0002260 type=COMPUTED_CALL
+    from 1c00022a4  caller=NVhdParserCleanUpMetaOperation@1c0002260 type=COMPUTED_CALL
+    from 1c000a999  caller=NVhdParserChangeTrackingSwitchLogsInternal@1c000a8bc type=COMPUTED_CALL
+    from 1c000a2d2  caller=NVhdParserCdpSnapshot@1c000a1ac type=COMPUTED_CALL
+    from 1c0001c8f  caller=NVhdContextCleanup@1c0001bd0 type=COMPUTED_CALL
+    from 1c000a9f8  caller=NVhdParserCloseDisk@1c000a9d0 type=COMPUTED_CALL
+    from 1c000c23e  caller=NVhdParserRegisterWithVhdmp@1c000bed0 type=COMPUTED_CALL
+    from 1c000c206  caller=NVhdParserRegisterWithVhdmp@1c000bed0 type=COMPUTED_CALL
+[IMPORT] KeInitializeEvent @EXTERNAL:00000008  refs=5
+    from 1c0009060  caller=? type=DATA
+    from 1c000d95b  caller=DvRundownWorkQueue@1c000d930 type=COMPUTED_CALL
+    from 1c00029fc  caller=DvWaitRundownBarrier@1c0002998 type=COMPUTED_CALL
+    from 1c00018e0  caller=NVhdContextInitialize@1c00017b0 type=COMPUTED_CALL
+    from 1c0001a39  caller=NVhdIoInvokeIoctl@1c00019e0 type=COMPUTED_CALL
+[IMPORT] KeWaitForSingleObject @EXTERNAL:00000009  refs=6
+    from 1c0009068  caller=? type=DATA
+    from 1c000d9a3  caller=DvRundownWorkQueue@1c000d930 type=COMPUTED_CALL
+    from 1c0002a2a  caller=DvWaitRundownBarrier@1c0002998 type=COMPUTED_CALL
+    from 1c0001c06  caller=NVhdContextCleanup@1c0001bd0 type=COMPUTED_CALL
+    from 1c000cca4  caller=NVhdParserSetDeviceOptimizations@1c000cbec type=COMPUTED_CALL
+    from 1c0001af2  caller=NVhdIoInvokeIoctl@1c00019e0 type=COMPUTED_CALL
+[IMPORT] ZwClose @EXTERNAL:0000000a  refs=7
+    from 1c0009070  caller=? type=DATA
+    from 1c000233d  caller=NVhdParserDriverUnload@1c0002300 type=COMPUTED_CALL
+    from 1c000b3db  caller=NVhdParserOpenDisk@1c000ae30 type=COMPUTED_CALL
+    from 1c000b2b9  caller=NVhdParserOpenDisk@1c000ae30 type=COMPUTED_CALL
+    from 1c000ddf2  caller=NVhdParserQueryPolicyValue@1c000dd20 type=COMPUTED_CALL
+    from 1c0001ce2  caller=NVhdContextCleanup@1c0001bd0 type=COMPUTED_CALL
+    from 1c000c1e2  caller=NVhdParserRegisterWithVhdmp@1c000bed0 type=COMPUTED_CALL
+[IMPORT] IoSynchronousCallDriver @EXTERNAL:0000000b  refs=2
+    from 1c0009078  caller=? type=DATA
+    from 1c0001da9  caller=NVhdIoInvokeVhdmpIoctlForwardProgress@1c0001d00 type=COMPUTED_CALL
+[IMPORT] KeEnterCriticalRegion @EXTERNAL:0000000c  refs=7
+    from 1c0009080  caller=? type=DATA
+    from 1c0001d1f  caller=NVhdIoInvokeVhdmpIoctlForwardProgress@1c0001d00 type=COMPUTED_CALL
+    from 1c000de52  caller=NVhdParserFinishPausingEmulatedIo@1c000de30 type=COMPUTED_CALL
+    from 1c000ab62  caller=NVhdParserFastCloseDisk@1c000ab50 type=COMPUTED_CALL
+    from 1c000a590  caller=NVhdParserBeginPausingEmulatedIo@1c000a570 type=COMPUTED_CALL
+    from 1c000c7f1  caller=NVhdParserResumeEmulatedIo@1c000c7d4 type=COMPUTED_CALL
+    from 1c000cc0b  caller=NVhdParserSetDeviceOptimizations@1c000cbec type=COMPUTED_CALL
+[IMPORT] ExAcquirePushLockExclusiveEx @EXTERNAL:0000000d  refs=7
+    from 1c0009088  caller=? type=DATA
+    from 1c0001d31  caller=NVhdIoInvokeVhdmpIoctlForwardProgress@1c0001d00 type=COMPUTED_CALL
+    from 1c000de67  caller=NVhdParserFinishPausingEmulatedIo@1c000de30 type=COMPUTED_CALL
+    from 1c000ab7a  caller=NVhdParserFastCloseDisk@1c000ab50 type=COMPUTED_CALL
+    from 1c000a5a8  caller=NVhdParserBeginPausingEmulatedIo@1c000a570 type=COMPUTED_CALL
+    from 1c000c809  caller=NVhdParserResumeEmulatedIo@1c000c7d4 type=COMPUTED_CALL
+    from 1c000cc23  caller=NVhdParserSetDeviceOptimizations@1c000cbec type=COMPUTED_CALL
+[IMPORT] IoBuildDeviceIoControlRequest @EXTERNAL:0000000e  refs=2
+    from 1c0009090  caller=? type=DATA
+    from 1c0001a91  caller=NVhdIoInvokeIoctl@1c00019e0 type=COMPUTED_CALL
+[IMPORT] ExReleasePushLockExclusiveEx @EXTERNAL:0000000f  refs=7
+    from 1c0009098  caller=? type=DATA
+    from 1c0001dbe  caller=NVhdIoInvokeVhdmpIoctlForwardProgress@1c0001d00 type=COMPUTED_CALL
+    from 1c000df4b  caller=NVhdParserFinishPausingEmulatedIo@1c000de30 type=COMPUTED_CALL
+    from 1c000abbb  caller=NVhdParserFastCloseDisk@1c000ab50 type=COMPUTED_CALL
+    from 1c000a64e  caller=NVhdParserBeginPausingEmulatedIo@1c000a570 type=COMPUTED_CALL
+    from 1c000c849  caller=NVhdParserResumeEmulatedIo@1c000c7d4 type=COMPUTED_CALL
+    from 1c000ce4b  caller=NVhdParserSetDeviceOptimizations@1c000cbec type=COMPUTED_CALL
+[IMPORT] IoReuseIrp @EXTERNAL:00000010  refs=5
+    from 1c00090a0  caller=? type=DATA
+    from 1c000be3f  caller=NVhdParserRecoverDisk@1c000be10 type=COMPUTED_CALL
+    from 1c0001d49  caller=NVhdIoInvokeVhdmpIoctlForwardProgress@1c0001d00 type=COMPUTED_CALL
+    from 1c000da0f  caller=NVhdParserGetQoSStatusDisk@1c000d9d0 type=COMPUTED_CALL
+    from 1c000cd24  caller=NVhdParserSetDeviceOptimizations@1c000cbec type=COMPUTED_CALL
+[IMPORT] IofCallDriver @EXTERNAL:00000011  refs=6
+    from 1c00090a8  caller=? type=DATA
+    from 1c000bea6  caller=NVhdParserRecoverDisk@1c000be10 type=COMPUTED_CALL
+    from 1c000a176  caller=NVhdIoInvokeMetaOpIoctl@1c000a070 type=COMPUTED_CALL
+    from 1c000da88  caller=NVhdParserGetQoSStatusDisk@1c000d9d0 type=COMPUTED_CALL
+    from 1c000cdba  caller=NVhdParserSetDeviceOptimizations@1c000cbec type=COMPUTED_CALL
+    from 1c0001acc  caller=NVhdIoInvokeIoctl@1c00019e0 type=COMPUTED_CALL
+[IMPORT] IoQueueWorkItem @EXTERNAL:00000012  refs=3
+    from 1c00090b0  caller=? type=DATA
+    from 1c000174a  caller=NVhdIoParserEndIo@1c0001620 type=COMPUTED_CALL
+    from 1c00014c3  caller=NVhdIoFinalizeVhdmpRequest@1c00013d0 type=COMPUTED_CALL
+[IMPORT] MmMapLockedPagesSpecifyCache @EXTERNAL:00000013  refs=3
+    from 1c00090b8  caller=? type=DATA
+    from 1c00015d0  caller=NVhdIoInitializeVhdmpRequest@1c00014f0 type=COMPUTED_CALL
+    from 1c000131d  caller=NVhdParserIssueScsiRequest@1c00011e0 type=COMPUTED_CALL
+[IMPORT] KeLeaveCriticalRegion @EXTERNAL:00000014  refs=7
+    from 1c00090c0  caller=? type=DATA
+    from 1c0001dca  caller=NVhdIoInvokeVhdmpIoctlForwardProgress@1c0001d00 type=COMPUTED_CALL
+    from 1c000df57  caller=NVhdParserFinishPausingEmulatedIo@1c000de30 type=COMPUTED_CALL
+    from 1c000abc7  caller=NVhdParserFastCloseDisk@1c000ab50 type=COMPUTED_CALL
+    from 1c000a65a  caller=NVhdParserBeginPausingEmulatedIo@1c000a570 type=COMPUTED_CALL
+    from 1c000c855  caller=NVhdParserResumeEmulatedIo@1c000c7d4 type=COMPUTED_CALL
+    from 1c000ce57  caller=NVhdParserSetDeviceOptimizations@1c000cbec type=COMPUTED_CALL
+[IMPORT] ExRundownCompleted @EXTERNAL:00000015  refs=2
+    from 1c00090c8  caller=? type=DATA
+    from 1c000deb8  caller=NVhdParserFinishPausingEmulatedIo@1c000de30 type=COMPUTED_CALL
+[IMPORT] RtlRegisterFeatureUsageProvider @EXTERNAL:00000016  refs=2
+    from 1c00090d0  caller=? type=DATA
+    from 1c000e133  caller=wil_InitializeFeatureStaging@1c000e078 type=COMPUTED_CALL
+[IMPORT] RtlRegisterFeatureConfigurationChangeNotification @EXTERNAL:00000017  refs=2
+    from 1c00090d8  caller=? type=DATA
+    from 1c000e0f7  caller=wil_InitializeFeatureStaging@1c000e078 type=COMPUTED_CALL
+[IMPORT] RtlQueryFeatureConfiguration @EXTERNAL:00000018  refs=3
+    from 1c00090e0  caller=? type=DATA
+    from 1c000d8cc  caller=wil_details_UpdateFeatureConfiguredStates@1c000d87c type=COMPUTED_CALL
+    from 1c000e1c1  caller=wil_details_PopulateInitialConfiguredFeatureStates@1c000e168 type=COMPUTED_CALL
+[IMPORT] RtlAppendUnicodeStringToString @EXTERNAL:00000019  refs=3
+    from 1c00090e8  caller=? type=DATA
+    from 1c000af23  caller=NVhdParserOpenDisk@1c000ae30 type=COMPUTED_CALL
+    from 1c000af36  caller=NVhdParserOpenDisk@1c000ae30 type=COMPUTED_CALL
+[IMPORT] IoGetRelatedDeviceObject @EXTERNAL:0000001a  refs=13
+    from 1c00090f0  caller=? type=DATA
+    from 1c000be6a  caller=NVhdParserRecoverDisk@1c000be10 type=COMPUTED_CALL
+    from 1c0001d78  caller=NVhdIoInvokeVhdmpIoctlForwardProgress@1c0001d00 type=COMPUTED_CALL
+    from 1c000b492  caller=NVhdParserPrepareMetaOperation@1c000b430 type=COMPUTED_CALL
+    from 1c000a164  caller=NVhdIoInvokeMetaOpIoctl@1c000a070 type=COMPUTED_CALL
+    from 1c0001814  caller=NVhdContextInitialize@1c00017b0 type=COMPUTED_CALL
+    from 1c0001842  caller=NVhdContextInitialize@1c00017b0 type=COMPUTED_CALL
+    from 1c0001898  caller=NVhdContextInitialize@1c00017b0 type=COMPUTED_CALL
+    from 1c00018ef  caller=NVhdContextInitialize@1c00017b0 type=COMPUTED_CALL
+    from 1c000da3a  caller=NVhdParserGetQoSStatusDisk@1c000d9d0 type=COMPUTED_CALL
+    from 1c000cd5d  caller=NVhdParserSetDeviceOptimizations@1c000cbec type=COMPUTED_CALL
+    from 1c0001a48  caller=NVhdIoInvokeIoctl@1c00019e0 type=COMPUTED_CALL
+    from 1c0001aba  caller=NVhdIoInvokeIoctl@1c00019e0 type=COMPUTED_CALL
+[IMPORT] RtlAppendUnicodeToString @EXTERNAL:0000001b  refs=2
+    from 1c00090f8  caller=? type=DATA
+    from 1c000b105  caller=NVhdParserOpenDisk@1c000ae30 type=COMPUTED_CALL
+[IMPORT] ZwCreateFile @EXTERNAL:0000001c  refs=2
+    from 1c0009100  caller=? type=DATA
+    from 1c000c156  caller=NVhdParserRegisterWithVhdmp@1c000bed0 type=COMPUTED_CALL
+[IMPORT] RtlArmFeatureUsageProviderFlushNotification @EXTERNAL:0000001d  refs=2
+    from 1c0009108  caller=? type=DATA
+    from 1c0002854  caller=wil_details_RecordFeatureUsageReporting@1c0002820 type=COMPUTED_CALL
+[IMPORT] RtlInitUnicodeString @EXTERNAL:0000001e  refs=8
+    from 1c0009110  caller=? type=DATA
+    from 1c000d13f  caller=WppLoadTracingSupport@1c000d120 type=COMPUTED_CALL
+    from 1c000d16d  caller=WppLoadTracingSupport@1c000d120 type=COMPUTED_CALL
+    from 1c000d19b  caller=WppLoadTracingSupport@1c000d120 type=COMPUTED_CALL
+    from 1c000dd8d  caller=NVhdParserQueryPolicyValue@1c000dd20 type=COMPUTED_CALL
+    from 1c000d229  caller=WppLoadTracingSupport@1c000d120 type=COMPUTED_CALL
+    from 1c000d1f6  caller=WppLoadTracingSupport@1c000d120 type=COMPUTED_CALL
+    from 1c000bf96  caller=NVhdParserRegisterWithVhdmp@1c000bed0 type=COMPUTED_CALL
+[IMPORT] ExWaitForRundownProtectionRelease @EXTERNAL:0000001f  refs=2
+    from 1c0009118  caller=? type=DATA
+    from 1c000dea5  caller=NVhdParserFinishPausingEmulatedIo@1c000de30 type=COMPUTED_CALL
+[IMPORT] ExReInitializeRundownProtection @EXTERNAL:00000020  refs=2
+    from 1c0009120  caller=? type=DATA
+    from 1c000c832  caller=NVhdParserResumeEmulatedIo@1c000c7d4 type=COMPUTED_CALL
+[IMPORT] IoOpenDriverRegistryKey @EXTERNAL:00000021  refs=2
+    from 1c0009128  caller=? type=DATA
+    from 1c000dd75  caller=NVhdParserQueryPolicyValue@1c000dd20 type=COMPUTED_CALL
+[IMPORT] RtlCopyUnicodeString @EXTERNAL:00000022  refs=3
+    from 1c0009130  caller=? type=DATA
+    from 1c0001f33  caller=DriverEntry@1c0001e30 type=COMPUTED_CALL
+    from 1c000c0e9  caller=NVhdParserRegisterWithVhdmp@1c000bed0 type=COMPUTED_CALL
+[IMPORT] IoGetDeviceObjectPointer @EXTERNAL:00000023  refs=2
+    from 1c0009138  caller=? type=DATA
+    from 1c000bfb4  caller=NVhdParserRegisterWithVhdmp@1c000bed0 type=COMPUTED_CALL
+[IMPORT] RtlQueryFeatureConfigurationChangeStamp @EXTERNAL:00000024  refs=2
+    from 1c0009140  caller=? type=DATA
+    from 1c000e09c  caller=wil_InitializeFeatureStaging@1c000e078 type=COMPUTED_CALL
+[IMPORT] EtwWriteTransfer @EXTERNAL:00000025  refs=2
+    from 1c0009148  caller=? type=DATA
+    from 1c00010ce  caller=_tlgWriteTransfer_EtwWriteTransfer@1c0001038 type=COMPUTED_CALL
+[IMPORT] EtwActivityIdControl @EXTERNAL:00000026  refs=4
+    from 1c0009150  caller=? type=DATA
+    from 1c000c8c8  caller=NVhdParserSaveDisk@1c000c880 type=COMPUTED_CALL
+    from 1c000c2c5  caller=NVhdParserRestoreDisk@1c000c280 type=COMPUTED_CALL
+    from 1c000c5cb  caller=NVhdParserRestoreDiskWithHint@1c000c580 type=COMPUTED_CALL
+[IMPORT] KeSetEvent @EXTERNAL:00000027  refs=5
+    from 1c0009158  caller=? type=DATA
+    from 1c0002a70  caller=DvpExitClosedRundownBarrier@1c0002a50 type=COMPUTED_CALL
+    from 1c0001b8a  caller=NVhdParserSetOptimizationsCompletionRoutine@1c0001b70 type=COMPUTED_CALL
+    from 1c0002afe  caller=DvpRemoveWorkQueueRunningDown@1c0002ad8 type=COMPUTED_CALL
+    from 1c000cdd4  caller=NVhdParserSetDeviceOptimizations@1c000cbec type=COMPUTED_CALL
+[IMPORT] RtlUnregisterFeatureUsageProvider @EXTERNAL:00000028  refs=2
+    from 1c0009160  caller=? type=DATA
+    from 1c000d5ac  caller=wil_UninitializeFeatureStaging@1c000d57c type=COMPUTED_CALL
+[IMPORT] ExAcquireRundownProtection @EXTERNAL:00000029  refs=2
+    from 1c0009168  caller=? type=DATA
+    from 1c0001199  caller=NVhdParserExecuteScsiRequestDisk@1c00010f0 type=COMPUTED_CALL
+[IMPORT] RtlUnregisterFeatureConfigurationChangeNotification @EXTERNAL:0000002a  refs=2
+    from 1c0009170  caller=? type=DATA
+    from 1c000d58c  caller=wil_UninitializeFeatureStaging@1c000d57c type=COMPUTED_CALL
+[IMPORT] EtwUnregister @EXTERNAL:0000002b  refs=3
+    from 1c0009178  caller=? type=DATA
+    from 1c00023ab  caller=NVhdParserDriverUnload@1c0002300 type=COMPUTED_CALL
+    from 1c00021ae  caller=DriverEntry@1c0001e30 type=COMPUTED_CALL
+[IMPORT] RtlRecordFeatureUsage @EXTERNAL:0000002c  refs=3
+    from 1c0009180  caller=? type=DATA
+    from 1c0002886  caller=wil_details_RecordFeatureUsageReporting@1c0002820 type=COMPUTED_CALL
+    from 1c00027f5  caller=wil_details_RecordCachedUsage@1c00026c8 type=COMPUTED_CALL
+[IMPORT] IoCreateFile @EXTERNAL:0000002d  refs=2
+    from 1c0009188  caller=? type=DATA
+    from 1c000b275  caller=NVhdParserOpenDisk@1c000ae30 type=COMPUTED_CALL
+[IMPORT] MmGetSystemRoutineAddress @EXTERNAL:0000002e  refs=6
+    from 1c0009190  caller=? type=DATA
+    from 1c000d14f  caller=WppLoadTracingSupport@1c000d120 type=COMPUTED_CALL
+    from 1c000d17d  caller=WppLoadTracingSupport@1c000d120 type=COMPUTED_CALL
+    from 1c000d1ab  caller=WppLoadTracingSupport@1c000d120 type=COMPUTED_CALL
+    from 1c000d206  caller=WppLoadTracingSupport@1c000d120 type=COMPUTED_CALL
+    from 1c000d239  caller=WppLoadTracingSupport@1c000d120 type=COMPUTED_CALL
+[IMPORT] EtwRegister @EXTERNAL:0000002f  refs=2
+    from 1c0009198  caller=? type=DATA
+    from 1c000cf44  caller=TraceLoggingRegisterEx_EtwRegister_EtwSetInformation@1c000cee8 type=COMPUTED_CALL
+[IMPORT] ZwQueryValueKey @EXTERNAL:00000030  refs=2
+    from 1c00091a0  caller=? type=DATA
+    from 1c000ddc0  caller=NVhdParserQueryPolicyValue@1c000dd20 type=COMPUTED_CALL
+[IMPORT] IoWMIRegistrationControl @EXTERNAL:00000031  refs=3
+    from 1c00091a8  caller=? type=DATA
+    from 1c000d0d6  caller=WppInitKm@1c000d044 type=COMPUTED_CALL
+    from 1c000cfd1  caller=WppCleanupKm@1c000cf94 type=COMPUTED_CALL
+[IMPORT] IoGetDeviceInterfaces @EXTERNAL:00000032  refs=3
+    from 1c00091b0  caller=? type=DATA
+    from 1c0001f5b  caller=DriverEntry@1c0001e30 type=COMPUTED_CALL
+    from 1c000bf63  caller=NVhdParserRegisterWithVhdmp@1c000bed0 type=COMPUTED_CALL
+[IMPORT] KeResetEvent @EXTERNAL:00000033  refs=2
+    from 1c00091b8  caller=? type=DATA
+    from 1c000ccdb  caller=NVhdParserSetDeviceOptimizations@1c000cbec type=COMPUTED_CALL
+[IMPORT] ExReleaseRundownProtection @EXTERNAL:00000034  refs=3
+    from 1c00091c0  caller=? type=DATA
+    from 1c0001789  caller=NVhdIoParserEndIo@1c0001620 type=COMPUTED_CALL
+    from 1c00013b2  caller=NVhdParserIssueScsiRequest@1c00011e0 type=COMPUTED_CALL
+[IMPORT] ObfDereferenceObject @EXTERNAL:00000035  refs=6
+    from 1c00091c8  caller=? type=DATA
+    from 1c000ad43  caller=NVhdParserIsDifferencingVhd@1c000ac98 type=COMPUTED_CALL
+    from 1c000199c  caller=NVhdContextInitialize@1c00017b0 type=COMPUTED_CALL
+    from 1c0001cc9  caller=NVhdContextCleanup@1c0001bd0 type=COMPUTED_CALL
+    from 1c000c226  caller=NVhdParserRegisterWithVhdmp@1c000bed0 type=COMPUTED_CALL
+    from 1c000c1bf  caller=NVhdParserRegisterWithVhdmp@1c000bed0 type=COMPUTED_CALL
+[IMPORT] IoFreeIrp @EXTERNAL:00000036  refs=6
+    from 1c00091d0  caller=? type=DATA
+    from 1c0002290  caller=NVhdParserCleanUpMetaOperation@1c0002260 type=COMPUTED_CALL
+    from 1c0001c19  caller=NVhdContextCleanup@1c0001bd0 type=COMPUTED_CALL
+    from 1c0001c70  caller=NVhdContextCleanup@1c0001bd0 type=COMPUTED_CALL
+    from 1c0001c56  caller=NVhdContextCleanup@1c0001bd0 type=COMPUTED_CALL
+    from 1c0001c39  caller=NVhdContextCleanup@1c0001bd0 type=COMPUTED_CALL
+[IMPORT] IoCancelIrp @EXTERNAL:00000037  refs=4
+    from 1c00091d8  caller=? type=DATA
+    from 1c000223d  caller=NVhdParserCancelMetaOperation@1c0002230 type=COMPUTED_CALL
+    from 1c000a68b  caller=NVhdParserCancelDiskRecovery@1c000a680 type=COMPUTED_CALL
+    from 1c0001be5  caller=NVhdContextCleanup@1c0001bd0 type=COMPUTED_CALL
+[IMPORT] EtwSetInformation @EXTERNAL:00000038  refs=2
+    from 1c00091e0  caller=? type=DATA
+    from 1c000cf6b  caller=TraceLoggingRegisterEx_EtwRegister_EtwSetInformation@1c000cee8 type=COMPUTED_CALL
+[IMPORT] IoAllocateWorkItem @EXTERNAL:00000039  refs=2
+    from 1c00091e8  caller=? type=DATA
+    from 1c000194f  caller=NVhdContextInitialize@1c00017b0 type=COMPUTED_CALL
+[IMPORT] WppAutoLogStop @EXTERNAL:0000003a  refs=2
+    from 1c0009000  caller=? type=DATA
+    from 1c000cfe7  caller=WppCleanupKm@1c000cf94 type=COMPUTED_CALL
+[IMPORT] imp_WppRecorderReplay @EXTERNAL:0000003b  refs=2
+    from 1c0009008  caller=? type=DATA
+    from 1c0002695  caller=WppClassicProviderCallback@1c0002660 type=COMPUTED_CALL
+[IMPORT] WppAutoLogStart @EXTERNAL:0000003c  refs=2
+    from 1c0009010  caller=? type=DATA
+    from 1c000d0ef  caller=WppInitKm@1c000d044 type=COMPUTED_CALL
+[IMPORT] WppAutoLogTrace @EXTERNAL:0000003d  refs=3
+    from 1c0009018  caller=? type=DATA
+    from 1c0002586  caller=WPP_RECORDER_SF_@1c0002518 type=COMPUTED_CALL
+    from 1c0002637  caller=WPP_RECORDER_SF_d@1c00025ac type=COMPUTED_CALL
+[IMPORT] VstorSendNotification @EXTERNAL:0000003e  refs=1
+    from 1c00091f8  caller=? type=DATA
+[IMPORT] VstorCompleteScsiRequest @EXTERNAL:0000003f  refs=5
+    from 1c0009200  caller=? type=DATA
+    from 1c0001692  caller=NVhdIoParserEndIo@1c0001620 type=COMPUTED_CALL
+    from 1c000ac79  caller=NVhdParserFastCloseDisk@1c000ab50 type=COMPUTED_CALL
+    from 1c00011c9  caller=NVhdParserExecuteScsiRequestDisk@1c00010f0 type=COMPUTED_CALL
+    from 1c0001368  caller=NVhdParserIssueScsiRequest@1c00011e0 type=COMPUTED_CALL
+[IMPORT] VstorSendMediaNotification @EXTERNAL:00000040  refs=1
+    from 1c0009208  caller=? type=DATA
+[IMPORT] VstorRegisterParser @EXTERNAL:00000041  refs=2
+    from 1c0009210  caller=? type=DATA
+    from 1c000213a  caller=DriverEntry@1c0001e30 type=COMPUTED_CALL

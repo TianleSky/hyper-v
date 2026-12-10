@@ -1,0 +1,4757 @@
+
+############ VidXSchedulerpSchedulerNotificationRoutine ############
+ADDR: 14002f9f0 (Function)
+  XREF<- ? at 140055028
+  XREF<- ? at 1400cb154
+  XREF<- VidXSchedulerSetup@14006b380 at 14006b404
+--- decompile ---
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+void VidXSchedulerpSchedulerNotificationRoutine(int param_1,longlong *param_2)
+
+{
+  if (param_1 == 0) {
+    VidXSchedulerpHandleGuestRequestedNotification(param_2);
+  }
+  else if (param_1 == 1) {
+    (**(code **)(DAT_140052688 + 0x50))(*(undefined8 *)(*param_2 + 0x150),0,4);
+  }
+  return;
+}
+
+
+############ VidFastIoDispatch ############
+ADDR: 140052720 (Label)
+  XREF<- DriverEntry@1400ca03c at 1400ca127
+  XREF<- DriverEntry@1400ca03c at 1400ca154
+  XREF<- DriverEntry@1400ca03c at 1400ca15b
+--- data qwords ---
+  [00] 140052720 = 0000000000000000  
+  [08] 140052728 = 0000000000000000  
+  [10] 140052730 = 0000000000000000  
+  [18] 140052738 = 0000000000000000  
+  [20] 140052740 = 0000000000000000  
+  [28] 140052748 = 0000000000000000  
+  [30] 140052750 = 0000000000000000  
+  [38] 140052758 = 0000000000000000  
+  [40] 140052760 = 0000000000000000  
+  [48] 140052768 = 0000000000000000  
+  [50] 140052770 = 0000000000000000  
+  [58] 140052778 = 0000000000000000  
+
+############ VsmmNtSlatDriverFunctionTable ############
+ADDR: 140037200 (Label)
+  XREF<- VidDeviceAddVsmmLayerSetup@14006274c at 14006287f
+  XREF<- VidDeviceAddVsmmLayerSetup@14006274c at 14006288d
+--- data qwords ---
+  [00] 140037200 = 00000001400bb620  VsmmNtSlatpSpeculativeFault
+  [08] 140037208 = 0000000140095170  VsmmNtSlatpAddressSpaceCleanNotify
+  [10] 140037210 = 0000000140050ed0  Feature_UxPerfImp__private_descriptor
+  [18] 140037218 = 0000000000000000  
+  [20] 140037220 = 0000000140050e98  Feature_GatePerf__private_descriptor
+  [28] 140037228 = 0000000140050fb0  Feature_Standalone_25_07_NonSec__private_descriptor
+  [30] 140037230 = 0000000000000000  
+  [38] 140037238 = 0000000140051020  Feature_ImplVal__private_descriptor
+  [40] 140037240 = 0000000140050f08  Feature_Standalone_25_06_NonSec__private_descriptor
+  [48] 140037248 = 0000000000000000  
+  [50] 140037250 = 0000000140050e60  Feature_TestLabVal__private_descriptor
+  [58] 140037258 = 0000000000000000  
+
+############ gVsmmNtSlatIf ############
+ADDR: 140052680 (Label)
+  XREF<- VsmmNtSlatExtensionTeardown@140094d0c at 140094d10
+  XREF<- VsmmNtSlatExtensionTeardown@140094d0c at 140094d28
+  XREF<- VidDeviceAddVsmmLayerSetup@14006274c at 1400628a7
+--- data qwords ---
+  [00] 140052680 = 0000000000000000  
+  [08] 140052688 = 0000000000000000  
+  [10] 140052690 = 0000000000000000  
+  [18] 140052698 = 0000000000000000  
+  [20] 1400526a0 = 0000000000000000  
+  [28] 1400526a8 = 0000000000000000  
+  [30] 1400526b0 = 0000000000000000  
+  [38] 1400526b8 = 0000000000000000  
+  [40] 1400526c0 = 0000000000000000  
+  [48] 1400526c8 = 0000000000000000  
+  [50] 1400526d0 = 0000000000000000  
+  [58] 1400526d8 = 0000000000000000  
+
+############ VsmmMemXferpFileCreate ############
+ADDR: 14001f690 (Function)
+  XREF<- ? at 140054944
+  XREF<- ? at 1400cb110
+  XREF<- VsmmMemXferDeviceCreate@140076a84 at 140076c42
+  XREF<- VsmmMemXferDeviceCreate@140076a84 at 140076c65
+--- decompile ---
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VsmmMemXferpFileCreate
+               (undefined8 *param_1,undefined8 param_2,undefined *param_3,undefined8 *param_4)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  char cVar3;
+  uint uVar4;
+  int iVar5;
+  undefined8 *puVar6;
+  longlong lVar7;
+  longlong lVar8;
+  longlong lVar9;
+  longlong *plVar10;
+  undefined8 uVar11;
+  undefined *puVar12;
+  undefined8 uVar13;
+  undefined1 auStack_a8 [32];
+  undefined8 local_88;
+  undefined *local_80;
+  longlong local_78;
+  undefined8 local_70;
+  ushort local_68 [4];
+  longlong lStack_60;
+  undefined8 local_58;
+  undefined8 uStack_50;
+  ulonglong local_48;
+  
+  local_48 = __security_cookie ^ (ulonglong)auStack_a8;
+  lVar8 = 0;
+  local_58 = 0;
+  uStack_50 = 0;
+  local_68[0] = 0;
+  local_68[1] = 0;
+  local_68[2] = 0;
+  local_68[3] = 0;
+  lStack_60 = 0;
+  puVar6 = (undefined8 *)
+           (**(code **)(WdfFunctions_01015 + 0x650))
+                     (WdfDriverGlobals,param_3,
+                      PTR__WDF_VSMM_MEM_XFER_FILE_CONTEXT_TYPE_INFO_140052138);
+  *puVar6 = 0x5246584d;
+  puVar6[2] = 0;
+  puVar6[3] = 0;
+  puVar6[4] = 0;
+  puVar6[1] = param_3;
+  lVar2 = VidDeviceExtension;
+  if (param_1 != *(undefined8 **)(VidDeviceExtension + 0xd0)) {
+    uVar4 = 0xc000000d;
+    goto LAB_14001f921;
+  }
+  cVar3 = (**(code **)(WdfFunctions_01015 + 0x8c0))(WdfDriverGlobals,param_2);
+  if (cVar3 == '\0') {
+    puVar12 = param_3;
+    lVar7 = (**(code **)(WdfFunctions_01015 + 0x460))(WdfDriverGlobals);
+    if ((((undefined **)WPP_GLOBAL_Control != &WPP_GLOBAL_Control) &&
+        ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 2) != 0)) && (3 < (byte)WPP_GLOBAL_Control[0x29]))
+    {
+      local_70 = *(undefined8 *)(lVar7 + 0x60);
+      param_4 = param_1;
+      local_88 = param_2;
+      local_80 = param_3;
+      local_78 = lVar7;
+      WPP_SF_qqqqS(*(undefined8 *)(WPP_GLOBAL_Control + 0x18),puVar12,
+                   &WPP_9e89457cc7103f330f90c8b66eaa1f4c_Traceguids,param_1);
+    }
+    lVar1 = *(longlong *)(lVar7 + 0x40);
+    if (lVar1 != 0) {
+      uVar11 = (**(code **)(WdfFunctions_01015 + 0x2d0))(WdfDriverGlobals,param_1,lVar1);
+      lVar8 = (**(code **)(WdfFunctions_01015 + 0x650))
+                        (WdfDriverGlobals,uVar11,
+                         PTR__WDF_VSMM_MEM_XFER_FILE_CONTEXT_TYPE_INFO_140052138);
+    }
+    lVar9 = (**(code **)(WdfFunctions_01015 + 0x8e8))(WdfDriverGlobals,param_2);
+    uVar4 = *(uint *)(*(longlong *)(*(longlong *)(lVar9 + 0xb8) + 8) + 0x10);
+    if (lVar1 == 0) {
+      if ((uVar4 & 0xffffff5f) == 0 && (uVar4 & 0xa0) != 0) {
+        uVar4 = VidPartitionNameParse((ushort *)(lVar7 + 0x58),local_68,&local_58);
+        if (-1 < (int)uVar4) {
+          puVar6[2] = local_58;
+          puVar6[3] = uStack_50;
+        }
+        goto LAB_14001f921;
+      }
+    }
+    else if ((uVar4 & 0xffffff7d) == 0 && (uVar4 & 0x82) != 0) {
+      if ((*(longlong *)(lVar8 + 0x20) == 0) && (*(ushort *)(lVar7 + 0x58) == 0x22)) {
+        iVar5 = memcmp(*(void **)(lVar7 + 0x60),L"MemXferConnection",0x24);
+        if (iVar5 == 0) {
+          uVar11 = *(undefined8 *)(lVar8 + 0x18);
+          uVar13 = 1;
+          puVar6[2] = *(undefined8 *)(lVar8 + 0x10);
+          puVar6[3] = uVar11;
+          plVar10 = (longlong *)VidPartitionTableLookupAndReference(lVar2,puVar6 + 2,1);
+          if (plVar10 == (longlong *)0x0) {
+            uVar4 = 0xc0370009;
+          }
+          else {
+            uVar11 = VsmmMemXferpConnectEnableComplete((longlong)plVar10,param_3);
+            uVar4 = (uint)uVar11;
+            if ((int)uVar4 < 0) {
+              puVar6[4] = 0;
+              VidPartitionFileObjectReferenceDec(plVar10,param_3,uVar13,param_4);
+              VidDereferencePartition(plVar10,param_3,uVar13,param_4);
+            }
+            else {
+              puVar6[4] = plVar10;
+            }
+          }
+          goto LAB_14001f921;
+        }
+      }
+      uVar4 = 0xc0370005;
+      goto LAB_14001f921;
+    }
+  }
+  uVar4 = 0xc0000010;
+LAB_14001f921:
+  if (lStack_60 != 0) {
+    ExFreePoolWithTag(lStack_60,0x72446456);
+  }
+  (**(code **)(WdfFunctions_01015 + 0x838))(WdfDriverGlobals,param_2,uVar4);
+  return;
+}
+
+
+############ VsmmMemXferpFileClose ############
+ADDR: 14001f5d0 (Function)
+  XREF<- ? at 140054938
+  XREF<- ? at 1400cb10c
+  XREF<- VsmmMemXferDeviceCreate@140076a84 at 140076c6a
+  XREF<- VsmmMemXferDeviceCreate@140076a84 at 140076c71
+--- decompile ---
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+void VsmmMemXferpFileClose
+               (undefined8 *param_1,undefined8 param_2,undefined8 param_3,undefined8 *param_4)
+
+{
+  longlong *plVar1;
+  longlong lVar2;
+  undefined8 *puVar3;
+  undefined *puVar4;
+  
+  puVar3 = param_1;
+  puVar4 = PTR__WDF_VSMM_MEM_XFER_FILE_CONTEXT_TYPE_INFO_140052138;
+  lVar2 = (**(code **)(WdfFunctions_01015 + 0x650))(WdfDriverGlobals);
+  plVar1 = *(longlong **)(lVar2 + 0x20);
+  if ((((undefined **)WPP_GLOBAL_Control != &WPP_GLOBAL_Control) &&
+      (puVar3 = (undefined8 *)(ulonglong)*(uint *)(WPP_GLOBAL_Control + 0x2c),
+      (*(uint *)(WPP_GLOBAL_Control + 0x2c) & 2) != 0)) && (3 < (byte)WPP_GLOBAL_Control[0x29])) {
+    puVar4 = &WPP_9e89457cc7103f330f90c8b66eaa1f4c_Traceguids;
+    puVar3 = (undefined8 *)&DAT_0000000b;
+    WPP_SF_qqq(*(undefined8 *)(WPP_GLOBAL_Control + 0x18),0xb,
+               &WPP_9e89457cc7103f330f90c8b66eaa1f4c_Traceguids,param_1);
+    param_4 = param_1;
+  }
+  if (plVar1 != (longlong *)0x0) {
+    VsmmMemXferPartitionTeardown((longlong)plVar1,puVar3,puVar4,param_4);
+    *(undefined8 *)(lVar2 + 0x20) = 0;
+    VidPartitionFileObjectReferenceDec(plVar1,puVar3,puVar4,param_4);
+    VidDereferencePartition(plVar1,(undefined *)puVar3,puVar4,param_4);
+  }
+  return;
+}
+
+
+############ VsmmMemXferpFileCleanup ############
+ADDR: 14001f540 (Function)
+  XREF<- ? at 14005492c
+  XREF<- ? at 1400cb108
+  XREF<- VsmmMemXferDeviceCreate@140076a84 at 140076c75
+  XREF<- VsmmMemXferDeviceCreate@140076a84 at 140076c7c
+--- decompile ---
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+void VsmmMemXferpFileCleanup(undefined8 param_1)
+
+{
+  (**(code **)(WdfFunctions_01015 + 0x650))
+            (WdfDriverGlobals,param_1,PTR__WDF_VSMM_MEM_XFER_FILE_CONTEXT_TYPE_INFO_140052138);
+  if ((((undefined **)WPP_GLOBAL_Control != &WPP_GLOBAL_Control) &&
+      ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 2) != 0)) && (3 < (byte)WPP_GLOBAL_Control[0x29])) {
+    WPP_SF_qqq(*(undefined8 *)(WPP_GLOBAL_Control + 0x18),0xc,
+               &WPP_9e89457cc7103f330f90c8b66eaa1f4c_Traceguids,param_1);
+  }
+  return;
+}
+
+
+############ VsmmMemXferpIoWritePreProcess ############
+ADDR: 140031a90 (Function)
+  XREF<- ? at 140055190
+  XREF<- ? at 1400cb164
+  XREF<- VsmmMemXferDeviceCreate@140076a84 at 140076d18
+--- decompile ---
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+int VsmmMemXferpIoWritePreProcess(longlong param_1,longlong param_2)
+
+{
+  uint uVar1;
+  longlong lVar2;
+  ulonglong uVar3;
+  int iVar4;
+  undefined8 uVar5;
+  longlong lVar6;
+  
+  if (param_1 == *(longlong *)(VidDeviceExtension + 0xd0)) {
+    lVar2 = *(longlong *)(param_2 + 0xb8);
+    uVar5 = (**(code **)(WdfFunctions_01015 + 0x2d0))
+                      (WdfDriverGlobals,param_1,*(undefined8 *)(lVar2 + 0x30));
+    lVar6 = (**(code **)(WdfFunctions_01015 + 0x650))
+                      (WdfDriverGlobals,uVar5,
+                       PTR__WDF_VSMM_MEM_XFER_FILE_CONTEXT_TYPE_INFO_140052138);
+    uVar3 = *(ulonglong *)(lVar2 + 0x18);
+    lVar6 = *(longlong *)(lVar6 + 0x20);
+    uVar1 = *(uint *)(lVar2 + 8);
+    if (((((uVar3 & 0xfff) == 0) && (uVar1 != 0)) && ((uVar1 & 0xfff) == 0)) &&
+       (uVar3 < uVar1 + uVar3)) {
+      if ((*(byte *)(lVar2 + 1) & 2) == 0) {
+        if (*(PUCHAR *)(param_2 + 0x18) == (PUCHAR)0x0) goto LAB_140031ab2;
+        iVar4 = VsmmMemXferRecvWrite
+                          (lVar6,uVar3 >> 0xc,(ulonglong)(uVar1 >> 0xc),*(PUCHAR *)(param_2 + 0x18))
+        ;
+      }
+      else if ((*(byte *)(lVar2 + 1) & 4) == 0) {
+        iVar4 = VsmmMemXferRecvMdlPrepare
+                          (lVar6,uVar3 >> 0xc,(ulonglong)(uVar1 >> 0xc),(longlong *)(param_2 + 8));
+      }
+      else {
+        iVar4 = VsmmMemXferRecvMdlComplete(lVar6,uVar3,*(longlong *)(param_2 + 8));
+      }
+      if (-1 < iVar4) {
+        *(ulonglong *)(param_2 + 0x38) = (ulonglong)uVar1;
+      }
+      goto LAB_140031ab7;
+    }
+  }
+LAB_140031ab2:
+  iVar4 = -0x3ffffff3;
+LAB_140031ab7:
+  *(int *)(param_2 + 0x30) = iVar4;
+  IofCompleteRequest(param_2,0);
+  return iVar4;
+}
+
+
+############ VsmmMemXferpIoQueryInformationPreProcess ############
+ADDR: 14001fae0 (Function)
+  XREF<- ? at 140054968
+  XREF<- ? at 1400cb118
+  XREF<- VsmmMemXferDeviceCreate@140076a84 at 140076cda
+--- decompile ---
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+undefined4 VsmmMemXferpIoQueryInformationPreProcess(undefined8 param_1,longlong param_2)
+
+{
+  longlong lVar1;
+  undefined4 uVar2;
+  undefined8 uVar3;
+  longlong lVar4;
+  uint local_res10 [6];
+  
+  lVar1 = *(longlong *)(param_2 + 0xb8);
+  local_res10[0] = 0;
+  uVar3 = (**(code **)(WdfFunctions_01015 + 0x2d0))
+                    (WdfDriverGlobals,param_1,*(undefined8 *)(lVar1 + 0x30));
+  lVar4 = (**(code **)(WdfFunctions_01015 + 0x650))
+                    (WdfDriverGlobals,uVar3,PTR__WDF_VSMM_MEM_XFER_FILE_CONTEXT_TYPE_INFO_140052138)
+  ;
+  uVar2 = VsmmMemXferpIoQueryInformationDispatch
+                    (*(longlong *)(lVar4 + 0x20),*(undefined8 **)(param_2 + 0x18),
+                     *(int *)(lVar1 + 0x10),local_res10);
+  *(ulonglong *)(param_2 + 0x38) = (ulonglong)local_res10[0];
+  *(undefined4 *)(param_2 + 0x30) = uVar2;
+  IofCompleteRequest(param_2,0);
+  return uVar2;
+}
+
+
+############ VsmmMemXferFastIoMdlWritePrepare ############
+ADDR: 14001f160 (Function)
+  XREF<- ? at 140054908
+  XREF<- ? at 1400cb104
+  XREF<- DriverEntry@1400ca03c at 1400ca138
+--- decompile ---
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+uint VsmmMemXferFastIoMdlWritePrepare
+               (undefined8 param_1,ulonglong *param_2,uint param_3,undefined8 param_4,
+               undefined8 *param_5,uint *param_6,undefined8 param_7)
+
+{
+  ulonglong uVar1;
+  uint uVar2;
+  undefined8 uVar3;
+  longlong lVar4;
+  
+  uVar3 = (**(code **)(WdfFunctions_01015 + 0xf0))(WdfDriverGlobals,param_7);
+  uVar3 = (**(code **)(WdfFunctions_01015 + 0x2d0))(WdfDriverGlobals,uVar3,param_1);
+  lVar4 = (**(code **)(WdfFunctions_01015 + 0x650))
+                    (WdfDriverGlobals,uVar3,PTR__WDF_VSMM_MEM_XFER_FILE_CONTEXT_TYPE_INFO_140052138)
+  ;
+  uVar1 = *param_2;
+  if (((((uVar1 & 0xfff) == 0) && (param_3 != 0)) && ((param_3 & 0xfff) == 0)) &&
+     (uVar1 < param_3 + uVar1)) {
+    uVar2 = VsmmMemXferRecvMdlPrepare
+                      (*(longlong *)(lVar4 + 0x20),uVar1 >> 0xc,(ulonglong)(param_3 >> 0xc),param_5)
+    ;
+    if (-1 < (int)uVar2) {
+      *(ulonglong *)(param_6 + 2) = (ulonglong)param_3;
+    }
+  }
+  else {
+    uVar2 = 0xc000000d;
+  }
+  *param_6 = uVar2;
+  return uVar2 >> 0x1f ^ 1;
+}
+
+
+############ VsmmMemXferFastIoMdlWriteComplete ############
+ADDR: 14001f0c0 (Function)
+  XREF<- ? at 1400548fc
+  XREF<- ? at 1400cb100
+  XREF<- DriverEntry@1400ca03c at 1400ca146
+--- decompile ---
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+uint VsmmMemXferFastIoMdlWriteComplete
+               (undefined8 param_1,undefined8 param_2,longlong param_3,undefined8 param_4)
+
+{
+  uint uVar1;
+  undefined8 uVar2;
+  longlong lVar3;
+  
+  uVar2 = (**(code **)(WdfFunctions_01015 + 0xf0))(WdfDriverGlobals,param_4);
+  uVar2 = (**(code **)(WdfFunctions_01015 + 0x2d0))(WdfDriverGlobals,uVar2,param_1);
+  lVar3 = (**(code **)(WdfFunctions_01015 + 0x650))
+                    (WdfDriverGlobals,uVar2,PTR__WDF_VSMM_MEM_XFER_FILE_CONTEXT_TYPE_INFO_140052138)
+  ;
+  uVar1 = VsmmMemXferRecvMdlComplete(*(longlong *)(lVar3 + 0x20),uVar2,param_3);
+  return uVar1 >> 0x1f ^ 1;
+}
+
+
+############ VidDeviceQueryRemove ############
+ADDR: 140062df0 (Function)
+  XREF<- ? at 1400558c8
+  XREF<- ? at 1400cb190
+  XREF<- VidDeviceAdd@140061ef0 at 1400621b1
+  XREF<- VidDeviceAdd@140061ef0 at 1400621c3
+--- decompile ---
+
+undefined8 VidDeviceQueryRemove(void)
+
+{
+  undefined8 uVar1;
+  
+  if ((VidDeviceExtension != 0) && (uVar1 = VsmmPhuStoreDeviceQueryRemove(), (int)uVar1 < 0)) {
+    return uVar1;
+  }
+  return 0;
+}
+
+
+############ VidDeviceSetPower ############
+ADDR: 140031750 (Function)
+  XREF<- ? at 140055160
+  XREF<- ? at 1400cb160
+  XREF<- VidDeviceAdd@140061ef0 at 140062289
+--- decompile ---
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+void VidDeviceSetPower(undefined8 param_1,longlong param_2)
+
+{
+  longlong lVar1;
+  
+  lVar1 = *(longlong *)(param_2 + 0xb8);
+  if ((*(char *)(lVar1 + 1) == '\x02') && (*(int *)(lVar1 + 0x10) == 0)) {
+    if (*(int *)(lVar1 + 0x18) - 2U < 4) {
+      *(uint *)(VidDeviceExtension + 0x288) = *(uint *)(VidDeviceExtension + 0x288) | 0x10;
+      WinHvNotifyStandbyTransition(1,0);
+    }
+    if (((*(uint *)(VidDeviceExtension + 0x288) & 0x10) != 0) && (*(int *)(lVar1 + 0x18) == 1)) {
+      *(uint *)(VidDeviceExtension + 0x288) = *(uint *)(VidDeviceExtension + 0x288) & 0xffffffef;
+      WinHvNotifyStandbyTransition(0,0);
+    }
+  }
+  *(ulonglong *)(*(longlong *)(VidDeviceExtension + 0x170) + 0x160) =
+       (ulonglong)*(uint *)(VidDeviceExtension + 0x288);
+  *(char *)(param_2 + 0x43) = *(char *)(param_2 + 0x43) + '\x01';
+  *(longlong *)(param_2 + 0xb8) = *(longlong *)(param_2 + 0xb8) + 0x48;
+  (**(code **)(WdfFunctions_01015 + 0x110))(WdfDriverGlobals,param_1,param_2);
+  return;
+}
+
+
+############ VidFdoCleanup ############
+ADDR: 14001df40 (Function)
+  XREF<- ? at 1400547d0
+  XREF<- ? at 1400cb0f4
+  XREF<- VidDeviceAdd@140061ef0 at 14006216f
+  XREF<- VidDeviceAdd@140061ef0 at 140062184
+--- decompile ---
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VidFdoCleanup(undefined8 param_1)
+
+{
+  longlong lVar1;
+  ulonglong uVar2;
+  undefined1 auStackY_b8 [32];
+  undefined4 local_88 [2];
+  ulonglong local_80;
+  undefined8 local_78 [4];
+  longlong local_58 [2];
+  longlong local_48 [2];
+  undefined4 *local_38;
+  undefined8 local_30;
+  ulonglong *local_28;
+  undefined8 local_20;
+  ulonglong local_18;
+  
+  local_18 = __security_cookie ^ (ulonglong)auStackY_b8;
+  if ((((undefined **)WPP_GLOBAL_Control != &WPP_GLOBAL_Control) &&
+      ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 1) != 0)) && (3 < (byte)WPP_GLOBAL_Control[0x29])) {
+    WPP_SF_q(*(undefined8 *)(WPP_GLOBAL_Control + 0x18),0xe,
+             &WPP_d5cdf1347ade318a81c61116fbc4f20a_Traceguids,param_1);
+  }
+  lVar1 = (**(code **)(WdfFunctions_01015 + 0x650))(WdfDriverGlobals,param_1);
+  if (lVar1 == VidDeviceExtension) {
+    lVar1 = VidOpCtrlBlock((uint *)(VidDeviceExtension + 8),'\x01');
+    if ((char)lVar1 == '\0') {
+      if (4 < DAT_1400520e8) {
+        uVar2 = _tlgKeywordOn(0x1400520e8,0x100);
+        if ((char)uVar2 != '\0') {
+          _tlgCreate1Sz_char(local_58,"VidFdoCleanup");
+          _tlgCreate1Sz_char(local_48,"onecore\\vm\\vid\\sys\\driver\\viddriver.c");
+          local_38 = local_88;
+          local_88[0] = 0x347;
+          local_30 = 4;
+          local_28 = &local_80;
+          local_80 = (ulonglong)(*(uint *)(VidDeviceExtension + 8) & 0xfffffff);
+          local_20 = 8;
+          _tlgWriteTransfer_EtwWriteTransfer(0x1400520e8,&DAT_14003e5d4,0,0,6,local_78);
+        }
+      }
+      VidOpCtrlDrain(VidDeviceExtension + 8);
+    }
+    VidDeviceAddVsmmLayerTeardown();
+    VidDeviceAddDriverLayerTeardown();
+    VidDeviceAddCoreTeardown();
+    VidDeviceExtension = 0;
+    LOCK();
+    VidInstanceLoadCount = 0;
+    UNLOCK();
+  }
+  return;
+}
+
+
+############ VidRegistrypNotificationRoutine ############
+ADDR: 1400695e0 (Function)
+  XREF<- ? at 140055e2c
+  XREF<- ? at 1400cb208
+  XREF<- VidRegistryNotificationsSetup@1400692b4 at 14006931e
+--- decompile ---
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+void VidRegistrypNotificationRoutine(void)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined8 *puVar3;
+  longlong lVar4;
+  
+  while( true ) {
+    iVar2 = ZwNotifyChangeKey(DAT_1400523b8,0,0,0,&DAT_1400523c0,4,1,0,0,0);
+    if (iVar2 < 0) {
+      if ((((undefined **)WPP_GLOBAL_Control != &WPP_GLOBAL_Control) &&
+          ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 1) != 0)) && (1 < (byte)WPP_GLOBAL_Control[0x29])
+         ) {
+        WPP_SF_D(*(undefined8 *)(WPP_GLOBAL_Control + 0x18),10,
+                 &WPP_115178170a1e341010ffa3bdb208a6a1_Traceguids,iVar2);
+      }
+      return;
+    }
+    if (iVar2 == 0x10b) break;
+    VidLockAcquireExclusive(&DAT_140052348);
+    puVar3 = &DAT_140052360;
+    lVar4 = 4;
+    do {
+      if ((*(char *)(puVar3 + -2) != '\0') &&
+         (cVar1 = (*(code *)puVar3[-1])(*puVar3), cVar1 == '\0')) {
+        puVar3[-1] = 0;
+        *puVar3 = 0;
+        *(undefined1 *)(puVar3 + -2) = 0;
+      }
+      puVar3 = puVar3 + 3;
+      lVar4 = lVar4 + -1;
+    } while (lVar4 != 0);
+    VidLockRelease(&DAT_140052348);
+  }
+  return;
+}
+
+
+############ VidHypercallDoorbellTeardown ############
+ADDR: 1400672d4 (Function)
+  XREF<- ? at 140055c28
+  XREF<- VidFileCleanup@14000a8e0 at 14000a983
+--- decompile ---
+
+void VidHypercallDoorbellTeardown(longlong param_1,longlong param_2)
+
+{
+  longlong lVar1;
+  longlong *plVar2;
+  code *pcVar3;
+  int iVar4;
+  longlong *plVar5;
+  
+  VidLockAcquireExclusive(param_1 + 0x39d0);
+  plVar5 = VidHypercallDoorbellpFindMapping(param_1,param_2);
+  if (plVar5 != (longlong *)0x0) {
+    lVar1 = *plVar5;
+    if ((*(longlong **)(lVar1 + 8) != plVar5) ||
+       (plVar2 = (longlong *)plVar5[1], (longlong *)*plVar2 != plVar5)) {
+      pcVar3 = (code *)swi(0x29);
+      (*pcVar3)(3);
+      pcVar3 = (code *)swi(3);
+      (*pcVar3)();
+      return;
+    }
+    *plVar2 = lVar1;
+    *(longlong **)(lVar1 + 8) = plVar2;
+  }
+  VidLockRelease(param_1 + 0x39d0);
+  if (plVar5 != (longlong *)0x0) {
+    iVar4 = MmUnmapViewOfSection(plVar5[5],plVar5[3]);
+    if (iVar4 < 0) {
+      VidTraceErrorStatusPartitionInternal0
+                ("VidHypercallDoorbellTeardown",
+                 "onecore\\vm\\vid\\sys\\driver\\vidhypercalldoorbell.c",0xc6,iVar4,param_1 + 0x290)
+      ;
+    }
+    if (iVar4 == -0x3fffffbb) {
+      ZwTerminateProcess(plVar5[4]);
+    }
+    ZwClose(plVar5[4]);
+    ObfDereferenceObjectWithTag(plVar5[2],0x72446456);
+    ExFreePoolWithTag(plVar5,0x72446456);
+  }
+  return;
+}
+
+
+############ VidDispatchInterfaceWaitForSignal ############
+[NOT FOUND]
+
+############ HplDispatchSlowHypercall ############
+ADDR: 140007240 (Function)
+  XREF<- ? at 140053438
+  XREF<- ? at 14004beec
+  XREF<- ? at 14004befc
+  XREF<- ? at 14004bf18
+  XREF<- VidExtHypercallHandleIntercept@140006ff0 at 1400070a0
+--- decompile ---
+
+uint HplDispatchSlowHypercall
+               (int param_1,longlong *param_2,ulonglong param_3,longlong *param_4,uint *param_5)
+
+{
+  ulonglong uVar1;
+  ushort uVar2;
+  int iVar3;
+  longlong *plVar4;
+  ulonglong uVar5;
+  longlong lVar6;
+  uint uVar7;
+  ulonglong uVar8;
+  uint uVar9;
+  uint uVar10;
+  uint uStackX_1c;
+  longlong *local_res20;
+  undefined8 in_stack_ffffffffffffff88;
+  
+  uVar10 = 0;
+  uVar7 = 0;
+  local_res20 = (longlong *)0x0;
+  lVar6 = *param_2;
+  uVar1 = param_3 >> 0x11;
+  *param_5 = 0;
+  iVar3 = ((uint)uVar1 & 0x1ff) * 8;
+  lVar6 = *(longlong *)(lVar6 + 0x880);
+  if (param_1 == 0) {
+    uVar8 = *(longlong *)(lVar6 + 0x20) << 0x20 | (ulonglong)*(uint *)(lVar6 + 0x10);
+    uVar5 = *(longlong *)(lVar6 + 0x40) << 0x20 | (ulonglong)*(uint *)(lVar6 + 0x38);
+  }
+  else {
+    uVar8 = *(ulonglong *)(lVar6 + 0x18);
+    uVar5 = *(ulonglong *)(lVar6 + 0x48);
+  }
+  uVar2 = *(ushort *)((longlong)param_4 + 10);
+  if ((uVar2 & 1) == 0) {
+    if ((param_3 >> 0x20 & 0xfff) != 0) {
+      return 3;
+    }
+    if ((param_3 >> 0x20 & 0xfff0000) != 0) {
+      return 3;
+    }
+    uVar9 = (uint)param_3 >> 0x1e & 1;
+    if (((uVar2 & 2) == 0) && ((uVar1 & 0x1ff) != 0)) {
+      return 3;
+    }
+    if ((((*(ushort *)((longlong)param_4 + 0xc) == 0) && (*(short *)((longlong)param_4 + 0xe) == 0))
+        && ((uVar1 & 0x1ff) == 0)) ||
+       (uVar7 = iVar3 + (uint)*(ushort *)((longlong)param_4 + 0xc), lVar6 = (ulonglong)uVar9 - 1,
+       ((uint)lVar6 & (uint)uVar8 & 0xfff) + uVar7 < 0x1001 && (uVar8 & (lVar6 << 0x34 | 7U)) == 0))
+    {
+      uVar2 = *(ushort *)(param_4 + 2);
+      if (((uVar2 == 0) && (uVar10 = 0, *(short *)((longlong)param_4 + 0x12) == 0)) ||
+         (lVar6 = (ulonglong)uVar9 - 1, uVar10 = (uint)uVar2,
+         ((uint)lVar6 & (uint)uVar5 & 0xfff) + (uint)uVar2 < 0x1001 &&
+         (uVar5 & (lVar6 << 0x34 | 7U)) == 0)) {
+        uVar9 = HplextMapHypercallBuffers(param_2,uVar8,uVar5,(char)uVar7);
+        if ((short)uVar9 != 0) {
+          return uVar9 & 0xffff;
+        }
+        plVar4 = param_2;
+        uVar2 = HplextDispatchSimpleHypercall(param_4,param_2,0,uVar7,0);
+        goto LAB_1400073e3;
+      }
+    }
+  }
+  else {
+    uStackX_1c = (uint)(param_3 >> 0x20);
+    uVar7 = uStackX_1c & 0xfff;
+    if ((uVar7 <= (uStackX_1c >> 0x10 & 0xfff) || (param_3 & 0xfff00000000) == 0) ||
+       ((uVar9 = (uint)(param_3 >> 0x1e) & 1, (uVar2 & 2) == 0 && ((uVar1 & 0x1ff) != 0)))) {
+      return 3;
+    }
+    if (((((*(ushort *)((longlong)param_4 + 0xc) == 0) && (*(short *)((longlong)param_4 + 0xe) == 0)
+          ) && ((uVar1 & 0x1ff) == 0)) ||
+        (lVar6 = (ulonglong)uVar9 - 1,
+        ((uint)lVar6 & (uint)uVar8 & 0xfff) +
+        *(ushort *)((longlong)param_4 + 0xe) * uVar7 + iVar3 +
+        (uint)*(ushort *)((longlong)param_4 + 0xc) < 0x1001 && (uVar8 & (lVar6 << 0x34 | 7U)) == 0))
+       && (((*(ushort *)(param_4 + 2) == 0 && (*(short *)((longlong)param_4 + 0x12) == 0)) ||
+           (lVar6 = (ulonglong)uVar9 - 1,
+           uVar10 = *(ushort *)((longlong)param_4 + 0x12) * uVar7 + (uint)*(ushort *)(param_4 + 2),
+           ((uint)lVar6 & (uint)uVar5 & 0xfff) + uVar10 < 0x1001 &&
+           (uVar5 & (lVar6 << 0x34 | 7U)) == 0)))) {
+      uVar7 = HplextMapHypercallBuffers(param_2,uVar8,uVar5,(char)uVar7);
+      if ((short)uVar7 != 0) {
+        return uVar7 & 0xffff;
+      }
+      local_res20 = param_2;
+      uVar2 = HplextDispatchRepHypercall
+                        (param_3,param_4,param_2,0,in_stack_ffffffffffffff88,0,param_5);
+      plVar4 = param_4;
+LAB_1400073e3:
+      HplextCopyHypercallOutput(param_2,plVar4,local_res20,uVar10);
+      return (uint)uVar2;
+    }
+  }
+  return 4;
+}
+
+
+############ HplDispatchFastHypercall ############
+ADDR: 140007618 (Function)
+  XREF<- ? at 140053468
+  XREF<- VidExtHypercallHandleIntercept@140006ff0 at 140007160
+--- decompile ---
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+short HplDispatchFastHypercall
+                (int param_1,longlong *param_2,undefined8 *param_3,undefined8 *param_4,uint *param_5
+                )
+
+{
+  undefined8 *puVar1;
+  ushort uVar2;
+  longlong lVar3;
+  undefined8 uVar4;
+  short sVar5;
+  uint uVar6;
+  ulonglong uVar7;
+  ulonglong uVar8;
+  uint uVar9;
+  int iVar10;
+  ulonglong uVar11;
+  uint uVar12;
+  ulonglong uVar13;
+  uint uVar14;
+  uint uVar15;
+  uint uVar16;
+  ulonglong uVar17;
+  undefined1 auStackY_108 [32];
+  undefined8 in_stack_ffffffffffffff18;
+  undefined8 local_b8;
+  undefined8 local_b0;
+  undefined8 auStack_a8 [12];
+  ulonglong local_48;
+  
+  local_48 = __security_cookie ^ (ulonglong)auStackY_108;
+  memset(&local_b8,0,0x70);
+  *param_5 = 0;
+  if (((*(ushort *)((longlong)param_4 + 10) & 2) == 0) && (((ulonglong)param_3 & 0x3fe0000) != 0)) {
+    return 3;
+  }
+  uVar6 = (uint)((ulonglong)param_3 >> 0x20);
+  uVar9 = (uVar6 & 0xfff) * (uint)*(ushort *)((longlong)param_4 + 0xe) +
+          ((uint)((ulonglong)param_3 >> 0x11) & 0x1ff) * 8 +
+          (uint)*(ushort *)((longlong)param_4 + 0xc);
+  uVar15 = uVar9 + 7;
+  uVar14 = uVar15 >> 3;
+  uVar17 = ((ulonglong)uVar9 - (ulonglong)(uVar9 - 1 & 0xf)) + 0xf >> 3;
+  uVar9 = (uint)uVar17;
+  if (0xe < uVar9) {
+    return 3;
+  }
+  if ((param_1 == 3) && (2 < uVar14)) {
+    return 3;
+  }
+  if (param_1 == 0) {
+    uVar16 = 0;
+  }
+  else {
+    uVar16 = 0xe - uVar9;
+  }
+  if ((*(ushort *)((longlong)param_4 + 10) & 1) != 0) {
+    if (((ulonglong)param_3 & 0xfff00000000) == 0) {
+      return 3;
+    }
+    uVar12 = uVar6 >> 0x10 & 0xfff;
+    if ((uVar6 & 0xfff) <= uVar12) {
+      return 3;
+    }
+    uVar2 = *(ushort *)((longlong)param_4 + 0x12);
+    uVar6 = (uVar6 & 0xfff) * (uint)uVar2;
+    uVar13 = ((ulonglong)uVar6 - (ulonglong)(uVar6 - 1 & 7)) + 7 >> 3;
+    uVar6 = (uint)uVar13;
+    if (uVar16 < uVar6) {
+      return 3;
+    }
+    uVar8 = 0;
+    if ((uVar12 == 0) || (uVar2 == 0)) {
+      if (uVar15 >> 3 != 0) {
+        iVar10 = uVar14 - 1;
+        lVar3 = *(longlong *)(*param_2 + 0x880);
+        if (param_1 == 0) {
+          local_b8 = CONCAT44(*(undefined4 *)(lVar3 + 0x20),*(undefined4 *)(lVar3 + 0x10));
+          if (iVar10 != 0) {
+            local_b0 = CONCAT44(*(undefined4 *)(lVar3 + 0x40),*(undefined4 *)(lVar3 + 0x38));
+            goto LAB_140007823;
+          }
+        }
+        else {
+          local_b8 = *(undefined8 *)(lVar3 + 0x18);
+          if (iVar10 != 0) {
+            local_b0 = *(undefined8 *)(lVar3 + 0x48);
+LAB_140007823:
+            iVar10 = uVar14 - 2;
+          }
+        }
+        uVar15 = 0;
+        if (iVar10 != 0) {
+          uVar11 = (ulonglong)((iVar10 - 1U >> 1) + 1);
+          do {
+            uVar7 = (ulonglong)uVar15;
+            uVar15 = uVar15 + 1;
+            puVar1 = (undefined8 *)(lVar3 + 0xa0 + uVar7 * 0x10);
+            uVar4 = puVar1[1];
+            auStack_a8[uVar7 * 2] = *puVar1;
+            auStack_a8[uVar7 * 2 + 1] = uVar4;
+            uVar11 = uVar11 - 1;
+          } while (uVar11 != 0);
+        }
+      }
+    }
+    else {
+      uVar12 = uVar12 * uVar2;
+      uVar8 = (ulonglong)uVar12;
+      lVar3 = *(longlong *)(*param_2 + 0x880);
+      iVar10 = (int)((uVar8 - (uVar12 - 1 & 7)) + 7 >> 3) + -1 + uVar9;
+      if (param_1 == 0) {
+        local_b8 = CONCAT44(*(undefined4 *)(lVar3 + 0x20),*(undefined4 *)(lVar3 + 0x10));
+        if (iVar10 != 0) {
+          local_b0 = CONCAT44(*(undefined4 *)(lVar3 + 0x40),*(undefined4 *)(lVar3 + 0x38));
+          goto LAB_1400079cb;
+        }
+      }
+      else {
+        local_b8 = *(undefined8 *)(lVar3 + 0x18);
+        if (iVar10 != 0) {
+          local_b0 = *(undefined8 *)(lVar3 + 0x48);
+LAB_1400079cb:
+          iVar10 = iVar10 + -1;
+        }
+      }
+      uVar15 = 0;
+      if (iVar10 != 0) {
+        uVar11 = (ulonglong)((iVar10 - 1U >> 1) + 1);
+        do {
+          uVar7 = (ulonglong)uVar15;
+          uVar15 = uVar15 + 1;
+          puVar1 = (undefined8 *)(lVar3 + 0xa0 + uVar7 * 0x10);
+          uVar4 = puVar1[1];
+          auStack_a8[uVar7 * 2] = *puVar1;
+          auStack_a8[uVar7 * 2 + 1] = uVar4;
+          uVar11 = uVar11 - 1;
+        } while (uVar11 != 0);
+      }
+    }
+    if (uVar6 != 0) {
+      memset((void *)((longlong)&local_b8 + uVar8 + (uVar17 & 0xffffffff) * 8),0,
+             (uVar13 & 0xffffffff) * 8 - uVar8);
+    }
+    sVar5 = HplextDispatchRepHypercall
+                      (param_3,param_4,param_2,&local_b8,in_stack_ffffffffffffff18,
+                       &local_b8 + (uVar17 & 0xffffffff),param_5);
+    param_4 = param_3;
+    goto LAB_14000777a;
+  }
+  if (((ulonglong)param_3 & 0xfff00000000) != 0) {
+    return 3;
+  }
+  if (((ulonglong)param_3 >> 0x20 & 0xfff0000) != 0) {
+    return 3;
+  }
+  if (uVar15 >> 3 != 0) {
+    iVar10 = uVar14 - 1;
+    lVar3 = *(longlong *)(*param_2 + 0x880);
+    if (param_1 == 0) {
+      local_b8 = CONCAT44(*(undefined4 *)(lVar3 + 0x20),*(undefined4 *)(lVar3 + 0x10));
+      if (iVar10 != 0) {
+        local_b0 = CONCAT44(*(undefined4 *)(lVar3 + 0x40),*(undefined4 *)(lVar3 + 0x38));
+        goto LAB_1400078ea;
+      }
+    }
+    else {
+      local_b8 = *(undefined8 *)(lVar3 + 0x18);
+      if (iVar10 != 0) {
+        local_b0 = *(undefined8 *)(lVar3 + 0x48);
+LAB_1400078ea:
+        iVar10 = uVar14 - 2;
+      }
+    }
+    uVar15 = 0;
+    if (iVar10 != 0) {
+      uVar13 = (ulonglong)((iVar10 - 1U >> 1) + 1);
+      do {
+        uVar8 = (ulonglong)uVar15;
+        uVar15 = uVar15 + 1;
+        puVar1 = (undefined8 *)(lVar3 + 0xa0 + uVar8 * 0x10);
+        uVar4 = puVar1[1];
+        auStack_a8[uVar8 * 2] = *puVar1;
+        auStack_a8[uVar8 * 2 + 1] = uVar4;
+        uVar13 = uVar13 - 1;
+      } while (uVar13 != 0);
+    }
+  }
+  uVar2 = *(ushort *)(param_4 + 2);
+  if (uVar2 == 0) {
+    uVar6 = 0;
+  }
+  else {
+    uVar13 = ((ulonglong)uVar2 - (ulonglong)(uVar2 - 1 & 7)) + 7 >> 3;
+    uVar6 = (uint)uVar13;
+    if (uVar16 < uVar6) {
+      return 3;
+    }
+    memset(&local_b8 + (uVar17 & 0xffffffff),0,(uVar13 & 0xffffffff) << 3);
+  }
+  sVar5 = HplextDispatchSimpleHypercall
+                    (param_4,param_2,&local_b8,uVar16,&local_b8 + (uVar17 & 0xffffffff));
+LAB_14000777a:
+  if (uVar6 != 0) {
+    HplWriteFastOutput(param_4,&local_b8,uVar9,uVar6,param_2);
+  }
+  return sVar5;
+}
+
+
+############ HplextDispatchSimpleHypercall ############
+ADDR: 140060ba4 (Function)
+  XREF<- ? at 1400556dc
+  XREF<- HplDispatchSlowHypercall@140007240 at 140007561
+  XREF<- HplDispatchFastHypercall@140007618 at 140007740
+--- decompile ---
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+undefined2
+HplextDispatchSimpleHypercall
+          (undefined8 *param_1,undefined8 *param_2,undefined8 param_3,uint param_4,
+          undefined8 param_5)
+
+{
+  uint local_res20 [2];
+  
+  local_res20[0] = param_4 & 0xffff0000;
+  (*(code *)*param_1)(*param_2,*(undefined1 *)(param_2 + 1),param_3,param_5,local_res20);
+  return (undefined2)local_res20[0];
+}
+
+
+############ HplextDispatchRepHypercall ############
+ADDR: 1400b6b2c (Function)
+  XREF<- ? at 1400585ec
+  XREF<- HplDispatchSlowHypercall@140007240 at 1400073de
+  XREF<- HplDispatchFastHypercall@140007618 at 140007775
+--- decompile ---
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+short HplextDispatchRepHypercall
+                (undefined8 param_1,undefined8 *param_2,undefined8 *param_3,undefined8 param_4,
+                undefined8 param_5,undefined8 param_6,uint *param_7)
+
+{
+  uint uVar1;
+  uint uVar2;
+  int local_res8 [2];
+  
+  param_5._0_2_ = 0;
+  local_res8[0] = 0;
+  uVar1 = (uint)((ulonglong)param_1 >> 0x20) & 0xfff;
+  uVar2 = (ushort)((ulonglong)param_1 >> 0x30) & 0xfff;
+  (*(code *)*param_2)(*param_3,*(undefined1 *)(param_3 + 1),param_4,uVar1,uVar2,param_6,local_res8,
+                      &param_5);
+  uVar2 = local_res8[0] + uVar2;
+  if (((short)param_5 == 0) && (uVar2 < uVar1)) {
+    param_5._0_2_ = 0x78;
+  }
+  *param_7 = uVar2;
+  return (short)param_5;
+}
+
+
+############ VidXSchedulerpSchedulerNotification ############
+[NOT FOUND]
+
+############ VidInterceptDpcRoutine ############
+ADDR: 140010280 (Function)
+  XREF<- ? at 140053ccc
+  XREF<- ? at 1400cb080
+  XREF<- VidVppInitialize@1400bdf0c at 1400bdf9b
+--- decompile ---
+
+void VidInterceptDpcRoutine(undefined8 param_1,longlong param_2)
+
+{
+  KeSetEvent(param_2 + 0x160,0,0);
+  return;
+}
+
+
+############ VidExoVpInterceptIsrCallback ############
+ADDR: 14000f2e0 (Function)
+  XREF<- ? at 140053b7c
+  XREF<- ? at 1400cb068
+  XREF<- VidPartitionIoctlSetup@1400c4eac at 1400c6433
+  XREF<- VidPartitionIoctlSetup@1400c4eac at 1400c644b
+--- decompile ---
+
+void VidExoVpInterceptIsrCallback(longlong param_1,longlong param_2)
+
+{
+  uint uVar1;
+  char cVar2;
+  longlong lVar3;
+  
+  uVar1 = *(uint *)(param_2 + 0x10);
+  lVar3 = VidExoVppReference(param_1,uVar1);
+  if (lVar3 != 0) {
+    cVar2 = KeInsertQueueDpc(lVar3 + 8,0,0);
+    if (cVar2 == '\0') {
+      VidExoVppDereference(param_1,uVar1);
+    }
+  }
+  return;
+}
+
+
+############ VidSynicPortpIsr ############
+ADDR: 140008840 (Function)
+  XREF<- ? at 140053528
+  XREF<- ? at 1400cb018
+  XREF<- VidSynicPortInitialize@14006a22c at 14006a2e0
+--- decompile ---
+
+void VidSynicPortpIsr(longlong param_1,int param_2)
+
+{
+  if ((param_1 != 0) && (*(int *)(param_1 + 0x10) == param_2)) {
+    KeInsertQueueDpc((ulonglong)SystemReserved1[0x12]._4_4_ * 0x40 + *(longlong *)(param_1 + 8),0,0)
+    ;
+  }
+  return;
+}
+
+
+############ VidSynicPortpSignalEvents ############
+ADDR: 140008020 (Function)
+  XREF<- ? at 1400534a4
+  XREF<- ? at 1400cb014
+  XREF<- VidSynicPortInitialize@14006a22c at 14006a295
+--- decompile ---
+
+void VidSynicPortpSignalEvents(undefined8 param_1,longlong param_2)
+
+{
+  longlong *plVar1;
+  longlong lVar2;
+  int iVar3;
+  uint uVar4;
+  longlong local_res10;
+  
+  uVar4 = 0;
+  local_res10 = 0;
+  do {
+    iVar3 = WinHvGetNextQueuedPort(*(undefined4 *)(param_2 + 0x10));
+    if (iVar3 == 0) {
+      return;
+    }
+    local_res10 = 0;
+    WinHvLookupPortId(iVar3,&local_res10);
+    KeSetEvent(*(undefined8 *)(local_res10 + 0x10),0,0);
+    LOCK();
+    plVar1 = (longlong *)(local_res10 + 0x18);
+    lVar2 = *plVar1;
+    *plVar1 = *plVar1 + -1;
+    UNLOCK();
+    if (lVar2 == 1) {
+      KeSetEvent(*(undefined8 *)(local_res10 + 0x20),0);
+    }
+    uVar4 = uVar4 + 1;
+  } while (uVar4 < 0x400);
+  if (uVar4 == 0x400) {
+    KeInsertQueueDpc(param_1,0,0);
+  }
+  return;
+}
+
+
+############ VidExoVppInterceptDpcRoutine ############
+ADDR: 14000f400 (Function)
+  XREF<- ? at 140053ba0
+  XREF<- ? at 1400cb070
+  XREF<- VidExoVppCreate@1400c4bc8 at 1400c4cbb
+--- decompile ---
+
+void VidExoVppInterceptDpcRoutine(longlong param_1,longlong param_2)
+
+{
+  KeSetEvent(*(undefined8 *)(param_1 + 0x40),0,0);
+  VidExoVppDereference(param_2,*(uint *)(param_1 + -8));
+  return;
+}
+
+
+############ VidInsufficientMemoryDpcRoutine ############
+ADDR: 140010240 (Function)
+  XREF<- ? at 140053cc0
+  XREF<- ? at 1400cb07c
+  XREF<- VidPartitionInitialize@140009458 at 14000949c
+--- decompile ---
+
+void VidInsufficientMemoryDpcRoutine(undefined8 param_1,longlong param_2)
+
+{
+  IoQueueWorkItemEx(*(undefined8 *)(param_2 + 0x3eb8),VidInsufficientMemoryWorkerRoutine,1,param_2);
+  return;
+}
+
+
+############ VidTriggerpDpcRoutine ############
+ADDR: 140011480 (Function)
+  XREF<- ? at 140053df8
+  XREF<- ? at 1400cb088
+  XREF<- VidTriggerIoctlCreate@14006a674 at 14006a745
+--- decompile ---
+
+void VidTriggerpDpcRoutine(undefined8 param_1,undefined8 *param_2)
+
+{
+  char cVar1;
+  
+  ExAcquireSpinLockSharedAtDpcLevel(param_2 + 1);
+  cVar1 = *(char *)(param_2 + 0xc);
+  if (cVar1 == '\0') {
+    ExQueueDpcEventWait(param_2[2],1);
+    VidTriggerpActivateLocked(param_2);
+  }
+  ExReleaseSpinLockSharedFromDpcLevel(param_2 + 1);
+  if (cVar1 != '\0') {
+    ExReleaseRundownProtection(param_2 + 0xb);
+  }
+  return;
+}
+
+
+############ VidpDispatchInterfaceSignalDpc ############
+ADDR: 14000ed00 (Function)
+  XREF<- ? at 140053aec
+  XREF<- ? at 1400cb054
+  XREF<- VidDispatchInterfaceInitialize@14000aa40 at 14000ab12
+--- decompile ---
+
+void VidpDispatchInterfaceSignalDpc(undefined8 param_1,longlong param_2)
+
+{
+  VidpDispatchInterfaceSignalInternal(param_2);
+  return;
+}
+
+
+############ VidpMessageSlotEventSignalDpc ############
+ADDR: 140031450 (Function)
+  XREF<- ? at 140055118
+  XREF<- ? at 1400cb158
+  XREF<- VidMessageSlotInitialize@14005f868 at 14005f871
+--- decompile ---
+
+void VidpMessageSlotEventSignalDpc(undefined8 param_1,longlong param_2)
+
+{
+  LOCK();
+  *(uint *)(param_2 + 0x60) = *(uint *)(param_2 + 0x60) ^ 0x1800000;
+  UNLOCK();
+  KeSetEvent(param_2 + 0x40,0,0);
+  return;
+}
+
+
+############ VidRefCounterpDpc ############
+ADDR: 140023cf0 (Function)
+  XREF<- ? at 140054b90
+  XREF<- ? at 1400cb12c
+  XREF<- VidRefCounterInitialize@1400a8794 at 1400a87cc
+--- decompile ---
+
+void VidRefCounterpDpc(undefined8 param_1,longlong param_2,longlong param_3)
+
+{
+  VidThreadPoolWorkItemQueue
+            (*(longlong *)(param_2 + 0xb0),(longlong *)(param_2 + 0xb8),0x1400a3fa0,param_3);
+  return;
+}
+
+
+############ VsmmPhuStorepMirroringNotificationDpcRoutine ############
+ADDR: 140013610 (Function)
+  XREF<- ? at 1400540b0
+  XREF<- ? at 1400cb0a8
+  XREF<- VsmmPhuStorepHvPartitionMirrorPrep@140081e30 at 140081e71
+--- decompile ---
+
+void VsmmPhuStorepMirroringNotificationDpcRoutine
+               (undefined8 param_1,longlong *param_2,ushort param_3)
+
+{
+  uint uVar1;
+  longlong *plVar2;
+  undefined *puVar3;
+  undefined8 uVar4;
+  longlong **pplVar5;
+  longlong *local_res10 [3];
+  
+  uVar1 = 0;
+  local_res10[0] = (longlong *)0x0;
+  if (param_3 != 0) {
+    uVar1 = param_3 | 0xc0350000;
+  }
+  *(uint *)(param_2 + 0x61b) = uVar1;
+  pplVar5 = local_res10;
+  VidMessageBufferGet((longlong)param_2,0xd,0xffff,(longlong *)pplVar5);
+  plVar2 = local_res10[0];
+  VidMessageBufferPrep((longlong)local_res10[0],0,0);
+  *(int *)(plVar2[0xd] + 0x20) = (int)param_2[0x61b];
+  VidMessageBufferEnqueue(plVar2,(undefined4 *)0x0);
+  uVar4 = 0;
+  puVar3 = (undefined *)0x0;
+  KeSetEvent(param_2 + 0x618);
+  LOCK();
+  if (*(int *)((longlong)param_2 + 0x307c) == 2) {
+    *(int *)((longlong)param_2 + 0x307c) = 3;
+  }
+  UNLOCK();
+  VidDereferencePartition(param_2,puVar3,uVar4,pplVar5);
+  return;
+}
+
+
+############ VidpOpCtrlDrainedDpc ############
+ADDR: 140032590 (Function)
+  XREF<- ? at 14005522c
+  XREF<- ? at 1400cb168
+  XREF<- VidOpCtrlInitialize@1400a8940 at 1400a895b
+--- decompile ---
+
+void VidpOpCtrlDrainedDpc(undefined8 param_1,uint *param_2)
+
+{
+  LOCK();
+  *param_2 = *param_2 ^ 0x20000000;
+  UNLOCK();
+  KeSetEvent(param_2 + 2,0,0);
+  return;
+}
+
+
+############ VidMsrReturnCallbackProc ############
+ADDR: 14000de00 (Function)
+  XREF<- ? at 1400539fc
+  XREF<- ? at 1400cb044
+  XREF<- VidMsrAccessDeferCompletion@14000dd30 at 14000ddc5
+  XREF<- VidMsrAccessDeferCompletion@14000dd30 at 14000ddcc
+--- decompile ---
+
+undefined8 VidMsrReturnCallbackProc(longlong param_1,uint *param_2)
+
+{
+  uint *puVar1;
+  longlong lVar2;
+  
+  lVar2 = *(longlong *)(param_1 + 0x68);
+  if (-1 < *(int *)(lVar2 + 0x140)) {
+    if (*(char *)(param_1 + -0x76b) != '\x01') {
+      *(ulonglong *)(*(longlong *)(param_1 + 0xd0) + 8) = (ulonglong)*(uint *)(lVar2 + 0x148);
+      *(ulonglong *)(*(longlong *)(param_1 + 0xd0) + 0x18) = (ulonglong)*(uint *)(lVar2 + 0x14c);
+      puVar1 = (uint *)(*(longlong *)(param_1 + 0xd0) + 4);
+      *puVar1 = *puVar1 | 1;
+    }
+    VidInterceptAdvanceInstructionPointer(param_1 + -0x7b0);
+  }
+  VidCompleteInterceptReturnCallback(param_1,param_2);
+  return 0;
+}
+
+
+############ VidGenericInterceptReturnCallback ############
+ADDR: 140005030 (Function)
+  XREF<- ? at 140053264
+  XREF<- ? at 1400cb00c
+  XREF<- VidHandleRegisterIntercept@14006aba0 at 14006abed
+  XREF<- VidHandleRegisterIntercept@14006aba0 at 14006abf8
+  XREF<- VsmmHandleMemoryIntercept@140026220 at 140026781
+  XREF<- VsmmHandleMemoryIntercept@140026220 at 140026788
+  XREF<- VidApicEoiDeferCompletion@1400033a8 at 140003438
+  XREF<- VidApicEoiDeferCompletion@1400033a8 at 140003445
+  XREF<- VidHandleIoPortIntercept@140003480 at 1400035c8
+  XREF<- VidHandleIoPortIntercept@140003480 at 1400035db
+  XREF<- VidHandleTripleFaultIntercept@140011750 at 140011833
+  XREF<- VidHandleTripleFaultIntercept@140011750 at 14001183a
+--- decompile ---
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+undefined8 VidGenericInterceptReturnCallback(longlong param_1,uint *param_2)
+
+{
+  longlong *plVar1;
+  undefined4 *puVar2;
+  int iVar3;
+  undefined4 uVar4;
+  longlong lVar5;
+  longlong lVar6;
+  longlong lVar7;
+  undefined8 uVar8;
+  code *pcVar9;
+  undefined4 uVar10;
+  undefined4 uVar11;
+  undefined4 uVar12;
+  byte bVar13;
+  uint uVar14;
+  uint uVar15;
+  longlong lVar16;
+  uint uVar17;
+  ulonglong uVar18;
+  undefined1 *puVar19;
+  undefined1 *puVar20;
+  bool bVar21;
+  bool bVar22;
+  undefined1 auStack_98 [8];
+  undefined1 auStack_90 [72];
+  undefined8 local_48;
+  undefined8 local_40;
+  undefined8 uStack_38;
+  undefined4 local_30;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined8 local_20;
+  undefined4 local_18;
+  undefined4 local_14;
+  ulonglong local_10;
+  
+  puVar20 = auStack_98;
+  local_10 = __security_cookie ^ (ulonglong)auStack_98;
+  *(uint *)(param_1 + 0x28) = *(uint *)(param_1 + 0x28) & 0xfffffffe;
+  if ((*(uint *)(param_1 + 0x28) & 2) == 0) {
+    ExpInterlockedPushEntrySList(*(longlong *)(param_1 + 0x30) + 0x590);
+  }
+  if (param_2 != (uint *)0x0) {
+    VidHandlerRelease(*(longlong *)(param_1 + -0x7b0),param_2);
+  }
+  uStack_38 = *(undefined8 *)(param_1 + -0x7b0);
+  local_18 = *(undefined4 *)(param_1 + -0x5b0);
+  local_14 = 0;
+  local_40 = 0;
+  local_30 = *(undefined4 *)(param_1 + -0x5a8);
+  uStack_2c = *(undefined4 *)(param_1 + -0x5a4);
+  uStack_28 = *(undefined4 *)(param_1 + -0x5a0);
+  uStack_24 = *(undefined4 *)(param_1 + -0x59c);
+  local_20 = *(undefined8 *)(param_1 + -0x598);
+  LOCK();
+  uVar14 = *(uint *)(param_1 + -0x680);
+  bVar21 = uVar14 == 1;
+  if (bVar21) {
+    *(uint *)(param_1 + -0x680) = 0;
+    uVar14 = 1;
+  }
+  UNLOCK();
+  if (!bVar21) {
+    do {
+      bVar21 = false;
+      uVar17 = uVar14 & 0xfffffffe;
+      if ((uVar14 & 2) == 0) {
+        if ((uVar14 & 8) != 0) {
+          uVar17 = uVar14 & 0xfffffff6;
+          bVar21 = true;
+        }
+      }
+      else {
+        uVar17 = uVar17 | 4;
+      }
+      LOCK();
+      uVar15 = *(uint *)(param_1 + -0x680);
+      if (uVar14 == uVar15) {
+        *(uint *)(param_1 + -0x680) = uVar17;
+        uVar15 = uVar14;
+      }
+      UNLOCK();
+      bVar22 = uVar15 != uVar14;
+      uVar14 = uVar15;
+    } while (bVar22);
+    if (bVar21) {
+      *(undefined1 *)(param_1 + -0x66a) = 1;
+      if ((*(uint *)(VidDeviceExtension + 0x288) & 0x40) != 0) {
+        WinHvCancelVpDispatchLoop(*(undefined8 *)(*(longlong *)(param_1 + -0x7b0) + 0x288));
+      }
+      VidMessageSlotCancelWait(param_1 + -0x70);
+    }
+  }
+  puVar19 = auStack_98;
+  if ((*(uint *)(VidDeviceExtension + 0x288) & 0x40) == 0) {
+    uVar14 = *(uint *)(param_1 + -0x574);
+    uVar18 = (ulonglong)uVar14;
+    local_48 = 0;
+    *(uint *)(param_1 + -0x574) = uVar14 + 1;
+    if (0x3f < uVar14) {
+      pcVar9 = (code *)swi(0x2c);
+      (*pcVar9)();
+      puVar20 = auStack_90;
+    }
+    uVar4 = *(undefined4 *)(puVar20 + 0x50);
+    uVar10 = *(undefined4 *)(puVar20 + 0x54);
+    uVar11 = *(undefined4 *)(puVar20 + 0x58);
+    uVar12 = *(undefined4 *)(puVar20 + 0x5c);
+    *(undefined4 *)(param_1 + -0x570 + uVar18 * 4) = 1;
+    puVar2 = (undefined4 *)(param_1 + -0x7b0 + (uVar18 + 0x34) * 0x10);
+    *puVar2 = uVar4;
+    puVar2[1] = uVar10;
+    puVar2[2] = uVar11;
+    puVar2[3] = uVar12;
+    puVar19 = puVar20;
+  }
+  iVar3 = *(int *)(param_1 + -0x574);
+  *(undefined8 *)(puVar19 + 0x40) = 0;
+  *(undefined4 *)(param_1 + -0x574) = 0;
+  if (iVar3 != 0) {
+    lVar5 = *(longlong *)(param_1 + -0x7b0);
+    *(undefined1 **)(puVar19 + 0x30) = puVar19 + 0x40;
+    *(longlong *)(puVar19 + 0x28) = param_1 + -0x470;
+    uVar8 = *(undefined8 *)(lVar5 + 0x288);
+    *(longlong *)(puVar19 + 0x20) = param_1 + -0x570;
+    uVar4 = *(undefined4 *)(param_1 + -0x7a8);
+    *(undefined8 *)(puVar19 + -8) = 0x14000526a;
+    WinHvSetVpRegisters(uVar8,uVar4,0);
+  }
+  if ((*(uint *)(VidDeviceExtension + 0x288) & 0x40) != 0) {
+    *(undefined1 *)(*(longlong *)(param_1 + -0x630) + 0x20) = 1;
+  }
+  lVar5 = *(longlong *)(puVar19 + 0x60);
+  if ((*(uint *)(VidDeviceExtension + 0x288) & 0x40) != 0) {
+    *(undefined1 *)(param_1 + -0x669) = 0;
+    uVar14 = *(uint *)(param_1 + -0x10);
+    do {
+      LOCK();
+      uVar17 = *(uint *)(param_1 + -0x10);
+      bVar21 = uVar14 == uVar17;
+      if (bVar21) {
+        *(uint *)(param_1 + -0x10) = uVar14 | 0x40000000;
+        uVar17 = uVar14;
+      }
+      uVar14 = uVar17;
+      UNLOCK();
+    } while (!bVar21);
+    if ((uVar14 & 0x1c00000) == 0x400000) {
+      uVar14 = *(uint *)(param_1 + -0x10);
+      do {
+        LOCK();
+        uVar17 = *(uint *)(param_1 + -0x10);
+        bVar21 = uVar14 == uVar17;
+        if (bVar21) {
+          *(uint *)(param_1 + -0x10) = uVar14 | 0x800000;
+          uVar17 = uVar14;
+        }
+        uVar14 = uVar17;
+        UNLOCK();
+      } while (!bVar21);
+      if ((uVar14 >> 0x1d & 1) == 0) {
+        *(undefined8 *)(puVar19 + -8) = 0x140005299;
+        bVar13 = KeGetCurrentIrql();
+        if (bVar13 < 3) {
+          *(undefined8 *)(puVar19 + -8) = 0x140005354;
+          VidpMessageSlotEventSignalInternal(param_1 + -0x70,0);
+        }
+        else {
+          *(undefined8 *)(puVar19 + -8) = 0x1400052b6;
+          KeInsertQueueDpc(param_1 + -0x70,0,0);
+        }
+      }
+    }
+  }
+  *(undefined8 *)(puVar19 + -8) = 0x140005179;
+  lVar16 = KeQueryPerformanceCounter(puVar19 + 0x78);
+  iVar3 = *(int *)(puVar19 + 0x80);
+  *(longlong *)(puVar19 + 0x70) = lVar16;
+  lVar6 = *(longlong *)(puVar19 + 0x68);
+  lVar7 = *(longlong *)(puVar19 + 0x78);
+  LOCK();
+  plVar1 = (longlong *)(*(longlong *)(lVar5 + 0x5e8) + (ulonglong)(iVar3 * 2 + 0xd5) * 8);
+  *plVar1 = *plVar1 + 1;
+  UNLOCK();
+  LOCK();
+  plVar1 = (longlong *)(*(longlong *)(lVar5 + 0x5e8) + (ulonglong)(iVar3 * 2 + 0xd6) * 8);
+  *plVar1 = *plVar1 + ((lVar16 - lVar6) * 1000000) / lVar7;
+  UNLOCK();
+  *(undefined8 *)(puVar19 + -8) = 0x1400051d9;
+  return 0;
+}
+
+
+############ VidCompleteInterceptReturnCallback ############
+ADDR: 1400056b0 (Function)
+  XREF<- ? at 1400532f4
+  XREF<- VidCpuidInterceptReturnCallback@14000c3a0 at 14000c440
+  XREF<- VidMsrReturnCallbackProc@14000de00 at 14000de60
+  XREF<- VidExceptionInterceptReturnCallback@140011570 at 140011599
+--- decompile ---
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VidCompleteInterceptReturnCallback(longlong param_1,uint *param_2)
+
+{
+  longlong *plVar1;
+  undefined4 *puVar2;
+  int iVar3;
+  undefined4 uVar4;
+  longlong lVar5;
+  longlong lVar6;
+  longlong lVar7;
+  undefined8 uVar8;
+  code *pcVar9;
+  undefined4 uVar10;
+  undefined4 uVar11;
+  undefined4 uVar12;
+  byte bVar13;
+  uint uVar14;
+  uint uVar15;
+  longlong lVar16;
+  uint uVar17;
+  ulonglong uVar18;
+  undefined1 *puVar19;
+  undefined1 *puVar20;
+  bool bVar21;
+  bool bVar22;
+  undefined1 auStack_98 [8];
+  undefined1 auStack_90 [72];
+  undefined8 local_48;
+  undefined8 local_40;
+  undefined8 uStack_38;
+  undefined4 local_30;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined8 local_20;
+  undefined4 local_18;
+  undefined4 local_14;
+  ulonglong local_10;
+  
+  puVar20 = auStack_98;
+  local_10 = __security_cookie ^ (ulonglong)auStack_98;
+  *(uint *)(param_1 + 0x28) = *(uint *)(param_1 + 0x28) & 0xfffffffe;
+  if ((*(uint *)(param_1 + 0x28) & 2) == 0) {
+    ExpInterlockedPushEntrySList(*(longlong *)(param_1 + 0x30) + 0x590);
+  }
+  if (param_2 != (uint *)0x0) {
+    VidHandlerRelease(*(longlong *)(param_1 + -0x7b0),param_2);
+  }
+  uStack_38 = *(undefined8 *)(param_1 + -0x7b0);
+  local_18 = *(undefined4 *)(param_1 + -0x5b0);
+  local_14 = 0;
+  local_40 = 0;
+  local_30 = *(undefined4 *)(param_1 + -0x5a8);
+  uStack_2c = *(undefined4 *)(param_1 + -0x5a4);
+  uStack_28 = *(undefined4 *)(param_1 + -0x5a0);
+  uStack_24 = *(undefined4 *)(param_1 + -0x59c);
+  local_20 = *(undefined8 *)(param_1 + -0x598);
+  LOCK();
+  uVar14 = *(uint *)(param_1 + -0x680);
+  bVar21 = uVar14 == 1;
+  if (bVar21) {
+    *(uint *)(param_1 + -0x680) = 0;
+    uVar14 = 1;
+  }
+  UNLOCK();
+  if (!bVar21) {
+    do {
+      bVar21 = false;
+      uVar17 = uVar14 & 0xfffffffe;
+      if ((uVar14 & 2) == 0) {
+        if ((uVar14 & 8) != 0) {
+          uVar17 = uVar14 & 0xfffffff6;
+          bVar21 = true;
+        }
+      }
+      else {
+        uVar17 = uVar17 | 4;
+      }
+      LOCK();
+      uVar15 = *(uint *)(param_1 + -0x680);
+      if (uVar14 == uVar15) {
+        *(uint *)(param_1 + -0x680) = uVar17;
+        uVar15 = uVar14;
+      }
+      UNLOCK();
+      bVar22 = uVar15 != uVar14;
+      uVar14 = uVar15;
+    } while (bVar22);
+    if (bVar21) {
+      *(undefined1 *)(param_1 + -0x66a) = 1;
+      if ((*(uint *)(VidDeviceExtension + 0x288) & 0x40) != 0) {
+        WinHvCancelVpDispatchLoop(*(undefined8 *)(*(longlong *)(param_1 + -0x7b0) + 0x288));
+      }
+      VidMessageSlotCancelWait(param_1 + -0x70);
+    }
+  }
+  puVar19 = auStack_98;
+  if ((*(uint *)(VidDeviceExtension + 0x288) & 0x40) == 0) {
+    uVar14 = *(uint *)(param_1 + -0x574);
+    uVar18 = (ulonglong)uVar14;
+    local_48 = 0;
+    *(uint *)(param_1 + -0x574) = uVar14 + 1;
+    if (0x3f < uVar14) {
+      pcVar9 = (code *)swi(0x2c);
+      (*pcVar9)();
+      puVar20 = auStack_90;
+    }
+    uVar4 = *(undefined4 *)(puVar20 + 0x50);
+    uVar10 = *(undefined4 *)(puVar20 + 0x54);
+    uVar11 = *(undefined4 *)(puVar20 + 0x58);
+    uVar12 = *(undefined4 *)(puVar20 + 0x5c);
+    *(undefined4 *)(param_1 + -0x570 + uVar18 * 4) = 1;
+    puVar2 = (undefined4 *)(param_1 + -0x7b0 + (uVar18 + 0x34) * 0x10);
+    *puVar2 = uVar4;
+    puVar2[1] = uVar10;
+    puVar2[2] = uVar11;
+    puVar2[3] = uVar12;
+    puVar19 = puVar20;
+  }
+  iVar3 = *(int *)(param_1 + -0x574);
+  *(undefined8 *)(puVar19 + 0x40) = 0;
+  *(undefined4 *)(param_1 + -0x574) = 0;
+  if (iVar3 != 0) {
+    lVar5 = *(longlong *)(param_1 + -0x7b0);
+    *(undefined1 **)(puVar19 + 0x30) = puVar19 + 0x40;
+    *(longlong *)(puVar19 + 0x28) = param_1 + -0x470;
+    uVar8 = *(undefined8 *)(lVar5 + 0x288);
+    *(longlong *)(puVar19 + 0x20) = param_1 + -0x570;
+    uVar4 = *(undefined4 *)(param_1 + -0x7a8);
+    *(undefined8 *)(puVar19 + -8) = 0x1400058e8;
+    WinHvSetVpRegisters(uVar8,uVar4,0);
+  }
+  if ((*(uint *)(VidDeviceExtension + 0x288) & 0x40) != 0) {
+    *(undefined1 *)(*(longlong *)(param_1 + -0x630) + 0x20) = 1;
+  }
+  lVar5 = *(longlong *)(puVar19 + 0x60);
+  if ((*(uint *)(VidDeviceExtension + 0x288) & 0x40) != 0) {
+    *(undefined1 *)(param_1 + -0x669) = 0;
+    uVar14 = *(uint *)(param_1 + -0x10);
+    do {
+      LOCK();
+      uVar17 = *(uint *)(param_1 + -0x10);
+      bVar21 = uVar14 == uVar17;
+      if (bVar21) {
+        *(uint *)(param_1 + -0x10) = uVar14 | 0x40000000;
+        uVar17 = uVar14;
+      }
+      uVar14 = uVar17;
+      UNLOCK();
+    } while (!bVar21);
+    if ((uVar14 & 0x1c00000) == 0x400000) {
+      uVar14 = *(uint *)(param_1 + -0x10);
+      do {
+        LOCK();
+        uVar17 = *(uint *)(param_1 + -0x10);
+        bVar21 = uVar14 == uVar17;
+        if (bVar21) {
+          *(uint *)(param_1 + -0x10) = uVar14 | 0x800000;
+          uVar17 = uVar14;
+        }
+        uVar14 = uVar17;
+        UNLOCK();
+      } while (!bVar21);
+      if ((uVar14 >> 0x1d & 1) == 0) {
+        *(undefined8 *)(puVar19 + -8) = 0x140005917;
+        bVar13 = KeGetCurrentIrql();
+        if (bVar13 < 3) {
+          *(undefined8 *)(puVar19 + -8) = 0x1400059d2;
+          VidpMessageSlotEventSignalInternal(param_1 + -0x70,0);
+        }
+        else {
+          *(undefined8 *)(puVar19 + -8) = 0x140005934;
+          KeInsertQueueDpc(param_1 + -0x70,0,0);
+        }
+      }
+    }
+  }
+  *(undefined8 *)(puVar19 + -8) = 0x1400057f9;
+  lVar16 = KeQueryPerformanceCounter(puVar19 + 0x78);
+  iVar3 = *(int *)(puVar19 + 0x80);
+  *(longlong *)(puVar19 + 0x70) = lVar16;
+  lVar6 = *(longlong *)(puVar19 + 0x68);
+  lVar7 = *(longlong *)(puVar19 + 0x78);
+  LOCK();
+  plVar1 = (longlong *)(*(longlong *)(lVar5 + 0x5e8) + (ulonglong)(iVar3 * 2 + 0xd5) * 8);
+  *plVar1 = *plVar1 + 1;
+  UNLOCK();
+  LOCK();
+  plVar1 = (longlong *)(*(longlong *)(lVar5 + 0x5e8) + (ulonglong)(iVar3 * 2 + 0xd6) * 8);
+  *plVar1 = *plVar1 + ((lVar16 - lVar6) * 1000000) / lVar7;
+  UNLOCK();
+  *(undefined8 *)(puVar19 + -8) = 0x140005857;
+  return;
+}
+
+
+############ VidCpuidInterceptReturnCallback ############
+ADDR: 14000c3a0 (Function)
+  XREF<- ? at 140053834
+  XREF<- ? at 1400cb02c
+  XREF<- VidHandleCpuidIntercept@1400617f0 at 140061923
+  XREF<- VidHandleCpuidIntercept@1400617f0 at 14006192a
+--- decompile ---
+
+undefined8 VidCpuidInterceptReturnCallback(longlong param_1,uint *param_2)
+
+{
+  uint *puVar1;
+  longlong lVar2;
+  longlong lVar3;
+  undefined8 uVar4;
+  undefined8 uVar5;
+  undefined8 uVar6;
+  undefined8 uVar7;
+  
+  lVar3 = param_1 + -0x7b0;
+  lVar2 = *(longlong *)(param_1 + 0x68);
+  if (*(int *)(lVar2 + 0x140) < 0) {
+    uVar5 = *(undefined8 *)(param_1 + -0x728);
+    uVar6 = *(undefined8 *)(param_1 + -0x710);
+    uVar7 = *(undefined8 *)(param_1 + -0x720);
+    uVar4 = *(undefined8 *)(param_1 + -0x718);
+  }
+  else {
+    uVar5 = *(undefined8 *)(lVar2 + 0x148);
+    uVar6 = *(undefined8 *)(lVar2 + 0x150);
+    uVar7 = *(undefined8 *)(lVar2 + 0x160);
+    uVar4 = *(undefined8 *)(lVar2 + 0x158);
+  }
+  VidInterceptAdvanceInstructionPointer(lVar3);
+  *(undefined8 *)(*(longlong *)(lVar3 + 0x880) + 8) = uVar5;
+  *(undefined8 *)(*(longlong *)(lVar3 + 0x880) + 0x20) = uVar6;
+  *(undefined8 *)(*(longlong *)(lVar3 + 0x880) + 0x10) = uVar7;
+  *(undefined8 *)(*(longlong *)(lVar3 + 0x880) + 0x18) = uVar4;
+  puVar1 = (uint *)(*(longlong *)(lVar3 + 0x880) + 4);
+  *puVar1 = *puVar1 | 1;
+  VidCompleteInterceptReturnCallback(param_1,param_2);
+  return 0;
+}
+
+
+############ VidExceptionInterceptReturnCallback ############
+ADDR: 140011570 (Function)
+  XREF<- ? at 140053e10
+  XREF<- ? at 1400cb08c
+  XREF<- VidHandleExceptionIntercept@1400115b0 at 140011693
+  XREF<- VidHandleExceptionIntercept@1400115b0 at 1400116a2
+--- decompile ---
+
+undefined8 VidExceptionInterceptReturnCallback(longlong param_1,uint *param_2)
+
+{
+  if (*(char *)(*(longlong *)(param_1 + 0x68) + 0x148) != '\0') {
+    VidInterceptAdvanceInstructionPointer(param_1 + -0x7b0);
+  }
+  VidCompleteInterceptReturnCallback(param_1,param_2);
+  return 0;
+}
+
+
+############ VidMmioCallback ############
+ADDR: 140011870 (Function)
+  XREF<- ? at 140053e40
+  XREF<- ? at 1400cb09c
+  XREF<- VidMmioDeferCompletion@140011900 at 140011987
+  XREF<- VidMmioDeferCompletion@140011900 at 140011998
+--- decompile ---
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+undefined8 VidMmioCallback(longlong param_1,longlong *param_2,longlong param_3)
+
+{
+  uint uVar1;
+  undefined1 *puVar2;
+  undefined1 auStack_98 [32];
+  undefined1 local_78 [64];
+  ulonglong local_38;
+  
+  local_38 = __security_cookie ^ (ulonglong)auStack_98;
+  if (*(char *)((longlong)param_2 + 0x45) == '\x01') {
+    uVar1 = 0;
+    puVar2 = (undefined1 *)0x0;
+  }
+  else {
+    uVar1 = *(uint *)(param_2 + 0xe);
+    puVar2 = local_78;
+    memmove(local_78,(void *)(*(longlong *)(param_1 + 0x68) + 0x148),(ulonglong)uVar1);
+  }
+  VidMessageBufferFree(param_1);
+  VidCompleteInterceptWithData(param_2,uVar1,puVar2);
+  VidRefCounterDec((uint *)(param_3 + 8),'\0');
+  return 0;
+}
+
+
+############ VidPendedIoPortCallback ############
+ADDR: 14000df60 (Function)
+  XREF<- ? at 140053a14
+  XREF<- ? at 1400cb04c
+  XREF<- VidHandleIoPortIntercept@140003480 at 14000374e
+  XREF<- VidHandleIoPortIntercept@140003480 at 1400035db
+--- decompile ---
+
+undefined8 VidPendedIoPortCallback(longlong param_1,longlong *param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 *puVar2;
+  undefined4 local_res8 [2];
+  
+  uVar1 = 0;
+  local_res8[0] = 0;
+  if (*(char *)((longlong)param_2 + 0x45) == '\x01') {
+    puVar2 = (undefined4 *)0x0;
+  }
+  else {
+    puVar2 = local_res8;
+    uVar1 = 4;
+    local_res8[0] = *(undefined4 *)(*(longlong *)(param_1 + 0x68) + 0x148);
+  }
+  VidMessageBufferFree(param_1);
+  VidCompleteInterceptWithData(param_2,uVar1,puVar2);
+  return 0;
+}
+
+
+############ VidVppInterceptThreadRoutine ############
+ADDR: 14001e4d0 (Function)
+  XREF<- ? at 140054824
+  XREF<- ? at 1400cb0fc
+  XREF<- VidVppInterceptThreadSetup@1400ba348 at 1400ba3da
+  XREF<- VidVppInterceptThreadSetup@1400ba348 at 1400ba3e1
+--- decompile ---
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VidVppInterceptThreadRoutine(longlong *param_1)
+
+{
+  undefined1 auStack_58 [32];
+  undefined8 local_38;
+  undefined8 local_28;
+  ulonglong uStack_20;
+  ulonglong local_18;
+  
+  local_18 = __security_cookie ^ (ulonglong)auStack_58;
+  uStack_20 = (ulonglong)
+              *(ushort *)(*param_1 + ((ulonglong)*(byte *)((longlong)param_1 + 0xc) + 0x6b) * 0x10);
+  local_28 = *(undefined8 *)
+              (*param_1 + 0x6a8 + (ulonglong)*(byte *)((longlong)param_1 + 0xc) * 0x10);
+  KeSetSystemGroupAffinityThread(&local_28,0);
+  KeReenterRetpolinedCode();
+  while( true ) {
+    local_38 = 0;
+    KeWaitForSingleObject(param_1 + 0x2c,0,0,0);
+    if ((int)param_1[0x2f] != 0) break;
+    VidInterceptProcess(param_1,'\x01');
+    KeReenterRetpolinedCode();
+  }
+  if ((int)param_1[0x31] != 0) {
+    KeUnstackDetachProcess(param_1 + 0x32);
+    *(undefined4 *)(param_1 + 0x31) = 0;
+  }
+  PsTerminateSystemThread(0);
+  return;
+}
+
+
+############ VidXSchedulerVpThreadStartRoutine ############
+ADDR: 14002de70 (Function)
+  XREF<- ? at 140054ee4
+  XREF<- ? at 14004b6a4
+  XREF<- ? at 14004b6b8
+  XREF<- ? at 14004b6d4
+  XREF<- ? at 14004b6e4
+  XREF<- ? at 14004b700
+  XREF<- ? at 1400cb148
+  XREF<- VidVppInterceptThreadSetup@1400ba348 at 1400ba3d3
+--- decompile ---
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VidXSchedulerVpThreadStartRoutine(longlong *param_1)
+
+{
+  longlong *plVar1;
+  char cVar2;
+  longlong lVar3;
+  longlong *plVar4;
+  longlong *plVar5;
+  undefined8 uVar6;
+  void *pvVar7;
+  code *pcVar8;
+  undefined8 uVar9;
+  longlong lVar10;
+  undefined1 auVar11 [16];
+  byte bVar12;
+  uint uVar13;
+  int iVar14;
+  uint uVar15;
+  longlong lVar16;
+  longlong lVar17;
+  uint uVar18;
+  ulonglong uVar19;
+  ulonglong uVar20;
+  undefined1 *puVar21;
+  ulonglong uVar22;
+  bool bVar23;
+  bool bVar24;
+  undefined8 uStack_f0;
+  undefined1 auStack_e8 [32];
+  undefined8 local_c8 [4];
+  undefined4 local_a8;
+  undefined4 local_a4;
+  undefined8 local_a0;
+  undefined8 local_98 [2];
+  undefined8 local_88;
+  undefined8 uStack_80;
+  longlong local_78;
+  ulonglong uStack_70;
+  longlong local_68;
+  undefined4 local_60;
+  undefined4 uStack_5c;
+  longlong lStack_58;
+  longlong local_50;
+  int local_48;
+  undefined4 local_44;
+  longlong local_40;
+  undefined8 uStack_38;
+  ulonglong local_30;
+  
+  puVar21 = auStack_e8;
+  local_30 = __security_cookie ^ (ulonglong)auStack_e8;
+  lVar3 = *param_1;
+  local_a8 = 0;
+  local_a4 = 0;
+  local_78 = 0;
+  local_c8[0] = 0;
+  local_40 = 0;
+  uStack_38 = 0;
+  uStack_70 = (ulonglong)
+              *(ushort *)(lVar3 + ((ulonglong)*(byte *)((longlong)param_1 + 0xc) + 0x6b) * 0x10);
+  ZwQueryInformationThread(0xfffffffffffffffe,0x1e,&local_40,0x10);
+  lVar16 = KeQueryGroupAffinity(uStack_70 & 0xffff);
+  if (local_40 != lVar16) {
+    local_78 = lVar16;
+    KeSetSystemGroupAffinityThread(&local_78);
+  }
+  uVar20 = *(ulonglong *)(lVar3 + 0x6a8 + (ulonglong)*(byte *)((longlong)param_1 + 0xc) * 0x10);
+  uVar22 = 0;
+  if (uVar20 != 0) {
+    for (; (uVar20 >> uVar22 & 1) == 0; uVar22 = uVar22 + 1) {
+    }
+  }
+  local_a4 = (undefined4)uVar22;
+  uVar13 = RtlNumberOfSetBitsUlongPtr(uVar20);
+  auVar11._8_8_ = 0;
+  auVar11._0_8_ = (ulonglong)*(uint *)(param_1 + 1) + *(longlong *)(*param_1 + 0x288);
+  uVar19 = SUB168(auVar11 % ZEXT416(uVar13),0);
+  uVar13 = SUB164(auVar11 % ZEXT416(uVar13),0);
+  while (uVar13 != 0) {
+    uVar20 = uVar20 ^ 1L << (uVar22 & 0x3f);
+    uVar22 = 0;
+    if (uVar20 != 0) {
+      for (; (uVar20 >> uVar22 & 1) == 0; uVar22 = uVar22 + 1) {
+      }
+    }
+    local_a4 = (undefined4)uVar22;
+    uVar22 = uVar22 & 0xffffffff;
+    uVar13 = (int)uVar19 - 1;
+    uVar19 = (ulonglong)uVar13;
+  }
+  local_a8._0_3_ = CONCAT12((char)uVar22,(undefined2)uStack_70);
+  ZwSetInformationThread(0xfffffffffffffffe,0x21,&local_a8);
+  KeReenterRetpolinedCode();
+  local_c8[0] = 0;
+  KeWaitForSingleObject(param_1 + 0x2c,0,0,0);
+  iVar14 = (int)param_1[0x2f];
+  do {
+    if (iVar14 != 0) {
+      *(undefined8 *)(puVar21 + -8) = 0x14002e21f;
+      PsTerminateSystemThread(0);
+      *(undefined8 *)(puVar21 + -8) = 0x14002e230;
+      return;
+    }
+    plVar4 = (longlong *)param_1[0x30];
+    local_a0 = 0;
+    plVar5 = (longlong *)*plVar4;
+    lVar3 = plVar5[1];
+    uVar6 = *(undefined8 *)(*plVar5 + 0x288);
+    do {
+      while( true ) {
+        cVar2 = (char)plVar4[4];
+        if (cVar2 != '\0') {
+          *(undefined1 *)(plVar4 + 4) = 0;
+        }
+        bVar12 = cVar2 != '\0' | 2;
+        if ((*(uint *)(*plVar5 + 0x20) & 0x400) == 0) {
+          bVar12 = cVar2 != '\0';
+        }
+        *(undefined8 *)(puVar21 + -8) = 0x14002e01f;
+        WinHvRunVpDispatchLoop(uVar6,(int)lVar3,bVar12,&local_a0);
+        if ((int)local_a0 != 1) goto LAB_14002e1a8;
+        pvVar7 = (void *)plVar5[0x11b];
+        *(undefined8 *)(puVar21 + -8) = 0x14002e03d;
+        VidInterceptPreprocess((longlong)plVar5,pvVar7);
+        *(undefined1 *)((longlong)plVar5 + 0x147) = 1;
+        if ((int)plVar5[0x47] != 0) {
+          *(undefined8 *)(puVar21 + -8) = 0x14002e344;
+          lVar17 = KeQueryPerformanceCounter(plVar5 + 0x46);
+          plVar5[0x45] = lVar17;
+          lVar16 = plVar5[0x44];
+          *(undefined4 *)(plVar5 + 0x47) = 0;
+          lVar10 = plVar5[0x46];
+          LOCK();
+          plVar1 = (longlong *)(*(longlong *)(*plVar5 + 0x5e8) + 0x698);
+          *plVar1 = *plVar1 + 1;
+          UNLOCK();
+          LOCK();
+          plVar1 = (longlong *)(*(longlong *)(*plVar5 + 0x5e8) + 0x6a0);
+          *plVar1 = *plVar1 + ((lVar17 - lVar16) * 1000000) / lVar10;
+          UNLOCK();
+        }
+        pcVar8 = (code *)plVar5[0x2b];
+        *(undefined8 *)(puVar21 + -8) = 0x14002e060;
+        iVar14 = (*pcVar8)(plVar5);
+        if (iVar14 != 0) break;
+        local_68 = *plVar5;
+        local_50 = plVar5[0x43];
+        local_48 = (int)plVar5[0x40];
+        local_88 = 0;
+        uStack_80 = 0;
+        local_60 = (undefined4)plVar5[0x41];
+        uStack_5c = *(undefined4 *)((longlong)plVar5 + 0x20c);
+        lStack_58 = plVar5[0x42];
+        local_44 = 0;
+        LOCK();
+        uVar13 = *(uint *)(plVar5 + 0x26);
+        bVar23 = uVar13 == 1;
+        if (bVar23) {
+          *(uint *)(plVar5 + 0x26) = 0;
+          uVar13 = 1;
+        }
+        UNLOCK();
+        if (!bVar23) {
+          do {
+            bVar23 = false;
+            uVar18 = uVar13 & 0xfffffffe;
+            if ((uVar13 & 2) == 0) {
+              if ((uVar13 & 8) != 0) {
+                uVar18 = uVar13 & 0xfffffff6;
+                bVar23 = true;
+              }
+            }
+            else {
+              uVar18 = uVar18 | 4;
+            }
+            LOCK();
+            uVar15 = *(uint *)(plVar5 + 0x26);
+            if (uVar13 == uVar15) {
+              *(uint *)(plVar5 + 0x26) = uVar18;
+              uVar15 = uVar13;
+            }
+            UNLOCK();
+            bVar24 = uVar15 != uVar13;
+            uVar13 = uVar15;
+          } while (bVar24);
+          if (bVar23) {
+            *(undefined1 *)((longlong)plVar5 + 0x146) = 1;
+            if ((*(uint *)(VidDeviceExtension + 0x288) & 0x40) != 0) {
+              uVar9 = *(undefined8 *)(*plVar5 + 0x288);
+              *(undefined8 *)(puVar21 + -8) = 0x14002e3f6;
+              WinHvCancelVpDispatchLoop(uVar9);
+            }
+            *(undefined8 *)(puVar21 + -8) = 0x14002e407;
+            VidMessageSlotCancelWait((longlong)(plVar5 + 0xe8));
+          }
+        }
+        if ((*(uint *)(VidDeviceExtension + 0x288) & 0x40) == 0) {
+          uVar13 = *(uint *)((longlong)plVar5 + 0x23c);
+          uVar20 = (ulonglong)uVar13;
+          *(uint *)((longlong)plVar5 + 0x23c) = uVar13 + 1;
+          if (0x3f < uVar13) {
+            pcVar8 = (code *)swi(0x2c);
+            (*pcVar8)();
+            puVar21 = puVar21 + 8;
+          }
+          *(undefined4 *)((longlong)plVar5 + uVar20 * 4 + 0x240) = 1;
+          plVar1 = plVar5 + (uVar20 + 0x34) * 2;
+          *(undefined4 *)plVar1 = (undefined4)local_88;
+          *(undefined4 *)((longlong)plVar1 + 4) = local_88._4_4_;
+          *(undefined4 *)(plVar1 + 1) = (undefined4)uStack_80;
+          *(undefined4 *)((longlong)plVar1 + 0xc) = uStack_80._4_4_;
+        }
+        iVar14 = *(int *)((longlong)plVar5 + 0x23c);
+        local_98[0] = 0;
+        *(undefined4 *)((longlong)plVar5 + 0x23c) = 0;
+        if (iVar14 != 0) {
+          lVar16 = *plVar5;
+          *(undefined8 **)(puVar21 + 0x30) = local_98;
+          *(longlong **)(puVar21 + 0x28) = plVar5 + 0x68;
+          uVar9 = *(undefined8 *)(lVar16 + 0x288);
+          *(longlong **)(puVar21 + 0x20) = plVar5 + 0x48;
+          lVar16 = plVar5[1];
+          *(undefined8 *)(puVar21 + -8) = 0x14002e2ad;
+          WinHvSetVpRegisters(uVar9,(int)lVar16,0);
+        }
+        lVar16 = local_68;
+        if ((*(uint *)(VidDeviceExtension + 0x288) & 0x40) != 0) {
+          *(undefined1 *)(plVar5[0x30] + 0x20) = 1;
+        }
+        if ((*(uint *)(VidDeviceExtension + 0x288) & 0x40) != 0) {
+          *(undefined1 *)((longlong)plVar5 + 0x147) = 0;
+          uVar13 = *(uint *)(plVar5 + 0xf4);
+          do {
+            LOCK();
+            uVar18 = *(uint *)(plVar5 + 0xf4);
+            bVar23 = uVar13 == uVar18;
+            if (bVar23) {
+              *(uint *)(plVar5 + 0xf4) = uVar13 | 0x40000000;
+              uVar18 = uVar13;
+            }
+            uVar13 = uVar18;
+            UNLOCK();
+          } while (!bVar23);
+          if ((uVar13 & 0x1c00000) == 0x400000) {
+            uVar13 = *(uint *)(plVar5 + 0xf4);
+            do {
+              LOCK();
+              uVar18 = *(uint *)(plVar5 + 0xf4);
+              bVar23 = uVar13 == uVar18;
+              if (bVar23) {
+                *(uint *)(plVar5 + 0xf4) = uVar13 | 0x800000;
+                uVar18 = uVar13;
+              }
+              uVar13 = uVar18;
+              UNLOCK();
+            } while (!bVar23);
+            if ((uVar13 >> 0x1d & 1) == 0) {
+              *(undefined8 *)(puVar21 + -8) = 0x14002e2dc;
+              bVar12 = KeGetCurrentIrql();
+              if (bVar12 < 3) {
+                *(undefined8 *)(puVar21 + -8) = 0x14002e413;
+                VidpMessageSlotEventSignalInternal((longlong)(plVar5 + 0xe8),0);
+              }
+              else {
+                *(undefined8 *)(puVar21 + -8) = 0x14002e2f8;
+                KeInsertQueueDpc(plVar5 + 0xe8,0,0);
+              }
+            }
+          }
+        }
+        *(undefined8 *)(puVar21 + -8) = 0x14002e150;
+        lStack_58 = KeQueryPerformanceCounter(&local_50);
+        LOCK();
+        plVar1 = (longlong *)(*(longlong *)(lVar16 + 0x5e8) + (ulonglong)(local_48 * 2 + 0xd5) * 8);
+        *plVar1 = *plVar1 + 1;
+        UNLOCK();
+        LOCK();
+        plVar1 = (longlong *)(*(longlong *)(lVar16 + 0x5e8) + (ulonglong)(local_48 * 2 + 0xd6) * 8);
+        *plVar1 = *plVar1 + ((lStack_58 - CONCAT44(uStack_5c,local_60)) * 1000000) / local_50;
+        UNLOCK();
+      }
+    } while (iVar14 == 2);
+LAB_14002e1a8:
+    lVar3 = param_1[0x30];
+    *(undefined8 *)(puVar21 + -8) = 0x14002e1bf;
+    KeSetEvent(lVar3 + 8,0,1);
+    *(undefined8 *)(puVar21 + -8) = 0x14002e1cb;
+    KeReenterRetpolinedCode();
+    *(undefined8 *)(puVar21 + 0x20) = 0;
+    *(undefined8 *)(puVar21 + -8) = 0x14002e1eb;
+    KeWaitForSingleObject(param_1 + 0x2c,0,0,0);
+    iVar14 = (int)param_1[0x2f];
+  } while( true );
+}
+
+
+############ VidThreadPoolpThreadRoutine ############
+ADDR: 140034cb0 (Function)
+  XREF<- ? at 1400552ec
+  XREF<- ? at 1400cb174
+  XREF<- VidThreadPoolThreadAdd@1400c15a8 at 1400c160b
+--- decompile ---
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VidThreadPoolpThreadRoutine(longlong *param_1)
+
+{
+  longlong *plVar1;
+  longlong lVar2;
+  int iVar3;
+  longlong lVar4;
+  bool bVar5;
+  undefined1 auStack_98 [32];
+  undefined1 local_78;
+  undefined1 local_70;
+  undefined8 local_68;
+  undefined8 local_60;
+  undefined8 local_58;
+  undefined8 uStack_50;
+  undefined8 local_48;
+  undefined8 uStack_40;
+  undefined8 local_38;
+  undefined8 uStack_30;
+  longlong *local_28;
+  longlong *local_20;
+  longlong *local_18;
+  ulonglong local_10;
+  
+  local_10 = __security_cookie ^ (ulonglong)auStack_98;
+  plVar1 = (longlong *)*param_1;
+  local_58 = 0;
+  uStack_50 = 0;
+  local_48 = 0;
+  uStack_40 = 0;
+  local_38 = 0;
+  uStack_30 = 0;
+  lVar2 = *plVar1;
+  lVar4 = PsGetCurrentProcess();
+  bVar5 = lVar4 != *(longlong *)(lVar2 + 0x37c0);
+  if (bVar5) {
+    KeStackAttachProcess(*(undefined8 *)(lVar2 + 0x3780),&local_58);
+  }
+  local_28 = plVar1 + 1;
+  local_20 = plVar1 + 4;
+  local_18 = param_1 + 2;
+  while( true ) {
+    while( true ) {
+      local_60 = 0;
+      local_68 = 0;
+      local_70 = 0;
+      local_78 = 0;
+      iVar3 = KeWaitForMultipleObjects(3,&local_28,1);
+      if (iVar3 != 0) break;
+      VidThreadPoolpProcessQueue((longlong)plVar1);
+    }
+    if (iVar3 != 1) break;
+    if (bVar5) {
+      KeUnstackDetachProcess(&local_58);
+      bVar5 = false;
+    }
+    else if (*(longlong *)(lVar2 + 0x37c0) == 0) {
+      KeStackAttachProcess(*(undefined8 *)(lVar2 + 0x3780),&local_58);
+      bVar5 = true;
+    }
+    VidOpCtrlUnblock((uint *)(plVar1 + 0x11));
+    *(undefined1 *)(plVar1 + 7) = 0;
+    ExUnblockOnAddressPushLockEx(plVar1 + 8,0);
+  }
+  if (bVar5) {
+    KeUnstackDetachProcess(&local_58);
+  }
+  PsTerminateSystemThread(0);
+  return;
+}
+
+
+############ VidParallelpWorkerThreadRoutine ############
+ADDR: 1400c0a70 (Function)
+  XREF<- ? at 140058b2c
+  XREF<- ? at 1400cb374
+  XREF<- VidParallelRunWorkerSynchronously@140060368 at 140060379
+  XREF<- VsmmAdjustGpaSpaceForMemoryBlockRange@1400a9080 at 1400a9453
+  XREF<- VidParallelStartWorkers@14005f980 at 14005f9c1
+  XREF<- VidParallelStartWorkers@14005f980 at 14005f9d2
+--- decompile ---
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+undefined8 VidParallelpWorkerThreadRoutine(longlong *param_1)
+
+{
+  longlong lVar1;
+  undefined4 uVar2;
+  
+  lVar1 = *param_1;
+  uVar2 = (**(code **)(lVar1 + 0x18))
+                    ((ulonglong)*(uint *)(param_1 + 1) * *(longlong *)(lVar1 + 0x20) +
+                     *(longlong *)(lVar1 + 0x28));
+  *(undefined4 *)(param_1 + 3) = uVar2;
+  return 0;
+}
+
+
+############ VsmmDmSlpVpInitialize ############
+ADDR: 14001494c (Function)
+  XREF<- ? at 1400541f4
+  XREF<- VsmmDmSlpIoctlEnable@14009f378 at 14009f693
+--- decompile ---
+
+undefined8 VsmmDmSlpVpInitialize(longlong param_1)
+
+{
+  longlong lVar1;
+  undefined8 uVar2;
+  
+  uVar2 = 0;
+  if (*(longlong *)(param_1 + 0x860) == 0) {
+    lVar1 = ExAllocatePool2(0x40,0x250,0x6d4d6456);
+    *(longlong *)(param_1 + 0x860) = lVar1;
+    if (lVar1 == 0) {
+      uVar2 = 0xc000009a;
+    }
+  }
+  return uVar2;
+}
+
+
+############ VidVpIoctlStart ############
+ADDR: 14006af3c (Function)
+  XREF<- ? at 140055fc4
+  XREF<- VidIoControlPartition@140033670 at 14003468c
+--- decompile ---
+
+ulonglong VidVpIoctlStart(longlong param_1,uint param_2,undefined8 param_3,uint param_4)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  uint uVar3;
+  ulonglong uVar4;
+  ulonglong uVar5;
+  longlong local_28 [2];
+  
+  local_28[0] = 0;
+  if ((((undefined **)WPP_GLOBAL_Control != &WPP_GLOBAL_Control) &&
+      ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 2) != 0)) && (3 < (byte)WPP_GLOBAL_Control[0x29])) {
+    WPP_SF_qd(*(undefined8 *)(WPP_GLOBAL_Control + 0x18),10,param_3,param_1);
+  }
+  if (((param_4 & 0x100) == 0) || ((char)param_4 == '\x02')) {
+    VidObjectLockAcquireExclusive(param_1);
+    uVar4 = VidVpLookup(param_1,param_2,local_28);
+    lVar2 = local_28[0];
+    uVar5 = uVar4 & 0xffffffff;
+    if ((int)uVar4 < 0) {
+      VidTraceErrorStatusInternal0
+                ("VidVpIoctlStart","onecore\\vm\\vid\\sys\\driver\\vidvpioctl.c",0x69,(int)uVar4);
+    }
+    else if ((param_4 & 0x100) == 0) {
+      lVar1 = local_28[0] + 0x138;
+      VidLockAcquireExclusive(lVar1);
+      if (*(int *)(lVar2 + 0x140) == 0) {
+        *(undefined4 *)(lVar2 + 0x140) = 1;
+        *(byte *)(lVar2 + 0x144) = *(byte *)(lVar2 + 0x144) & 0xfb | 2;
+        VidMessageSlotCancelWait(lVar2 + 0x740);
+        uVar5 = 0;
+      }
+      else {
+        uVar5 = 0xc000000d;
+      }
+      VidLockRelease(lVar1);
+      if ((int)uVar5 < 0) {
+        VidTraceErrorStatusInternal0
+                  ("VidVpIoctlStart","onecore\\vm\\vid\\sys\\driver\\vidvpioctl.c",0x72,(int)uVar5);
+      }
+    }
+    else {
+      uVar3 = WinHvStartVirtualProcessor
+                        (*(undefined8 *)(param_1 + 0x288),param_2,(char)param_4,param_3);
+      uVar5 = (ulonglong)uVar3;
+      if ((int)uVar3 < 0) {
+        VidTraceErrorStatusInternal0
+                  ("VidVpIoctlStart","onecore\\vm\\vid\\sys\\driver\\vidvpioctl.c",0x7f,uVar3);
+      }
+    }
+    VidObjectLockRelease(param_1);
+  }
+  else {
+    uVar5 = 0xc000000d;
+    VidTraceErrorStatusInternal0
+              ("VidVpIoctlStart","onecore\\vm\\vid\\sys\\driver\\vidvpioctl.c",0x5c,0xc000000d);
+  }
+  return uVar5;
+}
+
+
+############ VidExoVpIoctlCreate ############
+ADDR: 1400641f8 (Function)
+  XREF<- ? at 1400559e8
+  XREF<- VidExoIoControlPartition@1400304b8 at 140030886
+--- decompile ---
+
+int VidExoVpIoctlCreate(longlong param_1,uint param_2,byte param_3,undefined4 *param_4,
+                       undefined8 param_5)
+
+{
+  bool bVar1;
+  int iVar2;
+  undefined8 uVar3;
+  int *piVar4;
+  ulonglong uVar5;
+  uint uVar6;
+  uint uVar7;
+  int *piVar8;
+  int *piVar9;
+  char local_58;
+  longlong local_50;
+  longlong local_48 [2];
+  
+  piVar9 = (int *)0x0;
+  bVar1 = false;
+  local_58 = '\0';
+  piVar8 = (int *)0x0;
+  uVar6 = 0;
+  if (param_2 < 0x800) {
+    local_50 = 0;
+    iVar2 = ObReferenceObjectByHandle
+                      (param_5,2,*(undefined8 *)ExEventObjectType_exref,1,&local_50,0);
+    local_48[0] = local_50;
+    if (iVar2 < 0) {
+      VidTraceErrorInternal0
+                ("VidExoVpIoctlCreate","onecore\\vm\\vid\\sys\\driver\\videxovp.c",0x1d5);
+      piVar8 = piVar9;
+      uVar6 = 0;
+    }
+    else {
+      VidObjectLockAcquireExclusive(param_1);
+      bVar1 = true;
+      if (param_2 < *(uint *)(param_1 + 0x3e08)) {
+        VidObjectLockRelease(param_1);
+        VidObjectLockAcquireShared(param_1);
+        uVar6 = 0;
+      }
+      else {
+        uVar7 = *(uint *)(param_1 + 0x3e08) >> 6;
+        piVar8 = (int *)(ulonglong)uVar7;
+        uVar6 = param_2 >> 6;
+        piVar4 = piVar8;
+        while (uVar7 <= uVar6) {
+          uVar3 = ExAllocatePool2(0x40,0x400,0x72446456);
+          *(undefined8 *)(*(longlong *)(param_1 + 0x3e00) + (longlong)piVar4 * 8) = uVar3;
+          if (*(longlong *)(*(longlong *)(param_1 + 0x3e00) + (longlong)piVar4 * 8) == 0) {
+            VidTraceErrorInternal0
+                      ("VidExoVpIoctlCreate","onecore\\vm\\vid\\sys\\driver\\videxovp.c",499);
+            iVar2 = -0x3fffff66;
+            goto LAB_140064468;
+          }
+          uVar7 = uVar7 + 1;
+          piVar4 = (int *)(ulonglong)uVar7;
+        }
+      }
+      piVar9 = (int *)((ulonglong)(param_2 & 0x3f) * 0x10 +
+                      *(longlong *)(*(longlong *)(param_1 + 0x3e00) + (ulonglong)(param_2 >> 6) * 8)
+                      );
+      LOCK();
+      iVar2 = *piVar9;
+      if (iVar2 == 0) {
+        *piVar9 = 1;
+      }
+      UNLOCK();
+      if (iVar2 == 0) {
+        local_58 = '\x01';
+        uVar7 = param_3 | 0x80000000;
+        if ((*(byte *)(param_1 + 0x10) & 0x80) != 0) {
+          uVar7 = (uint)param_3;
+        }
+        uVar5 = VidExoVppCreate(param_1,param_2,uVar7,param_4,local_48,(undefined8 *)(piVar9 + 2));
+        iVar2 = (int)uVar5;
+        if (iVar2 < 0) {
+          VidTraceErrorInternal0
+                    ("VidExoVpIoctlCreate","onecore\\vm\\vid\\sys\\driver\\videxovp.c",0x220);
+        }
+        else {
+          *piVar9 = 2;
+          if (*(uint *)(param_1 + 0x3e08) <= param_2) {
+            *(uint *)(param_1 + 0x3e08) =
+                 ((uVar6 - (int)piVar8) + 1) * 0x40 + *(uint *)(param_1 + 0x3e08);
+          }
+          local_58 = '\0';
+          iVar2 = 0;
+        }
+      }
+      else {
+        VidTraceErrorInternal0
+                  ("VidExoVpIoctlCreate","onecore\\vm\\vid\\sys\\driver\\videxovp.c",0x20a);
+        iVar2 = -0x3ffff8f8;
+      }
+    }
+LAB_140064468:
+    if (local_48[0] != 0) {
+      ObfDereferenceObject();
+    }
+  }
+  else {
+    VidTraceErrorInternal0("VidExoVpIoctlCreate","onecore\\vm\\vid\\sys\\driver\\videxovp.c",0x1c4);
+    iVar2 = -0x3ffffff3;
+    piVar8 = piVar9;
+  }
+  uVar5 = Feature_1872131385__private_IsEnabledDeviceUsageNoInline();
+  if (((int)uVar5 != 0) && (local_58 != '\0')) {
+    *piVar9 = 0;
+    local_58 = '\0';
+  }
+  if (bVar1) {
+    if ((iVar2 < 0) && (*(uint *)(param_1 + 0x3e08) <= param_2)) {
+      uVar7 = (uint)piVar8;
+      while (uVar7 <= uVar6) {
+        if (*(longlong *)(*(longlong *)(param_1 + 0x3e00) + (longlong)piVar8 * 8) != 0) {
+          ExFreePoolWithTag();
+          *(undefined8 *)(*(longlong *)(param_1 + 0x3e00) + (longlong)piVar8 * 8) = 0;
+        }
+        uVar7 = (int)piVar8 + 1;
+        piVar8 = (int *)(ulonglong)uVar7;
+      }
+    }
+    VidObjectLockRelease(param_1);
+  }
+  uVar5 = Feature_1872131385__private_IsEnabledDeviceUsageNoInline();
+  if (((int)uVar5 == 0) && (local_58 != (char)uVar5)) {
+    *piVar9 = 0;
+  }
+  if (iVar2 < 0) {
+    VidTraceErrorStatusPartitionInternal0
+              ("VidExoVpIoctlCreate","onecore\\vm\\vid\\sys\\driver\\videxovp.c",0x26a,iVar2,
+               param_1 + 0x290);
+  }
+  return iVar2;
+}
+
+
+############ VsmmSvcPartitionSetup ############
+ADDR: 140095600 (Function)
+  XREF<- ? at 1400573c8
+  XREF<- VidPartitionIoctlSetup@1400c4eac at 1400c70d6
+--- decompile ---
+
+int VsmmSvcPartitionSetup(longlong param_1)
+
+{
+  int iVar1;
+  undefined8 local_38;
+  undefined8 local_30;
+  undefined8 uStack_28;
+  undefined8 local_20;
+  undefined8 uStack_18;
+  
+  if (*(char *)(VidDeviceExtension + 0x738) == '\0') {
+    iVar1 = -0x3fffff45;
+  }
+  else {
+    local_38 = *(undefined8 *)(param_1 + 0x288);
+    local_30 = 0;
+    uStack_28 = 0;
+    local_20 = 0;
+    uStack_18 = 0;
+    iVar1 = VsmmSvcpExecuteFastSimpleCall(3,&local_38,0x28,(void *)0x0,0);
+    if (-1 < iVar1) {
+      *(undefined1 *)(param_1 + 0x3138) = 1;
+      return 0;
+    }
+    VidTraceErrorInternal0("VsmmSvcPartitionSetup","onecore\\vm\\vid\\sys\\vsmm\\vsmmsvc.c",0x1ea);
+  }
+  VsmmSvcPartitionTeardown(param_1);
+  VidTraceErrorStatusPartitionInternal0
+            ("VsmmSvcPartitionSetup","onecore\\vm\\vid\\sys\\vsmm\\vsmmsvc.c",0x1f8,iVar1,
+             param_1 + 0x290);
+  return iVar1;
+}
+
+
+############ VsmmSvcImportVpState ############
+ADDR: 140095188 (Function)
+  XREF<- ? at 140057398
+  XREF<- VidVpIoctlStateSet@1400b996c at 1400b9cad
+--- decompile ---
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+undefined8
+VsmmSvcImportVpState
+          (longlong param_1,int param_2,byte param_3,undefined4 *param_4,undefined8 *param_5,
+          uint param_6)
+
+{
+  undefined4 uVar1;
+  undefined8 uVar2;
+  uint uVar3;
+  undefined8 uVar4;
+  undefined8 *puVar5;
+  undefined8 *puVar6;
+  byte bVar7;
+  ulonglong uVar8;
+  undefined8 *puVar9;
+  ulonglong uVar10;
+  undefined4 *puVar11;
+  undefined1 auStackY_4b8 [32];
+  undefined8 in_stack_fffffffffffffb88;
+  undefined8 in_stack_fffffffffffffb90;
+  longlong local_458 [2];
+  undefined8 local_448;
+  longlong lStack_440;
+  undefined8 local_438 [128];
+  ulonglong local_38;
+  
+  local_38 = __security_cookie ^ (ulonglong)auStackY_4b8;
+  local_458[0] = 0;
+  if (param_2 == 0) {
+    if ((param_3 & 0x10) == 0) {
+      bVar7 = 0;
+    }
+    else {
+      bVar7 = param_3 & 0xf;
+    }
+    uVar8 = 0x20;
+    puVar11 = param_4;
+    for (; param_6 != 0; param_6 = param_6 - (int)local_458[0]) {
+      uVar3 = param_6;
+      if ((uint)uVar8 <= param_6) {
+        uVar3 = (uint)uVar8;
+      }
+      uVar8 = (ulonglong)uVar3;
+      if (uVar3 != 0) {
+        puVar5 = local_438 + 2;
+        puVar6 = local_438;
+        uVar10 = (ulonglong)uVar3;
+        puVar9 = param_5;
+        param_4 = puVar11;
+        do {
+          uVar1 = *param_4;
+          *puVar6 = 0;
+          puVar6[1] = 0;
+          param_4 = param_4 + 1;
+          puVar6[2] = 0;
+          puVar6[3] = 0;
+          puVar6 = puVar6 + 4;
+          uVar4 = *puVar9;
+          uVar2 = puVar9[1];
+          puVar9 = puVar9 + 2;
+          *puVar5 = uVar4;
+          puVar5[1] = uVar2;
+          *(undefined4 *)(puVar5 + -2) = uVar1;
+          puVar5 = puVar5 + 4;
+          uVar10 = uVar10 - 1;
+        } while (uVar10 != 0);
+      }
+      local_448 = *(undefined8 *)(param_1 + 0x288);
+      lStack_440 = (ulonglong)bVar7 << 0x20;
+      uVar4 = VsmmSvcpExecuteRepListCall
+                        (6,uVar8,&local_448,param_4,(longlong *)0x0,0,local_438,0x20,
+                         in_stack_fffffffffffffb88,in_stack_fffffffffffffb90,local_458);
+      if ((int)uVar4 < 0) {
+        return uVar4;
+      }
+      param_5 = param_5 + local_458[0] * 2;
+      puVar11 = puVar11 + local_458[0];
+    }
+    uVar4 = 0;
+  }
+  else {
+    uVar4 = 0xc0000022;
+  }
+  return uVar4;
+}
+
+
+############ VsmmSvcpExecuteFastSimpleCall ############
+ADDR: 14001dc54 (Function)
+  XREF<- ? at 140054764
+  XREF<- VsmmSvcCompleteIntercept@14006066c at 1400606a0
+  XREF<- VsmmIoSpaceDeflateRange@1400a1d58 at 1400a1dba
+  XREF<- VsmmSvcPartitionGetLuid@140095548 at 14009559f
+  XREF<- VsmmSvcpCallChangePartitionState@1400959a8 at 140095a3f
+  XREF<- VsmmSvcpCallDeletePartition@140095a68 at 140095a86
+  XREF<- VsmmIoSpaceInflateRange@1400a1e6c at 1400a1fac
+  XREF<- VsmmSvcPartitionSetup@140095600 at 140095652
+  XREF<- VsmmSvcpCallQueryPresence@1400202c0 at 1400202e1
+--- decompile ---
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+undefined4
+VsmmSvcpExecuteFastSimpleCall(byte param_1,void *param_2,uint param_3,void *param_4,uint param_5)
+
+{
+  undefined4 uVar1;
+  undefined1 auStack_a8 [32];
+  ulonglong local_88 [2];
+  undefined1 local_78 [80];
+  ulonglong local_28;
+  
+  local_28 = __security_cookie ^ (ulonglong)auStack_a8;
+  memset(local_78,0,0x50);
+  local_88[1] = 0;
+  local_88[0] = (ulonglong)param_1 | 0x100;
+  if (param_2 != (void *)0x0) {
+    memmove(local_78,param_2,(ulonglong)param_3);
+  }
+  uVar1 = (**(code **)(DAT_140052688 + 0x78))(local_88);
+  if (param_4 != (void *)0x0) {
+    memmove(param_4,local_78,(ulonglong)param_5);
+  }
+  return uVar1;
+}
+
+
+############ VsmmTerminateGuestPartition ############
+ADDR: 14009b6a0 (Function)
+  XREF<- ? at 1400576a4
+  XREF<- VsmmWheapMemoryErrorNotificationHandler@140091628 at 140091e60
+  XREF<- VsmmWheapHandlePMemArsError@140090ce4 at 140090eef
+--- decompile ---
+
+ulonglong VsmmTerminateGuestPartition
+                    (longlong param_1,undefined8 param_2,undefined8 param_3,undefined8 param_4)
+
+{
+  longlong *plVar1;
+  uint uVar2;
+  ulonglong uVar3;
+  longlong *plVar4;
+  ulonglong uVar5;
+  longlong *local_res18 [2];
+  
+  local_res18[0] = (longlong *)0x0;
+  uVar3 = VidMessageBufferGet(param_1,10,0xffff,(longlong *)local_res18);
+  plVar1 = local_res18[0];
+  uVar5 = uVar3 & 0xffffffff;
+  if (-1 < (int)uVar3) {
+    plVar4 = local_res18[0];
+    VidMessageBufferPrep((longlong)local_res18[0],0,0);
+    *(undefined8 *)(plVar1[0xd] + 0x20) = param_4;
+    *(undefined8 *)(plVar1[0xd] + 0x28) = 0;
+    *(undefined8 *)(plVar1[0xd] + 0x30) = 0xffffffffffffffff;
+    *(undefined8 *)(plVar1[0xd] + 0x38) = 0;
+    uVar2 = VidMessageBufferEnqueueAndWait(plVar4,0);
+    uVar5 = (ulonglong)uVar2;
+    VidMessageBufferFree((longlong)plVar1);
+  }
+  return uVar5;
+}
+
+
+############ VidSuspendApply ############
+ADDR: 140069e6c (Function)
+  XREF<- ? at 140055ec8
+  XREF<- VidIoControlPartition@140033670 at 140034857
+--- decompile ---
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+int VidSuspendApply(longlong param_1,uint param_2)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  ulonglong uVar3;
+  uint uVar4;
+  bool bVar5;
+  undefined1 auStackY_f8 [32];
+  undefined4 local_c8;
+  int local_c4;
+  uint local_c0 [2];
+  undefined8 local_b8 [4];
+  longlong local_98 [2];
+  longlong local_88 [2];
+  undefined4 *local_78;
+  undefined4 local_70;
+  undefined4 local_6c;
+  int *local_68;
+  undefined4 local_60;
+  undefined4 local_5c;
+  longlong local_58;
+  undefined4 local_50;
+  undefined4 local_4c;
+  uint *local_48;
+  undefined4 local_40;
+  undefined4 local_3c;
+  ulonglong local_38;
+  
+  local_38 = __security_cookie ^ (ulonglong)auStackY_f8;
+  if ((param_2 < 8) && (uVar4 = param_2 & 7, uVar4 - 1 < 3)) {
+    uVar2 = VidVpGlobalSuspendBegin(param_1);
+    if ((char)uVar2 == '\0') {
+      iVar1 = -0x3ffffff3;
+      VidTraceErrorInternal0("VidSuspendApply","onecore\\vm\\vid\\sys\\driver\\vidsuspend.c",0x6f);
+    }
+    else {
+      bVar5 = true;
+      VidOpCtrlExBlockAndDrain((uint *)(param_1 + 0x3858));
+      VidOpCtrlExUnblock((uint *)(param_1 + 0x3858));
+      VidObjectLockAcquireShared(param_1);
+      VidObjectLockAcquireExclusive(param_1 + 0xcc8);
+      if (((*(char *)(param_1 + 0x3828) == '\0') || (*(longlong *)(param_1 + 0x37d0) == 0)) ||
+         (*(int *)(param_1 + 0x382c) == 0)) {
+        iVar1 = -0x3fffff45;
+        VidTraceErrorInternal0("VidSuspendApply","onecore\\vm\\vid\\sys\\driver\\vidsuspend.c",0x83)
+        ;
+      }
+      else if ((int)uVar4 < *(int *)(param_1 + 0x3830)) {
+        iVar1 = -0x3ffffff3;
+        VidTraceErrorInternal0("VidSuspendApply","onecore\\vm\\vid\\sys\\driver\\vidsuspend.c",0x8e)
+        ;
+      }
+      else {
+        VidLockAcquireExclusive(param_1 + 0x31b8);
+        if (*(longlong *)(param_1 + 0x31c0) != 0) {
+          *(uint *)(param_1 + 0x31e0) = *(uint *)(param_1 + 0x31e0) | 6;
+          KeSetEvent(param_1 + 0x31c8,0);
+        }
+        VidLockRelease(param_1 + 0x31b8);
+        iVar1 = VsmmNtSlatPauseResume(param_1,uVar4);
+        if (iVar1 < 0) {
+          VidTraceErrorInternal0
+                    ("VidSuspendApply","onecore\\vm\\vid\\sys\\driver\\vidsuspend.c",0x9a);
+          VsmmVaGpaRangePartitionResume(param_1);
+        }
+        else {
+          bVar5 = *(int *)(param_1 + 0x3830) != 0;
+          if (!bVar5) {
+            VidBampAdjustPowerPolicy(0);
+          }
+          *(uint *)(param_1 + 0x3830) = uVar4;
+          iVar1 = 0;
+        }
+      }
+      VidObjectLockRelease(param_1 + 0xcc8);
+      VidObjectLockRelease(param_1);
+      if (bVar5) {
+        LOCK();
+        *(int *)(param_1 + 0xab8) = *(int *)(param_1 + 0xab8) + -1;
+        UNLOCK();
+      }
+      if (-1 < iVar1) {
+        return iVar1;
+      }
+    }
+  }
+  else {
+    iVar1 = -0x3ffffff3;
+  }
+  if ((2 < DAT_1400520e8) && (uVar3 = _tlgKeywordOn(0x1400520e8,0x100), (char)uVar3 != '\0')) {
+    _tlgCreate1Sz_char(local_98,"VidSuspendApply");
+    _tlgCreate1Sz_char(local_88,"onecore\\vm\\vid\\sys\\driver\\vidsuspend.c");
+    local_6c = 0;
+    local_78 = &local_c8;
+    local_5c = 0;
+    local_4c = 0;
+    local_3c = 0;
+    local_68 = &local_c4;
+    local_70 = 4;
+    local_58 = param_1 + 0x290;
+    local_48 = local_c0;
+    local_60 = 4;
+    local_40 = 4;
+    local_c8 = 0xcc;
+    local_50 = 0x10;
+    local_c4 = iVar1;
+    local_c0[0] = param_2;
+    _tlgWriteTransfer_EtwWriteTransfer(0x1400520e8,&DAT_14003f0ad,0,0,8,local_b8);
+  }
+  return iVar1;
+}
+
+
+############ VsmmExoPartitionIoctlAccessVaFault ############
+ADDR: 1400a6930 (Function)
+  XREF<- ? at 140057d10
+  XREF<- VidExoFastIoControlPartition@140025740 at 1400257b4
+--- decompile ---
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+int VsmmExoPartitionIoctlAccessVaFault(longlong param_1,undefined8 *param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  int iVar3;
+  longlong *_Dst;
+  undefined1 auStackY_78 [32];
+  longlong local_40 [3];
+  
+  local_40[2] = __security_cookie ^ (ulonglong)auStackY_78;
+  local_40[0] = 0;
+  local_40[1] = 0;
+  _Dst = local_40;
+  uVar1 = *(uint *)(param_2 + 2);
+  if ((((uVar1 < 0x40) && ((uVar1 & 0x20) == 0)) && (((byte)uVar1 & 6) != 6)) &&
+     (((uVar1 & 0x10) == 0 || ((uVar1 & 8) != 0)))) {
+    uVar2 = *(uint *)(param_2 + 1);
+    if (uVar2 == 0) {
+      iVar3 = -0x3ffffff3;
+    }
+    else if ((uVar2 < 2) ||
+            (_Dst = (longlong *)ExAllocatePool2(0x100,(ulonglong)uVar2 * 0x10,0x72446456),
+            _Dst != (longlong *)0x0)) {
+      memmove(_Dst,(void *)*param_2,(ulonglong)uVar2 * 0x10);
+      iVar3 = VsmmExoAccessVaFault
+                        (param_1,_Dst,(ulonglong)uVar2,*(byte *)((longlong)param_2 + 0xc),uVar1);
+    }
+    else {
+      iVar3 = -0x3fffff66;
+    }
+  }
+  else {
+    iVar3 = -0x3ffffff3;
+    VidTraceErrorInternal0
+              ("VsmmExoPartitionIoctlAccessVaFault","onecore\\vm\\vid\\sys\\vsmm\\vsmmexo.c",0x28f);
+  }
+  if ((_Dst != (longlong *)0x0) && (_Dst != local_40)) {
+    ExFreePoolWithTag(_Dst,0x72446456);
+  }
+  return iVar3;
+}
+
+
+############ VidSnpHandleSevControlRegisterIntercept ############
+ADDR: 14000dbfc (Function)
+  XREF<- ? at 1400539e4
+  XREF<- VidHandleSevCtrlRegIntercept@14006ac30 at 14006ac66
+--- decompile ---
+
+/* WARNING: Type propagation algorithm not settling */
+
+int VidSnpHandleSevControlRegisterIntercept
+              (longlong param_1,uint param_2,byte param_3,ulonglong *param_4)
+
+{
+  ulonglong uVar1;
+  int iVar2;
+  undefined8 uVar3;
+  longlong lVar4;
+  longlong lVar5;
+  longlong local_res8;
+  undefined4 local_res10 [2];
+  uint local_res18;
+  ulonglong local_48 [2];
+  
+  local_48[0] = 0xffffffffffffffff;
+  local_res10[0] = 0;
+  lVar5 = (ulonglong)param_2 * 0x980 + *(longlong *)(param_1 + 0xab0);
+  local_48[1] = 0;
+  local_res8 = 0;
+  VidLockAcquireExclusive(lVar5 + 0x928);
+  local_res18 = param_3 & 0xffffff0f | 0x10;
+  uVar3 = 0;
+  iVar2 = VidSnpHandleSevControlRegisterSet
+                    (param_1,param_2,local_res18,param_4,2,&local_res8,local_48);
+  uVar1 = local_48[0];
+  lVar4 = local_res8;
+  if (-1 < iVar2) {
+    local_res10[0] = 0x90040;
+    iVar2 = WinHvSetVpRegisters(*(undefined8 *)(param_1 + 0x288),param_2,
+                                CONCAT71((int7)((ulonglong)uVar3 >> 8),param_3) & 0xffffffffffffff0f
+                                | 0x10,1,local_res10,param_4,local_48 + 1);
+    lVar4 = local_res8;
+    if (-1 < iVar2) {
+      VidSnpSevControlUpdateVpState(param_1,param_2,(byte)local_res18,local_res8,uVar1);
+      lVar4 = 0;
+    }
+  }
+  if (lVar4 != 0) {
+    VsmmGpaRangeUnlockMbpByGpa(param_1,uVar1,lVar4);
+  }
+  VidLockRelease(lVar5 + 0x928);
+  return iVar2;
+}
+
+
+############ VsmmSnpHandleGuestRequest ############
+ADDR: 14001669c (Function)
+  XREF<- ? at 1400542c0
+  XREF<- VidHandleSnpGuestRequestIntercept@14006aca0 at 14006acbe
+--- decompile ---
+
+/* WARNING: Removing unreachable block (ram,0x00014001690b) */
+/* WARNING: Removing unreachable block (ram,0x000140016918) */
+
+void VsmmSnpHandleGuestRequest
+               (longlong param_1,ulonglong param_2,ulonglong param_3,undefined4 *param_4)
+
+{
+  ulonglong *puVar1;
+  ulonglong uVar2;
+  undefined8 uVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  undefined4 uVar6;
+  undefined4 uVar7;
+  undefined4 uVar8;
+  undefined4 uVar9;
+  int iVar10;
+  longlong *plVar11;
+  longlong lVar12;
+  ushort uVar13;
+  ulonglong uVar14;
+  ulonglong uVar15;
+  bool bVar16;
+  bool bVar17;
+  uint local_f8 [2];
+  longlong local_f0 [3];
+  undefined4 local_d8;
+  undefined4 uStack_d4;
+  undefined4 uStack_d0;
+  undefined4 uStack_cc;
+  longlong local_c8;
+  undefined4 local_b8;
+  undefined4 uStack_b4;
+  undefined4 uStack_b0;
+  undefined4 uStack_ac;
+  undefined8 local_a8;
+  undefined8 uStack_a0;
+  undefined4 local_98;
+  undefined4 uStack_94;
+  ulonglong uStack_90;
+  undefined4 local_88;
+  undefined4 uStack_84;
+  undefined4 uStack_80;
+  undefined4 uStack_7c;
+  undefined8 local_78;
+  undefined8 uStack_70;
+  undefined8 local_68;
+  undefined8 uStack_60;
+  undefined8 local_58;
+  undefined8 uStack_50;
+  undefined8 local_48;
+  undefined8 uStack_40;
+  
+  local_f8[0] = 0;
+  local_f0[0] = 0;
+  iVar10 = VsmmGpaRangeLockMbpByGpa(param_1,param_2,local_f0);
+  if (-1 < iVar10) {
+    uVar15 = param_3;
+    if (((1 << ((byte)(*(uint *)(param_1 + 0x20) >> 5) & 0xf) & 0xc00cU) != 0) &&
+       (*(ulonglong *)(param_1 + 0x3df0) <= param_3)) {
+      uVar15 = param_3 - *(ulonglong *)(param_1 + 0x3df0);
+    }
+    plVar11 = (longlong *)VsmmGpaRangeListAcquireReadOnly(param_1,local_f8);
+    lVar12 = VsmmGpaRangeLookupByPageNumberPrimary(plVar11,uVar15,0,4);
+    local_c8 = lVar12;
+    VidReaderCounterLeave(*plVar11 + 0xd88,0,local_f8[0]);
+    if (lVar12 != 0) {
+      uVar2 = *(ulonglong *)(lVar12 + 0x180);
+      lVar12 = (*(longlong *)(lVar12 + 0x188) - *(longlong *)(lVar12 + 0x100)) + uVar15;
+      if (((*(int *)(uVar2 + 0xbc) == 1) &&
+          (uVar15 = VsmmHostAccessReleaseMbpRange(uVar2,lVar12,1), -1 < (int)uVar15)) &&
+         (iVar10 = VsmmMbpLockAcquire(uVar2,lVar12,3), -1 < iVar10)) {
+        iVar10 = WinHvIssueSnpPspGuestRequest
+                           (*(undefined8 *)(param_1 + 0x288),param_2,param_3,param_4);
+        if (iVar10 < 0) {
+          *param_4 = 1;
+        }
+        if ((*(uint *)(uVar2 + 0x14) & 8) == 0) {
+          uVar3 = *(undefined8 *)(lVar12 * 0x10 + 8 + *(longlong *)(uVar2 + 0xc0));
+          local_78 = 0;
+          uStack_70._0_4_ = (undefined4)uVar3;
+          uStack_70._4_4_ = (undefined4)((ulonglong)uVar3 >> 0x20);
+          local_68 = 0;
+          uStack_60 = 0;
+          uStack_b0 = (undefined4)uStack_70;
+          uStack_ac = uStack_70._4_4_;
+          uStack_70 = uVar3;
+        }
+        else {
+          uVar3 = *(undefined8 *)(*(longlong *)(uVar2 + 0xc0) + lVar12 * 8);
+          local_58 = 0;
+          uStack_50._0_4_ = (undefined4)uVar3;
+          uStack_50._4_4_ = (undefined4)((ulonglong)uVar3 >> 0x20);
+          local_48 = 0;
+          uStack_40 = 0;
+          uStack_b0 = (undefined4)uStack_50;
+          uStack_ac = uStack_50._4_4_;
+          uStack_50 = uVar3;
+        }
+        uStack_a0 = 0;
+        local_a8 = 1;
+        local_a8._0_4_ = 1;
+        local_a8._4_4_ = 0;
+        uStack_a0._0_4_ = 0;
+        uStack_a0._4_4_ = 0;
+        local_b8 = 0;
+        uStack_b4 = 0;
+        local_d8 = 1;
+        uStack_d4 = 0;
+        uStack_d0 = 0;
+        uStack_cc = 0;
+        uVar15 = CONCAT44(uStack_ac,uStack_b0);
+        do {
+          uStack_94 = 0;
+          local_98 = 0;
+          bVar17 = false;
+          local_88 = 1;
+          uStack_84 = 0;
+          uStack_80 = 0;
+          uStack_7c = 0;
+          uVar13 = (short)(uVar15 >> 0x30) - 1U & 0x3ff;
+          uVar14 = (ulonglong)uVar13 << 0x30;
+          uStack_90 = uVar14 | uVar15 & 0xfc00ffffffffffff;
+          if ((uVar15 & 0xfffe00000000) == 0 && (uVar15 & 0x1ffffe000) == 0) {
+            uStack_90 = uVar14 | uVar15 & 0xbc00ffffffffffff;
+            bVar17 = false;
+            if (uVar13 == 0) {
+              bVar17 = true;
+            }
+          }
+          if ((*(uint *)(uVar2 + 0x14) & 8) == 0) {
+            puVar1 = (ulonglong *)(*(longlong *)(uVar2 + 0xc0) + 8 + lVar12 * 0x10);
+            LOCK();
+            local_f0[2] = *puVar1;
+            bVar16 = uVar15 == local_f0[2];
+            if (bVar16) {
+              *puVar1 = uStack_90;
+              local_f0[2] = uVar15;
+            }
+            UNLOCK();
+          }
+          else {
+            puVar1 = (ulonglong *)(*(longlong *)(uVar2 + 0xc0) + lVar12 * 8);
+            LOCK();
+            local_f0[2] = *puVar1;
+            bVar16 = uVar15 == local_f0[2];
+            if (bVar16) {
+              *puVar1 = uStack_90;
+              local_f0[2] = uVar15;
+            }
+            UNLOCK();
+          }
+          local_f0[1] = 0;
+          uVar15 = local_f0[2];
+        } while (!bVar16);
+        uVar4 = 0;
+        uVar5 = 0;
+        uVar6 = (undefined4)local_a8;
+        uVar7 = local_a8._4_4_;
+        uVar8 = (undefined4)uStack_a0;
+        uVar9 = uStack_a0._4_4_;
+        if (bVar17) {
+          do {
+            lVar12 = *(longlong *)(uVar2 + 0x38);
+            uVar4 = local_b8;
+            uVar5 = uStack_b4;
+            uVar6 = (undefined4)local_a8;
+            uVar7 = local_a8._4_4_;
+            uVar8 = (undefined4)uStack_a0;
+            uVar9 = uStack_a0._4_4_;
+            if (lVar12 == -1) break;
+            LOCK();
+            bVar17 = lVar12 == *(longlong *)(uVar2 + 0x38);
+            if (bVar17) {
+              *(longlong *)(uVar2 + 0x38) = lVar12 + -1;
+            }
+            UNLOCK();
+            uVar6 = local_88;
+            uVar7 = uStack_84;
+            uVar8 = uStack_80;
+            uVar9 = uStack_7c;
+          } while (!bVar17);
+        }
+      }
+      else {
+        *param_4 = 0x1a;
+        uVar4 = local_b8;
+        uVar5 = uStack_b4;
+        uVar6 = local_88;
+        uVar7 = uStack_84;
+        uVar8 = uStack_80;
+        uVar9 = uStack_7c;
+      }
+      uStack_7c = uVar9;
+      uStack_80 = uVar8;
+      uStack_84 = uVar7;
+      local_88 = uVar6;
+      uStack_b4 = uVar5;
+      local_b8 = uVar4;
+      VidRefCounterDec((uint *)(local_c8 + 8),'\0');
+      goto LAB_1400169ae;
+    }
+  }
+  *param_4 = 0x1a;
+LAB_1400169ae:
+  if (local_f0[0] != 0) {
+    VsmmGpaRangeUnlockMbpByGpa(param_1,param_2,local_f0[0]);
+  }
+  return;
+}
+
+
+############ VidExtHypercallHandlerSetVpRegisters ############
+ADDR: 140065300 (Function)
+  XREF<- ? at 140055a9c
+  XREF<- ? at 1400cb1c4
+--- decompile ---
+
+void VidExtHypercallHandlerSetVpRegisters
+               (longlong *param_1,byte param_2,longlong param_3,undefined8 param_4,uint param_5,
+               undefined8 param_6,undefined4 *param_7,short *param_8)
+
+{
+  uint uVar1;
+  undefined8 uVar2;
+  ulonglong uVar3;
+  byte local_res18 [16];
+  
+  local_res18[0] = 0;
+  uVar2 = VidParseInputVtl(param_2,*(byte *)(param_3 + 0xc),local_res18);
+  uVar1 = (uint)uVar2;
+  if (-1 < (int)uVar1) {
+    uVar3 = VsmmVsmIsVtlEnabledForVp(param_1,local_res18[0],param_2);
+    if ((char)uVar3 == '\0') {
+      uVar1 = 0xc000000d;
+    }
+    else if (*(int *)((ulonglong)param_5 * 0x20 + 0x10 + param_3) == 0xd0007) {
+      uVar3 = VsmmVsmSetVsmPartitionConfigRegister
+                        (param_1,local_res18[0],
+                         *(ulonglong *)((ulonglong)param_5 * 0x20 + 0x20 + param_3));
+      uVar1 = (uint)uVar3;
+    }
+    else {
+      uVar1 = 0x102;
+    }
+  }
+  uVar1 = VidNtStatusToHvStatus(uVar1);
+  *param_8 = (short)uVar1;
+  if ((short)uVar1 == 0) {
+    *param_7 = 1;
+  }
+  return;
+}
+
+
+############ VidExtHypercallHandlerSchedulerAssistSetup ############
+ADDR: 1400652b0 (Function)
+  XREF<- ? at 140055a90
+  XREF<- ? at 1400cb1c0
+--- decompile ---
+
+void VidExtHypercallHandlerSchedulerAssistSetup
+               (longlong *param_1,undefined8 param_2,int *param_3,undefined8 param_4,
+               undefined2 *param_5)
+
+{
+  undefined8 uVar1;
+  undefined2 uVar2;
+  
+  if ((*(uint *)(*param_1 + 0x10) >> 0xd & 1) != 0) {
+    uVar1 = VidXSchedulerVpEnlightenmentSetup
+                      (param_1,*param_3,param_3[1],*(ulonglong *)(param_3 + 2));
+    uVar2 = 0;
+    if (-1 < (int)uVar1) goto LAB_1400652df;
+  }
+  uVar2 = 5;
+LAB_1400652df:
+  *param_5 = uVar2;
+  return;
+}
+
+
+############ VidExtHypercallHandlerModifyVtlProtectionMask ############
+ADDR: 1400aa060 (Function)
+  XREF<- ? at 140057fc8
+  XREF<- ? at 1400cb318
+  XREF<- ? at 140037090
+--- decompile ---
+
+void VidExtHypercallHandlerModifyVtlProtectionMask
+               (ulonglong *param_1,byte param_2,longlong param_3,int param_4,uint param_5,
+               undefined8 param_6,undefined4 *param_7,undefined2 *param_8)
+
+{
+  bool bVar1;
+  uint uVar2;
+  ulonglong uVar3;
+  byte bVar4;
+  
+  bVar4 = *(byte *)(param_3 + 0xc);
+  if (bVar4 < 0x20) {
+    if ((bVar4 & 0x10) != 0) {
+      bVar4 = bVar4 & 0xf;
+      if (2 < bVar4) goto LAB_1400aa082;
+      bVar1 = param_2 < bVar4;
+      param_2 = bVar4;
+      if (bVar1) {
+        uVar2 = 0xc0000022;
+        goto LAB_1400aa093;
+      }
+    }
+    if (param_2 != 0) {
+      uVar3 = VsmmVsmModifyVtlProtectionMaskHypercallIntercept
+                        (param_1,(ulonglong)*(uint *)(param_3 + 8),param_2,
+                         param_3 + ((ulonglong)param_5 + 2) * 8,param_4 - param_5,param_7);
+      uVar2 = (uint)uVar3;
+      goto LAB_1400aa093;
+    }
+  }
+LAB_1400aa082:
+  uVar2 = 0xc000000d;
+LAB_1400aa093:
+  uVar2 = VidNtStatusToHvStatus(uVar2);
+  *param_8 = (short)uVar2;
+  return;
+}
+
+
+############ VidExtHypercallHandlerMemoryHeatHintAsync ############
+ADDR: 1400aa260 (Function)
+  XREF<- ? at 140057fe0
+  XREF<- ? at 1400cb31c
+--- decompile ---
+
+void VidExtHypercallHandlerMemoryHeatHintAsync
+               (longlong *param_1,undefined8 param_2,ulonglong *param_3,int param_4,uint param_5,
+               longlong param_6,uint *param_7,undefined2 *param_8)
+
+{
+  byte bVar1;
+  ulonglong uVar2;
+  longlong lVar3;
+  uint uVar4;
+  
+  uVar4 = (uint)*param_3 & 3;
+  if (uVar4 == 1) {
+    lVar3 = *param_1;
+    if ((*(byte *)(lVar3 + 0x18) & 4) == 0) {
+LAB_1400aa2f2:
+      if (uVar4 != 2) goto LAB_1400aa2e6;
+      lVar3 = *param_1;
+      bVar1 = *(byte *)(lVar3 + 0x18) & 0x10;
+      goto LAB_1400aa2e4;
+    }
+  }
+  else {
+    if (uVar4 != 0) goto LAB_1400aa2f2;
+    lVar3 = *param_1;
+    bVar1 = *(byte *)(lVar3 + 0x18) & 8;
+LAB_1400aa2e4:
+    if (bVar1 == 0) goto LAB_1400aa2e6;
+  }
+  if (((*(byte *)(lVar3 + 0x18) & 0x20) != 0) && (*param_3 < 4)) {
+    uVar2 = VsmmHintApplyRangeForVp
+                      (param_1,uVar4,(longlong)(param_3 + (ulonglong)param_5 + 1),param_4 - param_5,
+                       param_7,(void *)(param_6 + (ulonglong)param_5 * 8));
+    uVar4 = VidNtStatusToHvStatus((uint)uVar2);
+    *param_8 = (short)uVar4;
+    return;
+  }
+LAB_1400aa2e6:
+  *param_8 = 5;
+  return;
+}
+
+
+############ VidExtHypercallHandlerMemoryHeatHintSync ############
+ADDR: 1400aa6f0 (Function)
+  XREF<- ? at 140058004
+  XREF<- ? at 1400cb320
+--- decompile ---
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VidExtHypercallHandlerMemoryHeatHintSync
+               (longlong *param_1,undefined8 param_2,ulonglong *param_3,int param_4,uint param_5,
+               undefined8 param_6,int *param_7,undefined2 *param_8)
+
+{
+  longlong lVar1;
+  ulonglong uVar2;
+  byte bVar3;
+  uint uVar4;
+  undefined8 uVar5;
+  longlong *plVar6;
+  undefined4 uVar7;
+  uint uVar8;
+  ulonglong uVar9;
+  uint uVar10;
+  ulonglong *puVar11;
+  ulonglong uVar12;
+  undefined1 auStack_328 [32];
+  int local_308 [2];
+  longlong local_300;
+  ulonglong local_2f8;
+  ulonglong *local_2f0;
+  undefined2 *local_2e8;
+  longlong local_2e0;
+  longlong local_2d8;
+  longlong local_2d0;
+  longlong local_2c8;
+  uint local_2c0;
+  undefined4 local_2bc;
+  undefined4 local_58;
+  ulonglong local_48;
+  
+  local_48 = __security_cookie ^ (ulonglong)auStack_328;
+  uVar9 = 0;
+  uVar10 = (uint)*param_3 & 3;
+  local_2e8 = param_8;
+  if (uVar10 == 1) {
+    if ((*(byte *)(*param_1 + 0x18) & 4) == 0) {
+LAB_1400aa95d:
+      if (uVar10 != 2) goto LAB_1400aa949;
+      bVar3 = *(byte *)(*param_1 + 0x18) & 0x10;
+      goto LAB_1400aa943;
+    }
+  }
+  else {
+    if (uVar10 != 0) goto LAB_1400aa95d;
+    bVar3 = *(byte *)(*param_1 + 0x18) & 8;
+LAB_1400aa943:
+    if (bVar3 == 0) goto LAB_1400aa949;
+  }
+  if (*param_3 < 4) {
+    uVar7 = 0;
+    *param_7 = 0;
+    if (uVar10 == 1) {
+      plVar6 = (longlong *)(*(longlong *)(*param_1 + 0x5e8) + 0x638);
+    }
+    else {
+      plVar6 = (longlong *)(*(longlong *)(*param_1 + 0x5e8) + 0x648);
+    }
+    LOCK();
+    *plVar6 = *plVar6 + 1;
+    UNLOCK();
+    lVar1 = *param_1;
+    local_308[0] = 0;
+    local_2f8 = 0;
+    local_300 = 0;
+    local_2d8 = 0;
+    local_2d0 = 0;
+    *param_7 = 0;
+    local_2f0 = param_3 + (ulonglong)param_5 + 1;
+    memset(&local_2c8,0,0x278);
+    local_58 = 0;
+    if (uVar10 == 1) {
+      uVar7 = 4;
+    }
+    local_2c8 = lVar1;
+    local_2c0 = uVar10;
+    local_2bc = uVar7;
+    local_2e0 = KeQueryPerformanceCounter(0);
+    puVar11 = param_3 + (ulonglong)param_5 + 1;
+    uVar12 = uVar9;
+    do {
+      uVar8 = (uint)uVar9;
+      if (param_4 - param_5 <= uVar8) {
+        uVar4 = VsmmNtSlatHeatHintBatchFlush(&local_2c8);
+        if (-1 < (int)uVar4) {
+          *param_7 = *param_7 + (uVar8 - (int)uVar12);
+          uVar4 = 0;
+        }
+LAB_1400aa885:
+        local_2d8 = KeQueryPerformanceCounter(&local_2d0);
+        VsmmNtSlatHeatHintBatchDestroy(&local_2c8);
+        if (uVar10 == 1) {
+          plVar6 = (longlong *)(*(longlong *)(lVar1 + 0x5e8) + 0x640);
+        }
+        else {
+          plVar6 = (longlong *)(*(longlong *)(lVar1 + 0x5e8) + 0x650);
+        }
+        LOCK();
+        *plVar6 = *plVar6 + ((local_2d8 - local_2e0) * 1000000) / local_2d0;
+        UNLOCK();
+        uVar10 = VidNtStatusToHvStatus(uVar4);
+        *local_2e8 = (short)uVar10;
+        return;
+      }
+      uVar5 = VsmmHvGpaPageRangeParse(puVar11[uVar9],&local_2f8,&local_300);
+      uVar4 = (uint)uVar5;
+      if ((int)uVar4 < 0) goto LAB_1400aa885;
+      if ((((local_300 == 0) || (uVar2 = *(ulonglong *)(lVar1 + 0x3838), uVar2 < local_2f8)) ||
+          (uVar2 < local_300 - 1U)) || ((uVar2 - local_300) + 1 < local_2f8)) {
+        uVar4 = 0xc000000d;
+        goto LAB_1400aa885;
+      }
+      uVar4 = VsmmNtSlatHeatHintBatchAddRange(&local_2c8,local_2f8,local_300,local_308);
+      if ((int)uVar4 < 0) goto LAB_1400aa885;
+      if (local_308[0] != 0) {
+        *param_7 = *param_7 + (uVar8 - (int)uVar12);
+        uVar12 = uVar9;
+      }
+      uVar9 = (ulonglong)(uVar8 + 1);
+      puVar11 = local_2f0;
+    } while( true );
+  }
+LAB_1400aa949:
+  *param_8 = 5;
+  return;
+}
+
+
+############ VidExtHypercallHandlerEpfSetup ############
+ADDR: 1400c3e50 (Function)
+  XREF<- ? at 140058cf4
+  XREF<- ? at 1400cb384
+--- decompile ---
+
+void VidExtHypercallHandlerEpfSetup
+               (undefined8 *param_1,undefined8 param_2,int *param_3,ulonglong *param_4,
+               undefined2 *param_5)
+
+{
+  uint uVar1;
+  ulonglong uVar2;
+  ulonglong local_res8 [4];
+  
+  local_res8[0] = 0;
+  if (*(char *)((undefined8 *)*param_1 + 3) < '\0') {
+    uVar2 = VsmmEpfSetup((undefined8 *)*param_1,'\0',*param_3,(ulonglong)(uint)param_3[1],
+                         *(longlong *)(param_3 + 2),*(ulonglong *)(param_3 + 4),local_res8);
+    if (-1 < (int)(uint)uVar2) {
+      *param_4 = local_res8[0];
+    }
+    uVar1 = VidNtStatusToHvStatus((uint)uVar2);
+    *param_5 = (short)uVar1;
+  }
+  else {
+    *param_5 = 5;
+  }
+  return;
+}
+
+
+############ VidExtHypercallHandlerPinGpaPageRanges ############
+ADDR: 14000fdf0 (Function)
+  XREF<- ? at 140053c3c
+  XREF<- ? at 1400cb074
+--- decompile ---
+
+void VidExtHypercallHandlerPinGpaPageRanges(void)
+
+{
+  undefined2 *in_stack_00000040;
+  
+  *in_stack_00000040 = 0x1010;
+  return;
+}
+
+
+############ VidExtHypercallHandlerGetBootZeroedMemory ############
+ADDR: 140065040 (Function)
+  XREF<- ? at 140055a6c
+  XREF<- ? at 1400cb1b4
+--- decompile ---
+
+void VidExtHypercallHandlerGetBootZeroedMemory
+               (longlong *param_1,undefined8 param_2,longlong *param_3,ulonglong *param_4,
+               undefined2 *param_5)
+
+{
+  uint uVar1;
+  
+  if ((*(uint *)(*param_1 + 0x18) >> 0x11 & 1) == 0) {
+    *param_5 = 5;
+  }
+  else {
+    VsmmGmatQueryZeroedRanges(*param_1,(undefined4 *)(param_4 + 1),param_3,param_4);
+    uVar1 = VidNtStatusToHvStatus(0);
+    *param_5 = (short)uVar1;
+  }
+  return;
+}
+
+
+############ VidExtHypercallHandlerQueryCapabilities ############
+ADDR: 140065090 (Function)
+  XREF<- ? at 140055a78
+  XREF<- ? at 1400cb1b8
+--- decompile ---
+
+void VidExtHypercallHandlerQueryCapabilities
+               (longlong *param_1,undefined8 param_2,undefined8 param_3,ulonglong *param_4,
+               undefined2 *param_5)
+
+{
+  uint uVar1;
+  ulonglong uVar2;
+  ulonglong uVar3;
+  bool bVar4;
+  
+  *param_4 = 0;
+  bVar4 = (*(uint *)(*param_1 + 0x18) >> 0x11 & 1) != 0;
+  if (bVar4) {
+    *param_4 = 1;
+  }
+  uVar2 = (ulonglong)bVar4;
+  if ((*(byte *)(*param_1 + 0x18) & 4) != 0) {
+    uVar2 = uVar2 | 2;
+    *param_4 = uVar2;
+  }
+  if ((*(byte *)(*param_1 + 0x18) & 0x20) != 0) {
+    uVar2 = uVar2 | 0x40;
+    *param_4 = uVar2;
+  }
+  uVar3 = uVar2;
+  if ((*(byte *)(*param_1 + 0x18) & 8) != 0) {
+    uVar3 = uVar2 | 4;
+    *param_4 = uVar3;
+    if ((*(byte *)(*param_1 + 0x20) & 3) == 1) {
+      uVar3 = uVar2 | 0x84;
+      *param_4 = uVar3;
+    }
+  }
+  if ((*(byte *)(*param_1 + 0x18) & 0x10) != 0) {
+    uVar3 = uVar3 | 0x100;
+    *param_4 = uVar3;
+  }
+  if (*(char *)(*param_1 + 0x18) < '\0') {
+    uVar3 = uVar3 | 8;
+    *param_4 = uVar3;
+  }
+  if ((*(uint *)(*param_1 + 0x10) >> 0xd & 1) != 0) {
+    *param_4 = uVar3 | 0x10;
+    uVar1 = VidXSchedulerIsPowerQosSupported();
+    if ((char)uVar1 != '\0') {
+      *param_4 = *param_4 | 0x20;
+    }
+  }
+  *param_5 = 0;
+  return;
+}
+
+
+############ VidExtHypercallHandlerQueryNumaDistance ############
+ADDR: 140065170 (Function)
+  XREF<- ? at 140055a84
+  XREF<- ? at 1400cb1bc
+--- decompile ---
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VidExtHypercallHandlerQueryNumaDistance
+               (longlong *param_1,undefined8 param_2,uint *param_3,ulonglong *param_4,
+               undefined2 *param_5)
+
+{
+  uint uVar1;
+  ulonglong uVar2;
+  undefined1 auStackY_d8 [32];
+  undefined4 local_a8;
+  uint local_a4;
+  uint local_a0 [2];
+  undefined8 local_98 [4];
+  longlong local_78 [2];
+  longlong local_68 [2];
+  undefined4 *local_58;
+  undefined8 local_50;
+  uint *local_48;
+  undefined8 local_40;
+  uint *local_38;
+  undefined8 local_30;
+  ulonglong local_28;
+  
+  local_28 = __security_cookie ^ (ulonglong)auStackY_d8;
+  uVar1 = (uint)*(byte *)(*param_1 + 0x660);
+  if ((*param_3 < uVar1) && (param_3[1] < uVar1)) {
+    uVar2 = VsmmNumaQueryNodeDistance(*param_1,(byte)*param_3,(byte)param_3[1],'\x01');
+  }
+  else {
+    if (2 < DAT_1400520e8) {
+      uVar2 = _tlgKeywordOn(0x1400520e8,0x100);
+      if ((char)uVar2 != '\0') {
+        _tlgCreate1Sz_char(local_78,"VidExtHypercallHandlerQueryNumaDistance");
+        _tlgCreate1Sz_char(local_68,"onecore\\vm\\vid\\sys\\driver\\videxthypercallhandler.c");
+        local_58 = &local_a8;
+        local_a8 = 0x382;
+        local_a4 = *param_3;
+        local_48 = &local_a4;
+        local_50 = 4;
+        local_a0[0] = param_3[1];
+        local_38 = local_a0;
+        local_40 = 4;
+        local_30 = 4;
+        _tlgWriteTransfer_EtwWriteTransfer(0x1400520e8,&DAT_14003e6e4,0,0,7,local_98);
+      }
+    }
+    uVar2 = 0xffffffffffffffff;
+  }
+  *param_4 = uVar2;
+  *param_5 = 0;
+  return;
+}
+
+
+############ VidSetupMessageQueue ############
+ADDR: 14001082c (Function)
+  XREF<- ? at 140053d50
+  XREF<- VidIoControlPartition@140033670 at 14003471b
+--- decompile ---
+
+ulonglong VidSetupMessageQueue(longlong param_1,uint param_2)
+
+{
+  uint uVar1;
+  ulonglong uVar2;
+  
+  VidLockAcquireExclusive(param_1 + 8);
+  if ((((undefined **)WPP_GLOBAL_Control != &WPP_GLOBAL_Control) &&
+      ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 2) != 0)) && (3 < (byte)WPP_GLOBAL_Control[0x29])) {
+    WPP_SF_D(*(undefined8 *)(WPP_GLOBAL_Control + 0x18),0xb,
+             &WPP_9264cfb847d93d8b40a6fdd2a6c3339d_Traceguids,param_2);
+  }
+  if ((param_1 == 0) || (*(char *)(param_1 + 0x330) == '\0')) {
+    uVar1 = 8;
+    if ((param_2 < 9) && (uVar1 = param_2, param_2 == 0)) {
+      uVar1 = 1;
+    }
+    uVar2 = VidDispatchInterfaceInitialize(param_1,uVar1);
+    uVar2 = uVar2 & 0xffffffff;
+  }
+  else {
+    uVar2 = 0xc000000d;
+  }
+  VidLockRelease(param_1 + 8);
+  return uVar2;
+}
+
+
+############ VidPartitionNameParse ############
+ADDR: 1400325e0 (Function)
+  XREF<- ? at 140055244
+  XREF<- VidFileObjectCreate@140008d50 at 140008f21
+  XREF<- VsmmMemXferpFileCreate@14001f690 at 14001f861
+--- decompile ---
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+uint VidPartitionNameParse(ushort *param_1,ushort *param_2,undefined8 param_3)
+
+{
+  short sVar1;
+  undefined8 *puVar2;
+  ushort uVar3;
+  undefined8 uVar4;
+  undefined8 uVar5;
+  undefined4 uVar6;
+  undefined4 uVar7;
+  uint uVar8;
+  short *psVar9;
+  uint uVar10;
+  ulonglong uVar11;
+  ulonglong uVar12;
+  longlong lVar13;
+  undefined1 auStack_c8 [32];
+  undefined8 local_a8;
+  undefined8 uStack_a0;
+  wchar_t local_98;
+  undefined6 uStack_96;
+  wchar_t wStack_90;
+  undefined6 uStack_8e;
+  wchar_t local_88;
+  undefined6 uStack_86;
+  wchar_t wStack_80;
+  undefined6 uStack_7e;
+  wchar_t local_78;
+  wchar_t wStack_76;
+  wchar_t awStack_74 [2];
+  wchar_t wStack_70;
+  wchar_t wStack_6e;
+  wchar_t awStack_6c [2];
+  wchar_t local_68;
+  undefined4 uStack_66;
+  wchar_t wStack_62;
+  wchar_t wStack_60;
+  undefined4 uStack_5e;
+  wchar_t wStack_5a;
+  wchar_t local_58;
+  undefined6 uStack_56;
+  wchar_t local_50;
+  wchar_t wStack_4e;
+  wchar_t local_4c;
+  ulonglong local_48;
+  
+  local_4c = u__xxxxxxxx_xxxx_[0x26];
+  awStack_6c = (wchar_t  [2])u__xxxxxxxx_xxxx_._44_4_;
+  uVar7 = u__xxxxxxxx_xxxx_._40_4_;
+  awStack_74 = (wchar_t  [2])u__xxxxxxxx_xxxx_._36_4_;
+  uVar6 = u__xxxxxxxx_xxxx_._32_4_;
+  local_48 = __security_cookie ^ (ulonglong)auStack_c8;
+  uVar11 = 0;
+  local_a8 = 0;
+  uStack_a0 = 0;
+  local_50 = (wchar_t)u__xxxxxxxx_xxxx_._72_4_;
+  wStack_4e = SUB42(u__xxxxxxxx_xxxx_._72_4_,2);
+  local_88 = (wchar_t)u__xxxxxxxx_xxxx_._16_8_;
+  uStack_86 = SUB86(u__xxxxxxxx_xxxx_._16_8_,2);
+  wStack_80 = (wchar_t)u__xxxxxxxx_xxxx_._24_8_;
+  uStack_7e = SUB86(u__xxxxxxxx_xxxx_._24_8_,2);
+  uVar8 = 0xc0370005;
+  local_68 = (wchar_t)u__xxxxxxxx_xxxx_._48_8_;
+  uStack_66 = SUB84(u__xxxxxxxx_xxxx_._48_8_,2);
+  wStack_62 = SUB82(u__xxxxxxxx_xxxx_._48_8_,6);
+  wStack_60 = (wchar_t)u__xxxxxxxx_xxxx_._56_8_;
+  uStack_5e = SUB84(u__xxxxxxxx_xxxx_._56_8_,2);
+  wStack_5a = SUB82(u__xxxxxxxx_xxxx_._56_8_,6);
+  local_58 = (wchar_t)u__xxxxxxxx_xxxx_._64_8_;
+  uStack_56 = SUB86(u__xxxxxxxx_xxxx_._64_8_,2);
+  local_98 = (wchar_t)u__xxxxxxxx_xxxx_._0_8_;
+  uStack_96 = SUB86(u__xxxxxxxx_xxxx_._0_8_,2);
+  wStack_90 = (wchar_t)u__xxxxxxxx_xxxx_._8_8_;
+  uStack_8e = SUB86(u__xxxxxxxx_xxxx_._8_8_,2);
+  param_2[0] = 0;
+  param_2[1] = 0;
+  param_2[2] = 0;
+  param_2[3] = 0;
+  param_2[4] = 0;
+  param_2[5] = 0;
+  param_2[6] = 0;
+  param_2[7] = 0;
+  local_78 = (wchar_t)uVar6;
+  wStack_76 = SUB42(uVar6,2);
+  wStack_70 = (wchar_t)uVar7;
+  wStack_6e = SUB42(uVar7,2);
+  if ((0x49 < *param_1) && (psVar9 = *(short **)(param_1 + 4), *psVar9 == 0x5c)) {
+    lVar13 = 2;
+    uVar12 = uVar11;
+    while( true ) {
+      psVar9 = psVar9 + 1;
+      uVar10 = (uint)uVar11;
+      if ((*param_1 < (ushort)(((short)(lVar13 >> 1) + 1) * 2)) || (sVar1 = *psVar9, sVar1 == 0))
+      break;
+      if (sVar1 == 0x5c) goto LAB_140032723;
+      if (sVar1 == 0x2d) {
+        if ((0x23 < uVar10) || (L"xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"[uVar11] != L'-'))
+        goto LAB_140032723;
+        uVar12 = (ulonglong)((int)uVar12 + 1);
+      }
+      else if (((0x19 < (ushort)(sVar1 - 0x61U)) && (0x19 < (ushort)(sVar1 - 0x41U))) &&
+              (9 < (ushort)(sVar1 - 0x30U))) goto LAB_140032723;
+      uVar11 = (ulonglong)(uVar10 + 1);
+      lVar13 = lVar13 + 2;
+    }
+    if ((int)uVar12 == 4) {
+      if (uVar10 < 0x101) {
+        if (uVar10 == 0x24) {
+          psVar9 = (short *)ExAllocatePool2(0x40,0x4a,0x72446456);
+          *(short **)(param_2 + 4) = psVar9;
+          if (psVar9 == (short *)0x0) {
+            uVar8 = 0xc000009a;
+          }
+          else {
+            uVar3 = (short)uVar11 * 2;
+            *param_2 = uVar3;
+            param_2[1] = uVar3 + 2;
+            uVar8 = RtlStringCchCopyNW(psVar9,0x25,*(longlong *)(param_1 + 4) + 2,uVar11);
+            if (-1 < (int)uVar8) {
+              if (*param_2 < 0x48) {
+                uVar8 = 0xc000000d;
+              }
+              else {
+                RtlInitUnicodeString(&local_a8,&local_98);
+                puVar2 = *(undefined8 **)(param_2 + 4);
+                uStack_96 = (undefined6)*puVar2;
+                wStack_90 = (wchar_t)((ulonglong)*puVar2 >> 0x30);
+                uStack_8e = (undefined6)puVar2[1];
+                local_88 = (wchar_t)((ulonglong)puVar2[1] >> 0x30);
+                uStack_86 = (undefined6)puVar2[2];
+                wStack_80 = (wchar_t)((ulonglong)puVar2[2] >> 0x30);
+                uStack_7e = (undefined6)puVar2[3];
+                local_78 = (wchar_t)((ulonglong)puVar2[3] >> 0x30);
+                uVar4 = puVar2[4];
+                uVar5 = puVar2[5];
+                wStack_76 = (wchar_t)uVar4;
+                awStack_74 = SUB84((ulonglong)uVar4 >> 0x10,0);
+                wStack_70 = (wchar_t)((ulonglong)uVar4 >> 0x30);
+                wStack_6e = (wchar_t)uVar5;
+                awStack_6c = SUB84((ulonglong)uVar5 >> 0x10,0);
+                local_68 = (wchar_t)((ulonglong)uVar5 >> 0x30);
+                uStack_66 = *(undefined4 *)(puVar2 + 6);
+                uStack_5e = *(undefined4 *)(puVar2 + 7);
+                wStack_62 = (wchar_t)*(undefined4 *)((longlong)puVar2 + 0x34);
+                wStack_60 = (wchar_t)((uint)*(undefined4 *)((longlong)puVar2 + 0x34) >> 0x10);
+                wStack_5a = (wchar_t)*(undefined4 *)((longlong)puVar2 + 0x3c);
+                local_58 = (wchar_t)((uint)*(undefined4 *)((longlong)puVar2 + 0x3c) >> 0x10);
+                uStack_56 = (undefined6)puVar2[8];
+                local_50 = (wchar_t)((ulonglong)puVar2[8] >> 0x30);
+                uVar8 = RtlGUIDFromString(&local_a8,param_3);
+                if (-1 < (int)uVar8) {
+                  return 0;
+                }
+              }
+            }
+          }
+        }
+      }
+      else {
+        uVar8 = 0xc0370006;
+      }
+    }
+  }
+LAB_140032723:
+  if (*(longlong *)(param_2 + 4) != 0) {
+    ExFreePoolWithTag(*(longlong *)(param_2 + 4),0x72446456);
+    param_2[4] = 0;
+    param_2[5] = 0;
+    param_2[6] = 0;
+    param_2[7] = 0;
+    param_2[0] = 0;
+    param_2[1] = 0;
+  }
+  return uVar8;
+}
+
+
+############ VsmmIoctlReadWriteMemoryBlockPageRange ############
+ADDR: 1400284f8 (Function)
+  XREF<- ? at 140054d10
+  XREF<- VidIoControlFastPartition@140024160 at 140024a10
+  XREF<- VidIoControlFastPartition@140024160 at 140024ca1
+--- decompile ---
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+char * VsmmIoctlReadWriteMemoryBlockPageRange
+                 (undefined8 *param_1,char *param_2,char *param_3,char *param_4,char *param_5,
+                 undefined8 *param_6,char *param_7,char *param_8,uint param_9,ulonglong *param_10,
+                 byte param_11)
+
+{
+  longlong *plVar1;
+  ulonglong uVar2;
+  ulonglong uVar3;
+  uint uVar4;
+  byte bVar5;
+  int iVar6;
+  char *pcVar7;
+  char *pcVar8;
+  uint uVar9;
+  char *pcVar10;
+  char *pcVar11;
+  undefined1 auStackY_1f8 [32];
+  char *local_1a8;
+  byte local_1a0 [8];
+  char *local_198;
+  ulonglong *local_190;
+  char *local_188;
+  char *local_180;
+  char *local_178;
+  char *local_170;
+  char *local_168;
+  char *local_160;
+  char *local_158;
+  undefined8 *local_150;
+  undefined8 local_148 [4];
+  longlong local_128 [2];
+  longlong local_118 [2];
+  ulonglong **local_108;
+  undefined8 local_100;
+  ulonglong **local_f8;
+  undefined8 local_f0;
+  char **local_e8;
+  undefined8 local_e0;
+  char **local_d8;
+  undefined8 local_d0;
+  char **local_c8;
+  undefined8 local_c0;
+  char **local_b8;
+  undefined8 local_b0;
+  char **local_a8;
+  undefined8 local_a0;
+  undefined8 **local_98;
+  undefined8 local_90;
+  char **local_88;
+  undefined8 local_80;
+  char **local_78;
+  undefined8 local_70;
+  char **local_68;
+  undefined8 local_60;
+  byte *local_58;
+  undefined8 local_50;
+  ulonglong local_48;
+  
+  local_48 = __security_cookie ^ (ulonglong)auStackY_1f8;
+  local_1a8 = param_5;
+  local_158 = param_5;
+  local_198 = param_7;
+  local_190 = param_10;
+  pcVar8 = (char *)0x0;
+  uVar9 = 0;
+  pcVar10 = (char *)0x0;
+  pcVar11 = pcVar10;
+  local_188 = param_3;
+  local_178 = param_2;
+  local_170 = param_2;
+  local_168 = param_3;
+  local_160 = param_4;
+  local_150 = param_1;
+  if ((((param_5 != (char *)0x0) || (param_6 == (undefined8 *)0x0)) &&
+      ((param_7 != (char *)0x0 || (param_8 == (char *)0x0)))) &&
+     ((((param_5 != (char *)0x0 || (param_7 != (char *)0x0)) && (pcVar11 = pcVar8, param_9 < 0x40))
+      && (uVar4 = param_9 & 0x1c, pcVar11 = pcVar10, uVar4 < 0xc)))) {
+    bVar5 = (byte)param_9;
+    if ((param_9 & 0x20) == 0) {
+      if (uVar4 == 4) {
+LAB_1400289d7:
+        if (param_11 == 0) goto LAB_140028929;
+      }
+      if (uVar4 != 0) {
+        if (((param_1[4] & 0x1e0) == 0) ||
+           ((0x20 < ((uint)param_1[4] & 0x1e0) && ((bVar5 & 0x1c) != 4)))) goto LAB_140028929;
+        uVar9 = 8;
+      }
+      uVar9 = uVar9 | (param_11 & 1) << 2 | param_9 >> 1 & 0x10 | param_9 & 3;
+      if (param_4 + -1 < (char *)0xfffff) {
+        VidLockAcquireShared(param_1 + 0x19a);
+        uVar2 = VidHandleTableLookupEntry(param_1 + 0x159,(longlong)local_178);
+        pcVar11 = (char *)0x0;
+        if ((uVar2 != 0) && (pcVar11 = pcVar8, *(int *)(uVar2 + 0x20) == 0)) {
+          uVar3 = VidOpCtrlStart((uint *)(uVar2 + 0x48));
+          pcVar11 = (char *)(uVar2 & -(ulonglong)((char)uVar3 != '\0'));
+        }
+        VidLockRelease(param_1 + 0x19a);
+        pcVar10 = local_188;
+        local_180 = pcVar11;
+        if (pcVar11 == (char *)0x0) {
+          pcVar7 = (char *)0xc0370012;
+          VidTraceErrorInternal0
+                    ("VsmmIoctlReadWriteMemoryBlockPageRange",
+                     "onecore\\vm\\vid\\sys\\vsmm\\vsmmutilities.c",0xa6f);
+          goto LAB_14002882b;
+        }
+        pcVar7 = *(char **)(pcVar11 + 0x30) + -1;
+        if (((pcVar7 < local_188) || (*(char **)(pcVar11 + 0x30) < param_4)) ||
+           (pcVar7 < local_188 + -1 + (longlong)param_4)) {
+          pcVar7 = (char *)0xc000000d;
+          VidTraceErrorInternal0
+                    ("VsmmIoctlReadWriteMemoryBlockPageRange",
+                     "onecore\\vm\\vid\\sys\\vsmm\\vsmmutilities.c",0xa82);
+          goto LAB_14002882b;
+        }
+        if (local_1a8 == (char *)0x0) {
+          if ((param_9 & 0x1c) == 0) goto LAB_140028929;
+        }
+        else {
+          if (((*(byte *)(param_1 + 5) & 2) == 0) || (param_11 == 0)) {
+            if (param_6 < (undefined8 *)((longlong)param_4 << 0xc)) {
+              pcVar7 = (char *)0xc0000023;
+              VidTraceErrorInternal0
+                        ("VsmmIoctlReadWriteMemoryBlockPageRange",
+                         "onecore\\vm\\vid\\sys\\vsmm\\vsmmutilities.c",0xa9e);
+              goto LAB_14002882b;
+            }
+          }
+          else if ((undefined8 *)((longlong)param_4 << 0xc) < param_6) {
+            pcVar7 = (char *)0xc0000022;
+            VidTraceErrorInternal0
+                      ("VsmmIoctlReadWriteMemoryBlockPageRange",
+                       "onecore\\vm\\vid\\sys\\vsmm\\vsmmutilities.c",0xa91);
+            goto LAB_14002882b;
+          }
+          if (param_11 == 0) {
+            ProbeForWrite(local_1a8,param_6);
+          }
+        }
+        if (local_198 != (char *)0x0) {
+          if ((param_9 & 0x1c) == 0) goto LAB_140028929;
+          if (param_11 == 0) {
+            ProbeForWrite(local_198,param_8);
+          }
+        }
+        if ((param_9 & 0x1c) != 0) {
+          if (*(int *)(pcVar11 + 0xbc) != 1) goto LAB_140028929;
+          if ((bVar5 & 0x1c) != 8) {
+            if ((*(uint *)(param_1 + 4) & 0x1e0) == 0x20) {
+              if (param_11 != 0) goto LAB_14002878d;
+              uVar4 = VsmmSvcImportExportMbpRange
+                                (pcVar11,param_9 >> 2 & 7,(ulonglong)pcVar10,param_4,(char *)0x0,0,
+                                 (ulonglong)local_198,param_8,uVar9);
+            }
+            else {
+              uVar2 = VsmmModifyMbpRangeHostVisibility
+                                ((longlong)pcVar11,(ulonglong)pcVar10,(longlong)param_4);
+              uVar4 = (uint)uVar2;
+            }
+            pcVar7 = (char *)(ulonglong)uVar4;
+            pcVar10 = local_188;
+            if ((int)uVar4 < 0) goto LAB_14002882b;
+          }
+        }
+LAB_14002878d:
+        if (((*(uint *)(param_1 + 4) & 0x1e0) == 0x20) && ((bVar5 & 0x1c) == 8)) {
+          uVar4 = VsmmSvcImportExportMbpRange
+                            (pcVar11,param_9 >> 2 & 7,(ulonglong)pcVar10,param_4,local_1a8,
+                             (ulonglong)param_6,(ulonglong)local_198,param_8,uVar9);
+LAB_1400287e9:
+          pcVar7 = (char *)(ulonglong)uVar4;
+          if (-1 < (int)uVar4) {
+            *local_190 = (longlong)param_4 << 0xc;
+          }
+        }
+        else {
+          uVar4 = (uint)param_6;
+          if ((*(byte *)(param_1 + 5) & 2) == 0) {
+            if ((*(uint *)(pcVar11 + 0x14) & 8) == 0) {
+              uVar4 = VsmmpPerformMbpRangeCopyForBackedSubranges
+                                ((undefined8 *)pcVar11,(ulonglong)pcVar10,(ulonglong)param_4,
+                                 (undefined8 *)local_1a8,'\x01',uVar9);
+            }
+            else {
+              uVar4 = VsmmpReadWriteVaBackedMemoryBlockPageRange
+                                (param_1,(longlong)pcVar11,(undefined8 *)pcVar10,
+                                 (undefined8 *)param_4,(longlong)local_1a8,uVar4,uVar9);
+            }
+            goto LAB_1400287e9;
+          }
+          if (param_11 == 0) {
+            uVar4 = VsmmpSecureReadMemoryBlockPageRangeInternal
+                              ((longlong)param_1,(undefined8 *)pcVar11,(ulonglong)pcVar10,
+                               (ulonglong)param_4,local_1a8,uVar4,uVar9,local_190);
+          }
+          else {
+            uVar4 = VsmmpSecureWriteMemoryBlockPageRangeInternal
+                              ((longlong)param_1,(undefined8 *)pcVar11,(ulonglong)pcVar10,
+                               (ulonglong)param_4,local_1a8,uVar4,uVar9,local_190);
+          }
+          pcVar7 = (char *)(ulonglong)uVar4;
+        }
+        if (-1 < (int)pcVar7) {
+          if (((param_11 != 0) && ((param_9 & 0x1c) != 0)) && ((bVar5 & 0x1c) != 8)) {
+            if ((param_9 & 0x20) == 0) {
+              uVar2 = VsmmHostAccessReleaseMbpRange
+                                ((ulonglong)pcVar11,(longlong)local_188,(ulonglong)param_4);
+              if ((int)uVar2 < 0) {
+                VidTraceErrorInternal0
+                          ("VsmmIoctlReadWriteMemoryBlockPageRange",
+                           "onecore\\vm\\vid\\sys\\vsmm\\vsmmutilities.c",0xb95);
+                pcVar7 = (char *)(uVar2 & 0xffffffff);
+                goto LAB_14002882b;
+              }
+            }
+            if ((*(uint *)(param_1 + 4) & 0x1e0) == 0x20) {
+              uVar9 = VsmmSvcImportExportMbpRange
+                                (pcVar11,param_9 >> 2 & 7,(ulonglong)local_188,param_4,(char *)0x0,0
+                                 ,(ulonglong)local_198,param_8,uVar9);
+              pcVar8 = (char *)(ulonglong)uVar9;
+            }
+            pcVar7 = pcVar8;
+            if ((int)pcVar8 < 0) goto LAB_14002882b;
+          }
+          if (param_11 == 0) {
+            LOCK();
+            plVar1 = (longlong *)(param_1[0xbd] + 0x398);
+            *plVar1 = (longlong)(param_4 + *plVar1);
+            UNLOCK();
+          }
+          else {
+            LOCK();
+            plVar1 = (longlong *)(param_1[0xbd] + 0x3a0);
+            *plVar1 = (longlong)(param_4 + *plVar1);
+            UNLOCK();
+          }
+        }
+        goto LAB_14002882b;
+      }
+    }
+    else if (((param_11 != 0) && ((param_1[4] & 0x1e0) != 0 || (param_1[4] & 0x3000) != 0)) &&
+            (uVar4 == 4)) goto LAB_1400289d7;
+  }
+LAB_140028929:
+  pcVar7 = (char *)0xc000000d;
+LAB_14002882b:
+  pcVar8 = local_1a8;
+  iVar6 = (int)pcVar7;
+  if (pcVar11 != (char *)0x0) {
+    if (((iVar6 < 0) && (2 < DAT_1400520e8)) &&
+       (uVar2 = _tlgKeywordOn(0x1400520e8,0x100), (char)uVar2 != '\0')) {
+      _tlgCreate1Sz_char(local_128,"VsmmIoctlReadWriteMemoryBlockPageRange");
+      _tlgCreate1Sz_char(local_118,"onecore\\vm\\vid\\sys\\vsmm\\vsmmutilities.c");
+      local_180 = (char *)CONCAT44(local_180._4_4_,0xbcb);
+      local_108 = (ulonglong **)&local_180;
+      local_100 = 4;
+      local_190 = (ulonglong *)CONCAT44(local_190._4_4_,iVar6);
+      local_f8 = &local_190;
+      local_f0 = 4;
+      local_158 = *(char **)(pcVar11 + 0x18);
+      local_e8 = &local_158;
+      local_e0 = 8;
+      local_160 = *(char **)(pcVar11 + 0x28);
+      local_d8 = &local_160;
+      local_d0 = 8;
+      local_168 = *(char **)(pcVar11 + 0x30);
+      local_c8 = &local_168;
+      local_c0 = 8;
+      local_170 = (char *)(longlong)*(int *)(pcVar11 + 0x14);
+      local_b8 = &local_170;
+      local_b0 = 8;
+      _tlgWriteTransfer_EtwWriteTransfer(0x1400520e8,&DAT_140046e9c,0,0,10,local_148);
+    }
+    VidOpCtrlFinish((uint *)(pcVar11 + 0x48));
+  }
+  if (((iVar6 < 0) && (2 < DAT_1400520e8)) &&
+     (uVar2 = _tlgKeywordOn(0x1400520e8,0x100), (char)uVar2 != '\0')) {
+    _tlgCreate1Sz_char(local_128,"VsmmIoctlReadWriteMemoryBlockPageRange");
+    _tlgCreate1Sz_char(local_118,"onecore\\vm\\vid\\sys\\vsmm\\vsmmutilities.c");
+    local_190 = (ulonglong *)CONCAT44(local_190._4_4_,0xbdb);
+    local_108 = &local_190;
+    local_100 = 4;
+    local_180 = (char *)CONCAT44(local_180._4_4_,iVar6);
+    local_f8 = (ulonglong **)&local_180;
+    local_f0 = 4;
+    local_e8 = (char **)(param_1 + 0x52);
+    local_e0 = 0x10;
+    local_158 = local_178;
+    local_d8 = &local_158;
+    local_d0 = 8;
+    local_160 = local_188;
+    local_c8 = &local_160;
+    local_c0 = 8;
+    local_b8 = &local_168;
+    local_b0 = 8;
+    local_a8 = &local_170;
+    local_a0 = 8;
+    local_150 = param_6;
+    local_98 = &local_150;
+    local_90 = 8;
+    local_178 = local_198;
+    local_88 = &local_178;
+    local_80 = 8;
+    local_198 = param_8;
+    local_78 = &local_198;
+    local_70 = 8;
+    local_1a8 = (char *)CONCAT44(local_1a8._4_4_,param_9);
+    local_68 = &local_1a8;
+    local_60 = 4;
+    local_1a0[0] = param_11;
+    local_58 = local_1a0;
+    local_50 = 1;
+    local_170 = pcVar8;
+    local_168 = param_4;
+    _tlgWriteTransfer_EtwWriteTransfer(0x1400520e8,&DAT_140046dc0,0,0,0x10,local_148);
+  }
+  return pcVar7;
+}
+
+
+############ VidVpRun ############
+ADDR: 1400af330 (Function)
+  XREF<- ? at 140058244
+  XREF<- VidIoControlFastPartition@140024160 at 1400242e9
+--- decompile ---
+
+undefined8 VidVpRun(longlong *param_1)
+
+{
+  longlong *plVar1;
+  void *pvVar2;
+  char cVar3;
+  byte bVar4;
+  undefined8 uVar5;
+  
+  if (*(char *)((longlong)param_1 + 0x146) != '\0') {
+    plVar1 = param_1 + 0x27;
+    VidLockAcquireExclusive(plVar1);
+    if (*(char *)((longlong)param_1 + 0x145) != '\0') {
+      *(undefined1 *)((longlong)param_1 + 0x145) = 0;
+      uVar5 = 0xc0000120;
+LAB_1400af45e:
+      VidLockRelease(plVar1);
+      return uVar5;
+    }
+    if ((*(byte *)((longlong)param_1 + 0x144) & 4) == 0) {
+      bVar4 = *(byte *)((longlong)param_1 + 0x144) & 2;
+      if (*(int *)(*param_1 + 0xab8) == 0) {
+        if (bVar4 != 0) {
+          *(undefined1 *)((longlong)param_1 + 0x146) = 0;
+          *(byte *)((longlong)param_1 + 0x144) = *(byte *)((longlong)param_1 + 0x144) & 0xfe;
+          VidVpRegHvSetSuspension(param_1,0,'\0');
+          VidLockRelease(plVar1);
+          goto LAB_1400af348;
+        }
+        if ((int)param_1[0x28] == 1) {
+          *(undefined4 *)(param_1 + 0x28) = 0;
+          VidVppSendStopMessage(param_1);
+        }
+      }
+      else if (bVar4 != 0) {
+        uVar5 = 0xc0000184;
+        goto LAB_1400af45e;
+      }
+    }
+    VidLockRelease(plVar1);
+  }
+LAB_1400af348:
+  pvVar2 = SystemReserved1[0xf];
+  if ((*(uint *)(VidDeviceExtension + 0x288) & 0x40) == 0) {
+    if ((char)param_1[0x29] != '\0') {
+      *(undefined1 *)(param_1 + 0x29) = 0;
+      VidInterceptProcess(param_1,'\0');
+    }
+  }
+  else {
+    cVar3 = *(char *)((longlong)param_1 + 0x147);
+    while (((cVar3 == '\0' && (*(char *)((longlong)param_1 + 0x146) == '\0')) &&
+           (cVar3 = PsIsThreadTerminating(pvVar2), cVar3 == '\0'))) {
+      VidXSchedulerVpRun(param_1);
+      cVar3 = *(char *)((longlong)param_1 + 0x147);
+    }
+  }
+  return 0;
+}
+
+
+############ VidXSchedulerVpRun ############
+ADDR: 14002e700 (Function)
+  XREF<- ? at 140054f80
+  XREF<- VidVpRun@1400af330 at 1400af3a1
+--- decompile ---
+
+void VidXSchedulerVpRun(longlong *param_1)
+
+{
+  int iVar1;
+  
+  if (param_1[0x2a] == 0) {
+    VidXSchedulerpVpRun((longlong *)param_1[0x30]);
+  }
+  else {
+    KeSetEvent(param_1 + 0x2c,0,1);
+    iVar1 = KeWaitForSingleObject(param_1[0x30] + 8,0,0,1,0);
+    if (iVar1 == 0x101) {
+      WinHvCancelVpDispatchLoop(*(undefined8 *)(*param_1 + 0x288),(int)param_1[1]);
+      KeWaitForSingleObject(param_1[0x30] + 8,0,0,0,0);
+    }
+  }
+  return;
+}
+
+
+############ VidExtHypercallHvCallCodeDispatchTable ############
+ADDR: 140037090 (Label)
+  XREF<- VidExtHypercallpFindHypercallEntry@1400b6bdc at 1400b6ca5
+--- data qwords ---
+  [00] 140037090 = 00000001400aa060  VidExtHypercallHandlerModifyVtlProtectionMask
+  [08] 140037098 = 000800100001000c  
+  [10] 1400370a0 = 0000000000000000  
+  [18] 1400370a8 = 0000000140065300  VidExtHypercallHandlerSetVpRegisters
+  [20] 1400370b0 = 0020001000010051  
+  [28] 1400370b8 = 0000000000000000  
+  [30] 1400370c0 = 0000000140065170  VidExtHypercallHandlerQueryNumaDistance
+  [38] 1400370c8 = 0000000800000078  
+  [40] 1400370d0 = 0000000000000008  
+  [48] 1400370d8 = 000000014000fdf0  VidExtHypercallHandlerPinGpaPageRanges
+  [50] 1400370e0 = 0008000800010112  
+  [58] 1400370e8 = 0000000000000000  
+
+############ VidExtHypercallExtendedDispatchTable ############
+ADDR: 140037110 (Label)
+--- data qwords ---
+  [00] 140037110 = 00000001400653b0  VidExtHypercallHandlerUnimplemented
+  [08] 140037118 = 0000000000008000  
+  [10] 140037120 = 0000000000000000  
+  [18] 140037128 = 0000000140065090  VidExtHypercallHandlerQueryCapabilities
+  [20] 140037130 = 0000000000008001  
+  [28] 140037138 = 0000000000000008  
+  [30] 140037140 = 0000000140065040  VidExtHypercallHandlerGetBootZeroedMemory
+  [38] 140037148 = 0000000000008002  
+  [40] 140037150 = 0000000000000ff8  
+  [48] 140037158 = 00000001400aa6f0  VidExtHypercallHandlerMemoryHeatHintSync
+  [50] 140037160 = 0008000800018003  
+  [58] 140037168 = 0000000000000000  
+
+############ VidHandleHypervisorRestartCompletionNotification ############
+ADDR: 140067508 (Function)
+  XREF<- ? at 140055c4c
+  XREF<- VidInterceptIsrCallback@140004190 at 140004243
+--- decompile ---
+
+void VidHandleHypervisorRestartCompletionNotification
+               (longlong *param_1,undefined8 param_2,undefined8 param_3)
+
+{
+  VidHvMemWithdrawAll(param_1,param_2,param_3);
+  return;
+}
+
+
+############ VidHandlePartitionInsufficientMemoryIntercept ############
+ADDR: 14000c498 (Function)
+  XREF<- ? at 14005384c
+  XREF<- VidInterceptIsrCallback@140004190 at 1400041f9
+--- decompile ---
+
+void VidHandlePartitionInsufficientMemoryIntercept(longlong param_1,longlong param_2)
+
+{
+  char cVar1;
+  ulonglong uVar2;
+  
+  LOCK();
+  cVar1 = *(char *)(param_1 + 0x3e70);
+  *(char *)(param_1 + 0x3e70) = '\x01';
+  UNLOCK();
+  if (cVar1 == '\0') {
+    uVar2 = VidOpCtrlStart((uint *)(param_1 + 0x2b0));
+    if ((char)uVar2 == '\0') {
+      *(undefined1 *)(param_1 + 0x3e70) = 0;
+    }
+    else {
+      *(undefined2 *)(param_1 + 0x3ec0) = *(undefined2 *)(param_2 + 4);
+      *(undefined8 *)(param_1 + 0x3ec4) = *(undefined8 *)(param_2 + 8);
+      KeInsertQueueDpc(param_1 + 0x3e78,0,0);
+    }
+  }
+  return;
+}
+
+
+############ VidHypercallDoorbellTeardown ############
+ADDR: 1400672d4 (Function)
+  XREF<- ? at 140055c28
+  XREF<- VidFileCleanup@14000a8e0 at 14000a983
+--- decompile ---
+
+void VidHypercallDoorbellTeardown(longlong param_1,longlong param_2)
+
+{
+  longlong lVar1;
+  longlong *plVar2;
+  code *pcVar3;
+  int iVar4;
+  longlong *plVar5;
+  
+  VidLockAcquireExclusive(param_1 + 0x39d0);
+  plVar5 = VidHypercallDoorbellpFindMapping(param_1,param_2);
+  if (plVar5 != (longlong *)0x0) {
+    lVar1 = *plVar5;
+    if ((*(longlong **)(lVar1 + 8) != plVar5) ||
+       (plVar2 = (longlong *)plVar5[1], (longlong *)*plVar2 != plVar5)) {
+      pcVar3 = (code *)swi(0x29);
+      (*pcVar3)(3);
+      pcVar3 = (code *)swi(3);
+      (*pcVar3)();
+      return;
+    }
+    *plVar2 = lVar1;
+    *(longlong **)(lVar1 + 8) = plVar2;
+  }
+  VidLockRelease(param_1 + 0x39d0);
+  if (plVar5 != (longlong *)0x0) {
+    iVar4 = MmUnmapViewOfSection(plVar5[5],plVar5[3]);
+    if (iVar4 < 0) {
+      VidTraceErrorStatusPartitionInternal0
+                ("VidHypercallDoorbellTeardown",
+                 "onecore\\vm\\vid\\sys\\driver\\vidhypercalldoorbell.c",0xc6,iVar4,param_1 + 0x290)
+      ;
+    }
+    if (iVar4 == -0x3fffffbb) {
+      ZwTerminateProcess(plVar5[4]);
+    }
+    ZwClose(plVar5[4]);
+    ObfDereferenceObjectWithTag(plVar5[2],0x72446456);
+    ExFreePoolWithTag(plVar5,0x72446456);
+  }
+  return;
+}
+
+
+############ VsmmVaGpaRangeKmifCreate ############
+ADDR: 14009ab80 (Function)
+  XREF<- ? at 14005765c
+  XREF<- ? at 1400cb2ec
+  XREF<- VidKmIfCreate@140067568 at 140067649
+  XREF<- VidKmIfCreate@140067568 at 140067650
+--- decompile ---
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+int VsmmVaGpaRangeKmifCreate
+              (longlong *param_1,ulonglong param_2,ulonglong param_3,longlong *param_4,uint param_5,
+              uint param_6,undefined1 param_7,undefined8 *param_8,undefined8 *param_9,
+              undefined8 *param_10)
+
+{
+  longlong *plVar1;
+  uint uVar2;
+  int iVar3;
+  ulonglong uVar4;
+  char *pcVar5;
+  undefined4 uVar6;
+  ulonglong uVar7;
+  undefined1 auStackY_198 [32];
+  uint *local_158;
+  uint local_150 [2];
+  undefined8 *local_148;
+  ulonglong local_140;
+  undefined8 *local_138;
+  ulonglong local_128;
+  ulonglong local_120;
+  undefined8 local_118;
+  undefined1 local_e7;
+  char *local_d8;
+  longlong local_d0;
+  undefined4 local_c4;
+  longlong local_c0;
+  undefined8 local_b8 [4];
+  longlong local_98 [2];
+  longlong local_88 [2];
+  uint *local_78;
+  undefined8 local_70;
+  undefined8 **local_68;
+  undefined8 local_60;
+  longlong *local_58;
+  undefined8 local_50;
+  ulonglong local_48;
+  
+  local_48 = __security_cookie ^ (ulonglong)auStackY_198;
+  local_158 = (uint *)0x0;
+  local_138 = param_8;
+  local_148 = param_9;
+  local_140 = param_2;
+  memset(&local_128,0,0x70);
+  if ((param_5 & 0xff7fffff) == 0) {
+    if ((param_6 & 0xfffffbfb) == 0) {
+      local_e7 = param_7;
+      local_118 = 8;
+      local_128 = param_3;
+      local_120 = param_3;
+      if ((param_4 != (longlong *)0x0) && (*param_4 != 0)) {
+        if ((param_5 != 0) || (param_6 != 0)) {
+          iVar3 = -0x3ffffff3;
+          uVar7 = 0x342;
+          pcVar5 = "onecore\\vm\\vid\\sys\\vsmm\\vsmmvagparange.c";
+          VidTraceErrorInternal0
+                    ("VsmmVaGpaRangeKmifCreate","onecore\\vm\\vid\\sys\\vsmm\\vsmmvagparange.c",
+                     0x342);
+          goto LAB_14009ae2f;
+        }
+        local_c4 = (undefined4)param_4[1];
+        local_c0 = param_4[2];
+        local_d0 = *param_4;
+      }
+      plVar1 = param_1 + 0x199;
+      local_150[0] = param_6 & 4;
+      VidObjectLockAcquireExclusive((longlong)plVar1);
+      iVar3 = VsmmMemoryBlockAlloc(&local_158,(longlong)param_1,&local_128,(undefined8 *)0x0,1);
+      if (iVar3 < 0) {
+        uVar7 = 0x35c;
+        pcVar5 = "onecore\\vm\\vid\\sys\\vsmm\\vsmmvagparange.c";
+        VidTraceErrorInternal0
+                  ("VsmmVaGpaRangeKmifCreate","onecore\\vm\\vid\\sys\\vsmm\\vsmmvagparange.c",0x35c)
+        ;
+      }
+      else {
+        uVar7 = (ulonglong)param_5;
+        uVar2 = param_6 & 0xfffffffb;
+        if (local_150[0] == 0) {
+          uVar2 = param_6;
+        }
+        uVar4 = VsmmMemoryBlockBackVirtually
+                          ((longlong)local_158,(ulonglong)local_d8,param_5,uVar2,&local_d0);
+        iVar3 = (int)uVar4;
+        if (iVar3 < 0) {
+          pcVar5 = local_d8;
+          if (2 < DAT_1400520e8) {
+            pcVar5 = (char *)0x100;
+            uVar4 = _tlgKeywordOn(0x1400520e8,0x100);
+            if ((char)uVar4 != '\0') {
+              _tlgCreate1Sz_char(local_98,"VsmmVaGpaRangeKmifCreate");
+              _tlgCreate1Sz_char(local_88,"onecore\\vm\\vid\\sys\\vsmm\\vsmmvagparange.c");
+              local_78 = local_150;
+              local_150[0] = 0x36e;
+              pcVar5 = "\v\x02";
+              local_68 = &local_148;
+              local_70 = 4;
+              local_58 = param_1 + 0x52;
+              local_148 = (undefined8 *)CONCAT44(local_148._4_4_,iVar3);
+              local_60 = 4;
+              uVar7 = 0;
+              local_50 = 0x10;
+              _tlgWriteTransfer_EtwWriteTransfer(0x1400520e8,&DAT_140046b4d,0,0,7,local_b8);
+            }
+          }
+        }
+        else {
+          uVar7 = VsmmMemoryBlockHandleTableInsert((ulonglong)local_158);
+          iVar3 = (int)uVar7;
+          if (-1 < iVar3) {
+            VidObjectLockRelease((longlong)plVar1);
+            iVar3 = VsmmSetMemoryBlockNotificationQueue
+                              ((longlong)param_1,*(longlong *)(local_158 + 6),1,0);
+            if (iVar3 < 0) {
+              uVar6 = 0x386;
+            }
+            else {
+              uVar7 = VsmmVaGpaRangepCreate
+                                (param_1,local_140,param_3,*(longlong *)(local_158 + 6),0,1,
+                                 local_148);
+              iVar3 = (int)uVar7;
+              if (-1 < iVar3) {
+                *local_138 = *(undefined8 *)(local_158 + 6);
+                if (param_10 == (undefined8 *)0x0) {
+                  return iVar3;
+                }
+                *param_10 = *(undefined8 *)(local_158 + 0xc4);
+                return iVar3;
+              }
+              uVar6 = 0x394;
+            }
+            VidTraceErrorInternal0
+                      ("VsmmVaGpaRangeKmifCreate","onecore\\vm\\vid\\sys\\vsmm\\vsmmvagparange.c",
+                       uVar6);
+            VsmmDestroyMemoryBlock((longlong)param_1,*(longlong *)(local_158 + 6),1);
+            goto LAB_14009aee2;
+          }
+          uVar7 = 0x376;
+          pcVar5 = "onecore\\vm\\vid\\sys\\vsmm\\vsmmvagparange.c";
+          VidTraceErrorInternal0
+                    ("VsmmVaGpaRangeKmifCreate","onecore\\vm\\vid\\sys\\vsmm\\vsmmvagparange.c",
+                     0x376);
+        }
+      }
+      VidObjectLockRelease((longlong)plVar1);
+      if (-1 < iVar3) {
+        return iVar3;
+      }
+    }
+    else {
+      iVar3 = -0x3ffffff3;
+      uVar7 = 0x32a;
+      pcVar5 = "onecore\\vm\\vid\\sys\\vsmm\\vsmmvagparange.c";
+      VidTraceErrorInternal0
+                ("VsmmVaGpaRangeKmifCreate","onecore\\vm\\vid\\sys\\vsmm\\vsmmvagparange.c",0x32a);
+    }
+  }
+  else {
+    iVar3 = -0x3ffffff3;
+    uVar7 = 0x323;
+    pcVar5 = "onecore\\vm\\vid\\sys\\vsmm\\vsmmvagparange.c";
+    VidTraceErrorInternal0
+              ("VsmmVaGpaRangeKmifCreate","onecore\\vm\\vid\\sys\\vsmm\\vsmmvagparange.c",0x323);
+  }
+LAB_14009ae2f:
+  if (local_158 != (uint *)0x0) {
+    VsmmMemoryBlockMetadataTeardown(local_158,pcVar5,uVar7);
+    VsmmMemoryBlockFree((longlong)local_158);
+  }
+LAB_14009aee2:
+  local_158 = (uint *)0x0;
+  if (iVar3 < 0) {
+    VidTraceErrorStatusPartitionInternal0
+              ("VsmmVaGpaRangeKmifCreate","onecore\\vm\\vid\\sys\\vsmm\\vsmmvagparange.c",0x3b7,
+               iVar3,param_1 + 0x52);
+  }
+  return iVar3;
+}
+
+
+############ VidKmifDdaReference ############
+ADDR: 140067d50 (Function)
+  XREF<- ? at 140055ce8
+  XREF<- ? at 1400cb204
+  XREF<- VidKmIfCreate@140067568 at 1400676d8
+  XREF<- VidKmIfCreate@140067568 at 1400676df
+--- decompile ---
+
+undefined8 VidKmifDdaReference(longlong param_1)
+
+{
+  ulonglong uVar1;
+  undefined8 uVar2;
+  
+  uVar1 = VidOpCtrlLiteStart((uint *)(param_1 + 0x3824));
+  uVar2 = 0;
+  if ((char)uVar1 == '\0') {
+    uVar2 = 0xc00000bb;
+    VidTraceErrorInternal0
+              ("VidKmifDdaReference","onecore\\vm\\vid\\sys\\driver\\vidkminterface.c",0x5bd);
+    VidTraceErrorStatusPartitionInternal0
+              ("VidKmifDdaReference","onecore\\vm\\vid\\sys\\driver\\vidkminterface.c",0x5c5,
+               0xc00000bb,param_1 + 0x290);
+  }
+  return uVar2;
+}
+
+
+############ VidXSchedulerpSetThreadSchedulerAssist ############
+ADDR: 14000ad90 (Function)
+  XREF<- ? at 140053720
+  XREF<- VidXSchedulerVpEnlightenmentTeardown@1400ba7d0 at 1400ba840
+  XREF<- VidXSchedulerVpEnlightenmentSetup@1400bb25c at 1400bb2fb
+  XREF<- VidXSchedulerIoctlSuspend@1400c0aa4 at 1400c0b0e
+--- decompile ---
+
+void VidXSchedulerpSetThreadSchedulerAssist(void)
+
+{
+  VsmmNtSlatSetThreadSchedulerAssist();
+  return;
+}
+

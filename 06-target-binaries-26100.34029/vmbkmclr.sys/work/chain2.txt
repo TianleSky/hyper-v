@@ -1,0 +1,61 @@
+--- InpBuildDataPacketComplete @ 140008810
+    [DATA] at 1400227c8 in ?
+    [UNCONDITIONAL_CALL] at 14001347b in InpBuildDataPacket@14001341c
+--- InpBatchProcessAndEnqueue @ 140007830
+    [DATA] at 140022738 in ?
+    [UNCONDITIONAL_CALL] at 14000300a in InpFillQueue@140002690
+--- InpProcessCompletedDeferredPackets @ 1400136f0
+    [DATA] at 140022e40 in ?
+    [UNCONDITIONAL_CALL] at 140012ef7 in InStartQueue@140012ea4
+    [UNCONDITIONAL_CALL] at 140012e80 in InPurgeQueue@140012dfc
+--- InpFillQueue @ 140002690
+    [DATA] at 1400222c4 in ?
+    [UNCONDITIONAL_CALL] at 1400011b8 in InpProcessingWorkerRoutine@140001110
+    [UNCONDITIONAL_CALL] at 140001684 in InInterruptArrived@140001530
+    [UNCONDITIONAL_CALL] at 1400021b0 in InpFillAndProcessQueue@140002140
+    [UNCONDITIONAL_CALL] at 140001d84 in InpRunQueueAtDpcLevel@140001c80
+    [UNCONDITIONAL_CALL] at 14000243a in VmbChannelPollRingBuffer@140002340
+--- InpProcessQueue @ 140003a70
+    [DATA] at 140022324 in ?
+    [UNCONDITIONAL_CALL] at 140001228 in InpProcessingWorkerRoutine@140001110
+    [UNCONDITIONAL_CALL] at 140001731 in InInterruptArrived@140001530
+    [UNCONDITIONAL_CALL] at 140002222 in InpFillAndProcessQueue@140002140
+    [UNCONDITIONAL_CALL] at 140001e2d in InpRunQueueAtDpcLevel@140001c80
+    [UNCONDITIONAL_CALL] at 1400024dd in VmbChannelPollRingBuffer@140002340
+--- InOpenChannel @ 1400128d0
+    [DATA] at 140022da4 in ?
+    [UNCONDITIONAL_CALL] at 14000c60c in KmclpClientOpenChannel@14000c3dc
+    [UNCONDITIONAL_CALL] at 14002ac04 in KmclpServerOpenChannel@14002a8f4
+--- InpProcessingWorkerRoutine @ 140001110
+    [DATA] at 140022024 in ?
+    [DATA] at 14002f000 in ?
+    [DATA] at 1400039f4 in InpReleaseLockAndPerformWork@140003940
+--- InpProcessingDpcRoutine @ 140001ad0
+    [DATA] at 140022108 in ?
+    [DATA] at 14002f00a in ?
+    [DATA] at 140012709 in InInitializeQueue@1400126fc
+    [DATA] at 14001273a in InInitializeQueue@1400126fc
+--- OutpPollingDpcRoutine @ 140015750
+    [DATA] at 140022f84 in ?
+    [DATA] at 14002f0fa in ?
+    [DATA] at 1400147a7 in OutInitializeQueue@14001473c
+    [DATA] at 1400147c4 in OutInitializeQueue@14001473c
+--- KmclpWaitForActionCompleted @ 140016ed0
+    [DATA] at 1400230c8 in ?
+    [DATA] at 14002f140 in ?
+    [DATA] at 14000c11d in KmclpStartWaitForAction@14000c070
+    [DATA] at 14000c185 in KmclpStartWaitForAction@14000c070
+--- KmclpWaitForActionWorkerRoutine @ 14000b7e0
+    [DATA] at 140022a08 in ?
+    [DATA] at 14002f078 in ?
+    [DATA] at 14000c0d3 in KmclpStartWaitForAction@14000c070
+    [DATA] at 140016edb in KmclpWaitForActionCompleted@140016ed0
+--- KmclpVmbusIsr @ 140001340
+    [DATA] at 140022030 in ?
+    [DATA] at 14002f005 in ?
+    [DATA] at 14000a349 in KmclpResumePausedChannelAndUnlock@14000a12c
+    [PARAM] at 14000a35e in KmclpResumePausedChannelAndUnlock@14000a12c
+--- KmclpVmbusManualIsr @ 1400095f0
+    [DATA] at 140022924 in ?
+    [DATA] at 14002f05a in ?
+    [DATA] at 14000a357 in KmclpResumePausedChannelAndUnlock@14000a12c

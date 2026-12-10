@@ -1,0 +1,7 @@
+--- KeBugCheckEx
+    at 140024198 in ?
+    at 14001438e in KmclpFreeBounceBlock@1400142fc
+    at 140015463 in OutpAcquireReservedMapping@1400153a8
+--- DbgkWerCaptureLiveKernelDump
+    at 140024398 in ?
+    at 14001933e in MicrosoftTelemetryAssertTriggeredWorker@140018f60

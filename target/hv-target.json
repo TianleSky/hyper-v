@@ -1,0 +1,14 @@
+{
+    "_comment":  "State of the Hyper-V bounty target. Maintained by the hyperv-target-update skill - look, do not edit by hand.",
+    "target_vm":  "MSRC-WS2025-HVHost",
+    "l1_vm":  "MSRC-L1-Guest",
+    "current_build":  "26100.34029",
+    "l1_build":  "",
+    "snapshot_name":  "import-26100.34029",
+    "iso_path":  "D:\\Tools\\AI\\Msrc\\iso-hyperv\\uup-ws2025-26100.34029\\26100.34029.261204-2004.LT_RELEASE_SVC_PROD1_SERVERDATACENTER_OEMRET_X64FRE_EN-US.ISO",
+    "iso_build":  "26100.34029",
+    "iso_sha256":  "1faa27236cbeae9ea86b4b58a85e084c95c04e797941718b4031adb2292ca68d",
+    "kb":  "",
+    "kdnet_enabled":  false,
+    "updated":  ""
+}

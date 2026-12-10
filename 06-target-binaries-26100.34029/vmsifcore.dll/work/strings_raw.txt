@@ -1,0 +1,1579 @@
+=== ASCII strings (>=4) ===
+0x00004d  !This program cannot be run in DOS mode.
+0x0000e8  Rich
+0x000208  .text
+0x00022f  `fothk
+0x000257  `.rdata
+0x00027f  @.data
+0x0002a8  .pdata
+0x0002cf  @.rsrc
+0x0002f7  @.reloc
+0x001374  |$ AVH
+0x00139a  D$@@
+0x001459  \$0H
+0x00145e  t$8H
+0x001463  |$HH
+0x00149b  \$@H
+0x00151a  VWAVH
+0x00162c  \$xH
+0x001632  @A^_^
+0x00166b  \$0H
+0x001670  t$8H
+0x001717  SVWAVH
+0x001743  \$pH
+0x001750  |$`H
+0x001768  8A^_^[
+0x001787  WAVAWH
+0x0017a0  \$8H;
+0x0017ad  |$pH
+0x0017c4  \$PI
+0x0017d2  A_A^_
+0x0017eb  t!eH
+0x001907  L$PH
+0x00190c  \$0H
+0x001911  l$8H
+0x001916  t$@H
+0x001a67  uxHc
+0x001a8b  uTL+
+0x001c57   H3E
+0x001c8a  \$PH
+0x001dde  L$0H
+0x001dea  L$(H
+0x001df3  L$ 3
+0x001e07  L$PH
+0x001e58  D$PH
+0x001e5d  D$@H
+0x001ed6  \$0H
+0x001f1a  \$0H
+0x001fad  D$8H
+0x001fb9  D$8H
+0x001fd7  D$@H
+0x002058  @SVWH
+0x002089  T$`H
+0x0020a2  L$hH
+0x0020a7  T$`L
+0x0020af  L$0L
+0x0020b7  L$pH
+0x0020bc  L$(3
+0x0020d6  @_^[
+0x00212d  ntelA
+0x002134  ineID
+0x00214b  Genu
+0x002182  t(=`
+0x002189  t!=p
+0x002199   w$H
+0x002241  T$ H
+0x002246  D$ "
+0x002290  D$ $
+0x0022a8  \$(3
+0x0022af  t$0H
+0x00245b  \$(L
+0x0024ca  T$8H
+0x002543  t$8H
+0x00260b  \$@H
+0x00265f  \$@A
+0x002667  t$HH
+0x0026ae  L$$A
+0x0026ec  D$ H
+0x00286a  D$@H
+0x00286f  T$HE3
+0x0028aa  D$@H
+0x0028af  T$HE3
+0x0028ef  UAVAWH
+0x002989  H!|$8H
+0x00299b  D$0E3
+0x0029aa  D$(I
+0x0029b2  |$ H
+0x0029fa  A_A^]
+0x002ae7  \$0H
+0x002aec  t$8H
+0x002b11  \$@H
+0x002b8e  \$@H
+0x002bfe  D$0H
+0x002c75  D$XH
+0x002c7a  D$PH
+0x002c7f  D$0H
+0x002ce1  l$(H
+0x002d26  D$XH
+0x002d2b  D$0H
+0x002d41  \$pI
+0x002d7f  D$TI
+0x002d87  D$PH
+0x002d8c  D$0H
+0x002dd3  D$TI
+0x002ddb  D$PH
+0x002de0  D$0H
+0x002ded  D$(H
+0x002e21  L$`M
+0x002e3d  D$XH
+0x002e42  D$PH
+0x002e47  D$0H
+0x002e6c  @UVWATAUAVAWH
+0x002f12  L$0L
+0x002f17  l$8H
+0x002f27  D$@L
+0x002f2c  |$XD
+0x002f35  |$dL
+0x002f3a  l$HL
+0x002f3f  l$PH
+0x002f61  L$pH
+0x002fec  D9l$(|
+0x003002  D$,D8-
+0x003044  tyD8-
+0x00304d  upE3
+0x00309a  D$ H
+0x0030c6  D8-S
+0x0030f4  @UVWAVAWH
+0x0031a3  L$0L
+0x0031a8  |$8H
+0x0031b8  D$@H
+0x0031cc  \$dL
+0x0031d1  |$HL
+0x0031d6  |$PH
+0x0031f8  L$pH
+0x003283  D9|$(
+0x00328e  D8={
+0x0032cd  tyD8=b
+0x0032d6  upE3
+0x0032fa  D8=7
+0x003323  D$ H
+0x00338f  A_A^_^]
+0x0033b0  @SUVWATAUAVAW
+0x00342a  D$pM
+0x003443  D$`A
+0x00345c  D$PI
+0x003469  \$@H
+0x00347b  t$(H
+0x0034a9  A_A^A]A\_^][
+0x0034f0  t:fA9(t4H
+0x0034ff  fA9,@u
+0x003539  \$0H
+0x00353e  l$8H
+0x003543  t$@H
+0x003565  H WATAUAVAWH
+0x0035d7  <9H;
+0x0035fb  A'H;
+0x00363d  D$pO
+0x00366d  T$hM
+0x0036ca  T$hM
+0x0036e5  \$PH
+0x0036ea  l$XH
+0x0036ef  t$`H
+0x0036f5   A_A^A]A\_
+0x003723  WAVAWH
+0x00374a  fD9<Zu
+0x0037db  A'H;
+0x00383f  \$@H
+0x003847  l$HH
+0x00384c  t$PH
+0x003852   A_A^_
+0x0039c4  \$0H
+0x003bdf  \$0H
+0x003be4  l$8H
+0x003be9  t$@H
+0x003c64  \$0H
+0x003c69  l$8H
+0x003c6e  t$@H
+0x003d29  \$@H
+0x003d2e  t$HH
+0x003d83  \$@H
+0x003d88  t$HH
+0x003ed6  t7E3
+0x003f16  t8E3
+0x003f61  \$@H
+0x003f66  t$HH
+0x003f6b  |$PL
+0x003f70  t$XH
+0x00403d  \$0H
+0x004116  \$0H
+0x004139  x AVH
+0x0041c0  \$0H
+0x0041c5  t$@H
+0x0041ca  |$HD
+0x0041d7  l$8H
+0x004287  \$0H
+0x0042db  D$hM
+0x0042ec  D$`H
+0x0042f5  \$(L
+0x00434b  fA9,Qu
+0x00439f  l$HH
+0x0043a7  \$@H
+0x0043ac  t$PH
+0x004468  \$0H
+0x0044b6  \$0H
+0x0044d1  UVWAVAWH
+0x004516  \$(D
+0x00451e  t$ L
+0x00453f  T$PA
+0x004568  |$0H
+0x0045b0  D$HH
+0x00463b  D$HH
+0x00469b  T$PL
+0x004750  D$8H
+0x004765  D$@H!|$8H!|$@D
+0x00477e  |$0H
+0x0047a8  L$8I
+0x004807  A_A^_^]
+0x004895  UVWAVAWH
+0x0048d9  \$(D
+0x0048e0  t$ L
+0x0048ff  T$PA
+0x004928  \$0H
+0x004971  D$HH
+0x0049fc  D$HH
+0x004a5b  T$PL
+0x004b0e  D$8H
+0x004b1d  D$@A
+0x004b2c  H!\$8H!\$@H
+0x004b6f  H!^(H
+0x004b75  L$8H!^0H!^8H!^@I
+0x004be0  A_A^_^]
+0x004c6f  l$ VWAVH
+0x004ca3  D$0H
+0x004caf  L$0E3
+0x004cf4  L$0fD
+0x004d1a  t$ L
+0x004d97  L$0D
+0x004e12  A^_^
+0x004e50  t$ WH
+0x004e8c  T$0H
+0x004ea7  D$0H
+0x004f06  \$8H
+0x004f13  t$HH
+0x004f9a  T$0A
+0x004fa5  D$0E3
+0x004fbd  \$8H
+0x004fc2  t$@H
+0x004fe3  D$XH
+0x004fe8  D$(L
+0x00500b  L$ UVWATAUAVAWH
+0x0051cb  M`H;
+0x00520d  pA_A^A]A\_^]
+0x00521b  97tNA
+0x0052c7  A8]8t
+0x00532a  \$(D
+0x00534b  \$PH
+0x005350  t$XH
+0x0054dd  \$@H
+0x0054e2  l$HH
+0x0054e7  t$PH
+0x0054ec  |$XH
+0x005547  UVWAVAWH
+0x0055a0  t!D8=
+0x0055b9  fE9>
+0x005667  D$PH
+0x00566c  D$ A
+0x0056ab  D$0H
+0x0056b7  D$ L
+0x0056cd  D$ L
+0x005717  T$PH
+0x005728  L$ L
+0x005746  L9{Hu
+0x00574c  L9{0
+0x0057b0  L$ L
+0x005807  A_A^_^]
+0x005829  \$`H
+0x00582e  t$hI
+0x00585b  D$(H
+0x00587b  \$`H
+0x005880  t$hH
+0x0058a1  \$XH
+0x0058be  \$(H
+0x0058f6  \$ VWAVH
+0x005923  L$ L
+0x005930  D$ H
+0x00594e  t=A!
+0x005957  L$ M
+0x00597a  T$0H
+0x005993  L$0H
+0x0059a5  L$0H
+0x0059b8  D$0H;
+0x005a29  A^_^
+0x005b16  \$0H
+0x005b1b  l$8H
+0x005b20  t$@H
+0x005b57  T$8H!|$8
+0x005b70  D$8H
+0x005be8  \$0H
+0x005c5b  D$@H
+0x005c76  D$@E3
+0x005cbb  D$HH
+0x005d4f  L$(A
+0x005d64  t$0H
+0x005f4e  UVWATAUAVAWH
+0x005fdb  |$0H
+0x005fe8  D$(H
+0x005ff5  D$ M
+0x00605f  f98u
+0x0061af  tc@8=
+0x0061b8  uZE3
+0x0061da  @8=W
+0x0061f1  fA9>u
+0x006240  PA_A^A]A\_^]
+0x006263  L$ SUVWH
+0x006273  L$xH+
+0x0062bc  f9,Cu
+0x0062cc  8_^][
+0x0063ee  \$`I
+0x006477  WAVAWH
+0x0064ab  }0H+}(H
+0x00650f  L90u
+0x006582  \$PH
+0x006587  l$XH
+0x00658c  t$`H
+0x006592  0A_A^_
+0x0065b1  \$@H
+0x0065b6  t$HH
+0x006652  \$@H
+0x006657  t$HH
+0x0066fb  WAVAWH
+0x006731  D8=P
+0x00676d  |$.D
+0x006772  t$(f
+0x00677b  \$0H
+0x006797  w8D8
+0x00679c  @utM9>u@H
+0x006800  T$`H
+0x00682a  \$hH
+0x00682f  l$pH
+0x006834  t$xH
+0x00683a  @A_A^_
+0x006852  VWATAVAWH
+0x006956  \$XH
+0x00695b  l$`H
+0x006961   A_A^A\_^
+0x006a71  \$xH
+0x006ac7  WAVAWH
+0x006bf7  \$PH
+0x006bfc  l$XH
+0x006c01  t$`H
+0x006c07  0A_A^_
+0x006d83  WATAUAVAWH
+0x006de5  L$0H
+0x006e02  T$0E3
+0x006e0a  L$@H
+0x006e20  D$HH
+0x006e54  |$HH
+0x006eab  l$(M
+0x006eb6  t$ I
+0x006ec6  \$PI
+0x006ed8  A_A^A]A\_
+0x006ef3  L$ UVWATAUAVAWH
+0x00702c  t#E3
+0x007112  D$(H
+0x007117  L$ H
+0x00718a  E`fD
+0x0071fc  t#I;
+0x007244  C D8U@u
+0x0072ca  A_A^A]A\_^]
+0x0072e0  @UVWATAUAVAWH
+0x0073ae  D$@H
+0x0073b3  D$(H
+0x0073bf  D$ L
+0x0073c4  L$HH
+0x0073e0  D$@D
+0x0073eb  D$@D
+0x00741b  D$`H
+0x007424  D$hH
+0x00742d  D$pH
+0x00743c  (D$`
+0x00747c  L$bD
+0x007481  d$dfD
+0x0074b9  t$dE
+0x0074c7  d$xL
+0x0074d0  T$PH
+0x0074f9  D$hH
+0x007519  T$@H
+0x00751e  T$(H
+0x007527  T$ L
+0x007553  T$PH
+0x00759d  D$(H
+0x0075e9  d$0D
+0x0075ee  d$(H
+0x007638  u>I;
+0x007696  A_A^A]A\_^]
+0x0076bc  t$ WH
+0x0077eb  \$0H
+0x0077f0  l$@H
+0x0077f5  t$HH
+0x00784c  t$ WH
+0x007988  \$0H
+0x00798d  l$@H
+0x007992  t$HH
+0x007a03  D$HH
+0x007a2f  D$XD
+0x007a34  L$0H
+0x007b49  \$@H
+0x007b6b  WATAUAVAWH
+0x007c11  fE9,Pu
+0x007c29  ~HL9n@t
+0x007c31  H9/s@H
+0x007c8c  D$8L
+0x007c9b  t1E8(t,I
+0x007ca8  E8,(u
+0x007ce0  ~ I;
+0x007cea  t4E8(t/I
+0x007cf4  G8,0u
+0x007d4e  \$PH
+0x007d53  l$XH
+0x007d58  t$`H
+0x007d5e   A_A^A]A\_
+0x007d7f  WAVAWH
+0x007da0  q0E3
+0x007df0  fD9?w
+0x007e04  C9fD9?u,
+0x007e36  t3fD
+0x007e6d  \$@H
+0x007e72  l$HH
+0x007e77  t$PH
+0x007e7d   A_A^_
+0x007ea4  t$ WATAUAVAWH
+0x007f33  f94Au
+0x007f43  D$PH
+0x008013  fA94@u
+0x008051  fF9<Fu
+0x008087  |$PH
+0x00808d  tF9)u
+0x008117  e(H;
+0x008123  t<A8
+0x008170  e0H;
+0x00817a  t:A8
+0x0081c5  e8H;
+0x0081cf  t:A8
+0x00821a  eHH;
+0x008224  t:A8
+0x00827f  t:A8
+0x0082ca  epH;
+0x0082d4  t8A8
+0x008330  }XE3
+0x008340  t4E8 t/H
+0x00834a  E8$8u
+0x0083a3  \$XH
+0x0083a8  l$`H
+0x0083ad  t$hH
+0x0083b3   A_A^A]A\_
+0x0083d9  x AVH
+0x0083ee  uPH9i
+0x0084aa  \$0H
+0x0084af  l$8H
+0x0084b4  t$@H
+0x0084b9  |$HH
+0x00857b  L$ SVWAVH
+0x0085d8  8A^_^[
+0x0085f7  WAVAWH
+0x0086d9  \$PH
+0x0086de  l$XH
+0x0086e3  t$`H
+0x0086e9  0A_A^_
+0x008707  WAVAWH
+0x0087fe  \$@H
+0x008803  l$HH
+0x008808  t$PH
+0x00880e   A_A^_
+0x00886a  \$ H
+0x00886f  T$ L
+0x008874  L$(H
+0x008893  \$@H
+0x0088c1  p WH
+0x00897a  l$PH
+0x008996  \$HH
+0x0089e9  x UAVAWH
+0x008a14  D$0M
+0x008a1c  T$0H+
+0x008a61  L$0fD
+0x008a95  T$$D
+0x008a9a  |$$H
+0x008af5  D$03
+0x008b16  T$ H
+0x008b87  HcD$$HcL$ H
+0x008c2b  A_A^]
+0x008d5e  C0H+
+0x008da1  \$0H
+0x008da6  t$8H
+0x008dcb  WAVAWH
+0x008e5f  D$pH
+0x008e85  D$ H
+0x008edb  D$ H
+0x008f52  l$hH
+0x008f5c  t$xH
+0x008f61  \$`H
+0x008f67  @A_A^_
+0x009027  \$0H
+0x009129  \$0H
+0x00912e  t$8H
+0x00922a  L$ f
+0x0093b6  \$0H
+0x0093bb  t$8H
+0x009401  L$ A
+0x00942b  D$$H
+0x009458  L$0H
+0x00945d  L$ H
+0x0094b7  WAVAWH
+0x00952e  fD96u)L
+0x009593  \$@H
+0x009598  l$HH
+0x00959d  t$PH
+0x0095a3   A_A^_
+0x0095d3  D$HH
+0x0095f7  D$XH
+0x0095fc  D$(L
+0x009753  \$0H
+0x009758  l$8H
+0x00975d  t$@H
+0x009781  x AVH
+0x0097f4  \$0H
+0x0097f9  l$8H
+0x0097fe  t$@H
+0x009803  |$HH
+0x009823  WAVAWH
+0x009883  L+3H
+0x0098e6  \$@H
+0x0098eb  l$HH
+0x0098f0  t$PH
+0x0098f6   A_A^_
+0x00997e  \$0H
+0x009983  t$@H
+0x00998b  l$8H
+0x0099ef  l$8H
+0x0099f7  \$0H
+0x0099fc  t$@H
+0x009a71  D$@H
+0x009ab9  D$@H
+0x009ad6  |$(A
+0x009adf  T$ 3
+0x009b5b  UATAVH
+0x009bad  L$PA
+0x009bc2  D$@H
+0x009bc7  D$(L
+0x009bcc  L$DH
+0x009bf9  L$@I
+0x009c18  L$@M
+0x009c56  D$PH
+0x009c5b  L$PH;
+0x009cab  L$@I
+0x009cb4  T$PL;
+0x009cbd  D$DH
+0x009d21  A^A\]
+0x009dd2  \$0H
+0x009df6  L$8H
+0x009e30  @USVWATAVAWH
+0x009eee  |$ H
+0x009f1b  d$8H
+0x009f37  D$ H
+0x009f60  pA_A^A\_^[]
+0x009ffb  t$8H
+0x00a093  \$0H
+0x00a098  t$8H
+0x00a118  D$xL
+0x00a120  D$(E3
+0x00a128  D$p3
+0x00a12f  D$ H
+0x00a13f  \$PH
+0x00a1d1  D$0D
+0x00a1d8  D$xH
+0x00a1df  D$(H
+0x00a1f5  \$PH
+0x00a1fa  t$XH
+0x00a230  |$ UATAUAVAWH
+0x00a31e  D$8E
+0x00a32d  D$(A
+0x00a335  L$ A
+0x00a39b  \$PI
+0x00a3ad  A_A^A]A\]
+0x00a445  UVWATAUAVAWH
+0x00a460  D$PH
+0x00a49f  D$HH
+0x00a508  D$HH
+0x00a50d  t$0H
+0x00a512  D$(L
+0x00a517  L$@H
+0x00a51c  D$DE
+0x00a535  D9d$D
+0x00a55b  L$PH3
+0x00a571  `A_A^A]A\_^]
+0x00a5f5  D$XH
+0x00a614  D$(H
+0x00a642  \$ L
+0x00a64f  UVWATAUAVAWH
+0x00a692  D!2M
+0x00a69a  M!0H
+0x00a70f  D$0L
+0x00a716  L!t$(H
+0x00a724  D$ E
+0x00a76b  D9u`A
+0x00a7e9  D$(L
+0x00a869  D$(H
+0x00a90b  pA_A^A]A\_^]
+0x00a927  t$ UWATAVAWH
+0x00a9f4  D$8D
+0x00aa62  \$PI
+0x00aa70  A_A^A\_]
+0x00ab14  D$ H
+0x00ab19  L$ 3
+0x00ab1f  D$)f
+0x00abdb  |$(L
+0x00abf7  f9D$
+0x00ac0c  f9D$
+0x00ac7b  r-Hc
+0x00acc9  x AVH
+0x00addd  t$P@
+0x00adec  \$@H
+0x00adf1  |$XH
+0x00ae2a  f9D$
+0x00ae3f  f9D$
+0x00aef2  \$0H
+0x00af9b  \$0H
+0x00afa0  t$@H
+0x00b02a  \$0H
+0x00b0d3  \$0H
+0x00b0d8  t$@H
+0x00b0f3  t]E3
+0x00b262  t$ D
+0x00b290  \$ H
+0x00b2a8  \$@H
+0x00b2ad  t$PH
+0x00b2ca  UVWATAUAVAWH
+0x00b394  d$(H
+0x00b3be  |$(L
+0x00b3c6  t$ H
+0x00b3ee  PA_A^A]A\_^]
+0x00b42e  L$@A
+0x00b44d  L$0H
+0x00b456  L$(H
+0x00b54a  L$@H
+0x00b55e  L$0H
+0x00b567  L$(H
+0x00b574  L$ A
+0x00b60e  L$@H
+0x00b622  L$0H
+0x00b62b  L$(H
+0x00b638  L$ A
+0x00b682  WATAUAVAWH
+0x00b6d7  D$(L
+0x00b70a  |$ H
+0x00b735  T$@H
+0x00b749  T$0H
+0x00b752  T$(H
+0x00b75f  T$ A
+0x00b787  |$(D
+0x00b7c9  |$0D
+0x00b7d0  L$(D
+0x00b805  |$8L
+0x00b80d  |$0H
+0x00b819  d$(L
+0x00b83c  A_A^A]A\_
+0x00b859  h VWAVH
+0x00b8d7  D$@H
+0x00b8e7  D$0H
+0x00b8f0  D$(H
+0x00b8f9  D$ I
+0x00b923  D$pM
+0x00b92b  L$xH
+0x00b930  D$ H
+0x00b946  D$xD
+0x00b94b  L$pA
+0x00b9bd  A^_^
+0x00b9de  t$ H
+0x00ba03  L$@H
+0x00ba17  L$0H
+0x00ba20  L$(H
+0x00ba2d  L$ A
+0x00bb63  t$8H
+0x00bc4b  L$@H
+0x00bc5f  L$0H
+0x00bc68  L$(H
+0x00bc75  L$ D#
+0x00bcb3  \$`H
+0x00bcb8  t$pH
+0x00bcd5  s WAVAWH
+0x00bd72  L$xD
+0x00bde4  L$@H
+0x00bdf8  L$0H
+0x00be01  L$(H
+0x00be0e  L$ A
+0x00be33  \$PH
+0x00be4a  A_A^_
+0x00bf11  D$@H
+0x00bf21  D$0H
+0x00bf2a  D$(H
+0x00bf33  D$ I
+0x00bf47  t$hH
+0x00bf62  UWATAVAWH
+0x00bf84  !}0H
+0x00bfcb  D$@H
+0x00bfdb  D$0H
+0x00bfe4  D$(H
+0x00bfed  D$ I
+0x00c027  CLH!t$0
+0x00c02f  D$(H
+0x00c038  D$ H
+0x00c066  t^E3
+0x00c0e6  L$8H
+0x00c0f5  D$(H
+0x00c0fe  D$ H
+0x00c1c7  u-!{LH
+0x00c1d3  H!{@E
+0x00c20f  {@H#
+0x00c21a  L$8H
+0x00c226  D$0D
+0x00c22b  t$(L
+0x00c230  |$ H
+0x00c2da  D$@L
+0x00c2e7  D$8D
+0x00c2f0  D$0L
+0x00c2f9  D$(L
+0x00c306  D$ A
+0x00c382  A_A^A\_]
+0x00c40e  D$@H
+0x00c41e  D$0H
+0x00c427  D$(H
+0x00c430  D$ I
+0x00c46d  t$hH
+0x00c4d6  L$ A
+0x00c59d  T$@H
+0x00c5b1  T$0H
+0x00c5ba  T$(H
+0x00c5c7  T$ A
+0x00c5e6  t$hH
+0x00c603  UVWAVAWH
+0x00c692  M8A;
+0x00c6dd  t$ H
+0x00c6ed  T$@H
+0x00c6fd  T$0H
+0x00c706  T$(H
+0x00c70f  T$ H
+0x00c748  D$0H
+0x00c751  D$(H
+0x00c76e  M8A;
+0x00c7d8  t$ H
+0x00c7e8  L$@H
+0x00c7f8  L$0H
+0x00c801  L$(H
+0x00c824  pA_A^_^]
+0x00c864  t5H9A
+0x00c887  D$0H
+0x00c88c  T$(L
+0x00c8a8  \$8H
+0x00c8ad  T$0H
+0x00c8b9  T$(H
+0x00c8c2  L$ E
+0x00c8f9  x AVH
+0x00c964  T$@H
+0x00c978  T$0H
+0x00c981  T$(H
+0x00c98e  T$ A
+0x00c9db  \$`H
+0x00c9e0  l$hH
+0x00c9e5  t$pH
+0x00c9ea  |$xH
+0x00ca11  x ATAVAWH
+0x00ca62  D$@H
+0x00ca72  D$0H
+0x00ca7b  D$(H
+0x00ca84  D$ I
+0x00caf3  D$ E
+0x00cb16  L$@H
+0x00cb2a  L$0H
+0x00cb33  L$(H
+0x00cb6e  \$PI
+0x00cb84  A_A^A\
+0x00cb9f  L$ L
+0x00cba7  UVWATAUAVAWH
+0x00cc49  L$@I
+0x00cc56  L$8A
+0x00cc5e  L$0I
+0x00cc67  L$(I
+0x00cc74  L$ A
+0x00cc9d  T$ H
+0x00ccd1  pA_A^A]A\_^]
+0x00cd73  L$`I
+0x00cd91  C;9t?H
+0x00cde0  T$X;
+0x00ce11  D$ D
+0x00ce3f  L$@I
+0x00ce4c  L$8A
+0x00ce54  L$0I
+0x00ce5d  L$(I
+0x00ce6a  L$ A
+0x00ce90  T$ H
+0x00cea5  D$`H
+0x00cecf  D$XM
+0x00cf31  L$@I
+0x00cf3e  L$8A
+0x00cf46  L$0I
+0x00cf4f  L$(I
+0x00cf5c  L$ A
+0x00d009  L$@I
+0x00d016  L$8A
+0x00d01e  L$0I
+0x00d027  L$(I
+0x00d034  L$ A
+0x00d083  SUVWATAUAVAWH
+0x00d131  \$PL
+0x00d150  D$ H
+0x00d1a0  D$hH
+0x00d1b4  l$XA
+0x00d1f1  L$PD;
+0x00d2b5  L$`D
+0x00d2c2  T$pA
+0x00d2f4  L$`D
+0x00d306  \$PM
+0x00d322  T$TH
+0x00d345  A_A^A]A\_^][
+0x00d39b  L$@H
+0x00d3af  L$0H
+0x00d3b8  L$(H
+0x00d3c5  L$ A
+0x00d3da  T$ H
+0x00d440  L$ H
+0x00d471  L$@H
+0x00d485  L$0H
+0x00d48e  L$(H
+0x00d49b  L$ A
+0x00d4c2  T$(D
+0x00d4d8  |$ H
+0x00d53c  L$@H
+0x00d550  L$0H
+0x00d559  L$(H
+0x00d566  L$ A
+0x00d591  UVWATAUAVAWH
+0x00d61f  t$hD;
+0x00d66b  D$hH
+0x00d697  \$pH
+0x00d69d   A_A^A]A\_^]
+0x00d6bb  D$`A
+0x00d759  \$0H
+0x00d75e  l$8H
+0x00d763  t$@H
+0x00d78a  WATAUAVAWH
+0x00d830  H9X u5H
+0x00d882  \$`H
+0x00d887  l$pH
+0x00d88c  t$xH
+0x00d892  0A_A^A]A\_
+0x00d903  L$ D
+0x00d90b  UVWATAUAVAWH
+0x00d9a6  tEA;
+0x00da62  D$@H
+0x00da6f  T$0H
+0x00da78  T$(H
+0x00da81  T$ D
+0x00dab4  PA_A^A]A\_^]
+0x00db9c  D$(B
+0x00dbaa  D$ I
+0x00dbc4  D$@H
+0x00dbd4  D$0H
+0x00dbdd  D$(H
+0x00dc05  T$ E
+0x00dc4f  D9ILs
+0x00dd21  D$@H
+0x00dd2a  D$8I
+0x00dd31  T$0H
+0x00dd3a  T$(H
+0x00dd43  T$ H
+0x00dd5b  \$`H
+0x00dd60  t$pH
+0x00de03  t&B9\
+0x00de8b  WATAUAVAWH
+0x00df24  E9.t
+0x00df2d  tPD9e
+0x00df33  tJD9e
+0x00df5b  D9g8ukH
+0x00df9e  D$(C
+0x00dfb5  D$ A
+0x00dfd1  oHD9m
+0x00dfd7  tED9m
+0x00dfdd  t?D9m
+0x00e03d  D$(B
+0x00e07b  \$@@
+0x00e090  A_A^A]A\_
+0x00e18d  x AVH
+0x00e1e2  \$0H
+0x00e1e7  l$8H
+0x00e1ec  t$@H
+0x00e1f1  |$HH
+0x00e360  T$ L
+0x00e3ba  @SUH
+0x00e3dc  8csm
+0x0107e8  Unknown exception
+0x010800  bad array new length
+0x010818  string too long
+0x010828  Exception
+0x010838  ReturnNt
+0x010848  ReturnHr
+0x010854  LogNt
+0x01085c  LogHr
+0x010868  FailFast
+0x0109a8  RtlDisownModuleHeapAllocation
+0x0109e8  RaiseFailFastException
+0x010a00  WIL Exception
+0x010a18  RtlNtStatusToDosErrorNoTeb
+0x010a38  RtlDllShutdownInProgress
+0x010a58  WilFailureNotifyWatchers
+0x010a78  RtlRegisterFeatureConfigurationChangeNotification
+0x010ab0  RtlUnregisterFeatureConfigurationChangeNotification
+0x010ae8  RtlNotifyFeatureUsage
+0x010b00  NtQueryWnfStateData
+0x010b18  NtUpdateWnfStateData
+0x010b30  onecore\internal\sdk\inc\wil\opensource\wil\resource.h
+0x010b78  WilError_03
+0x010b88  onecore\internal\sdk\inc\wil\Staging.h
+0x010bb0  WilStaging_02
+0x012968  bad allocation
+0x018950  RSDS
+0x018968  vmsifcore.pdb
+0x018978  GCTL
+0x018984  .text$di
+0x018998  .text$mn
+0x0189ac  .text$mn$00
+0x0189c0  .text$x
+0x0189d0  .text$yd
+0x0189e4  fogrp
+0x0189f4  .rdata$brc
+0x018a08  .idata$5
+0x018a1c  .00cfg
+0x018a2c  .CRT$XCA
+0x018a40  .CRT$XCU
+0x018a54  .CRT$XCZ
+0x018a68  .CRT$XIA
+0x018a7c  .CRT$XIC
+0x018a90  .CRT$XIZ
+0x018aa4  .CRT$XPA
+0x018ab8  .CRT$XPZ
+0x018acc  .CRT$XTA
+0x018ae0  .CRT$XTZ
+0x018af4  .gehcont
+0x018b08  .gfids
+0x018b18  .rdata
+0x018b28  .rdata$r
+0x018b3c  .rdata$voltmd
+0x018b54  .rdata$zzzdbg
+0x018b6c  .rtc$IAA
+0x018b80  .rtc$IZZ
+0x018b94  .rtc$TAA
+0x018ba8  .rtc$TZZ
+0x018bbc  .xdata
+0x018bcc  .xdata$x
+0x018be0  .edata
+0x018bf0  .idata$2
+0x018c04  .idata$3
+0x018c18  .idata$4
+0x018c2c  .idata$6
+0x018c40  .data$brc
+0x018c54  .data$r$brc
+0x018c68  .data$rs$brc
+0x018c80  .data
+0x018c90  .bss
+0x018ca0  .pdata
+0x018cb0  .rsrc$01
+0x018cc4  .rsrc$02
+0x018d10  :Rw4
+0x018d15  n+98
+0x019c8c  vmsifcore.dll
+0x019c9a  VmsIfCapsFindCapability
+0x019cb2  VmsIfCapsGetCapability
+0x019cc9  VmsIfCapsInitializeLibrary
+0x019ce4  VmsIfCapsIsFeaturePresent
+0x019cfe  VmsIfCapsIsFixPresent
+0x019d14  VmsIfCapsQueryCapabilities
+0x019d2f  VmsIfCoreDeinitialize
+0x019d45  VmsIfCoreInitialize
+0x019d59  VmsIfDriverClose
+0x019d6a  VmsIfDriverOpen
+0x019d7a  VmsIfDriverOpenWithFileName
+0x019d96  VmsIfIoEnumeratorExecuteEx
+0x019db1  VmsIfIoEnumeratorPrepareEx
+0x019dcc  VmsIfIoExecuteEx
+0x019ddd  VmsIfIoFinalize
+0x019ded  VmsIfIoPrepareEx
+0x019dfe  VmsIfMemFree
+0x019e0b  VmsIfRegisterHandle
+0x01a312  _initterm
+0x01a31e  _initterm_e
+0x01a32a  api-ms-win-crt-runtime-l1-1-0.dll
+0x01a34e  __CxxFrameHandler3
+0x01a364  _o___std_exception_copy
+0x01a37e  _o___std_exception_destroy
+0x01a39c  _o___std_type_info_destroy_list
+0x01a3be  _o___stdio_common_vswprintf
+0x01a3dc  _o__callnewh
+0x01a3ec  _o__cexit
+0x01a3f8  _o__configure_narrow_argv
+0x01a414  _o__crt_atexit
+0x01a426  _o__errno
+0x01a432  _o__execute_onexit_table
+0x01a44e  _o__initialize_narrow_environment
+0x01a472  _o__initialize_onexit_table
+0x01a490  _o__invalid_parameter_noinfo
+0x01a4b0  _o__invalid_parameter_noinfo_noreturn
+0x01a4d8  _o__purecall
+0x01a4e8  _o__register_onexit_function
+0x01a508  _o__seh_filter_dll
+0x01a51e  _o_free
+0x01a528  _o_malloc
+0x01a534  _o_terminate
+0x01a544  __C_specific_handler
+0x01a55c  __current_exception
+0x01a572  __current_exception_context
+0x01a590  memset
+0x01a59a  _CxxThrowException
+0x01a5ae  api-ms-win-crt-private-l1-1-0.dll
+0x01a5d0  api-ms-win-crt-string-l1-1-0.dll
+0x01a5f4  HeapFree
+0x01a600  HeapAlloc
+0x01a60c  GetProcessHeap
+0x01a61e  DeviceIoControl
+0x01a630  GetVersionExW
+0x01a640  GetLastError
+0x01a650  GetModuleFileNameA
+0x01a666  CreateSemaphoreExW
+0x01a67c  SetLastError
+0x01a68c  EnterCriticalSection
+0x01a6a4  ReleaseSemaphore
+0x01a6b8  GetModuleHandleExW
+0x01a6ce  LeaveCriticalSection
+0x01a6e6  InitializeCriticalSectionEx
+0x01a704  WaitForThreadpoolTimerCallbacks
+0x01a726  WaitForSingleObject
+0x01a73c  CreateFileW
+0x01a74a  GetCurrentThreadId
+0x01a760  ReleaseMutex
+0x01a770  FormatMessageW
+0x01a782  ReleaseSRWLockExclusive
+0x01a79c  OutputDebugStringW
+0x01a7b2  CloseThreadpoolTimer
+0x01a7ca  AcquireSRWLockExclusive
+0x01a7e4  WaitForSingleObjectEx
+0x01a7fc  OpenSemaphoreW
+0x01a80e  CloseHandle
+0x01a81c  SetThreadpoolTimer
+0x01a832  ReleaseSRWLockShared
+0x01a84a  CreateThreadpoolTimer
+0x01a862  GetProcAddress
+0x01a874  CreateMutexExW
+0x01a886  AcquireSRWLockShared
+0x01a89e  DeleteCriticalSection
+0x01a8b6  GetCurrentProcessId
+0x01a8cc  GetModuleHandleW
+0x01a8e0  WideCharToMultiByte
+0x01a8f6  DebugBreak
+0x01a904  IsDebuggerPresent
+0x01a918  InitializeCriticalSection
+0x01a934  QueryPerformanceCounter
+0x01a94e  GetSystemTimeAsFileTime
+0x01a968  DisableThreadLibraryCalls
+0x01a984  InitializeSListHead
+0x01a99a  RtlCaptureContext
+0x01a9ae  RtlLookupFunctionEntry
+0x01a9c8  RtlVirtualUnwind
+0x01a9dc  UnhandledExceptionFilter
+0x01a9f8  SetUnhandledExceptionFilter
+0x01aa16  IsProcessorFeaturePresent
+0x01aa32  GetCurrentProcess
+0x01aa46  TerminateProcess
+0x01aa58  api-ms-win-core-heap-l1-1-0.dll
+0x01aa78  api-ms-win-core-io-l1-1-0.dll
+0x01aa96  api-ms-win-core-sysinfo-l1-1-0.dll
+0x01aaba  api-ms-win-core-errorhandling-l1-1-0.dll
+0x01aae4  api-ms-win-core-libraryloader-l1-2-0.dll
+0x01ab0e  api-ms-win-core-synch-l1-1-0.dll
+0x01ab30  api-ms-win-core-threadpool-l1-2-0.dll
+0x01ab56  api-ms-win-core-file-l1-1-0.dll
+0x01ab76  api-ms-win-core-processthreads-l1-1-0.dll
+0x01aba0  api-ms-win-core-localization-l1-2-0.dll
+0x01abc8  api-ms-win-core-debug-l1-1-0.dll
+0x01abea  api-ms-win-core-handle-l1-1-0.dll
+0x01ac0c  api-ms-win-core-string-l1-1-0.dll
+0x01ac2e  api-ms-win-core-profile-l1-1-0.dll
+0x01ac52  api-ms-win-core-interlocked-l1-1-0.dll
+0x01ac7a  ntdll.dll
+0x01ac84  api-ms-win-core-processthreads-l1-1-1.dll
+0x01acb0  GetOverlappedResult
+0x01acc6  CreateEventA
+0x01acd6  memcmp
+0x01ace0  memcpy
+0x01acea  memmove
+0x01c5b8  .?AVbad_alloc@std@@
+0x01c5e0  .?AVResultException@wil@@
+0x01c610  .?AVexception@std@@
+0x01c638  .?AVbad_array_new_length@std@@
+0x01c668  .?AVlength_error@std@@
+0x01c690  .?AVlogic_error@std@@
+0x01c6b8  .?AVtype_info@@
+0x022042  N0L0
+0x0220e1  Washington1
+0x0220f6  Redmond1
+0x022108  Microsoft Corporation1.0,
+0x022127  %Microsoft Windows Production PCA 20110
+0x022151  250619181144Z
+0x022160  260617181144Z0p1
+0x022187  Washington1
+0x02219c  Redmond1
+0x0221ae  Microsoft Corporation1
+0x0221ce  Microsoft Windows0
+0x0222c2  |goV
+0x0222d4  1H:2JoT
+0x022359  :081
+0x022367  Microsoft Corporation1
+0x022387  229879+5053260
+0x0223bd  P0N0L
+0x0223c7  Fhttp://www.microsoft.com/pkiops/crl/MicWinProPCA2011_2011-10-19.crl%200a
+0x02241b  U0S0Q
+0x02242b  Ehttp://www.microsoft.com/pkiops/certs/MicWinProPCA2011_2011-10-19.crt0
+0x0224ba  gV~q
+0x0224d1   o.J
+0x0224e3  NnMe
+0x02258f  zw+a0
+0x0225d6  Washington1
+0x0225eb  Redmond1
+0x0225fd  Microsoft Corporation1200
+0x02261c  )Microsoft Root Certificate Authority 20100
+0x02264a  111019184142Z
+0x022659  261019185142Z0
+0x022681  Washington1
+0x022696  Redmond1
+0x0226a8  Microsoft Corporation1.0,
+0x0226c7  %Microsoft Windows Production PCA 20110
+0x022739  -|by
+0x022772  ;S5|
+0x022796  %(\6
+0x0227c8  sD]}
+0x0228ae  O0M0K
+0x0228b8  Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+0x02290b  N0L0J
+0x02291b  >http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+0x022999  8.Ek
+0x0229bd  @26v
+0x0229d3  TlP0X
+0x0229e7  R!s4Z
+0x022a45  s9_>
+0x022b97  Washington1
+0x022bac  Redmond1
+0x022bbe  Microsoft Corporation1.0,
+0x022bdd  %Microsoft Windows Production PCA 2011
+0x022c61  (}ns
+0x022c84  1L0J
+0x022cb1   http://www.microsoft.com/windows0
+0x022d60  &&y)!
+0x022e91  20251125055404.351Z0
+0x022ecb  Washington1
+0x022ee0  Redmond1
+0x022ef2  Microsoft Corporation1%0#
+0x022f12  Microsoft America Operations1'0%
+0x022f39  nShield TSS ESN:DC00-05E0-D9471%0#
+0x022f62  Microsoft Time-Stamp Service
+0x022fcd  Washington1
+0x022fe2  Redmond1
+0x022ff4  Microsoft Corporation1&0$
+0x023014  Microsoft Time-Stamp PCA 20100
+0x023035  250130194246Z
+0x023044  260422194246Z0
+0x02306c  Washington1
+0x023081  Redmond1
+0x023093  Microsoft Corporation1%0#
+0x0230b3  Microsoft America Operations1'0%
+0x0230da  nShield TSS ESN:DC00-05E0-D9471%0#
+0x023103  Microsoft Time-Stamp Service0
+0x023198  &U$|3
+0x0231c5  U}j|L
+0x0231e6  Z+,S
+0x023282  `v+0
+0x0232aa  o?r&
+0x0232bf  +c_H
+0x023359  )Y@~
+0x023395  X0V0T
+0x02339f  Nhttp://www.microsoft.com/pkiops/crl/Microsoft%20Time-Stamp%20PCA%202010(1).crl0l
+0x0233fb  `0^0\
+0x02340b  Phttp://www.microsoft.com/pkiops/certs/Microsoft%20Time-Stamp%20PCA%202010(1).crt0
+0x0234c9  5Trh
+0x0234f5  8p3,
+0x02352f  T?hL
+0x023556  qe$3
+0x02355c  '*yM
+0x0235b9  '8Xe
+0x023643  LAUi[a
+0x0236f2  Washington1
+0x023707  Redmond1
+0x023719  Microsoft Corporation1200
+0x023738  )Microsoft Root Certificate Authority 20100
+0x023766  210930182225Z
+0x023775  300930183225Z0|1
+0x02379c  Washington1
+0x0237b1  Redmond1
+0x0237c3  Microsoft Corporation1&0$
+0x0237e3  Microsoft Time-Stamp PCA 20100
+0x023870  `}jR
+0x023887  q\Q17
+0x023895  &S|9a
+0x023914  0\O,
+0x023988  s=CN
+0x0239c4  !]_0t
+0x0239e5  \RQ]
+0x023a5d  <F5)
+0x023a8e  U0S0Q
+0x023aa1  0A0?
+0x023ab0  3http://www.microsoft.com/pkiops/Docs/Repository.htm0
+0x023b5b  O0M0K
+0x023b65  Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+0x023bb8  N0L0J
+0x023bc8  >http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+0x023c34  >NGdx
+0x023c5e  fg:SM
+0x023c94  xSu$W
+0x023ce4  as.,k{n?,
+0x023d01  J>f;O
+0x023d2f  ctH,
+0x023d48  WITd
+0x023d68  !TkjE
+0x023d8f  Af=i
+0x023d96  AI~~
+0x023dcb  $5g+
+0x023dda  'B=%
+0x023de0  tt[j
+0x023e01  pcSM
+0x023e4a  Washington1
+0x023e5f  Redmond1
+0x023e71  Microsoft Corporation1%0#
+0x023e91  Microsoft America Operations1'0%
+0x023eb8  nShield TSS ESN:DC00-05E0-D9471%0#
+0x023ee1  Microsoft Time-Stamp Service
+0x023f29  ~0|1
+0x023f44  Washington1
+0x023f59  Redmond1
+0x023f6b  Microsoft Corporation1&0$
+0x023f8b  Microsoft Time-Stamp PCA 20100
+0x023fc2  20251124182732Z
+0x023fd3  20251125182732Z0t0:
+0x023ff2  1,0*0
+0x02402e  1(0&0
+0x02408d  OF0)P
+0x024097  /^OY
+0x024103  nj*N
+0x024136  43LDe
+0x024194  Washington1
+0x0241a9  Redmond1
+0x0241bb  Microsoft Corporation1&0$
+0x0241db  Microsoft Time-Stamp PCA 2010
+0x0242b2  ~0|1
+0x0242cd  Washington1
+0x0242e2  Redmond1
+0x0242f4  Microsoft Corporation1&0$
+0x024314  Microsoft Time-Stamp PCA 2010
+0x024350  H?qF_
+0x0243e2  Bo2IJ
+0x024429  P^Na=
+0x024477  HmDL
+0x024497  D^aq
+0x0244f7  E luR
+0x024519  \Q|`3
+0x024558  8suq?
+
+=== UTF-16LE strings (>=4) ===
+0x010878  %hs(%u)\%hs!%p: 
+0x0108a0  %hs!%p: 
+0x0108b8  (caller: %p) 
+0x0108d8  %hs(%d) tid(%x) %08X %ws
+0x010910      
+0x010920  Msg:[%ws] 
+0x010938  CallContext:[%hs] 
+0x010960  [%hs(%hs)]
+0x010978  [%hs]
+0x010990  ntdll.dll
+0x0109c8  kernelbase.dll
+0x010bc0  UNKNOWN
+0x010bd0  PORT
+0x010be0  SWITCH
+0x010c00  Successfully query vmswitch capabilities. Initializing VMSIF with those capabilities.
+0x010cb0  Failed to query vmswitch capabilities, expected for TH, non-AZURE RS1, or RS2..RS3 vmswitch. Initializing VMSIF with no vmswitch capabilities. Status=0x%x
+0x010de8  \\.\VmSwitch
+0x010e10  Underflow VmsIfOutstanding handle count!
+0x010e68  Local\SM0:%lu:%lu:%hs
+0x010f00  IOCTL_PORT_CREATE
+0x010f28  IOCTL_PORT_DELETE
+0x010f50  IOCTL_SWITCH_CREATE
+0x010f78  IOCTL_SWITCH_DELETE
+0x010fa0  IOCTL_SWITCH_GET_INFO
+0x010fd0  IOCTL_SWITCH_SET_INFO
+0x011000  IOCTL_NIC_SET_INFO
+0x011028  IOCTL_NIC_GET_INFO
+0x011050  IOCTL_PORT_GET_VLAN
+0x011078  IOCTL_PORT_SET_VLAN
+0x0110a0  IOCTL_PORT_GET_INFO
+0x0110c8  IOCTL_PORT_SET_INFO
+0x0110f0  IOCTL_PORT_LOOKUP_FROM_MAC
+0x011128  IOCTL_PORT_FEATURE_STATUS_GET
+0x011168  IOCTL_PORT_PROPERTY_GET
+0x011198  IOCTL_PORT_PROPERTY_SET
+0x0111c8  IOCTL_PORT_PROPERTY_ADD
+0x0111f8  IOCTL_PORT_PROPERTY_DELETE
+0x011230  IOCTL_ENUM_NIC_COUNT
+0x011260  IOCTL_ENUM_NICS
+0x011280  IOCTL_ENUM_PORT_COUNT
+0x0112b0  IOCTL_ENUM_PORTS
+0x0112d8  IOCTL_ENUM_SWITCH_COUNT
+0x011308  IOCTL_ENUM_SWITCHES
+0x011330  IOCTL_ENUM_VMQ_GROUP_COUNT
+0x011368  IOCTL_ENUM_VMQ_GROUPS
+0x011398  IOCTL_ENUM_PROC_COUNT
+0x0113c8  IOCTL_ENUM_PROCS
+0x0113f0  IOCTL_PORT_ENUM_LEARNED_MAC_COUNT
+0x011438  IOCTL_PORT_ENUM_LEARNED_MAC
+0x011470  IOCTL_VMSWITCH_SET_GLOBAL_VARIABLE
+0x0114c0  IOCTL_VMSWITCH_GET_GLOBAL_VARIABLE
+0x011510  IOCTL_VMSWITCH_GET_INTERNAL_STATS
+0x011558  IOCTL_SWITCH_GET_STATS
+0x011588  IOCTL_PORT_GET_STATS
+0x0115b8  IOCTL_PORT_SET_ENCAP_INFO
+0x0115f0  IOCTL_PORT_GET_ENCAP_INFO
+0x011628  IOCTL_NIC_GET_STATS
+0x011650  IOCTL_NIC_CONNECT
+0x011678  IOCTL_NIC_DISCONNECT
+0x0116b0  IOCTL_SWITCH_FEATURE_STATUS_GET
+0x0116f0  IOCTL_SWITCH_PROPERTY_GET
+0x011728  IOCTL_SWITCH_PROPERTY_SET
+0x011760  IOCTL_SWITCH_PROPERTY_ADD
+0x011798  IOCTL_SWITCH_PROPERTY_DELETE
+0x0117d8  IOCTL_PROC_GET_STATS
+0x011808  IOCTL_VMSWITCH_GET_INIT_STATE
+0x011848  IOCTL_VMSWITCH_SERVICING_START
+0x011888  IOCTL_VMSWITCH_SERVICING_END
+0x0118d0  IOCTL_VMSWITCH_DISABLE_OPTIMIZATIONS
+0x011920  IOCTL_VMSWITCH_ENABLE_OPTIMIZATIONS
+0x011970  IOCTL_VMSWITCH_DEREGISTER_PROTOCOL
+0x0119b8  IOCTL_VMSWITCH_SHUTDOWN
+0x0119f0  IOCTL_VMSWITCH_GET_PORT_HANDLE_COUNT
+0x011a40  IOCTL_VMSWITCH_CONFIGURE_PROCESSORS
+0x011a88  IOCTL_SWITCH_PROPERTY_ENUM
+0x011ac0  IOCTL_PORT_PROPERTY_ENUM
+0x011af8  IOCTL_SWITCH_EXTENSION_ENUM
+0x011b30  IOCTL_PORT_GET_REQUIRED_EXTENSIONS
+0x011b80  IOCTL_PORT_SET_REQUIRED_EXTENSIONS
+0x011bc8  IOCTL_NIC_SET_CONNECTION_INFO
+0x011c08  IOCTL_INIT_LW_MINIPORT_NIC
+0x011c40  IOCTL_DELETE_LW_MINIPORT_NIC
+0x011c80  IOCTL_DISABLE_MINIPORT_NIC
+0x011cb8  IOCTL_ENABLE_MINIPORT_NIC
+0x011cf0  IOCTL_INIT_MINIPORT_NIC
+0x011d20  IOCTL_DELETE_MINIPORT_NIC
+0x011d58  IOCTL_NIC_MORPH_TO_VMNIC
+0x011d90  IOCTL_NIC_SEND_STATUS
+0x011dc0  IOCTL_NIC_GET_INT_STATS
+0x011df0  IOCTL_NIC_COLLECT_INT_STATS
+0x011e28  IOCTL_NIC_GET_VLAN_INFO
+0x011e60  IOCTL_NIC_GET_DROP_REASONS_STATS
+0x011ea8  IOCTL_NIC_GET_VMQ_INFO
+0x011ed8  IOCTL_VM_NIC_SUSPEND
+0x011f08  IOCTL_VM_NIC_VMPHU_ZERO_BEGIN
+0x011f50  IOCTL_VM_NIC_VMPHU_ZERO_COMPLETE
+0x011f98  IOCTL_NIC_GET_ADDRESSES
+0x011fc8  IOCTL_DIO_NIC_SET_ADDDRESSES
+0x012008  IOCTL_DIO_NIC_SET_MAC_ADDRESS
+0x012050  IOCTL_NIC_GET_OPERATIONAL_STATUS
+0x0120a0  IOCTL_NIC_GET_VRSS_INDIRECTION_ENTRIES_COUNT
+0x012100  IOCTL_NIC_GET_VRSS_INFO
+0x012130  IOCTL_EXEC_MON_CONFIG_GET
+0x012168  IOCTL_EXEC_MON_CONFIG_SET
+0x0121a0  IOCTL_EXEC_MON_OPS_GET
+0x0121d0  IOCTL_EXEC_MON_OPS_COUNT
+0x012208  IOCTL_EXEC_MON_RESET
+0x012238  IOCTL_EXEC_MON_PENDING_GET
+0x012270  IOCTL_EXEC_MON_PENDING_COUNT
+0x0122b0  IOCTL_PROFILER_CLEAR_PROCESSOR_STATS
+0x012300  IOCTL_PROFILER_GET_PROCESSOR_STATS
+0x012348  IOCTL_NIC_SET_PACKET_FILTER
+0x012380  IOCTL_VM_NIC_ALLOCATE_VF
+0x0123b8  IOCTL_VM_NIC_FREE_VF
+0x0123e8  IOCTL_NIC_MORPH_TO_DIONIC
+0x012420  IOCTL_NIC_ENABLE_OPTIMIZATIONS
+0x012460  IOCTL_NIC_DISABLE_OPTIMIZATIONS
+0x0124a0  IOCTL_VM_NIC_PAUSE
+0x0124c8  IOCTL_VM_NIC_RESUME
+0x0124f0  IOCTL_VM_NIC_RESTORE
+0x012520  IOCTL_NIC_RELEARN_MAC
+0x012550  IOCTL_PORT_HW_TIMESTAMP_OVER_VMBUS_GET
+0x0125a0  IOCTL_PORT_HW_TIMESTAMP_OVER_VMBUS_SET
+0x0125f0  IOCTL_VSWITCH_CALLER_AUDIT_GET
+0x012630  IOCTL_VSWITCH_CALLER_AUDIT_COUNT
+0x012678  IOCTL_EXEC_MON_HISTORY_GET
+0x0126b0  IOCTL_EXEC_MON_HISTORY_COUNT
+0x0126f0  IOCTL_EXEC_MON_HISTORY_CURRENT_GET
+0x012740  IOCTL_EXEC_MON_HISTORY_CURRENT_COUNT
+0x012790  IOCTL_EXEC_MON_HISTORY_RANGE_GET
+0x0127e0  IOCTL_EXEC_MON_HISTORY_RANGE_COUNT
+0x012828  IOCTL_VMS_DIAGNOSTICS_GET
+0x012980  VmsCapabilityFixDirectOidCompletion
+0x0129c8  Direct OID completion
+0x012a00  VmsCapabilityFixExtensibilityStackBypass
+0x012a60  Can bypass extensibility stack for host vNICs (a feature)
+0x012ae0  VmsCapabilityFixAzureVrssExtendedParameters
+0x012b40  Can address default object by management tools (e.g. vmmqctrl)
+0x012bc0  VmsCapabilityFixConfigureStaggeringInterval
+0x012c20  Allows user to configure staggering interval for dynamic vmmq
+0x012ca0  VmsCapabilityFixProcessorIndexUsage
+0x012cf0  Addresses processor using processorNumber instead of global processor index
+0x012d88  VmsCapabilityFixReserved
+0x012dc0  ReservedFix
+0x012dd8  VmsCapabilityFeatureReserved
+0x012e18  ReservedFeature
+0x012e40  VmsCapabilityFeatureExtensibilityStackBypass
+0x012ea0  Can bypass extensibility stack for host vNICs
+0x012f00  VmsCapabilityFeatureUntrustedGuestIsolation
+0x012f60  Can isolate untrusted VMs from cache attacks on host
+0x012fd0  VmsCapabilityFeaturePacketTracking
+0x013020  Can track where packets have been within vmswitch
+0x013090  VmsCapabilityFeatureNblOobIndicateUncachedData
+0x0130f0  Marks NBL as fully shadowed using bits in FORWARDING_EXTENSION
+0x013170  VmsCapabilityFeatureSuspendedLiveMigration
+0x0131d0  Can support suspended live migration for port redirection
+0x013250  VmsCapabilityFeatureIndependentHostSpreading
+0x0132b0  Can support independent host spreading when RSS is disabled in guest
+0x013340  VmsCapabilityFeatureVersionedIoctl
+0x013390  IOCTL buffers start with header meta data
+0x0133f0  VmsCapabilityFeatureQueryVlanInfo
+0x013438  Returns VLAN information
+0x013470  VmsCapabilityFeatureSoftwareRscOnPhysicalNic
+0x0134d0  Can perform Software RSC over physical NIC
+0x013530  VmsCapabilityFeatureLightweightMiniports
+0x013590  Supports device-less host MINIPORTs
+0x0135e0  VmsCapabilityFeatureDisableVmNicIM
+0x013630  Supports disabling vmbus monitored notifications to vmNIC
+0x0136b0  VmsCapabilityFeatureNrtNameResolutionId
+0x013700  Handles NrtNameResolutionId in NBLs
+0x013750  VmsCapabilityFeatureVmbusAffinityPolicy
+0x0137a0  Supports setting of VMBUS affinity policy
+0x013800  VmsCapabilityFeatureHostVNicProxy
+0x013850  Supports proxy driver for host vNICs
+0x0138a0  VmsCapabilityFeatureReloadability
+0x0138f0  Supports vmswitch reloadability
+0x013930  VmsCapabilityFeatureVmPhuZeroReloadability
+0x013990  Supports vmswitch Phu-Zero reloadability
+0x0139f0  VmsCapabilityFeaturePacketMonitor
+0x013a38  Can perform packet monitoring
+0x013a80  VmsCapabilityFeatureDynamicVMMQ
+0x013ac0  Can perform dynamic VMMQ steering using RSSv2
+0x013b20  VmsCapabilityFeatureStateSeparation
+0x013b68  Supports state separation
+0x013ba0  VmsCapabilityFeatureHardwarePacketTimestamp
+0x013c00  Supports hardware timestamping of NBLs
+0x013c50  VmsCapabilityFeatureQueryCapabilitiesIoctl
+0x013cb0  Supports IOCTL to query capabilities
+0x013d00  VmsCapabilityFeatureConfigureSwitchPerfParameters
+0x013d70  Supports configurable parameters to modify switch performance
+0x013df0  VmsCapabilityFeatureHostNicUseL2IndirectionTable
+0x013e60  Allows host vNic to indicate packets using L2 indirection table
+0x013ee0  VmsCapabilityFeatureConfigureGlobalsUsingIoctl
+0x013f40  Allows user to configure global variable using the ioctl interface.
+0x013fd0  VmsCapabilityFeatureReloadSensitiveIoctls
+0x014030  Supports reload-sensitive IOCTLs.
+0x014080  VmsCapabilityFeatureNonConsecutiveRssCpus
+0x0140e0  Supports non-consecutive CPUs in RSS/VMMQ OIDs.
+0x014140  VmsCapabilityFeatureRscOnVPortLevel
+0x014190  Supports RSC Enablement/Disablement per vPort
+0x0141f0  VmsCapabilityFeatureConfigureSwitchExtensionParameters
+0x014260  Supports Enablement/Disablement of By passing extension stack and setting Required Extensions
+0x014320  VmsCapabilityFeatureHotPatchIOCTL
+0x014370  The vSwitch has support for hot patch IOCTL
+0x0143d0  Failed to allocate memory for input buffer with size %d
+0x014440  Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d
+0x014530  LibIoctlPrivAllocateLegacyInputBuffer: legacy input buffer size is specified as LIB_IOCTL_LEGACY_REQUESTED_SIZE, and user failed to call SetInputBufferSizeIfLegacy() before calling LibIoctlDeviceIoControl. error=%d
+0x0146e0  LibIoctlPrivAllocateLegacyInputBuffer: Using user-requested size for input buffer: %d
+0x014790  LibIoctlHelperCalculateSizeInLegacyBuffer does not return actual value for buffer size. legacy fixedSize=%d, legacy variableBufferSize=%d. error=%d
+0x0148c0  RecordType=%d, RecordVersion=%d, FixedSize=%d
+0x014920  ElementVariableBufferSize=%d
+0x014960  LibIoctlPrivAllocateLegacyInputBuffer size=%d
+0x0149c0  LibIoctlPrivAllocateVersionedInputBuffer, size=%d
+0x014a30  LibIoctlPrivConstructInputBuffer - input bufer was already constructed
+0x014ac0  LibIoctlPrivConstructInputBuffer - input buffer constructed
+0x014b40  Invalid legacy output buffer size specified: LIB_IOCTL_LEGACY_BUFFER_SIZE. error=%d
+0x014bf0  LibIoctlPrivSetInitialOutputBuffer with size=%d
+0x014c50  LibIoctlPrivSendIoctl
+0x014c80  Failed to create event for overlapped object. error=%d
+0x014cf0  LibIoctlPrivSendIoctl: First IOCTL returns output buffersize needed=%d
+0x014d80  LibIoctlPrivSendIoctl: Failed to allocate IOCTL output buffer with size %d
+0x014e20  IOCTL returned from kernel with error %d
+0x014e80  LibIoctlPrivSendIoctl: Second IOCTL returns with error=%d
+0x014f00  LibIoctlPrivSendIoctl: IOCTL returns with error=%d
+0x014f70  Initialize library context, IsLegacy=%d
+0x014fc0  LibIoctlInitializeOperation: Called with legacy IOCTL code 0x%x error=%d
+0x015060  LibIoctlInitializeOperation: Unable to find legacy IOCTL code for %x to communicate with legacy driver. error=%d
+0x015150  LibIoctlInitializeOperation: Use legacy IOCTL (0x%x) instead of IOCTL (0x%x)
+0x0151f0  =====> Initialized IOCTL 0x%x, DriverHandle=0x%p, IsOverlappedHandle=%d
+0x015280  LibIoctlInitializeOperation: IOCTL library either failed, or has not been initialized.
+0x015330  LibIoctlInitializeOperation: OperationContext is NULL
+0x0153a0  =====> ReInitialize IOCTL 0x%x, DriverHandle=0x%p, IsOverlappedHandle=%d
+0x015440  LibIoctlAddArrayRecordEx: Invalid parameter. OperationContext=%p, RecordType=%d. error=%d
+0x015500  LibIoctlAddArrayRecordEx: RecordType=%d, RecordVersion=%d, FixedSize=%d
+0x015590  LibIoctlAddArrayRecordElement: VariableBufferSize=%d
+0x015600  LibIoctlAddRecordEx: Invalid parameter. OperationContext=%p, RecordType=%d, Record=%p, error=%d
+0x0156c0  LibIoctlAddRecordEx: RecordType=%d, RecordVersion=%d, FixedSize=%d, VariableBufferSize=%d
+0x015780  LibIoctlGetRecordEx: Invalid parameter. OperationContext=%p, RecordType=%d, RecordVersion=%p, FixedSize=%p, Record=%p, error=%d
+0x015880  LibIoctlGetRecordEx: Found more than 1 element (%d) for the record RecordType=%d, error=%d
+0x015940  LibIoctlGetRecordEx: RecordType=%d. Got record with info: RecordVersion=%d, FixedSize=%d, VariableBufferSize=%d, Record=%p
+0x015a40  LibIoctlDeviceIoControl: Invalid parameter: NULL OperationContext
+0x015ad0  LibIoctlDeviceIoControl: legacy output buffer size is specified as LIB_IOCTL_LEGACY_REQUESTED_SIZE, and user failed to call SetOutputBufferSizeIfLegacy() before calling this function. error=%d
+0x015c60  LibIoctlDeviceIoControl: Fail to allocate initial output buffer of size %d, error=%d
+0x015d10  LibIoctlSetOutputBufferSizeIfLegacy: OutputBufferSize=%d
+0x015d90  <===== DeInitializing IOCTL operation
+0x015de0  LibIoctlHelperPrivGetRecordSize: Invalid record header format. HeaderSize=%d, VariableBufferSizeArrayOffset=%d, NumElements=%d
+0x015ee0  LibIoctlHelperPrivGetRecordInfoFromLegacyBuffer: error in legacy database. RecordType=%d, record offset (%d) exceeds bufferSize (%d). error=%d
+0x016000  LibIoctlHelperPrivGetRecordInfoFromLegacyBuffer: invalid legacy info for RecordType=%d. FixedSize=%d, VariableBufferSize=%d, NumElements=%d, error=%d
+0x016130  LibIoctlHelperPrivGetRecordInfoFromLegacyBuffer: RecordType=%d not found in legacy database
+0x0161f0  LibIoctlHelperPrivGetVersionedArrayRecordInfo: Buffer contains record of size 0
+0x016290  LibIoctlHelperPrivGetVersionedArrayRecordInfo: RecordType=%d not found in buffer
+0x016340  LibIoctlHelperPrivValidateLegacyBufferInfo: Index=%d. Legacy info contains 0 element
+0x0163f0  LibIoctlHelperPrivValidateLegacyBufferInfo: overflow fixedSize=%d, variableBufferSize=%d
+0x0164b0  LibIoctlHelperInitializeOperation: Fail to allocate memory for operation context (size=%d). error=%d
+0x016580  LibIoctlHelperInitializeOperation: IsLegacy specified, but DispatchTable->GetLegacyInfo is NULL. error=%d
+0x016660  LibIoctlGetArrayRecordInfoEx: Invalid parameter. OperationContext=%p, RecordType=%d, RecordVersion=%p, FixedSize=%p, NumElements=%p, error=%d
+0x016780  LibIoctlGetArrayRecordElementEx: request for element index (%d) exceeding numElements(%d) for RecordType=%d, error=%d
+0x016870  LibIoctlHelperAddArrayRecord: Fail to allocate memory for temp record for RecordType=%d, error=%d
+0x016940  LibIoctlHelperAddArrayRecordElement: Failed to find in-progress array operation. error=%d
+0x016a00  LibIoctlHelperAddArrayRecordElement: Failed to allocate memory for array element, size=%d, RecordType=%d, error=%d
+0x016af0  LibIoctlHelperCopyRecordToVersionedBuffer: Failed to copy data to buffer (buffer too small). BufferSize=%d
+0x016bd0  LibIoctlHelperCalculateSizeInLegacyBuffer: element (%p) does not exist in record. error=%d
+0x016c90  LibIoctlHelperCalculateSizeInLegacyBuffer: element index (%d)exceeds num elements specified in legacy database (%d). Element not added.
+0x016da0  LibIoctlHelperCalculateSizeInLegacyBuffer: legacy fixedSize (%d) is not same as record's size (%d)
+0x016e70  LibIoctlHelperCalculateSizeInLegacyBuffer: legacy variableBufferSize (%d) is not same as element's size (%d)
+0x016f50  LibIoctlHelperCalculateSizeInLegacyBuffer: invalid legacy database. fixedSize=%d, variableBufferSize=%d, error=%d
+0x017040  LibIoctlHelperCalculateSizeInLegacyBuffer: invalid legacy database. fixedSize=LIB_IOCTL_LEGACY_BUFFER_SIZE, variableBufferSize=%d, error=%d
+0x017160  LibIoctlHelperCalculateSizeInLegacyBuffer: invalid legacy database. Record with LIB_IOCTL_LEGACY_BUFFER_SIZE is not last record. error=%d
+0x017280  LibIoctlHelperCopyRecordToLegacyBuffer: invalid legacy database. Record with LIB_IOCTL_LEGACY_BUFFER_SIZE is not last record. error=%d
+0x017390  LibIoctlHelperCopyRecordToLegacyBuffer: legacy numElements (%d) is not same as record info (%d)
+0x017450  LibIoctlHelperCopyRecordToLegacyBuffer: invalid legacy database. fixedSize(%d) > maxElementSize(%d), error=%d
+0x017530  LibIoctlHelperCopyRecordToLegacyBuffer: legacy fixedSize (%d) is not same as record fixedSize (%d)
+0x017600  LibIoctlHelperCopyRecordToLegacyBuffer: legacy variableBufferSize (%d) is not same as element's variableBufferSize (%d)
+0x0176f0  LibIoctlHelperCopyRecordToLegacyBuffer: invalid legacy database. fixedSize exceeds buffer size. OffsetFromStart=%d, fixedSize=%d, bufferSize=%d, error=%d
+0x017830  LibIoctlHelperCopyRecordToLegacyBuffer: invalid legacy database. variableBufferSize exceeds buffer size. OffsetFromStart=%d, variableBufferSize=%d, bufferSize=%d, error=%d
+0x017990  LibIoctlValidateLegacyInfo: Invalid legacy database LegacyIoct(0x%x) = NewIoctl(0x%x)
+0x017a40  LibIoctlValidateLegacyInfo: Invalid legacy database inputBuffer size != 0 or LIB_IOCTL_LEGACY_REQUESTED_SIZE for IOCTL 0x%x
+0x017b40  LibIoctlValidateLegacyInfo: Invalid legacy input info for IOCTL 0x%x, FixedSize=%d, VariableBufferSize=%d, NumElements=%d
+0x017c40  LibIoctlValidateLegacyInfo: validation for index %d failed for input info for IOCTL 0x%x
+0x017d00  LibIoctlValidateLegacyInfo: Invalid legacy output buffersize (LIB_IOCTL_LEGACY_BUFFER_SIZE)
+0x017dc0  LibIoctlValidateLegacyInfo: Invalid legacy output info for IOCTL 0x%x, FixedSize=%d, VariableBufferSize=%d, NumElements=%d
+0x017ec0  LibIoctlValidateLegacyInfo: validation for index %d failed for output info for IOCTL 0x%x
+0x020066  VS_VERSION_INFO
+0x0200c2  StringFileInfo
+0x0200e6  040904B0
+0x0200fe  CompanyName
+0x020118  Microsoft Corporation
+0x02014a  FileDescription
+0x02016c  Hyper-V Virtual Switch Driver Core Interface Library
+0x0201de  FileVersion
+0x0201f8  10.0.26100.7309 (WinBuild.160101.0800)
+0x02024e  InternalName
+0x020268  Hyper-V Virtual Switch Driver Core Interface Library
+0x0202da  LegalCopyright
+0x0202fa   Microsoft Corporation. All rights reserved.
+0x02035a  OriginalFilename
+0x02037c  vmsifcore.dll
+0x02039e  ProductName
+0x0203b8  Microsoft
+0x0203cc   Windows
+0x0203de   Operating System
+0x02040a  ProductVersion
+0x020428  10.0.26100.7309
+0x02044e  VarFileInfo
+0x02046e  Translation
+0x02285e  SubC
+0x022c8b  "Microsoft Window
+0x023b0b  SubC

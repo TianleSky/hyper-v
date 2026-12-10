@@ -1,0 +1,214 @@
+
+void FUN_fffff80000395000(longlong param_1,longlong param_2)
+
+{
+  byte *pbVar1;
+  longlong *plVar2;
+  longlong lVar3;
+  undefined8 uVar4;
+  undefined8 uVar5;
+  undefined8 uVar6;
+  undefined8 uVar7;
+  undefined8 uVar8;
+  undefined8 uVar9;
+  undefined8 uVar10;
+  undefined8 uVar11;
+  undefined8 *puVar12;
+  undefined8 uVar13;
+  undefined8 uVar14;
+  undefined8 uVar15;
+  undefined8 uVar16;
+  undefined8 uVar17;
+  undefined8 uVar18;
+  undefined8 uVar19;
+  undefined8 uVar20;
+  undefined8 uVar21;
+  undefined8 uVar22;
+  undefined8 uVar23;
+  undefined8 uVar24;
+  undefined8 uVar25;
+  undefined8 uVar26;
+  undefined8 uVar27;
+  undefined8 uVar28;
+  ulonglong uVar29;
+  undefined1 (*pauVar30) [16];
+  undefined8 uVar31;
+  undefined1 (*pauVar32) [16];
+  undefined8 uVar33;
+  undefined8 extraout_XMM0_Qb;
+  
+  uVar29 = (ulonglong)&stack0x00000000 & 0xfffffffffffff000;
+  pauVar30 = (undefined1 (*) [16])(uVar29 + 0xfc0);
+  *(undefined8 *)(uVar29 + 0xff8) = 0;
+  param_1 = param_1 + 0xec0;
+  *(longlong *)(uVar29 + 0xfe0) = param_1;
+  if (param_2 != 0) {
+    if (param_2 == 1) {
+      *(undefined8 *)(uVar29 + 0xfb8) = 0xfffff80000395037;
+      FUN_fffff800002afb00();
+      param_1 = *(longlong *)(uVar29 + 0xfe0);
+    }
+    else {
+      pauVar32 = *(undefined1 (**) [16])((longlong)ClientId.UniqueProcess + 0x3b0);
+      User32Reserved._8_8_ = pauVar32;
+      User32Reserved._16_8_ = pauVar30;
+      do {
+        *pauVar32 = (undefined1  [16])0x0;
+        pauVar32 = pauVar32 + 1;
+      } while (pauVar32 != pauVar30);
+      *(undefined1 (*) [16])(uVar29 + 0xfd0) = (undefined1  [16])0x0;
+      *(undefined8 *)(uVar29 + 0xfc8) = 0;
+      User32Reserved[1]._1_1_ = User32Reserved[1]._1_1_ & 0xdf;
+    }
+  }
+  *(byte *)(param_1 + 0x18) = *(byte *)(param_1 + 0x18) | 0x80;
+  *(undefined8 *)(uVar29 + 0xfb8) = 0xfffff80000395103;
+  uVar31 = FUN_fffff8000022ca40();
+  *(undefined8 *)*pauVar30 = uVar31;
+  do {
+    User32Reserved[1]._0_1_ = 1;
+    *(undefined8 *)(uVar29 + 0xfb8) = 0xfffff8000039514e;
+    uVar33 = FUN_fffff80000392990();
+    plVar2 = *(longlong **)(uVar29 + 0xfe0);
+    pbVar1 = (byte *)(*(longlong *)(*(longlong *)*pauVar30 + 0x448) + 0x35);
+    *pbVar1 = *pbVar1 & 0xfd;
+    uVar31 = extraout_XMM0_Qb;
+    if ((User32Reserved[1]._1_1_ & 0x10) != 0) {
+      pauVar32 = *(undefined1 (**) [16])((longlong)ClientId.UniqueProcess + 0x3b0);
+      uVar33 = 0;
+      uVar31 = 0;
+      User32Reserved._8_8_ = pauVar32;
+      User32Reserved._16_8_ = pauVar30;
+      do {
+        *pauVar32 = (undefined1  [16])0x0;
+        pauVar32 = pauVar32 + 1;
+      } while (pauVar32 != pauVar30);
+      *(undefined1 (*) [16])(uVar29 + 0xfd0) = (undefined1  [16])0x0;
+      *(undefined8 *)(uVar29 + 0xfc8) = 0;
+      User32Reserved[1]._1_1_ = User32Reserved[1]._1_1_ & 0xcf;
+    }
+    User32Reserved[1]._1_1_ = User32Reserved[1]._1_1_ | 0xe;
+    lVar3 = *plVar2;
+    uVar4 = *(undefined8 *)(lVar3 + 0x18);
+    uVar5 = *(undefined8 *)(lVar3 + 0x28);
+    uVar6 = *(undefined8 *)(lVar3 + 0x30);
+    uVar7 = *(undefined8 *)(lVar3 + 0x38);
+    uVar8 = *(undefined8 *)(lVar3 + 0x60);
+    uVar9 = *(undefined8 *)(lVar3 + 0x68);
+    uVar10 = *(undefined8 *)(lVar3 + 0x70);
+    uVar11 = *(undefined8 *)(lVar3 + 0x78);
+    if ((*(byte *)(plVar2 + 3) & 1) != 0) {
+      *(undefined8 *)(lVar3 + 0xe0) = uVar33;
+      *(undefined8 *)(lVar3 + 0xe8) = uVar31;
+      *(undefined8 *)(lVar3 + 0xf0) = uVar33;
+      *(undefined8 *)(lVar3 + 0xf8) = uVar31;
+      *(undefined8 *)(lVar3 + 0x100) = uVar33;
+      *(undefined8 *)(lVar3 + 0x108) = uVar31;
+      *(undefined8 *)(lVar3 + 0x110) = uVar33;
+      *(undefined8 *)(lVar3 + 0x118) = uVar31;
+      *(undefined8 *)(lVar3 + 0x120) = uVar33;
+      *(undefined8 *)(lVar3 + 0x128) = uVar31;
+      *(undefined8 *)(lVar3 + 0x130) = uVar33;
+      *(undefined8 *)(lVar3 + 0x138) = uVar31;
+      *(undefined8 *)(lVar3 + 0x140) = uVar33;
+      *(undefined8 *)(lVar3 + 0x148) = uVar31;
+      *(undefined8 *)(lVar3 + 0x150) = uVar33;
+      *(undefined8 *)(lVar3 + 0x158) = uVar31;
+      *(undefined8 *)(lVar3 + 0x160) = uVar33;
+      *(undefined8 *)(lVar3 + 0x168) = uVar31;
+      *(undefined8 *)(lVar3 + 0x170) = uVar33;
+      *(undefined8 *)(lVar3 + 0x178) = uVar31;
+      *(undefined1 *)(plVar2 + 3) = 0x80;
+    }
+    uVar18 = *(undefined8 *)(lVar3 + 0x90);
+    uVar19 = *(undefined8 *)(lVar3 + 0x98);
+    uVar20 = *(undefined8 *)(lVar3 + 0xa0);
+    uVar21 = *(undefined8 *)(lVar3 + 0xa8);
+    uVar22 = *(undefined8 *)(lVar3 + 0xb0);
+    uVar23 = *(undefined8 *)(lVar3 + 0xb8);
+    uVar24 = *(undefined8 *)(lVar3 + 0xc0);
+    uVar25 = *(undefined8 *)(lVar3 + 200);
+    uVar26 = *(undefined8 *)(lVar3 + 0xd0);
+    uVar27 = *(undefined8 *)(lVar3 + 0xd8);
+    *(undefined8 *)(lVar3 + 0x90) = uVar33;
+    *(undefined8 *)(lVar3 + 0x98) = uVar31;
+    *(undefined8 *)(lVar3 + 0xa0) = uVar33;
+    *(undefined8 *)(lVar3 + 0xa8) = uVar31;
+    *(undefined8 *)(lVar3 + 0xb0) = uVar33;
+    *(undefined8 *)(lVar3 + 0xb8) = uVar31;
+    *(undefined8 *)(lVar3 + 0xc0) = uVar33;
+    *(undefined8 *)(lVar3 + 200) = uVar31;
+    *(undefined8 *)(lVar3 + 0xd0) = uVar33;
+    *(undefined8 *)(lVar3 + 0xd8) = uVar31;
+    *(longlong *)(uVar29 + 0xfe8) = plVar2[2];
+    puVar12 = (undefined8 *)*plVar2;
+    uVar13 = puVar12[2];
+    uVar14 = puVar12[8];
+    uVar15 = puVar12[9];
+    uVar16 = puVar12[10];
+    uVar17 = puVar12[0xb];
+    *puVar12 = 0;
+    puVar12[2] = uVar33;
+    puVar12[3] = uVar31;
+    puVar12[5] = 0;
+    puVar12[6] = uVar33;
+    puVar12[7] = uVar31;
+    puVar12[8] = uVar33;
+    puVar12[9] = uVar31;
+    puVar12[10] = uVar33;
+    puVar12[0xb] = uVar31;
+    puVar12[0xc] = uVar33;
+    puVar12[0xd] = uVar31;
+    puVar12[0xe] = uVar33;
+    puVar12[0xf] = uVar31;
+    uVar33 = puVar12[0x10];
+    uVar28 = puVar12[0x11];
+    puVar12[0x10] = 0;
+    puVar12[0x11] = 0;
+    uVar31 = puVar12[1];
+    puVar12[1] = 0;
+    vmload(*(undefined8 *)(uVar29 + 0xfe8));
+    vmrun(*(undefined8 *)(uVar29 + 0xfe8));
+    vmsave(*(undefined8 *)(uVar29 + 0xfe8));
+    TaskRegister(0x30);
+    lVar3 = **(longlong **)(uVar29 + 0xfe0);
+    *(undefined8 *)(lVar3 + 8) = uVar31;
+    *(undefined8 *)(lVar3 + 0x10) = uVar13;
+    *(undefined8 *)(lVar3 + 0x40) = uVar14;
+    wrmsr(0xc0000101,*(undefined8 *)*pauVar30);
+    *(undefined8 *)(lVar3 + 0x18) = uVar4;
+    *(undefined8 *)(lVar3 + 0x28) = uVar5;
+    *(undefined8 *)(lVar3 + 0x30) = uVar6;
+    *(undefined8 *)(lVar3 + 0x38) = uVar7;
+    *(undefined8 *)(lVar3 + 0x48) = uVar15;
+    *(undefined8 *)(lVar3 + 0x50) = uVar16;
+    *(undefined8 *)(lVar3 + 0x58) = uVar17;
+    *(undefined8 *)(lVar3 + 0x60) = uVar8;
+    *(undefined8 *)(lVar3 + 0x68) = uVar9;
+    *(undefined8 *)(lVar3 + 0x70) = uVar10;
+    *(undefined8 *)(lVar3 + 0x78) = uVar11;
+    *(undefined8 *)(lVar3 + 0x80) = uVar33;
+    *(undefined8 *)(lVar3 + 0x88) = uVar28;
+    *(undefined8 *)(lVar3 + 0x90) = uVar18;
+    *(undefined8 *)(lVar3 + 0x98) = uVar19;
+    *(undefined8 *)(lVar3 + 0xa0) = uVar20;
+    *(undefined8 *)(lVar3 + 0xa8) = uVar21;
+    *(undefined8 *)(lVar3 + 0xb0) = uVar22;
+    *(undefined8 *)(lVar3 + 0xb8) = uVar23;
+    *(undefined8 *)(lVar3 + 0xc0) = uVar24;
+    *(undefined8 *)(lVar3 + 200) = uVar25;
+    *(undefined8 *)(lVar3 + 0xd0) = uVar26;
+    *(undefined8 *)(lVar3 + 0xd8) = uVar27;
+    User32Reserved[1]._1_1_ = User32Reserved[1]._1_1_ & 0xf9;
+    *(undefined8 *)(uVar29 + 0xfb8) = 0xfffff800003953f9;
+    FUN_fffff80000392960(0,0,0,0);
+    User32Reserved[1]._0_1_ = 0;
+    uVar31 = *(undefined8 *)*pauVar30;
+    *(undefined1 *)(*(longlong *)(uVar29 + 0xfe0) + -0xabb) = 0;
+    stgi();
+    *(undefined8 *)(uVar29 + 0xfb8) = 0xfffff8000039541a;
+    uVar31 = FUN_fffff8000020ec10(uVar31);
+    *(undefined8 *)*pauVar30 = uVar31;
+  } while( true );
+}
+

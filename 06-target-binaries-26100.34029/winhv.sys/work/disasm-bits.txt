@@ -1,0 +1,115 @@
+===== fothk section @ 1c0005000 =====
+  1c0005000  INT3
+  1c0005010  JMP 0x1c0004510
+  1c0005020  JMP 0x1c00048c0
+  1c0010000  INT3
+  1c0010010  SUB RSP,0x28
+  1c0010014  CMP byte ptr [0x1c000d0b0],0x0
+  1c001001b  JZ 0x1c001005c
+  1c001001d  CMP byte ptr [0x1c000d61c],0x0
+  1c0010024  JZ 0x1c0010032
+  1c0010026  CALL 0x1c0010514
+  1c001002b  CALL 0x1c0012458
+  1c0010030  JMP 0x1c001005c
+  1c0010032  CALL 0x1c0001ac8
+  1c0010037  MOV byte ptr [0x1c000d778],0x0
+  1c001003e  CALL 0x1c0010bd0
+  1c0010043  CALL 0x1c00108d0
+  1c0010048  CALL 0x1c0010514
+  1c001004d  CALL 0x1c0004050
+  1c0010052  CALL 0x1c0012458
+  1c0010057  CALL 0x1c00100d4
+  1c001005c  CALL 0x1c0010104
+  1c0010061  MOV RCX,qword ptr [0x1c000d628]
+  1c0010068  TEST RCX,RCX
+  1c001006b  JZ 0x1c0010086
+  1c001006d  MOV EDX,0x55764857
+  1c0010072  CALL qword ptr [0x1c000f040]
+  1c0010079  NOP dword ptr [RAX + RAX*0x1]
+  1c001007e  AND qword ptr [0x1c000d628],0x0
+  1c0010086  XOR EAX,EAX
+  1c0010088  ADD RSP,0x28
+  1c001008c  RET
+  1c0010094  SUB RSP,0x38
+  1c0010098  LEA RAX,[0x1c0006160]
+  1c001009f  MOV qword ptr [RSP + 0x20],0x1c001a
+  1c00100a8  LEA RDX,[0x1c0012130]
+  1c00100af  MOV qword ptr [RSP + 0x28],RAX
+  1c00100b4  LEA RCX,[RSP + 0x20]
+  1c00100b9  CALL qword ptr [0x1c000f058]
+  1c00100c0  NOP dword ptr [RAX + RAX*0x1]
+  1c00100c5  ADD RSP,0x38
+
+===== WinHvRetargetDeviceInterrupt @ 1c00107c0 =====
+  1c00107c0  MOV RAX,RSP
+  1c00107c3  MOV qword ptr [RAX + 0x10],RBX
+  1c00107c7  MOV qword ptr [RAX + 0x18],RBP
+  1c00107cb  MOV qword ptr [RAX + 0x20],RSI
+  1c00107cf  PUSH RDI
+  1c00107d0  SUB RSP,0x60
+  1c00107d4  MOV RDI,RDX
+  1c00107d7  MOV RSI,R8
+  1c00107da  XOR EDX,EDX
+  1c00107dc  MOV RBX,RCX
+  1c00107df  LEA RCX,[RAX + -0x48]
+  1c00107e3  MOV RBP,R9
+  1c00107e6  LEA R8D,[RDX + 0x40]
+  1c00107ea  CALL 0x1c00048c0
+  1c00107ef  AND qword ptr [RSP + 0x70],0x0
+  1c00107f5  LEA R8,[RSP + 0x20]
+  1c00107fa  XOR EDX,EDX
+  1c00107fc  LEA RCX,[RSP + 0x70]
+  1c0010801  CALL 0x1c0001640
+  1c0010806  MOV RCX,qword ptr [RSP + 0x70]
+  1c001080b  XORPS XMM0,XMM0
+  1c001080e  XOR EAX,EAX
+  1c0010810  MOV RDX,RBP
+  1c0010813  MOVUPS xmmword ptr [RCX],XMM0
+  1c0010816  MOVUPS xmmword ptr [RCX + 0x10],XMM0
+  1c001081a  MOVUPS xmmword ptr [RCX + 0x20],XMM0
+  1c001081e  MOV qword ptr [RCX + 0x30],RAX
+  1c0010822  MOV qword ptr [RCX],RBX
+  1c0010825  MOV EBX,dword ptr [RSP + 0x90]
+  1c001082c  MOV qword ptr [RCX + 0x8],RDI
+  1c0010830  MOV R8D,EBX
+  1c0010833  MOVUPS XMM0,xmmword ptr [RSI]
+  1c0010836  MOVDQU xmmword ptr [RCX + 0x10],XMM0
+  1c001083b  ADD RCX,0x28
+  1c001083f  CALL 0x1c00045c0
+  1c0010844  MOV R8,qword ptr [RSP + 0x48]
+  1c0010849  LEA EDX,[RBX + -0x10]
+  1c001084c  XOR R9D,R9D
+  1c001084f  MOV R8,qword ptr [R8 + 0x18]
+  1c0010853  CALL 0x1c0001a84
+  1c0010858  MOV RCX,qword ptr [RSP + 0x20]
+  1c001085d  MOV EBX,EAX
+  1c001085f  MOV RAX,qword ptr [RSP + 0x58]
+  1c0010864  CALL 0x1c0004510
+  1c0010869  LEA R11,[RSP + 0x60]
+  1c001086e  MOV EAX,EBX
+  1c0010870  MOV RBX,qword ptr [R11 + 0x18]
+  1c0010874  MOV RBP,qword ptr [R11 + 0x20]
+  1c0010878  MOV RSI,qword ptr [R11 + 0x28]
+  1c001087c  MOV RSP,R11
+  1c001087f  POP RDI
+  1c0010880  RET
+
+===== DriverEntry @ 1c0012120 =====
+  1c0012120  INT3
+
+===== CALL SITES of hypercall macros =====
+  WinHvpSimplePoolHypercall_CallViaMacro  <- WinHvPostMessage2 (callsite 1c00029b3)
+  WinHvpSimplePoolHypercall_CallViaMacro  <- WinHvSignalEvent (callsite 1c0002ac3)
+  WinHvpSimplePoolHypercall_CallViaMacro  <- WinHvDisablePartitionVtl (callsite 1c0003c9d)
+  WinHvpSimplePoolHypercall_CallViaMacro  <- WinHvDisableVpVtl (callsite 1c0003d36)
+  WinHvpSimplePoolHypercall_CallViaMacro  <- WinHvEnablePartitionVtl (callsite 1c0003e00)
+  WinHvpSimplePoolHypercall_CallViaMacro  <- WinHvEnableVpVtl (callsite 1c0003f39)
+  WinHvpSimplePoolHypercall_CallViaMacro  <- WinHvControlHypervisorIptTrace (callsite 1c0003fd3)
+  WinHvpSpecialListRepHypercall  <- WinHvModifySparseGpaPageHostVisibility (callsite 1c00010db)
+  WinHvpSpecialListRepHypercall  <- WinHvGetVpRegisters (callsite 1c00035ef)
+  WinHvpSpecialListRepHypercall  <- WinHvSetVpRegisters (callsite 1c00037ae)
+  WinHvpHypercallRoutine  <- WinHvpHypercall (callsite 1c0001534)
+  WinHvpHypercallRoutine  <- WinHvpVariableHeaderHypercall (callsite 1c0001ab5)
+  WinHvpHypercallRoutine  <- WinHvSignalEvent (callsite 1c0002a65)
+  WinHvpIsolatedHypercall  <- WinHvpSimplePoolHypercall_CallViaMacro (callsite 1c0001781)
+  WinHvpVariableHeaderHypercall  <- WinHvRetargetDeviceInterrupt (callsite 1c0010853)

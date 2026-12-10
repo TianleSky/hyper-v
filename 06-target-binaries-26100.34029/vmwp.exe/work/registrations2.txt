@@ -1,0 +1,256 @@
+
+########## TARGET: VmbComEmulationServices::RegisterIoPortHandler(imp) @ 14020ec1c ##########
+[target function] RegisterIoPortHandler @ 14020ec1c
+[xref count] 2
+[xref] 14037ce40 <- <no function>
+[xref] caller=RegisterIoPortHandler @ 14020c140 site=14020c144
+    | 
+    | /* public: virtual long __cdecl VidPartitionManager::RegisterIoPortHandler(unsigned short,unsigned
+    |    short,unsigned int,void * __ptr64,struct IVndCallback & __ptr64,int,void * __ptr64 & __ptr64)
+    |    __ptr64 */
+    | 
+    | long __thiscall
+
+########## TARGET: RegisterIoPortHandler(a) @ 14003e790 ##########
+[target function] RegisterIoPortHandler @ 14003e790
+[xref count] 3
+[xref] 1403635c8 <- <no function>
+[xref] 140277474 <- <no function>
+[xref] 14026b938 <- <no function>
+
+########## TARGET: RegisterIoPortHandler(b) @ 14003e898 ##########
+[target function] RegisterIoPortHandler @ 14003e898
+[xref count] 2
+[xref] 1403635d4 <- <no function>
+[xref] caller=RegisterIoPortHandler @ 14003e790 site=14003e82d
+    | 
+    | /* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+    | /* public: virtual long __cdecl VmbComEmulationServices::RegisterIoPortHandler(unsigned
+    |    short,unsigned short,enum IO_PORT_HANDLER_FLAGS,struct IVndIoPortHandler * __ptr64,int,struct
+    |    IVndRegisteredNotifier * __ptr64 * __ptr64) __ptr64 */
+    | 
+    | long __thiscall
+
+########## TARGET: RegisterIoPortHandlerForEmulator @ 140046db8 ##########
+[target function] RegisterIoPortHandlerForEmulator @ 140046db8
+[xref count] 2
+[xref] 140363e14 <- <no function>
+[xref] caller=RegisterIoPortHandler @ 14020ec1c site=14020ed69
+    |   else {
+    |     *(ushort *)(pVVar7 + 0xb0) = param_1;
+    |     *(ushort *)(pVVar7 + 0xb2) = param_2;
+    |     *(uint *)(pVVar7 + 0xb4) = param_3;
+    |     iVar6 = RegisterIoPortHandlerForEmulator(this,pVVar7);
+    |     if (iVar6 == 0) {
+    |       DVar3 = GetLastError();
+    |       if ((DVar3 & 0x1fff0000) == 0) {
+    |         if (0 < (int)DVar3) {
+
+########## TARGET: RegisterMmioHandler(VidCreateMmioGpaRange) @ 140015a78 ##########
+[target function] RegisterMmioHandler @ 140015a78
+[xref count] 2
+[xref] 140361a44 <- <no function>
+[xref] caller=RegisterMmioHandler @ 14020c170 site=14020c174
+    | 
+    | /* public: virtual long __cdecl VidPartitionManager::RegisterMmioHandler(unsigned __int64,unsigned
+    |    __int64,void * __ptr64,struct IVndCallback & __ptr64,int,void * __ptr64 & __ptr64) __ptr64 */
+    | 
+    | long __thiscall
+    | VidPartitionManager::RegisterMmioHandler
+
+########## TARGET: RegisterMmioDoorbell @ 14020f0b4 ##########
+[target function] RegisterMmioDoorbell @ 14020f0b4
+[xref count] 2
+[xref] 14037ce58 <- <no function>
+[xref] caller=RegisterMmioDoorbell @ 14020c160 site=14020c164
+    | 
+    | /* public: virtual long __cdecl VidPartitionManager::RegisterMmioDoorbell(void * __ptr64,unsigned
+    |    __int64,unsigned __int64,unsigned __int64,void * __ptr64) __ptr64 */
+    | 
+    | long __thiscall
+    | VidPartitionManager::RegisterMmioDoorbell
+
+########## TARGET: RegisterDoorbell(VidCreateSynicPort) @ 140210d3c ##########
+[target function] RegisterDoorbell @ 140210d3c
+[xref count] 2
+[xref] 14037cf60 <- <no function>
+[xref] caller=RegisterMmioDoorbell @ 14020f0b4 site=14020f234
+    |       if (bVar18) {
+    |         param_4 = param_4 & 0xffffffffbfffffff;
+    |       }
+    |       local_50 = this_00;
+    |       lVar8 = VND_MMIO_DOORBELL::RegisterDoorbell
+    |                         (this_00,*(void **)(this + 0x28),param_2,param_3,param_4,param_5,bVar18);
+    |       puVar15 = auStackY_c8;
+    |       if (-1 < lVar8) {
+    |         local_58.Ptr = (PVOID)0x0;
+
+########## TARGET: RegisterMemoryBlockNotificationHandler @ 140017580 ##########
+[target function] RegisterMemoryBlockNotificationHandler @ 140017580
+[xref count] 2
+[xref] 140361b1c <- <no function>
+[xref] caller=RegisterMemoryBlockNotificationHandler @ 140048b30 site=140048b34
+    | 
+    | /* public: virtual long __cdecl VidPartitionManager::RegisterMemoryBlockNotificationHandler(void *
+    |    __ptr64,int,void * __ptr64,struct IVndCallback & __ptr64,void * __ptr64 & __ptr64) __ptr64 */
+    | 
+    | long __thiscall
+    | VidPartitionManager::RegisterMemoryBlockNotificationHandler
+
+########## TARGET: RegisterForEmulationOnMemoryWrite(a) @ 140185710 ##########
+[target function] RegisterForEmulationOnMemoryWrite @ 140185710
+[xref count] 2
+[xref] 140279f18 <- <no function>
+[xref] 140266898 <- <no function>
+
+########## TARGET: RegisterForEmulationOnMemoryWrite(b) @ 140199334 ##########
+[target function] RegisterForEmulationOnMemoryWrite @ 140199334
+[xref count] 2
+[xref] 1403773f8 <- <no function>
+[xref] caller=RegisterForEmulationOnMemoryWrite @ 140185710 site=140185717
+    | 
+    | /* public: virtual long __cdecl MemoryManager::RegisterForEmulationOnMemoryWrite(unsigned
+    |    __int64,unsigned __int64,struct IVmMbNotificationHandler * __ptr64,void * __ptr64) __ptr64 */
+    | 
+    | long __thiscall
+    | MemoryManager::RegisterForEmulationOnMemoryWrite
+
+########## TARGET: RegisterForEmulationOnMemoryWrite(c) @ 14022aba0 ##########
+[target function] RegisterForEmulationOnMemoryWrite @ 14022aba0
+[xref count] 3
+[xref] 14037e5b0 <- <no function>
+[xref] 14027b070 <- <no function>
+[xref] 14026b598 <- <no function>
+
+########## TARGET: RunSelf(VidMessageSlotHandleAndGetNext pump) @ 14002c800 ##########
+[target function] RunSelf @ 14002c800
+[xref count] 3
+[xref] 1403628c0 <- <no function>
+[xref] 14027733c <- <no function>
+[xref] 14026a1d0 <- <no function>
+
+########## TARGET: SetInactive(pump2) @ 140211a64 ##########
+[target function] SetInactive @ 140211a64
+[xref count] 2
+[xref] 14037d068 <- <no function>
+[xref] caller=UnprepareSelf @ 140211650 site=1402116a1
+    |     uVar2 = uVar2 & 0xffffffff;
+    |     do {
+    |       if (*(VndCompletionThread **)(lVar3 + *(longlong *)(this + 0x90)) !=
+    |           (VndCompletionThread *)0x0) {
+    |         VndCompletionThread::SetInactive
+    |                   (*(VndCompletionThread **)(lVar3 + *(longlong *)(this + 0x90)));
+    |       }
+    |       lVar3 = lVar3 + 8;
+    |       uVar2 = uVar2 - 1;
+
+########## TARGET: ControlAccessTracking @ 14017cb40 ##########
+[target function] ControlAccessTracking @ 14017cb40
+[xref count] 3
+[xref] 1403762ac <- <no function>
+[xref] 140279e60 <- <no function>
+[xref] 140266840 <- <no function>
+
+########## TARGET: RegisterMsrHandler @ 14020f3d4 ##########
+[target function] RegisterMsrHandler @ 14020f3d4
+[xref count] 2
+[xref] 14037ce64 <- <no function>
+[xref] caller=RegisterMsrHandler @ 14020c180 site=14020c184
+    | 
+    | /* public: virtual long __cdecl VidPartitionManager::RegisterMsrHandler(unsigned int,void *
+    |    __ptr64,struct IVndCallback & __ptr64,void * __ptr64 & __ptr64) __ptr64 */
+    | 
+    | long __thiscall
+    | VidPartitionManager::RegisterMsrHandler
+
+########## TARGET: RegisterExceptionHandler @ 14020e870 ##########
+[target function] RegisterExceptionHandler @ 14020e870
+[xref count] 2
+[xref] 14037ce28 <- <no function>
+[xref] caller=RegisterExceptionHandler @ 14020c120 site=14020c124
+    | 
+    | /* public: virtual long __cdecl VidPartitionManager::RegisterExceptionHandler(unsigned char,unsigned
+    |    int,void * __ptr64,struct IVndCallback & __ptr64,void * __ptr64 & __ptr64) __ptr64 */
+    | 
+    | long __thiscall
+    | VidPartitionManager::RegisterExceptionHandler
+
+########## TARGET: RegisterApicEoiHandler @ 14020e4d0 ##########
+[target function] RegisterApicEoiHandler @ 14020e4d0
+[xref count] 2
+[xref] 14037ce10 <- <no function>
+[xref] caller=RegisterApicEoiHandler @ 14020c0a0 site=14020c0a4
+    | 
+    | /* public: virtual long __cdecl VidPartitionManager::RegisterApicEoiHandler(unsigned int,void *
+    |    __ptr64,struct IVndCallback & __ptr64,void * __ptr64 & __ptr64) __ptr64 */
+    | 
+    | long __thiscall
+    | VidPartitionManager::RegisterApicEoiHandler
+
+########## TARGET: RegisterTripleFaultHandler @ 14020f5a4 ##########
+[target function] RegisterTripleFaultHandler @ 14020f5a4
+[xref count] 2
+[xref] 14037ce70 <- <no function>
+[xref] caller=RegisterTripleFaultHandler @ 14020c190 site=14020c194
+    | 
+    | /* public: virtual long __cdecl VidPartitionManager::RegisterTripleFaultHandler(unsigned int,void *
+    |    __ptr64,struct IVndCallback & __ptr64,void * __ptr64 & __ptr64) __ptr64 */
+    | 
+    | long __thiscall
+    | VidPartitionManager::RegisterTripleFaultHandler
+
+########## TARGET: RegisterCpuidNotificationHandler @ 14020e6a0 ##########
+[target function] RegisterCpuidNotificationHandler @ 14020e6a0
+[xref count] 2
+[xref] 14037ce1c <- <no function>
+[xref] caller=RegisterCpuidNotificationHandler @ 14020c0b0 site=14020c0b4
+    | 
+    | /* public: virtual long __cdecl VidPartitionManager::RegisterCpuidNotificationHandler(unsigned
+    |    int,void * __ptr64,struct IVndCallback & __ptr64,void * __ptr64 & __ptr64) __ptr64 */
+    | 
+    | long __thiscall
+    | VidPartitionManager::RegisterCpuidNotificationHandler
+
+########## TARGET: RegisterHypervisorRestartHandler @ 14020ea4c ##########
+[target function] RegisterHypervisorRestartHandler @ 14020ea4c
+[xref count] 2
+[xref] 14037ce34 <- <no function>
+[xref] caller=RegisterHypervisorRestartHandler @ 14020c130 site=14020c134
+    | 
+    | /* public: virtual long __cdecl VidPartitionManager::RegisterHypervisorRestartHandler(unsigned
+    |    int,void * __ptr64,struct IVndCallback & __ptr64,void * __ptr64 & __ptr64) __ptr64 */
+    | 
+    | long __thiscall
+    | VidPartitionManager::RegisterHypervisorRestartHandler
+
+########## TARGET: WSAEventSelect-user1 @ 140045690 ##########
+[target function] SetConfigurationData @ 1400447d8
+[xref count] 3
+[xref] 140363c88 <- <no function>
+[xref] caller=ReloadConfiguration @ 1400446f0 site=14004477a
+    |         ;
+    |         return 1;
+    |       }
+    |     }
+    |     SetConfigurationData(this,param_1,0);
+    |     if (local_28 != (IUnknown *)0x0) {
+    |       (*local_28->lpVtbl->Release)(local_28);
+    |     }
+    |     if (local_20 != (longlong *)0x0) {
+[xref] caller=WorkerConfiguration @ 14016e704 site=14016e8fb
+    |   *(undefined8 *)(this + 0xaa0) = 0;
+    |   *(undefined8 *)(this + 0xaa8) = 0;
+    |   *(undefined8 *)(this + 0xab0) = 7;
+    |   *(undefined2 *)this_03 = 0;
+    |   SetConfigurationData(this,param_2,1);
+    |   this_04 = Vml::VmSingletonObject<HyperVStorageStatsPanel,HyperVStorageStatsPanel>::OpenShared();
+    |   Vml::VmReferencePtr<HyperVStorageStatsPanel,Vml::VmUserReferenceTraits>::Reset
+    |             (this_01,(HyperVStorageStatsPanel *)param_2);
+    |   *(HyperVStorageStatsPanel **)this_01 = this_04;
+
+########## TARGET: PrepareForKeys(VidSetMailboxKey) @ 140207c30 ##########
+[target function] PrepareForKeys @ 140207c30
+[xref count] 3
+[xref] 14037ca5c <- <no function>
+[xref] 14027ab70 <- <no function>
+[xref] 140269c80 <- <no function>

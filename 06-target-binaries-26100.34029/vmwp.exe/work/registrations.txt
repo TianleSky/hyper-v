@@ -1,0 +1,228 @@
+
+########## TARGET: VidRegisterIoPortHandler ##########
+[xref] 140275cf0 <- <no function>
+[xref] caller=RegisterIoPortHandler @ 14020ec1c  site=14020edf9
+    |     }
+    |     bVar8 = true;
+    |     iVar6 = VidRegisterIoPortHandler
+    |                       (*(undefined8 *)(this + 0x28),param_1,param_2,param_3,pVVar7,pVVar7 + 0x70);
+    |     if (iVar6 != 0) {
+
+########## TARGET: VidRegisterMsrAddressHandler ##########
+[xref] 140275d00 <- <no function>
+[xref] caller=RegisterMsrHandler @ 14020f3d4  site=14020f4ee
+    |     goto LAB_14020f532;
+    |   }
+    |   iVar5 = VidRegisterMsrAddressHandler(*(undefined8 *)(this + 0x28),param_1,pVVar6,pVVar6 + 0x70);
+    |   if (iVar5 != 0) {
+    |     *param_4 = pVVar6;
+
+########## TARGET: VidRegisterExceptionHandler ##########
+[xref] 140275cd8 <- <no function>
+[xref] caller=RegisterExceptionHandler @ 14020e870  site=14020e997
+    |     goto LAB_14020e9db;
+    |   }
+    |   iVar5 = VidRegisterExceptionHandler
+    |                     (*(undefined8 *)(this + 0x28),param_1,param_2,pVVar6,pVVar6 + 0x70);
+    |   if (iVar5 != 0) {
+
+########## TARGET: VidRegisterApicEoiHandler ##########
+[xref] 140275ce0 <- <no function>
+[xref] caller=RegisterApicEoiHandler @ 14020e4d0  site=14020e5ea
+    |     goto LAB_14020e62e;
+    |   }
+    |   iVar5 = VidRegisterApicEoiHandler(*(undefined8 *)(this + 0x28),param_1,pVVar6,pVVar6 + 0x70);
+    |   if (iVar5 != 0) {
+    |     *param_4 = pVVar6;
+
+########## TARGET: VidRegisterTripleFaultHandler ##########
+[xref] 140275d28 <- <no function>
+[xref] caller=RegisterTripleFaultHandler @ 14020f5a4  site=14020f6be
+    |     goto LAB_14020f702;
+    |   }
+    |   iVar5 = VidRegisterTripleFaultHandler(*(undefined8 *)(this + 0x28),param_1,pVVar6,pVVar6 + 0x70);
+    |   if (iVar5 != 0) {
+    |     *param_4 = pVVar6;
+
+########## TARGET: VidRegisterCpuidHandler ##########
+[xref] 140275d30 <- <no function>
+[xref] caller=RegisterCpuidNotificationHandler @ 14020e6a0  site=14020e7ba
+    |     goto LAB_14020e7fe;
+    |   }
+    |   iVar5 = VidRegisterCpuidHandler(*(undefined8 *)(this + 0x28),param_1,pVVar6,pVVar6 + 0x70);
+    |   if (iVar5 != 0) {
+    |     *param_4 = pVVar6;
+
+########## TARGET: VidRegisterHypervisorRestartHandler ##########
+[xref] 140275cd0 <- <no function>
+[xref] caller=RegisterHypervisorRestartHandler @ 14020ea4c  site=14020eb66
+    |     goto LAB_14020ebaa;
+    |   }
+    |   iVar5 = VidRegisterHypervisorRestartHandler
+    |                     (*(undefined8 *)(this + 0x28),param_1,pVVar6,pVVar6 + 0x70);
+    |   if (iVar5 != 0) {
+
+########## TARGET: VidUnregisterHandler ##########
+[xref] 140275d18 <- <no function>
+[xref] caller=UnregisterHandlerInternal @ 140038970  site=140038c14
+    |     uVar7 = *(undefined8 *)(this + 0x28);
+    |     *(undefined8 *)(puVar17 + -8) = 0x140038c1b;
+    |     iVar10 = VidUnregisterHandler(uVar7,uVar6);
+    |     if (iVar10 != 0) goto LAB_140038c59;
+    |     *(undefined8 *)(puVar17 + -8) = 0x140038c40;
+
+########## TARGET: VidCreateMmioGpaRange ##########
+[xref] 140275d10 <- <no function>
+[xref] caller=RegisterMmioHandler @ 140015a78  site=140015c8c
+    |     puVar7[3] = puVar8;
+    |     *puVar8 = puVar8;
+    |     iVar5 = VidCreateMmioGpaRange(*(undefined8 *)(this + 0x28),param_1,param_2,pVVar6,pVVar6 + 0x70)
+    |     ;
+    |     if (iVar5 != 0) {
+
+########## TARGET: VidCreateSynicPort ##########
+[xref] 140275d40 <- <no function>
+[xref] caller=RegisterDoorbell @ 140210d3c  site=140210dda
+    |       local_50 = param_2;
+    |       local_48 = param_3;
+    |       iVar2 = VidCreateSynicPort(param_1,0,0,0);
+    |       if (iVar2 == 0) {
+    |         DVar3 = GetLastError();
+
+########## TARGET: VidHandleMessageAndGetNext ##########
+[MISSING] no symbol named VidHandleMessageAndGetNext
+
+########## TARGET: VidMessageSlotHandleAndGetNext ##########
+[xref] 140275d50 <- <no function>
+[xref] caller=RunSelf @ 14002c800  site=14002c87c
+    |       pp_Var7 = (_VID_MSG_RETURN_DATA **)(ulonglong)uVar6;
+    |       uVar6 = uVar1;
+    |       iVar3 = VidMessageSlotHandleAndGetNext(pvVar2,uVar1,pp_Var7,*(undefined8 *)(this + 0x98));
+    |     }
+    |     if (iVar3 == 0) {
+[xref] caller=SetInactive @ 140211a64  site=140211a9a
+    |   }
+    |   else {
+    |     iVar1 = VidMessageSlotHandleAndGetNext
+    |                       (*(undefined8 *)(**(longlong **)(*(longlong *)(this + 0x78) + 0x78) + 0x28),
+    |                        *(int *)(this + 0x90),4,*(undefined8 *)(this + 0x98));
+
+########## TARGET: VidSetMemoryBlockNotificationQueue ##########
+[xref] 140275d20 <- <no function>
+[xref] caller=RegisterMemoryBlockNotificationHandler @ 140017580  site=14001760f
+    |   *(void **)(pVVar6 + 0x98) = param_1;
+    |   *(int *)(pVVar6 + 0xa0) = param_2;
+    |   iVar4 = VidSetMemoryBlockNotificationQueue(*(undefined8 *)(this + 0x28),param_1,pVVar6);
+    |   if (iVar4 != 0) {
+    |     *param_5 = pVVar6;
+
+########## TARGET: VidSetMemoryBlockClientNotifications ##########
+[xref] 140275a38 <- <no function>
+[xref] caller=ApplyRamNotificationsMask @ 14017c130  site=14017c373
+    |           local_110 = pMVar9;
+    |           local_108 = pMVar12;
+    |           iVar3 = VidSetMemoryBlockClientNotifications
+    |                             (*(undefined8 *)(local_d0 + 0x10),*(undefined8 *)(pMVar5 + 0x98),
+    |                              local_78,pMVar15);
+[xref] caller=ApplyMemoryBlockNotificationsMask @ 14017bfd0  site=14017c030
+    |   }
+    |   else {
+    |     iVar2 = VidSetMemoryBlockClientNotifications(*(undefined8 *)(this + 0x10));
+    |   }
+    |   return iVar2;
+[xref] caller=ApplyMbpNotificationsMask @ 1401988e8  site=140198a0a
+    |       if ((local_48 == -1) || ((lVar8 == 0 && (local_48 != 0)))) goto LAB_1401989d2;
+    |     }
+    |     iVar4 = VidSetMemoryBlockClientNotifications
+    |                       (param_1,*(undefined8 *)(param_2 + 0x98),param_3,param_4,param_5,lVar8,0,
+    |                        param_7,param_8);
+
+########## TARGET: VidCheckForIoIntercept ##########
+[xref] 140275cf8 <- <no function>
+[xref] caller=TranslateIoPort @ 140014be0  site=140014dd9
+    |     local_50[0] = 0;
+    |     local_60 = local_50;
+    |     iVar6 = VidCheckForIoIntercept(*(undefined8 *)(this + 0x28),param_1,param_2,cVar9);
+    |     if (iVar6 == 0) {
+    |       DVar7 = GetLastError();
+
+########## TARGET: NdrServerCall2 ##########
+[xref] 140277778 <- <no function>
+[xref] 140269e50 <- <no function>
+[NO XREFS] NdrServerCall2 @ 1400612c0
+[xref] 140274978 <- <no function>
+[xref] caller=NdrServerCall2 @ 1400612c0  site=1400612c0
+    | 
+    | {
+    |                     /* WARNING: Could not recover jumptable at 0x0001400612c0. Too many branches */
+    |                     /* WARNING: Treating indirect jump as call */
+    |   NdrServerCall2(pRpcMsg);
+
+########## TARGET: NdrServerCallAll ##########
+[xref] 140277774 <- <no function>
+[xref] 140269d98 <- <no function>
+[NO XREFS] NdrServerCallAll @ 1400612b0
+[xref] 140274980 <- <no function>
+[xref] caller=NdrServerCallAll @ 1400612b0  site=1400612b0
+    | 
+    | {
+    |                     /* WARNING: Could not recover jumptable at 0x0001400612b0. Too many branches */
+    |                     /* WARNING: Treating indirect jump as call */
+    |   NdrServerCallAll(pRpcMsg);
+
+########## TARGET: VidSetMailboxKey ##########
+[xref] 140275be0 <- <no function>
+[xref] caller=PrepareForKeys @ 140207c30  site=140207eac
+    |           return lVar3;
+    |         }
+    |         iVar4 = VidSetMailboxKey(*(undefined8 *)(this + 0x60),&local_28);
+    |         if (iVar4 == 0) {
+    |           lVar3 = wil::details::in1diag3::Return_GetLastError
+
+########## TARGET: VidRegisterCpuidResult ##########
+[xref] 140275ca8 <- <no function>
+[xref] caller=RegisterCpuidResult @ 14020c0c0  site=14020c0de
+    |   
+    |   DVar2 = 0;
+    |   iVar1 = VidRegisterCpuidResult(*(undefined8 *)(this + 0x38));
+    |   if ((iVar1 == 0) && (DVar2 = GetLastError(), 0 < (int)DVar2)) {
+    |     DVar2 = DVar2 & 0xffff | 0x80070000;
+
+########## TARGET: VidControlGpaAccessTracking ##########
+[xref] 1402759f8 <- <no function>
+[xref] caller=ResetDirtyTracking @ 140186b40  site=140186c1f
+    |       local_40 = 0;
+    |       local_48 = 0;
+    |       iVar2 = VidControlGpaAccessTracking
+    |                         (*(undefined8 *)(this + 0x10),*(undefined8 *)(pMVar3 + 8),0,
+    |                          *(undefined8 *)(pMVar3 + 0x78));
+[xref] caller=catch$5 @ 14024e09a  site=14024e0f0
+    |   MemoryManager::DestroyGpaRange(this,*(void **)(param_2 + 0x60));
+    |   if (this[0x2d0] != (MemoryManager)0x0) {
+    |     iVar1 = VidControlGpaAccessTracking
+    |                       (*(undefined8 *)(this + 0x10),*(undefined8 *)(param_2 + 0x90),0,
+    |                        *(undefined8 *)(param_2 + 0x88),0,0,0,9);
+[xref] caller=QueryAccessTracking @ 1401852d4  site=14018530c
+    |     uVar4 = 0;
+    |     uVar3 = 0;
+    |     iVar1 = VidControlGpaAccessTracking(*(undefined8 *)(this + 0x10));
+    |     if (iVar1 == 0) {
+    |       DVar2 = GetLastError();
+[xref] caller=ControlAccessTracking @ 14017cb40  site=14017cc31
+    |       if ((local_38 == -1) || ((lVar8 == 0 && (local_38 != 0)))) goto LAB_14017cbed;
+    |     }
+    |     iVar4 = VidControlGpaAccessTracking
+    |                       (*(undefined8 *)(this + 0x10),param_1,param_2,param_3,lVar8,param_6,param_5,
+    |                        param_8);
+[xref] caller=MarkAliasedRamDirty @ 140183db0  site=140183e31
+    |     local_50 = 0;
+    |     local_58 = 0;
+    |     iVar2 = VidControlGpaAccessTracking(*(undefined8 *)(this + 0x10),puVar3[3],0,puVar3[4]);
+    |     if (iVar2 == 0) break;
+    |     puVar3 = (undefined8 *)*puVar3;
+[xref] caller=DestroyRamGpaRange @ 140180490  site=140180562
+    |         local_60 = 0;
+    |         local_68 = 0;
+    |         iVar2 = VidControlGpaAccessTracking(*(undefined8 *)(this + 0x10),lVar4,0,lVar5);
+    |         if (iVar2 == 0) {
+    |                     /* WARNING: Subroutine does not return */

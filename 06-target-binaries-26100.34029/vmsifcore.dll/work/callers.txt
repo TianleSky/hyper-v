@@ -1,0 +1,160 @@
+VmsIfCapsFindCapability @ 1800025a0
+    DATA<- 180019bd8 DATA
+    DATA<- 180020210 DATA
+    DATA<- 1800106ba DATA
+    DATA<- Entry Point EXTERNAL
+VmsIfCapsGetCapability @ 180002620
+    DATA<- 180019bdc DATA
+    DATA<- 18002021c DATA
+    DATA<- 1800106bf DATA
+    DATA<- Entry Point EXTERNAL
+VmsIfCapsInitializeLibrary @ 180002680
+    <- VmsIfpCoreQueryVmswitchCapabilities @ 180008f8c
+    DATA<- 180019be0 DATA
+    DATA<- 180020228 DATA
+    DATA<- 1800106c4 DATA
+    DATA<- Entry Point EXTERNAL
+VmsIfCapsIsFeaturePresent @ 180002860
+    <- VmsIfpInitialQueryVmswitchCapabilities @ 180009038
+    DATA<- 180019be4 DATA
+    DATA<- 180020234 DATA
+    DATA<- 1800106c9 DATA
+    DATA<- Entry Point EXTERNAL
+VmsIfCapsIsFixPresent @ 1800028a0
+    DATA<- 180019be8 DATA
+    DATA<- 180020240 DATA
+    DATA<- 1800106ce DATA
+    DATA<- Entry Point EXTERNAL
+VmsIfCapsQueryCapabilities @ 1800028e0
+    <- VmsIfpCoreQueryVmswitchCapabilities @ 180008f8c
+    DATA<- 180019bec DATA
+    DATA<- 18002024c DATA
+    DATA<- 1800106d3 DATA
+    DATA<- Entry Point EXTERNAL
+VmsIfCoreDeinitialize @ 18000a3c0
+    DATA<- 180019bf0 DATA
+    DATA<- 180020828 DATA
+    DATA<- 18001077d DATA
+    DATA<- Entry Point EXTERNAL
+VmsIfCoreInitialize @ 18000a400
+    DATA<- 180019bf4 DATA
+    DATA<- 180020834 DATA
+    DATA<- 180010782 DATA
+    DATA<- Entry Point EXTERNAL
+VmsIfDriverClose @ 180009d40
+    DATA<- 180019bf8 DATA
+    DATA<- 1800207c8 DATA
+    DATA<- 180010764 DATA
+    DATA<- Entry Point EXTERNAL
+VmsIfDriverOpen @ 180009df0
+    DATA<- 180019bfc DATA
+    DATA<- 1800207d4 DATA
+    DATA<- 180010769 DATA
+    DATA<- Entry Point EXTERNAL
+VmsIfDriverOpenWithFileName @ 180009e30
+    DATA<- 180019c00 DATA
+    DATA<- 1800207e0 DATA
+    DATA<- 18001076e DATA
+    DATA<- Entry Point EXTERNAL
+VmsIfIoEnumeratorExecuteEx @ 18000a640
+    DATA<- 180019c04 DATA
+    DATA<- 180020864 DATA
+    DATA<- 180010796 DATA
+    DATA<- Entry Point EXTERNAL
+VmsIfIoEnumeratorPrepareEx @ 18000a920
+    DATA<- 180019c08 DATA
+    DATA<- 180020870 DATA
+    DATA<- 18001079b DATA
+    DATA<- Entry Point EXTERNAL
+VmsIfIoExecuteEx @ 18000a440
+    DATA<- 180019c0c DATA
+    DATA<- 180020840 DATA
+    DATA<- 180010787 DATA
+    DATA<- Entry Point EXTERNAL
+VmsIfIoFinalize @ 18000a590
+    DATA<- 180019c10 DATA
+    DATA<- 18002084c DATA
+    DATA<- 18001078c DATA
+    DATA<- Entry Point EXTERNAL
+VmsIfIoPrepareEx @ 18000a5d0
+    DATA<- 180019c14 DATA
+    DATA<- 180020858 DATA
+    DATA<- 180010791 DATA
+    DATA<- Entry Point EXTERNAL
+VmsIfMemFree @ 180002560
+    <- VmsIfCoreDeinitialize @ 18000a3c0
+    <- VmsIfCapsQueryCapabilities @ 1800028e0
+    <- VmsIfpCoreQueryVmswitchCapabilities @ 180008f8c
+    <- VmsIfIoEnumeratorExecuteEx @ 18000a640
+    DATA<- 180019c18 DATA
+    DATA<- 180020204 DATA
+    DATA<- 1800106b5 DATA
+    DATA<- Entry Point EXTERNAL
+    DATA<- 1800090aa DATA
+VmsIfRegisterHandle @ 180009f80
+    DATA<- 180019c1c DATA
+    DATA<- 1800207ec DATA
+    DATA<- 180010773 DATA
+    DATA<- Entry Point EXTERNAL
+VmsIfDriverOpenRaw @ 180008db8
+    <- VmsIfDriverOpen @ 180009df0
+    <- VmsIfDriverOpenWithFileName @ 180009e30
+    DATA<- 1800206d8 DATA
+LibIoctlGetRecordEx @ 18000b670
+    <- VmsIfIoExecuteEx @ 18000a440
+    <- VmsIfIoEnumeratorExecuteEx @ 18000a640
+    DATA<- 180020930 DATA
+LibIoctlGetArrayRecordInfoEx @ 18000c838
+    <- VmsIfIoEnumeratorExecuteEx @ 18000a640
+    <- LibIoctlGetRecordEx @ 18000b670
+    DATA<- 1800209a8 DATA
+LibIoctlGetArrayRecordElementEx @ 18000c5f8
+    <- VmsIfIoEnumeratorExecuteEx @ 18000a640
+    <- LibIoctlGetRecordEx @ 18000b670
+    DATA<- 18002099c DATA
+LibIoctlHelperPrivGetRecordInfoFromLegacyBuffer @ 18000d8fc
+    <- LibIoctlGetArrayRecordElementEx @ 18000c5f8
+    <- LibIoctlGetArrayRecordInfoEx @ 18000c838
+    DATA<- 180020a08 DATA
+LibIoctlHelperPrivGetVersionedArrayRecordInfo @ 18000dc28
+    <- LibIoctlGetArrayRecordElementEx @ 18000c5f8
+    <- LibIoctlGetArrayRecordInfoEx @ 18000c838
+    DATA<- 180020a14 DATA
+LibIoctlHelperCalculateSizeInLegacyBuffer @ 18000cb98
+    <- LibIoctlHelperCopyRecordToLegacyBuffer @ 18000d080
+    <- LibIoctlPrivAllocateLegacyInputBuffer @ 18000b850
+    DATA<- 1800209cc DATA
+LibIoctlValidateLegacyInfo @ 18000de7c
+    <- VmsIfpInitialQueryVmswitchCapabilities @ 180009038
+    DATA<- 180020a2c DATA
+LibIoctlHelperPrivValidateLegacyBufferInfo @ 18000ddf0
+    <- LibIoctlValidateLegacyInfo @ 18000de7c
+    DATA<- 180020a20 DATA
+NvLibCapsFindCapability @ 18000ac54
+    <- VmsIfCapsInitializeLibrary @ 180002680
+    <- VmsIfCapsFindCapability @ 1800025a0
+    <- NvLibCapsGetEffectiveCapability @ 18000acb8
+    <- NvLibCapsIsFixPresent @ 18000b03c
+    <- NvLibCapsIsFixDeprecated @ 18000afb0
+    <- NvLibCapsIsFeatureDeprecated @ 18000ae78
+    <- NvLibCapsIsFeaturePresent @ 18000af04
+NvLibCapsFillFromInferenceDb @ 18000abbc
+    <- NvLibCapsGetEffectiveCapability @ 18000acb8
+    DATA<- 1800208ac DATA
+LibIoctlPrivSendIoctl @ 18000bf58
+    <- LibIoctlDeviceIoControl @ 18000b4c0
+    DATA<- 180020978 DATA
+LibIoctlDeviceIoControl @ 18000b4c0
+    <- VmsIfIoExecuteEx @ 18000a440
+    <- VmsIfIoEnumeratorExecuteEx @ 18000a640
+    DATA<- 180020924 DATA
+LibIoctlPrivInitializeOperation @ 18000bcc8
+    <- VmsIfpIoPrepareEx2 @ 18000a224
+    <- VmsIfIoEnumeratorPrepareEx @ 18000a920
+    DATA<- 180020960 DATA
+LibIoctlHelperInitializeOperation @ 18000d778
+    <- LibIoctlPrivInitializeOperation @ 18000bcc8
+    DATA<- 1800209fc DATA
+VmsIoctlGetLegacyInfo @ 18000e0b0
+    DATA<- 1800107a0 DATA
+    DATA<- 1800090b8 DATA

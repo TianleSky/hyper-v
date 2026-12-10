@@ -1,0 +1,364 @@
+===== CALLERS OF VspHandleSCSIRequest @ 140002490 =====
+  ?  (ref at 14001f0e4, DATA)
+  VspAdapterScsiTest@140025988  (ref at 140025a30, UNCONDITIONAL_CALL)
+  VspDeviceSendPacket@140033bcc  (ref at 140033cf9, UNCONDITIONAL_CALL)
+  VspDeviceSendPacket@140033bcc  (ref at 140033d4d, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspExecuteScsiRequest @ 140006b70 =====
+  ?  (ref at 14001f3d8, DATA)
+  VspHandleAbsentLun0Inquiry@140006974  (ref at 140006ae6, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VStorProtocolStateMachineRun @ 14000c0c8 =====
+  ?  (ref at 14001f954, DATA)
+  VspPvtKmclChannelClosedInternal@140009828  (ref at 140009933, UNCONDITIONAL_CALL)
+  VspPvtKmclProcessPacket@140006140  (ref at 140006625, UNCONDITIONAL_CALL)
+  VspPvtKmclProcessPacket@140006140  (ref at 14000667e, UNCONDITIONAL_CALL)
+  VspPvtKmclProcessPacket@140006140  (ref at 140006720, UNCONDITIONAL_CALL)
+  VspPvtKmclProcessPacket@140006140  (ref at 1400067c6, UNCONDITIONAL_CALL)
+  VspPvtKmclProcessPacket@140006140  (ref at 14000680f, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspBeginRestore @ 14002a0f8 =====
+  ?  (ref at 140020164, DATA)
+  VspAdapterBeginRestore@140024560  (ref at 1400245c8, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspBeginSave @ 14002a42c =====
+  ?  (ref at 140020170, DATA)
+  VspAdapterBeginSave@1400245ec  (ref at 140024664, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspEndSave @ 14002a6dc =====
+  ?  (ref at 14002017c, DATA)
+  VspAdapterEndSave@140024e8c  (ref at 140024ecf, UNCONDITIONAL_CALL)
+  VspAdapterResume@140025750  (ref at 140025875, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspAdapterGetSaveStateData @ 140025054 =====
+  ?  (ref at 14001fedc, DATA)
+  VspAdapterIoControl@140024240  (ref at 140024344, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspAdapterRestoreSaveStateData @ 1400256bc =====
+  ?  (ref at 14001ff18, DATA)
+  VspAdapterIoControl@140024240  (ref at 140024320, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspAdapterBeginRestore @ 140024560 =====
+  ?  (ref at 14001fe88, DATA)
+  VspAdapterIoControl@140024240  (ref at 14002432d, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspAdapterBeginSave @ 1400245ec =====
+  ?  (ref at 14001fe94, DATA)
+  VspAdapterIoControl@140024240  (ref at 140024351, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspAdapterEndSave @ 140024e8c =====
+  ?  (ref at 14001fec4, DATA)
+  VspAdapterIoControl@140024240  (ref at 140024337, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspDeviceBeginRestore @ 140026ca8 =====
+  ?  (ref at 14001ff9c, DATA)
+  VspDeviceIoControl@140032f6c  (ref at 14003325f, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspDeviceBeginSave @ 140026d14 =====
+  ?  (ref at 14001ffa8, DATA)
+  VspDeviceIoControl@140032f6c  (ref at 1400330d8, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspDeviceGetSaveStateData @ 1400283d8 =====
+  ?  (ref at 14002005c, DATA)
+  VspDeviceIoControl@140032f6c  (ref at 140033197, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspDeviceRestoreSaveStateData @ 1400289ac =====
+  ?  (ref at 1400200bc, DATA)
+  VspDeviceIoControl@140032f6c  (ref at 1400332d5, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VStorProtocolStateMachineRestore @ 14000c01c =====
+  ?  (ref at 14001f948, DATA)
+  VspBeginRestore@14002a0f8  (ref at 14002a290, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VStorProtocolStateMachineSave @ 14000c170 =====
+  ?  (ref at 14001f960, DATA)
+  VspBeginSave@14002a42c  (ref at 14002a62e, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspResetChannel @ 14002b530 =====
+  ?  (ref at 1400201dc, DATA)
+  VspAdapterReset@1400254b0  (ref at 140025614, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspPauseChannelProcessing @ 140032ca8 =====
+  ?  (ref at 14002056c, DATA)
+  VspAdapterCleanup@140033f54  (ref at 140034053, UNCONDITIONAL_CALL)
+  VspAdapterPause@140025190  (ref at 1400252f8, UNCONDITIONAL_CALL)
+  VspAdapterPauseChannelAndAcquireMountLock@140031eb8  (ref at 140031ec1, UNCONDITIONAL_CALL)
+  VspDeviceMountAndAssociateAdapter@140031ef4  (ref at 14003217c, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspResumeChannelProcessing @ 140032a9c =====
+  ?  (ref at 140020560, DATA)
+  VspAdapterReleaseMountLockAndResumeChannel@140032a5c  (ref at 140032a89, UNCONDITIONAL_CALL)
+  VspAdapterResume@140025750  (ref at 140025887, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspReservedPacketCompletionRoutine @ 140009e30 =====
+  ?  (ref at 14001f6d8, DATA)
+  ?  (ref at 140039055, DATA)
+  VspInitializeReservedPacket@14000970c  (ref at 1400097c5, DATA)
+
+===== CALLERS OF VstorCompleteScsiRequest @ 140005160 =====
+  ?  (ref at 14001f294, DATA)
+  ?  (ref at 140037028, DATA)
+  ?  (ref at 14003900f, DATA)
+  ?  (ref at Entry Point, EXTERNAL)
+
+===== CALLERS OF VstorRegisterParser @ 14000be20 =====
+  ?  (ref at 14001f8e8, DATA)
+  ?  (ref at 14003702c, DATA)
+  ?  (ref at 14003909b, DATA)
+  ?  (ref at Entry Point, EXTERNAL)
+
+===== CALLERS OF VstorSendKsdNotification @ 14000be40 =====
+  ?  (ref at 14001f8f4, DATA)
+  ?  (ref at 140037030, DATA)
+  ?  (ref at 1400390a0, DATA)
+  ?  (ref at Entry Point, EXTERNAL)
+
+===== CALLERS OF VstorSendMediaNotification @ 14000be60 =====
+  ?  (ref at 14001f900, DATA)
+  ?  (ref at 140037034, DATA)
+  ?  (ref at 1400390a5, DATA)
+  ?  (ref at Entry Point, EXTERNAL)
+
+===== CALLERS OF VstorSendNotification @ 14000be80 =====
+  ?  (ref at 14001f90c, DATA)
+  ?  (ref at 140037038, DATA)
+  ?  (ref at 1400390aa, DATA)
+  ?  (ref at Entry Point, EXTERNAL)
+
+===== CALLERS OF VspVsmbDispatchIoControl @ 14002cc3c =====
+  ?  (ref at 1400202d8, DATA)
+  VspDeviceControl@140007e90  (ref at 140007ef2, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspVsmbDispatchIoControlForProcess @ 14002f7a4 =====
+  ?  (ref at 140020488, DATA)
+  VspFastIoDeviceControl@140035c10  (ref at 140035dbb, UNCONDITIONAL_CALL)
+  VspVsmbDispatchIoControl@14002cc3c  (ref at 14002cd49, UNCONDITIONAL_CALL)
+  VspVsmbIoControlWorker@14002db30  (ref at 14002db71, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspVsmbIoControlWorker @ 14002db30 =====
+  ?  (ref at 140020314, DATA)
+  ?  (ref at 140039168, DATA)
+  VspVsmbDelayIoControl@140035a48  (ref at 140035b3a, DATA)
+
+===== CALLERS OF VspVsmbHandleOplockBreakRequest @ 14002d098 =====
+  ?  (ref at 1400202f0, DATA)
+  VspVsmbDispatchIoControlForProcess@14002f7a4  (ref at 14002f8bd, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspVsmbHandleSetInfoRequest @ 14002d2cc =====
+  ?  (ref at 1400202fc, DATA)
+  VspVsmbDispatchIoControlForProcess@14002f7a4  (ref at 14002f8ab, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspVsmbHandleSetInformationFileRequest @ 14002d554 =====
+  ?  (ref at 140020308, DATA)
+  VspVsmbDispatchIoControlForProcess@14002f7a4  (ref at 14002f87c, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspVsmbHandleQuerySecurityInfoRequest @ 140031104 =====
+  ?  (ref at 1400204ac, DATA)
+  VspVsmbDispatchIoControlForProcess@14002f7a4  (ref at 14002f844, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspVsmbFileIoctlVstorVsmbOpenFileValidate @ 140008440 =====
+  ?  (ref at 14001f5ac, DATA)
+  VspVsmbHandleRelativeCreateFileRequest@14002f8d0  (ref at 14002f98b, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspVsmbFileCreate @ 14000f484 =====
+  ?  (ref at 14001fc18, DATA)
+  VspVsmbCreateFileWorker@14002ca50  (ref at 14002ca77, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspFileCreate @ 14002b010 =====
+  ?  (ref at 1400201b8, DATA)
+  ?  (ref at 14003914a, DATA)
+  VspDeviceAdd@14002aa40  (ref at 14002acdf, DATA)
+  VspDeviceAdd@14002aa40  (ref at 14002acf1, DATA)
+
+===== CALLERS OF VspFastIoDeviceControl @ 140035c10 =====
+  ?  (ref at 1400206b0, DATA)
+  ?  (ref at 1400391a4, DATA)
+  DriverEntry@14003803c  (ref at 140038193, DATA)
+
+===== CALLERS OF VspDeviceParserMount @ 14003231c =====
+  ?  (ref at 14002053c, DATA)
+  VspDeviceMountAndAssociateAdapter@140031ef4  (ref at 14003216a, UNCONDITIONAL_CALL)
+
+===== CALLERS OF ParserSystemInitialize @ 140029b14 =====
+  ?  (ref at 140020140, DATA)
+  DriverEntry@14003803c  (ref at 14003814c, UNCONDITIONAL_CALL)
+
+===== CALLERS OF ParserSystemRegister @ 140029b88 =====
+  ?  (ref at 14002014c, DATA)
+  VstorRegisterParser@14000be20  (ref at 14000be24, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspPvtSetInterruptPreferredProcessor @ 140026b1c =====
+  ?  (ref at 14001ff84, DATA)
+  VspPvtKmclProcessPacket@140006140  (ref at 14000679b, UNCONDITIONAL_CALL)
+  VspPvtKmclSubChannelOpened@140026a80  (ref at 140026b04, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspOpenChannel @ 140026448 =====
+  ?  (ref at 14001ff6c, DATA)
+  VspAdapterStart@140025b14  (ref at 140025efa, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspOfferSubChannel @ 140026098 =====
+  ?  (ref at 14001ff60, DATA)
+  VspBeginRestore@14002a0f8  (ref at 14002a2bb, UNCONDITIONAL_CALL)
+  VspPvtKmclProcessPacket@140006140  (ref at 14000678b, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspAdapterPauseChannelAndAcquireMountLock @ 140031eb8 =====
+  ?  (ref at 140020524, DATA)
+  VspDeviceCleanup@14002702c  (ref at 1400271c6, UNCONDITIONAL_CALL)
+  VspDeviceDissociateAdapter@140027e68  (ref at 140027f7d, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspAdapterReleaseMountLockAndResumeChannel @ 140032a5c =====
+  ?  (ref at 140020554, DATA)
+  VspDeviceCleanup@14002702c  (ref at 1400271d9, UNCONDITIONAL_CALL)
+  VspDeviceDissociateAdapter@140027e68  (ref at 140027fc4, UNCONDITIONAL_CALL)
+  VspDeviceMountAndAssociateAdapter@140031ef4  (ref at 1400321d0, UNCONDITIONAL_CALL)
+
+===== CALLERS OF ParserSystemFindParserContextLocked @ 140024520 =====
+  ?  (ref at 14001fe7c, DATA)
+  ParserSystemLoadAndReferenceParserById@140034ae4  (ref at 140034b27, UNCONDITIONAL_CALL)
+  ParserSystemLoadAndReferenceParserById@140034ae4  (ref at 140034c0e, UNCONDITIONAL_CALL)
+  ParserSystemRegister@140029b88  (ref at 140029d33, UNCONDITIONAL_CALL)
+
+===== CALLERS OF ParserSystemLoadAndReferenceParserById @ 140034ae4 =====
+  ?  (ref at 140020620, DATA)
+  ParserSystemRetrieveTable@1400345f4  (ref at 14003469e, UNCONDITIONAL_CALL)
+  ParserSystemRetrieveTable@1400345f4  (ref at 1400349c6, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspAdapterIoControl @ 140024240 =====
+  ?  (ref at 14001fe58, DATA)
+  VspDeviceControl@140007e90  (ref at 140007ee6, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspDeviceIoControl @ 140032f6c =====
+  ?  (ref at 140020590, DATA)
+  VspDeviceControl@140007e90  (ref at 140007ef9, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspDeviceControl @ 140007e90 =====
+  ?  (ref at 14001f51c, DATA)
+  ?  (ref at 14003901e, DATA)
+  VspDeviceAdd@14002aa40  (ref at 14002ac6a, DATA)
+
+===== CALLERS OF VspDeviceSendPacket @ 140033bcc =====
+  ?  (ref at 1400205c0, DATA)
+  VspDeviceIoControl@140032f6c  (ref at 140033108, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspAdapterStart @ 140025b14 =====
+  ?  (ref at 14001ff48, DATA)
+  VspAdapterIoControl@140024240  (ref at 140024372, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspAdapterReset @ 1400254b0 =====
+  ?  (ref at 14001ff0c, DATA)
+  VspAdapterIoControl@140024240  (ref at 140024428, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspAdapterPause @ 140025190 =====
+  ?  (ref at 14001fef4, DATA)
+  VspAdapterIoControl@140024240  (ref at 140024365, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspAdapterResume @ 140025750 =====
+  ?  (ref at 14001ff24, DATA)
+  VspAdapterIoControl@140024240  (ref at 14002435b, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspAdapterCleanup @ 140033f54 =====
+  ?  (ref at 1400205e4, DATA)
+  VspAdapterCreate@140024694  (ref at 1400249a1, UNCONDITIONAL_CALL)
+  VspFileCleanup@140035840  (ref at 1400358fb, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspDeviceMountAndAssociateAdapter @ 140031ef4 =====
+  ?  (ref at 140020530, DATA)
+  VspDeviceIoControl@140032f6c  (ref at 140033131, UNCONDITIONAL_CALL)
+  VspDeviceIoControl@140032f6c  (ref at 140033167, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspDeviceDissociateAdapter @ 140027e68 =====
+  ?  (ref at 140020014, DATA)
+  VspDeviceIoControl@140032f6c  (ref at 140033151, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspDeviceCleanup @ 14002702c =====
+  ?  (ref at 14001fff0, DATA)
+  VspDeviceCreate@1400275cc  (ref at 140027c9b, UNCONDITIONAL_CALL)
+  VspFileCleanup@140035840  (ref at 1400358e5, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspDeviceRecoverDisk @ 1400287cc =====
+  ?  (ref at 1400200a4, DATA)
+  VspAttemptRecoveryWorkItemRoutine@14000cc80  (ref at 14000ccce, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspDeviceCancelDiskRecovery @ 140026dac =====
+  ?  (ref at 14001ffb4, DATA)
+  VspDeviceRecoveryCleanup@14000ae00  (ref at 14000aec0, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspWorker @ 1400033b0 =====
+  ?  (ref at 14001a8cc, DATA)
+  ?  (ref at 14001f198, DATA)
+  ?  (ref at 14003900a, DATA)
+  VspStartNewThread@140004a00  (ref at 140004a71, DATA)
+  VspStartNewThread@140004a00  (ref at 140004a99, DATA)
+
+===== CALLERS OF VspStartJob @ 140003a30 =====
+  ?  (ref at 14001f1b0, DATA)
+  VspDeviceReplayFailedRequestsWorkItemRoutine@14000b030  (ref at 14000b0d3, UNCONDITIONAL_CALL)
+  VspHandleSCSIRequest@140002490  (ref at 140002553, UNCONDITIONAL_CALL)
+  VspKickJobsList@140002e80  (ref at 140002f41, UNCONDITIONAL_CALL)
+  VspPvtKmclProcessingComplete@1400030f0  (ref at 1400031e4, UNCONDITIONAL_CALL)
+  VspStartProcessingJobs@140002bd0  (ref at 140002cb8, UNCONDITIONAL_CALL)
+  VspWorker@1400033b0  (ref at 14000361c, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspSchedulerProcessJobs @ 140004d20 =====
+  ?  (ref at 14001f27c, DATA)
+  VspPvtKmclProcessingComplete@1400030f0  (ref at 14000334a, UNCONDITIONAL_CALL)
+  VspSchedulerWorkItemRoutine@14000c7f0  (ref at 14000c802, UNCONDITIONAL_CALL)
+  VspStartProcessingJobs@140002bd0  (ref at 140002e1b, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspGetRequestType @ 140006c00 =====
+  ?  (ref at 14001f3e4, DATA)
+
+===== CALLERS OF VspHandleAbsentLun0Inquiry @ 140006974 =====
+  ?  (ref at 14001f3cc, DATA)
+  VspStartJob@140003a30  (ref at 140003d75, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspCompleteRequestToInitiator @ 140006c60 =====
+  ?  (ref at 14001aca4, DATA)
+  ?  (ref at 14001acb8, DATA)
+  ?  (ref at 14001accc, DATA)
+  ?  (ref at 14001acdc, DATA)
+  ?  (ref at 14001f3f0, DATA)
+  VspDeviceCompleteRetryRequests@14000a76c  (ref at 14000a7a9, UNCONDITIONAL_CALL)
+  VspFailJobs@14000cf30  (ref at 14000cf6e, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspAdapterScsiTest @ 140025988 =====
+  ?  (ref at 14001ff30, DATA)
+  VspAdapterIoControl@140024240  (ref at 140024421, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspAdapterTestProcessBatchedIo @ 140026008 =====
+  ?  (ref at 14001ff54, DATA)
+  VspAdapterIoControl@140024240  (ref at 140024417, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspPvtKmclChannelClosed @ 140009810 =====
+  ?  (ref at 14001f69c, DATA)
+  ?  (ref at 140039041, DATA)
+  VspOpenChannel@140026448  (ref at 1400267a5, DATA)
+  VspOpenChannel@140026448  (ref at 1400267b0, DATA)
+
+===== CALLERS OF VspPvtKmclChannelClosedInternal @ 140009828 =====
+  ?  (ref at 14001f6a8, DATA)
+  VspPvtKmclChannelClosed@140009810  (ref at 140009816, UNCONDITIONAL_CALL)
+  VspPvtKmclChannelOpened@140009aa0  (ref at 140009b4f, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspInitializeReservedPacket @ 14000970c =====
+  ?  (ref at 14001f690, DATA)
+  VspAdapterStart@140025b14  (ref at 140025f35, UNCONDITIONAL_CALL)
+  VspAdapterStart@140025b14  (ref at 140025f57, UNCONDITIONAL_CALL)
+  VspDeviceMountAndAssociateAdapter@140031ef4  (ref at 140032110, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspSendReservedPacket @ 140009ec4 =====
+  ?  (ref at 14001f6e4, DATA)
+  StorVspSendClientMediaNotification@14000a11c  (ref at 14000a195, UNCONDITIONAL_CALL)
+  VspPvtKmclChannelStarted@140009ba0  (ref at 140009cb5, UNCONDITIONAL_CALL)
+  VspPvtKmclChannelStarted@140009ba0  (ref at 140009d20, UNCONDITIONAL_CALL)
+  VspPvtKmclChannelStarted@140009ba0  (ref at 140009db4, UNCONDITIONAL_CALL)
+  VspReservedPacketCompletionRoutine@140009e30  (ref at 140009ea0, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspAdapterCreate @ 140024694 =====
+  ?  (ref at 14001fea0, DATA)
+  VspFileCreate@14002b010  (ref at 14002b1d7, UNCONDITIONAL_CALL)
+
+===== CALLERS OF VspAdapterPause @ 140025190 =====
+  ?  (ref at 14001fef4, DATA)
+  VspAdapterIoControl@140024240  (ref at 140024365, UNCONDITIONAL_CALL)
+

@@ -1,0 +1,475 @@
+========== VTABLES ==========
+
+--- vtable @ 18001f1b0 ---
+  [0] +0 -> 18000e770  `vector_deleting_destructor'`adjustor{712}'
+  [1] +8 -> 180009490  ReleaseInstance
+  [2] +16 -> 180009490  ReleaseInstance
+  [3] +24 -> 180011ed0  QuiesceSelf
+  [4] +32 -> 180009490  ReleaseInstance
+  [5] +40 -> 180009490  ReleaseInstance
+  [6] +48 -> 180026648  ?
+  [7] +56 -> 180011020  InnerQueryInterface
+  [8] +64 -> 180010ff0  InnerAddRef
+  [9] +72 -> 180011110  InnerRelease
+  [10] +80 -> 18000e790  `vector_deleting_destructor'
+  [11] +88 -> 180011520  OnAddRefBounce
+  [12] +96 -> 180011720  OnReleaseUnderflow
+  [13] +104 -> 180011800  PersistState
+  [14] +112 -> 1800266c0  ?
+  [15] +120 -> 18000e7e0  `scalar_deleting_destructor'
+  [16] +128 -> 180026c48  ?
+  [17] +136 -> 180014110  `vector_deleting_destructor'`vtordisp{4294967292,32}'
+  [18] +144 -> 180009490  ReleaseInstance
+  [19] +152 -> 180014bb0  UnprepareSelf`vtordisp{4294967292,8}'
+  [20] +160 -> 180014a70  QuiesceSelf`vtordisp{4294967292,8}'
+  [21] +168 -> 180009490  ReleaseInstance
+  [22] +176 -> 180009490  ReleaseInstance
+  [23] +184 -> 180026c98  ?
+
+--- vtable @ 18001f1e8 ---
+  [0] +0 -> 180011020  InnerQueryInterface
+  [1] +8 -> 180010ff0  InnerAddRef
+  [2] +16 -> 180011110  InnerRelease
+  [3] +24 -> 18000e790  `vector_deleting_destructor'
+  [4] +32 -> 180011520  OnAddRefBounce
+  [5] +40 -> 180011720  OnReleaseUnderflow
+  [6] +48 -> 180011800  PersistState
+  [7] +56 -> 1800266c0  ?
+  [8] +64 -> 18000e7e0  `scalar_deleting_destructor'
+  [9] +72 -> 180026c48  ?
+  [10] +80 -> 180014110  `vector_deleting_destructor'`vtordisp{4294967292,32}'
+  [11] +88 -> 180009490  ReleaseInstance
+  [12] +96 -> 180014bb0  UnprepareSelf`vtordisp{4294967292,8}'
+  [13] +104 -> 180014a70  QuiesceSelf`vtordisp{4294967292,8}'
+  [14] +112 -> 180009490  ReleaseInstance
+  [15] +120 -> 180009490  ReleaseInstance
+  [16] +128 -> 180026c98  ?
+  [17] +136 -> 180014780  InnerQueryInterface
+  [18] +144 -> 180010ff0  InnerAddRef
+  [19] +152 -> 180011110  InnerRelease
+  [20] +160 -> 180014130  `vector_deleting_destructor'
+  [21] +168 -> 180011520  OnAddRefBounce
+  [22] +176 -> 180011720  OnReleaseUnderflow
+  [23] +184 -> 180026c20  ?
+
+--- vtable @ 18001f238 ---
+  [0] +0 -> 180014110  `vector_deleting_destructor'`vtordisp{4294967292,32}'
+  [1] +8 -> 180009490  ReleaseInstance
+  [2] +16 -> 180014bb0  UnprepareSelf`vtordisp{4294967292,8}'
+  [3] +24 -> 180014a70  QuiesceSelf`vtordisp{4294967292,8}'
+  [4] +32 -> 180009490  ReleaseInstance
+  [5] +40 -> 180009490  ReleaseInstance
+  [6] +48 -> 180026c98  ?
+  [7] +56 -> 180014780  InnerQueryInterface
+  [8] +64 -> 180010ff0  InnerAddRef
+  [9] +72 -> 180011110  InnerRelease
+  [10] +80 -> 180014130  `vector_deleting_destructor'
+  [11] +88 -> 180011520  OnAddRefBounce
+  [12] +96 -> 180011720  OnReleaseUnderflow
+  [13] +104 -> 180026c20  ?
+  [14] +112 -> 180014180  `vector_deleting_destructor'
+  [15] +120 -> 180014870  LockServerForClassObject
+  [16] +128 -> 180014870  LockServerForClassObject
+  [17] +136 -> 180013f50  NotifyUnregistered
+  [18] +144 -> 180009490  ReleaseInstance
+  [19] +152 -> 180013f50  NotifyUnregistered
+  [20] +160 -> 180013f50  NotifyUnregistered
+  [21] +168 -> 180026d20  ?
+  [22] +176 -> 180003f00  `scalar_deleting_destructor'
+  [23] +184 -> 180009860  what
+
+--- vtable @ 18001f270 ---
+  [0] +0 -> 180014780  InnerQueryInterface
+  [1] +8 -> 180010ff0  InnerAddRef
+  [2] +16 -> 180011110  InnerRelease
+  [3] +24 -> 180014130  `vector_deleting_destructor'
+  [4] +32 -> 180011520  OnAddRefBounce
+  [5] +40 -> 180011720  OnReleaseUnderflow
+  [6] +48 -> 180026c20  ?
+  [7] +56 -> 180014180  `vector_deleting_destructor'
+  [8] +64 -> 180014870  LockServerForClassObject
+  [9] +72 -> 180014870  LockServerForClassObject
+  [10] +80 -> 180013f50  NotifyUnregistered
+  [11] +88 -> 180009490  ReleaseInstance
+  [12] +96 -> 180013f50  NotifyUnregistered
+  [13] +104 -> 180013f50  NotifyUnregistered
+  [14] +112 -> 180026d20  ?
+  [15] +120 -> 180003f00  `scalar_deleting_destructor'
+  [16] +128 -> 180009860  what
+  [17] +136 -> 180026d78  ?
+  [18] +144 -> 180003f00  `scalar_deleting_destructor'
+  [19] +152 -> 180009860  what
+  [20] +160 -> 180026e10  ?
+  [21] +168 -> 180015d80  `vector_deleting_destructor'
+  [22] +176 -> 180009750  what
+  [23] +184 -> 180016290  Serialize
+
+--- vtable @ 18001f2a8 ---
+  [0] +0 -> 180014180  `vector_deleting_destructor'
+  [1] +8 -> 180014870  LockServerForClassObject
+  [2] +16 -> 180014870  LockServerForClassObject
+  [3] +24 -> 180013f50  NotifyUnregistered
+  [4] +32 -> 180009490  ReleaseInstance
+  [5] +40 -> 180013f50  NotifyUnregistered
+  [6] +48 -> 180013f50  NotifyUnregistered
+  [7] +56 -> 180026d20  ?
+  [8] +64 -> 180003f00  `scalar_deleting_destructor'
+  [9] +72 -> 180009860  what
+  [10] +80 -> 180026d78  ?
+  [11] +88 -> 180003f00  `scalar_deleting_destructor'
+  [12] +96 -> 180009860  what
+  [13] +104 -> 180026e10  ?
+  [14] +112 -> 180015d80  `vector_deleting_destructor'
+  [15] +120 -> 180009750  what
+  [16] +128 -> 180016290  Serialize
+  [17] +136 -> 180016150  Deserialize
+  [18] +144 -> 1800162c0  Validate
+  [19] +152 -> 1800160d0  Clear
+  [20] +160 -> 180016090  `vector_deleting_destructor'
+  [21] +168 -> 180019070  Finalize
+  [22] +176 -> 1800165b0  Serialize
+  [23] +184 -> 180016580  Deserialize
+
+--- vtable @ 180025608 ---
+  [0] +0 -> 180014a60  QueryInterface
+  [1] +8 -> 1800141c0  AddRef
+  [2] +16 -> 180014b00  Release
+  [3] +24 -> 180014370  CreateInstance
+  [4] +32 -> 180014800  LockServer
+  [5] +40 -> 180026620  ?
+  [6] +48 -> 180011e40  QueryInterface
+  [7] +56 -> 18000e840  AddRef
+  [8] +64 -> 180011f40  Release
+  [9] +72 -> 18000f880  GetDependencies
+  [10] +80 -> 180010160  Initialize
+  [11] +88 -> 1800130f0  Teardown
+  [12] +96 -> 180013010  StartReservingResources
+  [13] +104 -> 18000f7a0  FinishReservingResources
+  [14] +112 -> 18000f810  FreeReservedResources
+  [15] +120 -> 180012b30  SaveReservedResources
+  [16] +128 -> 180011c20  PowerOnCold
+  [17] +136 -> 180011d10  PowerOnRestore
+  [18] +144 -> 180011960  PowerOff
+  [19] +152 -> 180012570  Save
+  [20] +160 -> 18000f730  Resume
+  [21] +168 -> 180011760  Pause
+  [22] +176 -> 18000f4d0  EnableOptimizations
+  [23] +184 -> 180012d00  StartDisableOptimizations
+
+--- vtable @ 180025638 ---
+  [0] +0 -> 180011e40  QueryInterface
+  [1] +8 -> 18000e840  AddRef
+  [2] +16 -> 180011f40  Release
+  [3] +24 -> 18000f880  GetDependencies
+  [4] +32 -> 180010160  Initialize
+  [5] +40 -> 1800130f0  Teardown
+  [6] +48 -> 180013010  StartReservingResources
+  [7] +56 -> 18000f7a0  FinishReservingResources
+  [8] +64 -> 18000f810  FreeReservedResources
+  [9] +72 -> 180012b30  SaveReservedResources
+  [10] +80 -> 180011c20  PowerOnCold
+  [11] +88 -> 180011d10  PowerOnRestore
+  [12] +96 -> 180011960  PowerOff
+  [13] +104 -> 180012570  Save
+  [14] +112 -> 18000f730  Resume
+  [15] +120 -> 180011760  Pause
+  [16] +128 -> 18000f4d0  EnableOptimizations
+  [17] +136 -> 180012d00  StartDisableOptimizations
+  [18] +144 -> 18000f730  Resume
+  [19] +152 -> 1800124e0  Reset
+  [20] +160 -> 180011880  PostReset
+  [21] +168 -> 18000e760  `vector_deleting_destructor'`adjustor{24}'
+  [22] +176 -> 1800265d0  ?
+  [23] +184 -> 180011e70  QueryInterface`adjustor{256}'
+
+--- vtable @ 1800256f0 ---
+  [0] +0 -> 180011e70  QueryInterface`adjustor{256}'
+  [1] +8 -> 18000e880  AddRef`adjustor{256}'
+  [2] +16 -> 180011f90  Release`adjustor{256}'
+  [3] +24 -> 180011510  NotifyUnregistered`adjustor{8}'
+  [4] +32 -> 180013cc0  NotifyMmioRead
+  [5] +40 -> 180013db0  NotifyMmioWrite
+  [6] +48 -> 1800265f8  ?
+  [7] +56 -> 180011eb0  QueryInterface`adjustor{248}'
+  [8] +64 -> 18000e8c0  AddRef`adjustor{248}'
+  [9] +72 -> 180011fd0  Release`adjustor{248}'
+  [10] +80 -> 180013f50  NotifyUnregistered
+  [11] +88 -> 180013a60  NotifyIoPortRead
+  [12] +96 -> 180013ba0  NotifyIoPortWrite
+  [13] +104 -> 1800265a8  ?
+  [14] +112 -> 180011e90  QueryInterface`adjustor{264}'
+  [15] +120 -> 18000e8a0  AddRef`adjustor{264}'
+  [16] +128 -> 180011fb0  Release`adjustor{264}'
+  [17] +136 -> 180012950  SaveCompatibilityInfo
+  [18] 0
+  [19] 0
+  [20] 0
+  [21] 0
+  [22] 0
+  [23] 0
+
+--- vtable @ 180025728 ---
+  [0] +0 -> 180011eb0  QueryInterface`adjustor{248}'
+  [1] +8 -> 18000e8c0  AddRef`adjustor{248}'
+  [2] +16 -> 180011fd0  Release`adjustor{248}'
+  [3] +24 -> 180013f50  NotifyUnregistered
+  [4] +32 -> 180013a60  NotifyIoPortRead
+  [5] +40 -> 180013ba0  NotifyIoPortWrite
+  [6] +48 -> 1800265a8  ?
+  [7] +56 -> 180011e90  QueryInterface`adjustor{264}'
+  [8] +64 -> 18000e8a0  AddRef`adjustor{264}'
+  [9] +72 -> 180011fb0  Release`adjustor{264}'
+  [10] +80 -> 180012950  SaveCompatibilityInfo
+  [11] 0
+  [12] 0
+  [13] 0
+  [14] 0
+  [15] 0
+  [16] 0
+  [17] 0
+  [18] 0
+  [19] 0
+  [20] 0
+  [21] 0
+  [22] 0
+  [23] 0
+
+--- vtable @ 180025760 ---
+  [0] +0 -> 180011e90  QueryInterface`adjustor{264}'
+  [1] +8 -> 18000e8a0  AddRef`adjustor{264}'
+  [2] +16 -> 180011fb0  Release`adjustor{264}'
+  [3] +24 -> 180012950  SaveCompatibilityInfo
+  [4] 0
+  [5] 0
+  [6] 0
+  [7] 0
+  [8] 0
+  [9] 0
+  [10] 0
+  [11] 0
+  [12] 0
+  [13] 0
+  [14] 0
+  [15] 0
+  [16] 0
+  [17] 0
+  [18] 0
+  [19] 0
+  [20] +160 -> 00000001  ?
+  [21] +168 -> 2c37000000000  ?
+  [22] +176 -> 2580000025828  ?
+  [23] 0
+
+========== XREFS ==========
+
+[XREFS-TO] target @ 180012d68
+  DATA from 180036dbc in <no-func>
+  UNCONDITIONAL_CALL from 180010aed in InitializeDeviceStateCold@180010964
+  UNCONDITIONAL_CALL from 180010f2f in InitializeDeviceStateRestore@180010b88
+
+[XREFS-TO] target @ 18000f604
+  DATA from 180036bdc in <no-func>
+  UNCONDITIONAL_CALL from 1800136ff in s_ExecuteTpmCommand@180013690
+
+[XREFS-TO] target @ 180013690
+  DATA from 180036e1c in <no-func>
+  DATA from 180020920 in <no-func>
+  DATA from 180012f7d in StartIo@180012d68
+
+[XREFS-TO] target @ 180013810
+  DATA from 180036e34 in <no-func>
+  UNCONDITIONAL_CALL from 180010f27 in InitializeDeviceStateRestore@180010b88
+  UNCONDITIONAL_CALL from 180013c5d in NotifyIoPortWrite@180013ba0
+
+[XREFS-TO] target @ 180013a60
+  DATA from 180036e40 in <no-func>
+  DATA from 180020934 in <no-func>
+  DATA from 180025748 in <no-func>
+
+[XREFS-TO] target @ 180013ba0
+  DATA from 180036e4c in <no-func>
+  DATA from 180020939 in <no-func>
+  DATA from 180025750 in <no-func>
+
+[XREFS-TO] target @ 180013cc0
+  DATA from 180036e58 in <no-func>
+  DATA from 18002093e in <no-func>
+  DATA from 180025710 in <no-func>
+
+[XREFS-TO] target @ 180013db0
+  DATA from 180036e64 in <no-func>
+  DATA from 180020943 in <no-func>
+  DATA from 180025718 in <no-func>
+
+[XREFS-TO] target @ 180011de4
+  DATA from 180036d38 in <no-func>
+  UNCONDITIONAL_CALL from 180013b0b in NotifyIoPortRead@180013a60
+  UNCONDITIONAL_CALL from 180013c50 in NotifyIoPortWrite@180013ba0
+
+[XREFS-TO] target @ 18000f538
+  DATA from 180036bd0 in <no-func>
+  UNCONDITIONAL_CALL from 180010a6b in InitializeDeviceStateCold@180010964
+
+[XREFS-TO] target @ 1800137f0
+  DATA from 18002092f in <no-func>
+  DATA from 18001f0f8 in <no-func>
+
+[XREFS-TO] target @ 180002860
+  DATA from 180020781 in <no-func>
+  DATA from 18001f100 in <no-func>
+
+[XREFS-TO] target @ 180002870
+  DATA from 180020786 in <no-func>
+  DATA from 18001f0e8 in <no-func>
+
+[XREFS-TO] target @ 18000ea10
+  DATA from 180036b70 in <no-func>
+  UNCONDITIONAL_CALL from 180013f14 in NotifyMmioWrite@180013db0
+
+[XREFS-TO] target @ 18000d3bc
+  DATA from 180036a74 in <no-func>
+  UNCONDITIONAL_JUMP from 1800156d0 in TpmApiCallvTpm@1800156d0
+
+[XREFS-TO] target @ 18000ec48
+  DATA from 180036b88 in <no-func>
+  UNCONDITIONAL_CALL from 180010570 in Initialize@180010160
+
+[XREFS-TO] target @ 180011fe4
+  DATA from 180036d50 in <no-func>
+  UNCONDITIONAL_CALL from 1800136f0 in s_ExecuteTpmCommand@180013690
+
+[XREFS-TO] target @ 18000c62c
+  DATA from 180036a14 in <no-func>
+  UNCONDITIONAL_CALL from 18000f455 in DefineNvRamForEkCert@18000f3c4
+  UNCONDITIONAL_CALL from 18000f487 in DefineNvRamForEkCert@18000f3c4
+
+[XREFS-TO] target @ 18000d490
+  DATA from 180036a80 in <no-func>
+  UNCONDITIONAL_CALL from 18000f3e9 in DefineNvRamForEkCert@18000f3c4
+  UNCONDITIONAL_CALL from 18000f423 in DefineNvRamForEkCert@18000f3c4
+
+[XREFS-TO] target @ 18000d700
+  DATA from 180036a8c in <no-func>
+  UNCONDITIONAL_CALL from 18001228b in RenewEkCert@180011fe4
+  UNCONDITIONAL_CALL from 18001236d in RenewEkCert@180011fe4
+
+[XREFS-TO] target @ 18000c864
+  DATA from 180036a20 in <no-func>
+  UNCONDITIONAL_CALL from 18000f596 in ExecutePendingPPI@18000f538
+
+[XREFS-TO] target @ 18000c9f4
+  DATA from 180036a2c in <no-func>
+  UNCONDITIONAL_CALL from 18000f583 in ExecutePendingPPI@18000f538
+
+[XREFS-TO] target @ 18000cd74
+  DATA from 180036a44 in <no-func>
+  UNCONDITIONAL_CALL from 180010adf in InitializeDeviceStateCold@180010964
+
+[XREFS-TO] target @ 18000cf88
+  DATA from 180036a5c in <no-func>
+  UNCONDITIONAL_CALL from 18000d342 in Tpm2SetPcrBanks@18000d104
+
+[XREFS-TO] target @ 18000d104
+  DATA from 180036a68 in <no-func>
+  UNCONDITIONAL_CALL from 18000f57c in ExecutePendingPPI@18000f538
+  UNCONDITIONAL_CALL from 180010ad1 in InitializeDeviceStateCold@180010964
+
+[XREFS-TO] target @ 18000b038
+  DATA from 1800368e8 in <no-func>
+  UNCONDITIONAL_CALL from 18000c559 in DllGetClassObject@18000c550
+
+[XREFS-TO] target @ 180014370
+  DATA from 180036eac in <no-func>
+  DATA from 180020961 in <no-func>
+  DATA from 180025620 in <no-func>
+
+[XREFS-TO] target @ 180010b88
+  DATA from 180036c6c in <no-func>
+  UNCONDITIONAL_CALL from 180011b93 in PowerOn@180011a60
+
+[XREFS-TO] target @ 180011d10
+  DATA from 180036d2c in <no-func>
+  DATA from 1800208cb in <no-func>
+  DATA from 180025690 in <no-func>
+
+[XREFS-TO] target @ 180012904
+  DATA from 180036d74 in <no-func>
+  UNCONDITIONAL_CALL from 1800125f5 in Save@180012570
+
+[XREFS-TO] target @ 180011800
+  DATA from 180036cf0 in <no-func>
+  DATA from 1800208b7 in <no-func>
+  UNCONDITIONAL_CALL from 180013805 in RpcPersistVTpmDataCallback@1800137f0
+  DATA from 18001f218 in <no-func>
+
+[XREFS-TO] target @ 180013cc0
+  DATA from 180036e58 in <no-func>
+  DATA from 18002093e in <no-func>
+  DATA from 180025710 in <no-func>
+
+[XREFS-TO] target @ 180013db0
+  DATA from 180036e64 in <no-func>
+  DATA from 180020943 in <no-func>
+  DATA from 180025718 in <no-func>
+
+[XREFS-TO] target @ 18000f3c4
+  DATA from 180036bb8 in <no-func>
+  UNCONDITIONAL_CALL from 180010a7d in InitializeDeviceStateCold@180010964
+
+[XREFS-TO] target @ 1800111ac
+  DATA from 180036c84 in <no-func>
+  UNCONDITIONAL_CALL from 180011cb4 in PowerOnCold@180011c20
+
+[XREFS-TO] target @ 1800134e8
+  DATA from 180036e04 in <no-func>
+  UNCONDITIONAL_CALL from 1800134b9 in VerifyVdevVersion@1800133c8
+
+[XREFS-TO] target @ 180012b74
+  DATA from 180036d98 in <no-func>
+  UNCONDITIONAL_CALL from 1800101ef in Initialize@180010160
+
+[XREFS-TO] target @ 18001c518
+  DATA from 180037590 in <no-func>
+  UNCONDITIONAL_CALL from 18001c4c4 in TpmApiPlatformW8TbsSubmit@18001c4a0
+  UNCONDITIONAL_CALL from 18001c8f3 in TpmApipSelfTest@18001c86c
+
+[XREFS-TO] target @ 18001c4a0
+  DATA from 180037578 in <no-func>
+  DATA from 180020ace in <no-func>
+  DATA from 1800105a2 in Initialize@180010160
+
+[XREFS-TO] target @ 180013f50
+  DATA from 180020948 in <no-func>
+  UNCONDITIONAL_CALL from 180011514 in NotifyUnregistered`adjustor{8}'@180011510
+  DATA from 180025740 in <no-func>
+  DATA from 18001f2c0 in <no-func>
+  DATA from 18001f2d0 in <no-func>
+  DATA from 18001f2d8 in <no-func>
+  DATA from 18001f4a8 in <no-func>
+  DATA from 18001f4b0 in <no-func>
+  DATA from 18001f4b8 in <no-func>
+
+[XREFS-TO] target @ 180011468
+  DATA from 180036ca8 in <no-func>
+  UNCONDITIONAL_CALL from 1800116d5 in OnLastUserRemoved@180011618
+
+[XREFS-TO] target @ 180011720
+  DATA from 180036cd8 in <no-func>
+  DATA from 1800208ad in <no-func>
+  DATA from 18001f210 in <no-func>
+  DATA from 18001f298 in <no-func>
+
+[XREFS-TO] target @ 180014888
+  DATA from 180036ee8 in <no-func>
+  UNCONDITIONAL_CALL from 18001430a in AddUserInternal@1800141e4
+  UNCONDITIONAL_CALL from 18001471e in IncrementUserCount@1800145fc
+
+[XREFS-TO] target @ 180018e34
+  DATA from 180037284 in <no-func>
+  UNCONDITIONAL_CALL from 18000c7f1 in DefineNvIndex@18000c62c
+  UNCONDITIONAL_CALL from 180018594 in Create@180018398
+  UNCONDITIONAL_CALL from 180019a4e in Release@1800199f4
+  UNCONDITIONAL_CALL from 18000d554 in UndefineNvIndex@18000d490
+  UNCONDITIONAL_CALL from 18000d67e in UndefineNvIndex@18000d490
+  UNCONDITIONAL_CALL from 18000d8a4 in WriteNvIndex@18000d700
+  UNCONDITIONAL_CALL from 18000da6c in WriteNvIndex@18000d700

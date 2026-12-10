@@ -1,0 +1,31 @@
+DriverEntry  1c0001f3f  LEA RAX,[0x1c0002300]  -> NVhdParserDriverUnload
+DriverEntry  1c0001f4e  MOV qword ptr [RSI + 0x68],RAX  -> NVhdParserDriverUnload
+NVhdIoInvokeMetaOpIoctl  1c000a122  LEA RCX,[0x1c0001e00]  -> NVhdParserMetaOpIoCompletion
+NVhdIoInvokeMetaOpIoctl  1c000a155  MOV qword ptr [RAX + -0x10],RCX  -> NVhdParserMetaOpIoCompletion
+NVhdParserRecoverDisk  1c000be7a  LEA RDX,[0x1c00022c0]  -> NVhdParserDiskRecoveryCompletionRoutine
+NVhdParserRecoverDisk  1c000be93  MOV qword ptr [RCX + -0x10],RDX  -> NVhdParserDiskRecoveryCompletionRoutine
+NVhdParserSetDeviceOptimizations  1c000cd9c  LEA RAX,[0x1c0001b70]  -> NVhdParserSetOptimizationsCompletionRoutine
+NVhdParserSetDeviceOptimizations  1c000cda3  MOV qword ptr [RCX + -0x10],RAX  -> NVhdParserSetOptimizationsCompletionRoutine
+NVhdParserGetQoSStatusDisk  1c000da4a  LEA RDX,[0x1c0002410]  -> NVhdParserQoSStatusRequestCompletion
+NVhdParserGetQoSStatusDisk  1c000da75  MOV qword ptr [RCX + -0x10],RDX  -> NVhdParserQoSStatusRequestCompletion
+NVhdIoFinalizeVhdmpRequest  1c00014bc  LEA RDX,[0x1c000a010]  -> NVhdIoReplayWorkItemRoutine
+NVhdIoParserEndIo  1c0001692  CALL qword ptr [0x1c0009200]  -> __imp_VstorCompleteScsiRequest
+NVhdIoParserEndIo  1c0001692  CALL qword ptr [0x1c0009200]  -> VstorCompleteScsiRequest
+NVhdIoParserEndIo  1c0001743  LEA RDX,[0x1c000a010]  -> NVhdIoReplayWorkItemRoutine
+NVhdParserAttach  1c000dbcb  LEA RAX,[0x1c0001620]  -> NVhdIoParserEndIo
+NVhdParserAttach  1c000dbd5  MOV qword ptr [RBP + 0xf],RAX  -> NVhdIoParserEndIo
+NVhdParserAttach  1c000dbe8  MOV RAX,qword ptr [0x1c0009208]  -> __imp_VstorSendMediaNotification
+NVhdParserAttach  1c000dc04  MOV RAX,qword ptr [0x1c00091f8]  -> __imp_VstorSendNotification
+TraceLoggingRegisterEx_EtwRegister_EtwSetInformation  1c000cf30  LEA RDX,[0x1c000d500]  -> _tlgEnableCallback
+WppLoadTracingSupport  (no matching callback refs)
+WppInitKm  1c000d096  LEA R8,[0x1c0002660]  -> WppClassicProviderCallback
+WppInitKm  1c000d0c0  LEA RAX,[0x1c000d270]  -> WppTraceCallback
+wil_InitializeFeatureStaging  1c000e12c  LEA RCX,[0x1c000d800]  -> wil_details_OnFeatureUsageProviderFlushNotification
+NVhdParserExecuteScsiRequestDisk  1c00011c9  CALL qword ptr [0x1c0009200]  -> __imp_VstorCompleteScsiRequest
+NVhdParserExecuteScsiRequestDisk  1c00011c9  CALL qword ptr [0x1c0009200]  -> VstorCompleteScsiRequest
+NVhdParserIssueScsiRequest  1c0001368  CALL qword ptr [0x1c0009200]  -> __imp_VstorCompleteScsiRequest
+NVhdParserIssueScsiRequest  1c0001368  CALL qword ptr [0x1c0009200]  -> VstorCompleteScsiRequest
+NVhdParserFastCloseDisk  1c000ac79  CALL qword ptr [0x1c0009200]  -> __imp_VstorCompleteScsiRequest
+NVhdParserFastCloseDisk  1c000ac79  CALL qword ptr [0x1c0009200]  -> VstorCompleteScsiRequest
+NVhdParserMetaOpDispatch  (no matching callback refs)
+NVhdParserStartMetaOperation  (no matching callback refs)

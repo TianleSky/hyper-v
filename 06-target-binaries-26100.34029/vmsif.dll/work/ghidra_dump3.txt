@@ -1,0 +1,790 @@
+===== VMSIF_IO_DESCRIPTOR TABLE @ 0x1800430d0 (113 entries x 6 dwords) =====
+[00] @ 1800430d0  IOCTL=0x00223404  IOCTL2=0x00222008  d2=0x8002EF00 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[01] @ 1800430e8  IOCTL=0x00223410  IOCTL2=0x0022200C  d2=0x8002EF28 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[02] @ 180043100  IOCTL=0x00223408  IOCTL2=0x00222004  d2=0x8002EF50 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[03] @ 180043118  IOCTL=0x0022340C  IOCTL2=0x00222010  d2=0x8002EF78 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[04] @ 180043130  IOCTL=0x00223470  IOCTL2=0x00222048  d2=0x8002EFA0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[05] @ 180043148  IOCTL=0x0022346C  IOCTL2=0x0022205C  d2=0x8002EFD0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[06] @ 180043160  IOCTL=0x00223440  IOCTL2=0x00222424  d2=0x8002F000 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[07] @ 180043178  IOCTL=0x00223448  IOCTL2=0x00222050  d2=0x8002F028 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[08] @ 180043190  IOCTL=0x002234A8  IOCTL2=0x00222058  d2=0x8002F050 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[09] @ 1800431a8  IOCTL=0x002234A4  IOCTL2=0x00222054  d2=0x8002F078 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[10] @ 1800431c0  IOCTL=0x00223434  IOCTL2=0x0022204C  d2=0x8002F0A0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[11] @ 1800431d8  IOCTL=0x00223430  IOCTL2=0x00222060  d2=0x8002F0C8 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[12] @ 1800431f0  IOCTL=0x002234D8  IOCTL2=0x0022206C  d2=0x8002F0F0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[13] @ 180043208  IOCTL=0x00223438  IOCTL2=0x00223024  d2=0x8002F128 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[14] @ 180043220  IOCTL=0x00223428  IOCTL2=0x0022300C  d2=0x8002F168 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[15] @ 180043238  IOCTL=0x00223424  IOCTL2=0x00223008  d2=0x8002F198 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[16] @ 180043250  IOCTL=0x0022341C  IOCTL2=0x00223004  d2=0x8002F1C8 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[17] @ 180043268  IOCTL=0x0022342C  IOCTL2=0x00223010  d2=0x8002F1F8 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[18] @ 180043280  IOCTL=0x00223450  IOCTL2=0x00222028  d2=0x8002F230 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[19] @ 180043298  IOCTL=0x00223458  IOCTL2=0x0022202C  d2=0x8002F260 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[20] @ 1800432b0  IOCTL=0x0022343C  IOCTL2=0x0022201C  d2=0x8002F280 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[21] @ 1800432c8  IOCTL=0x00223538  IOCTL2=0x00222020  d2=0x8002F2B0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[22] @ 1800432e0  IOCTL=0x00223454  IOCTL2=0x00222014  d2=0x8002F2D8 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[23] @ 1800432f8  IOCTL=0x00223534  IOCTL2=0x00222018  d2=0x8002F308 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[24] @ 180043310  IOCTL=0x002234B0  IOCTL2=0x00222088  d2=0x8002F330 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[25] @ 180043328  IOCTL=0x002234B4  IOCTL2=0x0022208C  d2=0x8002F368 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[26] @ 180043340  IOCTL=0x00223480  IOCTL2=0x0022207C  d2=0x8002F398 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[27] @ 180043358  IOCTL=0x00223484  IOCTL2=0x00222080  d2=0x8002F3C8 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[28] @ 180043370  IOCTL=0x002234B8  IOCTL2=0x00222038  d2=0x8002F3F0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[29] @ 180043388  IOCTL=0x002234BC  IOCTL2=0x0022203C  d2=0x8002F438 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[30] @ 1800433a0  IOCTL=0x00223494  IOCTL2=0x0022304C  d2=0x8002F470 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[31] @ 1800433b8  IOCTL=0x00223498  IOCTL2=0x00223054  d2=0x8002F4C0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[32] @ 1800433d0  IOCTL=0x0022349C  IOCTL2=0x00223068  d2=0x8002F510 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[33] @ 1800433e8  IOCTL=0x00223468  IOCTL2=0x00222040  d2=0x8002F558 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[34] @ 180043400  IOCTL=0x0022345C  IOCTL2=0x00222044  d2=0x8002F588 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[35] @ 180043418  IOCTL=0x002234C4  IOCTL2=0x00222090  d2=0x8002F5B8 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[36] @ 180043430  IOCTL=0x002234C8  IOCTL2=0x00222094  d2=0x8002F5F0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[37] @ 180043448  IOCTL=0x00223464  IOCTL2=0x0022214C  d2=0x8002F628 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[38] @ 180043460  IOCTL=0x00223414  IOCTL2=0x00222144  d2=0x8002F650 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[39] @ 180043478  IOCTL=0x00223418  IOCTL2=0x00222148  d2=0x8002F678 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[40] @ 180043490  IOCTL=0x00223400  IOCTL2=0x00223018  d2=0x8002F6B0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[41] @ 1800434a8  IOCTL=0x0022347C  IOCTL2=0x00223020  d2=0x8002F6F0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[42] @ 1800434c0  IOCTL=0x00223540  IOCTL2=0x0022301C  d2=0x8002F728 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[43] @ 1800434d8  IOCTL=0x00223474  IOCTL2=0x00223028  d2=0x8002F760 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[44] @ 1800434f0  IOCTL=0x00223478  IOCTL2=0x0022302C  d2=0x8002F798 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[45] @ 180043508  IOCTL=0x0022348C  IOCTL2=0x00222084  d2=0x8002F7D8 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[46] @ 180043520  IOCTL=0x002234D4  IOCTL2=0x0022306C  d2=0x8002F808 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[47] @ 180043538  IOCTL=0x00223570  IOCTL2=0x00223570  d2=0x8002F848 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[48] @ 180043550  IOCTL=0x00223574  IOCTL2=0x00223574  d2=0x8002F888 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[49] @ 180043568  IOCTL=0x00223560  IOCTL2=0x00223560  d2=0x8002F8D0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[50] @ 180043580  IOCTL=0x00223568  IOCTL2=0x00223568  d2=0x8002F920 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[51] @ 180043598  IOCTL=0x0022305C  IOCTL2=0x0022305C  d2=0x8002F970 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[52] @ 1800435b0  IOCTL=0x002233FC  IOCTL2=0x002233FC  d2=0x8002F9B8 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[53] @ 1800435c8  IOCTL=0x00223554  IOCTL2=0x00223554  d2=0x8002F9F0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[54] @ 1800435e0  IOCTL=0x00223564  IOCTL2=0x00223564  d2=0x8002FA40 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[55] @ 1800435f8  IOCTL=0x00223460  IOCTL2=0x00223030  d2=0x8002FA88 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[56] @ 180043610  IOCTL=0x00223444  IOCTL2=0x00223014  d2=0x8002FAC0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[57] @ 180043628  IOCTL=0x002234AC  IOCTL2=0x00223034  d2=0x8002FAF8 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[58] @ 180043640  IOCTL=0x002234D0  IOCTL2=0x0022303C  d2=0x8002FB30 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[59] @ 180043658  IOCTL=0x002234CC  IOCTL2=0x00223038  d2=0x8002FB80 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[60] @ 180043670  IOCTL=0x0022352C  IOCTL2=0x00223048  d2=0x8002FBC8 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[61] @ 180043688  IOCTL=0x0022351C  IOCTL2=0x0022209C  d2=0x8002FC08 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[62] @ 1800436a0  IOCTL=0x00223524  IOCTL2=0x002220A0  d2=0x8002FC40 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[63] @ 1800436b8  IOCTL=0x0022357C  IOCTL2=0x0022357C  d2=0x8002FC80 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[64] @ 1800436d0  IOCTL=0x00223578  IOCTL2=0x00223578  d2=0x8002FCB8 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[65] @ 1800436e8  IOCTL=0x00223518  IOCTL2=0x00222030  d2=0x8002FCF0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[66] @ 180043700  IOCTL=0x00223520  IOCTL2=0x00222034  d2=0x8002FD20 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[67] @ 180043718  IOCTL=0x0022344C  IOCTL2=0x00222404  d2=0x8002FD58 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[68] @ 180043730  IOCTL=0x00223514  IOCTL2=0x00222414  d2=0x8002FD90 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[69] @ 180043748  IOCTL=0x002234EC  IOCTL2=0x00222420  d2=0x8002FDC0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[70] @ 180043760  IOCTL=0x00223530  IOCTL2=0x0022241C  d2=0x8002FDF0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[71] @ 180043778  IOCTL=0x002234DC  IOCTL2=0x00222098  d2=0x8002FE28 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[72] @ 180043790  IOCTL=0x0022353C  IOCTL2=0x00222180  d2=0x8002FE60 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[73] @ 1800437a8  IOCTL=0x002234FC  IOCTL2=0x00222070  d2=0x8002FEA8 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[74] @ 1800437c0  IOCTL=0x00222830  IOCTL2=0x00222830  d2=0x8002FED8 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[75] @ 1800437d8  IOCTL=0x00223558  IOCTL2=0x00223558  d2=0x8002FF08 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[76] @ 1800437f0  IOCTL=0x0022355C  IOCTL2=0x0022355C  d2=0x8002FF50 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[77] @ 180043808  IOCTL=0x00223500  IOCTL2=0x00222150  d2=0x8002FF98 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[78] @ 180043820  IOCTL=0x00223508  IOCTL2=0x00222C00  d2=0x8002FFC8 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[79] @ 180043838  IOCTL=0x0022350C  IOCTL2=0x00222C04  d2=0x80030008 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[80] @ 180043850  IOCTL=0x00223528  IOCTL2=0x00222078  d2=0x80030050 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[81] @ 180043868  IOCTL=0x002234A0  IOCTL2=0x00223040  d2=0x800300A0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[82] @ 180043880  IOCTL=0x00223488  IOCTL2=0x00223044  d2=0x80030100 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[83] @ 180043898  IOCTL=0x00223588  IOCTL2=0x00223588  d2=0x80030130 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[84] @ 1800438b0  IOCTL=0x00223584  IOCTL2=0x00223584  d2=0x80030168 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[85] @ 1800438c8  IOCTL=0x0022358C  IOCTL2=0x0022358C  d2=0x800301A0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[86] @ 1800438e0  IOCTL=0x00223590  IOCTL2=0x00223590  d2=0x800301D0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[87] @ 1800438f8  IOCTL=0x00223594  IOCTL2=0x00223594  d2=0x80030208 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[88] @ 180043910  IOCTL=0x00223598  IOCTL2=0x00223598  d2=0x80030238 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[89] @ 180043928  IOCTL=0x0022359C  IOCTL2=0x0022359C  d2=0x80030270 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[90] @ 180043940  IOCTL=0x002235A0  IOCTL2=0x002235A0  d2=0x800302B0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[91] @ 180043958  IOCTL=0x002235A4  IOCTL2=0x002235A4  d2=0x80030300 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[92] @ 180043970  IOCTL=0x00223510  IOCTL2=0x00222410  d2=0x80030348 d3=0x00000001 d4=0x00010000 d5=0x00000000
+[93] @ 180043988  IOCTL=0x00223490  IOCTL2=0x00222820  d2=0x80030380 d3=0x00000001 d4=0x00010000 d5=0x00000000
+[94] @ 1800439a0  IOCTL=0x002234C0  IOCTL2=0x00222824  d2=0x800303B8 d3=0x00000001 d4=0x00010000 d5=0x00000000
+[95] @ 1800439b8  IOCTL=0x002234E8  IOCTL2=0x00222408  d2=0x800303E8 d3=0x00000001 d4=0x00010000 d5=0x00000000
+[96] @ 1800439d0  IOCTL=0x002234F0  IOCTL2=0x00222158  d2=0x80030420 d3=0x00000001 d4=0x00010000 d5=0x00000000
+[97] @ 1800439e8  IOCTL=0x002234F4  IOCTL2=0x0022215C  d2=0x80030460 d3=0x00000001 d4=0x00010000 d5=0x00000000
+[98] @ 180043a00  IOCTL=0x002234E4  IOCTL2=0x00222818  d2=0x800304A0 d3=0x00000001 d4=0x00010000 d5=0x00000000
+[99] @ 180043a18  IOCTL=0x0022281C  IOCTL2=0x0022281C  d2=0x800304C8 d3=0x00000001 d4=0x00010000 d5=0x00000000
+[100] @ 180043a30  IOCTL=0x002234E0  IOCTL2=0x0022280C  d2=0x800304F0 d3=0x00000001 d4=0x00010000 d5=0x00000000
+[101] @ 180043a48  IOCTL=0x00223504  IOCTL2=0x00222154  d2=0x80030520 d3=0x00000001 d4=0x00010000 d5=0x00000000
+[102] @ 180043a60  IOCTL=0x002235A8  IOCTL2=0x002235A8  d2=0x80030550 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[103] @ 180043a78  IOCTL=0x002235AC  IOCTL2=0x002235AC  d2=0x800305A0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[104] @ 180043a90  IOCTL=0x002235B0  IOCTL2=0x002235B0  d2=0x800305F0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[105] @ 180043aa8  IOCTL=0x002235B4  IOCTL2=0x002235B4  d2=0x80030630 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[106] @ 180043ac0  IOCTL=0x002235B8  IOCTL2=0x002235B8  d2=0x80030678 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[107] @ 180043ad8  IOCTL=0x002235BC  IOCTL2=0x002235BC  d2=0x800306B0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[108] @ 180043af0  IOCTL=0x002235C0  IOCTL2=0x002235C0  d2=0x800306F0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[109] @ 180043b08  IOCTL=0x002235C4  IOCTL2=0x002235C4  d2=0x80030740 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[110] @ 180043b20  IOCTL=0x002235C8  IOCTL2=0x002235C8  d2=0x80030790 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[111] @ 180043b38  IOCTL=0x002235CC  IOCTL2=0x002235CC  d2=0x800307E0 d3=0x00000001 d4=0x00000000 d5=0x00000000
+[112] @ 180043b50  IOCTL=0x002235D0  IOCTL2=0x002235D0  d2=0x80030828 d3=0x00000001 d4=0x00000000 d5=0x00000000
+
+===== extra qwords after table =====
+@180043bb0 qword=0x0000000180031878
+@180043bc8 qword=0x0000000000000032
+@180043be0 qword=0x000E000100000014
+@180043bf8 qword=0x00000001800326A0
+@180043c10 qword=0x0000000180031878
+@180043c40 qword=0x000D000000000002
+@180043c58 qword=0x0000000180031A00
+@180043c70 qword=0x0000000180031A70
+@180043ca0 qword=0x000D000000000005
+@180043cb8 qword=0x0000000180031C70
+@180043cd0 qword=0x0000000180031CF0
+
+===== SYMBOLS CONTAINING Connect =====
+SYMBOL_MATCH VmsIfNicConnectLiteEx @ 18000dc40 (Function)
+SYMBOL_MATCH CComObject<ATL::CComEnum<IEnumConnectionPoints,&struct___s_GUID_const__GUID_b196b285_bab4_101a_b69c_00aa00341d07,IConnectionPoint*___ptr64,ATL::_CopyInterface<IConnectionPoint>,ATL::CComMultiThreadModel>_> @ 180013a68 (Function)
+SYMBOL_MATCH ??0?$CComObject@V?$CComEnum@UIEnumConnectionPoints@@$1?_GUID_b196b285_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BPEAUIConnectionPoint@@V?$_CopyInterface@UIConnectionPoint@@@ATL@@VCComMultiThreadModel@6@@ATL@@@ATL@@QEAA@PEAX@Z @ 180013a68 (Label)
+SYMBOL_MATCH CComObject<ATL::CComEnum<IEnumConnections,&struct___s_GUID_const__GUID_b196b287_bab4_101a_b69c_00aa00341d07,tagCONNECTDATA,ATL::_Copy<tagCONNECTDATA>,ATL::CComMultiThreadModel>_> @ 180013ad8 (Function)
+SYMBOL_MATCH ??0?$CComObject@V?$CComEnum@UIEnumConnections@@$1?_GUID_b196b287_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BUtagCONNECTDATA@@V?$_Copy@UtagCONNECTDATA@@@ATL@@VCComMultiThreadModel@6@@ATL@@@ATL@@QEAA@PEAX@Z @ 180013ad8 (Label)
+SYMBOL_MATCH ~CComEnum<IEnumConnectionPoints,&struct___s_GUID_const__GUID_b196b285_bab4_101a_b69c_00aa00341d07,IConnectionPoint*___ptr64,ATL::_CopyInterface<IConnectionPoint>,ATL::CComMultiThreadModel> @ 180013c3c (Function)
+SYMBOL_MATCH ??1?$CComEnum@UIEnumConnectionPoints@@$1?_GUID_b196b285_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BPEAUIConnectionPoint@@V?$_CopyInterface@UIConnectionPoint@@@ATL@@VCComMultiThreadModel@6@@ATL@@UEAA@XZ @ 180013c3c (Label)
+SYMBOL_MATCH ~CComEnum<IEnumConnections,&struct___s_GUID_const__GUID_b196b287_bab4_101a_b69c_00aa00341d07,tagCONNECTDATA,ATL::_Copy<tagCONNECTDATA>,ATL::CComMultiThreadModel> @ 180013c74 (Function)
+SYMBOL_MATCH ??1?$CComEnum@UIEnumConnections@@$1?_GUID_b196b287_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BUtagCONNECTDATA@@V?$_Copy@UtagCONNECTDATA@@@ATL@@VCComMultiThreadModel@6@@ATL@@UEAA@XZ @ 180013c74 (Label)
+SYMBOL_MATCH ~CComEnumImpl<IEnumConnectionPoints,&struct___s_GUID_const__GUID_b196b285_bab4_101a_b69c_00aa00341d07,IConnectionPoint*___ptr64,ATL::_CopyInterface<IConnectionPoint>_> @ 180013cac (Function)
+SYMBOL_MATCH ??1?$CComEnumImpl@UIEnumConnectionPoints@@$1?_GUID_b196b285_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BPEAUIConnectionPoint@@V?$_CopyInterface@UIConnectionPoint@@@ATL@@@ATL@@UEAA@XZ @ 180013cac (Label)
+SYMBOL_MATCH ~CComEnumImpl<IEnumConnections,&struct___s_GUID_const__GUID_b196b287_bab4_101a_b69c_00aa00341d07,tagCONNECTDATA,ATL::_Copy<tagCONNECTDATA>_> @ 180013d00 (Function)
+SYMBOL_MATCH ??1?$CComEnumImpl@UIEnumConnections@@$1?_GUID_b196b287_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BUtagCONNECTDATA@@V?$_Copy@UtagCONNECTDATA@@@ATL@@@ATL@@UEAA@XZ @ 180013d00 (Label)
+SYMBOL_MATCH ~CComObject<ATL::CComEnum<IEnumConnectionPoints,&struct___s_GUID_const__GUID_b196b285_bab4_101a_b69c_00aa00341d07,IConnectionPoint*___ptr64,ATL::_CopyInterface<IConnectionPoint>,ATL::CComMultiThreadModel>_> @ 180013d54 (Function)
+SYMBOL_MATCH ??1?$CComObject@V?$CComEnum@UIEnumConnectionPoints@@$1?_GUID_b196b285_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BPEAUIConnectionPoint@@V?$_CopyInterface@UIConnectionPoint@@@ATL@@VCComMultiThreadModel@6@@ATL@@@ATL@@UEAA@XZ @ 180013d54 (Label)
+SYMBOL_MATCH ~CComObject<ATL::CComEnum<IEnumConnections,&struct___s_GUID_const__GUID_b196b287_bab4_101a_b69c_00aa00341d07,tagCONNECTDATA,ATL::_Copy<tagCONNECTDATA>,ATL::CComMultiThreadModel>_> @ 180013d94 (Function)
+SYMBOL_MATCH ??1?$CComObject@V?$CComEnum@UIEnumConnections@@$1?_GUID_b196b287_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BUtagCONNECTDATA@@V?$_Copy@UtagCONNECTDATA@@@ATL@@VCComMultiThreadModel@6@@ATL@@@ATL@@UEAA@XZ @ 180013d94 (Label)
+SYMBOL_MATCH ~CComPtrBase<IEnumConnections> @ 180013ea0 (Function)
+SYMBOL_MATCH ??1?$CComPtrBase@UIEnumConnections@@@ATL@@QEAA@XZ @ 180013ea0 (Label)
+SYMBOL_MATCH ~IConnectionPointImpl<ComVmsManagementEventsServer,&struct__GUID_const_IID_IVmsManagementEvents,ATL::CComDynamicUnkArray> @ 180013ee8 (Function)
+SYMBOL_MATCH ??1?$IConnectionPointImpl@VComVmsManagementEventsServer@@$1?IID_IVmsManagementEvents@@3U_GUID@@BVCComDynamicUnkArray@ATL@@@ATL@@QEAA@XZ @ 180013ee8 (Label)
+SYMBOL_MATCH ??_G?$CComObject@V?$CComEnum@UIEnumConnectionPoints@@$1?_GUID_b196b285_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BPEAUIConnectionPoint@@V?$_CopyInterface@UIConnectionPoint@@@ATL@@VCComMultiThreadModel@6@@ATL@@@ATL@@UEAAPEAXI@Z @ 1800142a0 (Label)
+SYMBOL_MATCH ??_E?$CComObject@V?$CComEnum@UIEnumConnectionPoints@@$1?_GUID_b196b285_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BPEAUIConnectionPoint@@V?$_CopyInterface@UIConnectionPoint@@@ATL@@VCComMultiThreadModel@6@@ATL@@@ATL@@UEAAPEAXI@Z @ 1800142a0 (Label)
+SYMBOL_MATCH ??_E?$CComObject@V?$CComEnum@UIEnumConnections@@$1?_GUID_b196b287_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BUtagCONNECTDATA@@V?$_Copy@UtagCONNECTDATA@@@ATL@@VCComMultiThreadModel@6@@ATL@@@ATL@@UEAAPEAXI@Z @ 1800142e0 (Label)
+SYMBOL_MATCH ??_G?$CComObject@V?$CComEnum@UIEnumConnections@@$1?_GUID_b196b287_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BUtagCONNECTDATA@@V?$_Copy@UtagCONNECTDATA@@@ATL@@VCComMultiThreadModel@6@@ATL@@@ATL@@UEAAPEAXI@Z @ 1800142e0 (Label)
+SYMBOL_MATCH ?AddRef@?$CComObject@V?$CComEnum@UIEnumConnections@@$1?_GUID_b196b287_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BUtagCONNECTDATA@@V?$_Copy@UtagCONNECTDATA@@@ATL@@VCComMultiThreadModel@6@@ATL@@@ATL@@UEAAKXZ @ 180014820 (Label)
+SYMBOL_MATCH ?AddRef@?$CComObject@V?$CComEnum@UIEnumConnectionPoints@@$1?_GUID_b196b285_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BPEAUIConnectionPoint@@V?$_CopyInterface@UIConnectionPoint@@@ATL@@VCComMultiThreadModel@6@@ATL@@@ATL@@UEAAKXZ @ 180014820 (Label)
+SYMBOL_MATCH ?Advise@?$IConnectionPointImpl@VComVmsManagementEventsServer@@$1?IID_IVmsManagementEvents@@3U_GUID@@BVCComDynamicUnkArray@ATL@@@ATL@@UEAAJPEAUIUnknown@@PEAK@Z @ 180014e08 (Label)
+SYMBOL_MATCH ?Clone@?$CComEnum@UIEnumConnectionPoints@@$1?_GUID_b196b285_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BPEAUIConnectionPoint@@V?$_CopyInterface@UIConnectionPoint@@@ATL@@VCComMultiThreadModel@6@@ATL@@UEAAJPEAPEAUIEnumConnectionPoints@@@Z @ 180015650 (Label)
+SYMBOL_MATCH ?Clone@?$CComEnum@UIEnumConnections@@$1?_GUID_b196b287_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BUtagCONNECTDATA@@V?$_Copy@UtagCONNECTDATA@@@ATL@@VCComMultiThreadModel@6@@ATL@@UEAAJPEAPEAUIEnumConnections@@@Z @ 1800156b0 (Label)
+SYMBOL_MATCH ?Clone@?$CComEnumImpl@UIEnumConnectionPoints@@$1?_GUID_b196b285_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BPEAUIConnectionPoint@@V?$_CopyInterface@UIConnectionPoint@@@ATL@@@ATL@@UEAAJPEAPEAUIEnumConnectionPoints@@@Z @ 18001570c (Label)
+SYMBOL_MATCH ?Clone@?$CComEnumImpl@UIEnumConnections@@$1?_GUID_b196b287_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BUtagCONNECTDATA@@V?$_Copy@UtagCONNECTDATA@@@ATL@@@ATL@@UEAAJPEAPEAUIEnumConnections@@@Z @ 180015820 (Label)
+SYMBOL_MATCH Connect @ 180015964 (Function)
+SYMBOL_MATCH ?Connect@VmsManagementEventsServer@@QEAAJXZ @ 180015964 (Label)
+SYMBOL_MATCH ConnectCallback @ 180015a34 (Function)
+SYMBOL_MATCH ?ConnectCallback@VmsManagementEventsServer@@AEAAJXZ @ 180015a34 (Label)
+SYMBOL_MATCH ConnectCallback @ 180015a80 (Function)
+SYMBOL_MATCH ?ConnectCallback@VmsManagementEventsServer@@CAJPEAUtagComCallData@@@Z @ 180015a80 (Label)
+SYMBOL_MATCH ?CreateInstance@?$CComObject@V?$CComEnum@UIEnumConnectionPoints@@$1?_GUID_b196b285_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BPEAUIConnectionPoint@@V?$_CopyInterface@UIConnectionPoint@@@ATL@@VCComMultiThreadModel@6@@ATL@@@ATL@@SAJPEAPEAV12@@Z @ 180015e04 (Label)
+SYMBOL_MATCH ?CreateInstance@?$CComObject@V?$CComEnum@UIEnumConnections@@$1?_GUID_b196b287_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BUtagCONNECTDATA@@V?$_Copy@UtagCONNECTDATA@@@ATL@@VCComMultiThreadModel@6@@ATL@@@ATL@@SAJPEAPEAV12@@Z @ 180015ea4 (Label)
+SYMBOL_MATCH EnumConnectionPoints @ 1800161d0 (Function)
+SYMBOL_MATCH ?EnumConnectionPoints@?$IConnectionPointContainerImpl@VComVmsManagementEventsServer@@@ATL@@UEAAJPEAPEAUIEnumConnectionPoints@@@Z @ 1800161d0 (Label)
+SYMBOL_MATCH EnumConnections @ 1800163d0 (Function)
+SYMBOL_MATCH ?EnumConnections@?$IConnectionPointImpl@VComVmsManagementEventsServer@@$1?IID_IVmsManagementEvents@@3U_GUID@@BVCComDynamicUnkArray@ATL@@@ATL@@UEAAJPEAPEAUIEnumConnections@@@Z @ 1800163d0 (Label)
+SYMBOL_MATCH FindConnectionPoint @ 180016870 (Function)
+SYMBOL_MATCH ?FindConnectionPoint@?$IConnectionPointContainerImpl@VComVmsManagementEventsServer@@@ATL@@UEAAJAEBU_GUID@@PEAPEAUIConnectionPoint@@@Z @ 180016870 (Label)
+SYMBOL_MATCH FireNicConnected @ 180016e8c (Function)
+SYMBOL_MATCH ?FireNicConnected@VmsManagementEventsServer@@QEAAJPEBG00@Z @ 180016e8c (Label)
+SYMBOL_MATCH GetConnectionInterface @ 1800196d0 (Function)
+SYMBOL_MATCH ?GetConnectionInterface@?$IConnectionPointImpl@VComVmsManagementEventsServer@@$1?IID_IVmsManagementEvents@@3U_GUID@@BVCComDynamicUnkArray@ATL@@@ATL@@UEAAJPEAU_GUID@@@Z @ 1800196d0 (Label)
+SYMBOL_MATCH GetConnectionPointContainer @ 180019700 (Function)
+SYMBOL_MATCH ?GetConnectionPointContainer@?$IConnectionPointImpl@VComVmsManagementEventsServer@@$1?IID_IVmsManagementEvents@@3U_GUID@@BVCComDynamicUnkArray@ATL@@@ATL@@UEAAJPEAPEAUIConnectionPointContainer@@@Z @ 180019700 (Label)
+SYMBOL_MATCH ?Init@?$CComEnumImpl@UIEnumConnectionPoints@@$1?_GUID_b196b285_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BPEAUIConnectionPoint@@V?$_CopyInterface@UIConnectionPoint@@@ATL@@@ATL@@QEAAJPEAPEAUIConnectionPoint@@0PEAUIUnknown@@W4CComEnumFlags@2@@Z @ 180019c10 (Label)
+SYMBOL_MATCH ?Init@?$CComEnumImpl@UIEnumConnections@@$1?_GUID_b196b287_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BUtagCONNECTDATA@@V?$_Copy@UtagCONNECTDATA@@@ATL@@@ATL@@QEAAJPEAUtagCONNECTDATA@@0PEAUIUnknown@@W4CComEnumFlags@2@@Z @ 180019d88 (Label)
+SYMBOL_MATCH ?Next@?$CComEnum@UIEnumConnectionPoints@@$1?_GUID_b196b285_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BPEAUIConnectionPoint@@V?$_CopyInterface@UIConnectionPoint@@@ATL@@VCComMultiThreadModel@6@@ATL@@UEAAJKPEAPEAUIConnectionPoint@@PEAK@Z @ 180019f10 (Label)
+SYMBOL_MATCH ?Next@?$CComEnum@UIEnumConnections@@$1?_GUID_b196b287_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BUtagCONNECTDATA@@V?$_Copy@UtagCONNECTDATA@@@ATL@@VCComMultiThreadModel@6@@ATL@@UEAAJKPEAUtagCONNECTDATA@@PEAK@Z @ 180019f90 (Label)
+SYMBOL_MATCH ?Next@?$CComEnumImpl@UIEnumConnectionPoints@@$1?_GUID_b196b285_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BPEAUIConnectionPoint@@V?$_CopyInterface@UIConnectionPoint@@@ATL@@@ATL@@UEAAJKPEAPEAUIConnectionPoint@@PEAK@Z @ 18001a00c (Label)
+SYMBOL_MATCH ?Next@?$CComEnumImpl@UIEnumConnections@@$1?_GUID_b196b287_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BUtagCONNECTDATA@@V?$_Copy@UtagCONNECTDATA@@@ATL@@@ATL@@UEAAJKPEAUtagCONNECTDATA@@PEAK@Z @ 18001a114 (Label)
+SYMBOL_MATCH NicConnected @ 18001a3e0 (Function)
+SYMBOL_MATCH ?NicConnected@ComVmsManagementEvents@@UEAAJPEBG00@Z @ 18001a3e0 (Label)
+SYMBOL_MATCH ?QueryInterface@?$CComObject@V?$CComEnum@UIEnumConnectionPoints@@$1?_GUID_b196b285_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BPEAUIConnectionPoint@@V?$_CopyInterface@UIConnectionPoint@@@ATL@@VCComMultiThreadModel@6@@ATL@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z @ 18001b390 (Label)
+SYMBOL_MATCH ?QueryInterface@?$CComObject@V?$CComEnum@UIEnumConnections@@$1?_GUID_b196b287_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BUtagCONNECTDATA@@V?$_Copy@UtagCONNECTDATA@@@ATL@@VCComMultiThreadModel@6@@ATL@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z @ 18001b3b0 (Label)
+SYMBOL_MATCH ?Release@?$CComObject@V?$CComEnum@UIEnumConnectionPoints@@$1?_GUID_b196b285_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BPEAUIConnectionPoint@@V?$_CopyInterface@UIConnectionPoint@@@ATL@@VCComMultiThreadModel@6@@ATL@@@ATL@@UEAAKXZ @ 18001bec0 (Label)
+SYMBOL_MATCH ?Release@?$CComObject@V?$CComEnum@UIEnumConnections@@$1?_GUID_b196b287_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BUtagCONNECTDATA@@V?$_Copy@UtagCONNECTDATA@@@ATL@@VCComMultiThreadModel@6@@ATL@@@ATL@@UEAAKXZ @ 18001bec0 (Label)
+SYMBOL_MATCH ?Reset@?$CComEnum@UIEnumConnections@@$1?_GUID_b196b287_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BUtagCONNECTDATA@@V?$_Copy@UtagCONNECTDATA@@@ATL@@VCComMultiThreadModel@6@@ATL@@UEAAJXZ @ 18001c0a0 (Label)
+SYMBOL_MATCH ?Reset@?$CComEnum@UIEnumConnectionPoints@@$1?_GUID_b196b285_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BPEAUIConnectionPoint@@V?$_CopyInterface@UIConnectionPoint@@@ATL@@VCComMultiThreadModel@6@@ATL@@UEAAJXZ @ 18001c0a0 (Label)
+SYMBOL_MATCH ?Skip@?$CComEnum@UIEnumConnectionPoints@@$1?_GUID_b196b285_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BPEAUIConnectionPoint@@V?$_CopyInterface@UIConnectionPoint@@@ATL@@VCComMultiThreadModel@6@@ATL@@UEAAJK@Z @ 18001c150 (Label)
+SYMBOL_MATCH ?Skip@?$CComEnum@UIEnumConnections@@$1?_GUID_b196b287_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BUtagCONNECTDATA@@V?$_Copy@UtagCONNECTDATA@@@ATL@@VCComMultiThreadModel@6@@ATL@@UEAAJK@Z @ 18001c1b0 (Label)
+SYMBOL_MATCH ?Skip@?$CComEnumImpl@UIEnumConnectionPoints@@$1?_GUID_b196b285_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BPEAUIConnectionPoint@@V?$_CopyInterface@UIConnectionPoint@@@ATL@@@ATL@@UEAAJK@Z @ 18001c20c (Label)
+SYMBOL_MATCH ?Skip@?$CComEnumImpl@UIEnumConnections@@$1?_GUID_b196b287_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BUtagCONNECTDATA@@V?$_Copy@UtagCONNECTDATA@@@ATL@@@ATL@@UEAAJK@Z @ 18001c254 (Label)
+SYMBOL_MATCH ?Unadvise@?$IConnectionPointImpl@VComVmsManagementEventsServer@@$1?IID_IVmsManagementEvents@@3U_GUID@@BVCComDynamicUnkArray@ATL@@@ATL@@UEAAJK@Z @ 18001c63c (Label)
+SYMBOL_MATCH VmsIfNotifyNicConnected @ 18001d0ec (Function)
+SYMBOL_MATCH ?VmsIfNotifyNicConnected@@YAJPEBG00@Z @ 18001d0ec (Label)
+SYMBOL_MATCH ?_LocCPQueryInterface@?$IConnectionPointImpl@VComVmsManagementEventsServer@@$1?IID_IVmsManagementEvents@@3U_GUID@@BVCComDynamicUnkArray@ATL@@@ATL@@UEAAJAEBU_GUID@@PEAPEAX@Z @ 18001f1a0 (Label)
+SYMBOL_MATCH ?copy@?$_CopyInterface@UIConnectionPoint@@@ATL@@SAJPEAPEAUIConnectionPoint@@0@Z @ 18001f244 (Label)
+SYMBOL_MATCH ?destroy@?$_CopyInterface@UIConnectionPoint@@@ATL@@SAXPEAPEAUIConnectionPoint@@@Z @ 18001f288 (Label)
+SYMBOL_MATCH VmsIfNicConnect @ 18001f450 (Function)
+SYMBOL_MATCH VmsIfNicConnectEx @ 18001f5d0 (Function)
+SYMBOL_MATCH VmsIfNicSetConnectionInfo @ 180020a20 (Function)
+SYMBOL_MATCH ??_7?$CComObject@VComVmsManagementEventsServer@@@ATL@@6B?$IConnectionPointImpl@VComVmsManagementEventsServer@@$1?IID_IVmsManagementEvents@@3U_GUID@@BVCComDynamicUnkArray@ATL@@@1@@ @ 18002d160 (Label)
+SYMBOL_MATCH `vftable'{for_`ATL::IConnectionPointImpl<ComVmsManagementEventsServer,&struct__GUID_const_IID_IVmsManagementEvents,ATL::CComDynamicUnkArray>'} @ 18002d160 (Label)
+SYMBOL_MATCH ??_7?$CComObject@V?$CComEnum@UIEnumConnections@@$1?_GUID_b196b287_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BUtagCONNECTDATA@@V?$_Copy@UtagCONNECTDATA@@@ATL@@VCComMultiThreadModel@6@@ATL@@@ATL@@6B@ @ 18002d2c0 (Label)
+SYMBOL_MATCH ??_7?$CComObject@V?$CComEnum@UIEnumConnectionPoints@@$1?_GUID_b196b285_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BPEAUIConnectionPoint@@V?$_CopyInterface@UIConnectionPoint@@@ATL@@VCComMultiThreadModel@6@@ATL@@@ATL@@6B@ @ 18002d300 (Label)
+SYMBOL_MATCH ??_7?$CComObject@VComVmsManagementEventsServer@@@ATL@@6B?$IConnectionPointContainerImpl@VComVmsManagementEventsServer@@@1@@ @ 18002d340 (Label)
+SYMBOL_MATCH `vftable'{for_`ATL::IConnectionPointContainerImpl<ComVmsManagementEventsServer>'} @ 18002d340 (Label)
+SYMBOL_MATCH ?_entries@?1??_GetEntries@?$CComEnum@UIEnumConnectionPoints@@$1?_GUID_b196b285_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BPEAUIConnectionPoint@@V?$_CopyInterface@UIConnectionPoint@@@ATL@@VCComMultiThreadModel@6@@ATL@@SAPEBU_ATL_INTMAP_ENTRY@3@XZ@4QBU43@B @ 18002d438 (Label)
+SYMBOL_MATCH ?_entries@?1??_GetEntries@?$CComEnum@UIEnumConnections@@$1?_GUID_b196b287_bab4_101a_b69c_00aa00341d07@@3U__s_GUID@@BUtagCONNECTDATA@@V?$_Copy@UtagCONNECTDATA@@@ATL@@VCComMultiThreadModel@6@@ATL@@SAPEBU_ATL_INTMAP_ENTRY@3@XZ@4QBU43@B @ 18002d498 (Label)
+SYMBOL_MATCH s_VmsIfNicConnect_1800406a3 @ 1800406a3 (Label)
+SYMBOL_MATCH s_VmsIfNicConnectEx_1800406b3 @ 1800406b3 (Label)
+SYMBOL_MATCH s_VmsIfNicSetConnectionInfo_180040a7d @ 180040a7d (Label)
+SYMBOL_MATCH ?pConnMap@?$IConnectionPointContainerImpl@VComVmsManagementEventsServer@@@ATL@@0PEBU_ATL_CONNMAP_ENTRY@2@EB @ 1800474a8 (Label)
+
+===== SYMBOLS CONTAINING ClassObject or ObjectMap or EventServer =====
+SYMBOL_MATCH CoRegisterClassObject @ EXTERNAL:00000079 (Function)
+SYMBOL_MATCH CoRevokeClassObject @ EXTERNAL:0000007c (Function)
+SYMBOL_MATCH AtlComModuleRegisterClassObjects @ 1800151ac (Function)
+SYMBOL_MATCH ?AtlComModuleRegisterClassObjects@ATL@@YAJPEAU_ATL_COM_MODULE70@1@KK@Z @ 1800151ac (Label)
+SYMBOL_MATCH __imp_CoRegisterClassObject @ 18002d870 (Label)
+SYMBOL_MATCH __imp_CoRevokeClassObject @ 18002d888 (Label)
+SYMBOL_MATCH VmsIfInitializeEventServer @ 18001f310 (Function)
+SYMBOL_MATCH VmsIfShutdownEventServer @ 18001f3e0 (Function)
+SYMBOL_MATCH s_VmsIfInitializeEventServer_18004058d @ 18004058d (Label)
+SYMBOL_MATCH s_VmsIfShutdownEventServer_180040e74 @ 180040e74 (Label)
+
+===== CALLERS OF AtlComModuleRegisterClassObjects @ 1800151ac =====
+  CALLER 180015a34 ConnectCallback
+
+////////// DECOMP VmsIfSwitchListenIcmpEcho @ 180011d60 //////////
+
+DWORD VmsIfSwitchListenIcmpEcho(HANDLE param_1,undefined8 *param_2)
+
+{
+  uint uVar1;
+  DWORD DVar2;
+  DWORD DVar3;
+  BOOL BVar4;
+  HANDLE pvVar5;
+  _LIB_IOCTL_CONTEXT *p_Var6;
+  DWORD local_res10 [2];
+  _LIB_IOCTL_CONTEXT *local_res18;
+  _OVERLAPPED local_38;
+  
+                    /* 0x11d60  144  VmsIfSwitchListenIcmpEcho */
+  local_res10[0] = 0;
+  p_Var6 = (_LIB_IOCTL_CONTEXT *)0x0;
+  local_res18 = (_LIB_IOCTL_CONTEXT *)0x0;
+  local_38.Internal = 0;
+  local_38.InternalHigh = 0;
+  local_38.u.Pointer = (PVOID)0x0;
+  local_38.hEvent = (HANDLE)0x0;
+  if ((((param_2 == (undefined8 *)0x0) || (0xfffffffffffffffd < (longlong)param_1 - 1U)) ||
+      (*(uint *)(param_2 + 2) < 0x13c)) || (*(int *)param_2[3] != 0)) {
+    DVar2 = 0x57;
+  }
+  else {
+    pvVar5 = CreateEventW((LPSECURITY_ATTRIBUTES)0x0,1,0,(LPCWSTR)0x0);
+    if (pvVar5 == (HANDLE)0x0) {
+      DVar2 = GetLastError();
+      p_Var6 = (_LIB_IOCTL_CONTEXT *)0x0;
+    }
+    else {
+      local_38.hEvent = (HANDLE)((ulonglong)pvVar5 | 1);
+      local_38.InternalHigh = 0;
+      local_38.u.Pointer = (PVOID)0x0;
+      DVar2 = LibIoctlPrivInitializeOperation
+                        (param_1,&local_res18,0x223548,0,1,&local_38,0,(longlong *)0x0);
+      p_Var6 = local_res18;
+      if (DVar2 == 0) {
+        DVar2 = VmsIfIoctlAddToInputBuffer
+                          ((longlong)local_res18,(void *)*param_2,0x57,1,0x13c,
+                           *(int *)(param_2 + 2) + -0x13c);
+        if (DVar2 == 0) {
+          uVar1 = 0;
+          do {
+            uVar1 = uVar1 + 1;
+            DVar2 = LibIoctlDeviceIoControl((undefined8 *)p_Var6);
+LAB_180011e77:
+            do {
+              if ((DVar2 != 0x3e5) || (2 < uVar1)) goto LAB_180011f5b;
+              DVar3 = WaitForSingleObject(local_38.hEvent,0xffffffff);
+              if (DVar3 != 0) {
+                if (DVar3 != 0x80) {
+                  if (DVar3 == 0x102) {
+                    CancelIoEx(param_1,&local_38);
+                    GetOverlappedResult(param_1,&local_38,local_res10,1);
+                    DVar2 = 0x102;
+                    goto LAB_180011e77;
+                  }
+                  if (DVar3 != 0xffffffff) goto LAB_180011e77;
+                }
+                DVar2 = 0x2df;
+                goto LAB_180011e77;
+              }
+              DVar2 = 0;
+              BVar4 = GetOverlappedResult(param_1,&local_38,local_res10,1);
+            } while (BVar4 != 0);
+            DVar2 = GetLastError();
+            if (DVar2 != 0xea) break;
+            DVar2 = VmsIfSwitchIoctlHandleErrorMoreData(p_Var6,local_res10[0]);
+            if (DVar2 != 0) break;
+            ResetEvent(local_38.hEvent);
+          } while( true );
+        }
+      }
+    }
+  }
+LAB_180011f5b:
+  LibIoctlDeinitializeOperation((longlong)p_Var6);
+  return DVar2;
+}
+
+
+
+////////// DECOMP VmsIfSwitchSendIcmpEcho @ 180012bd0 //////////
+
+DWORD VmsIfSwitchSendIcmpEcho(HANDLE param_1,undefined8 *param_2)
+
+{
+  uint uVar1;
+  DWORD DVar2;
+  BOOL BVar3;
+  HANDLE pvVar4;
+  DWORD DVar5;
+  _LIB_IOCTL_CONTEXT *p_Var6;
+  DWORD local_res10 [2];
+  uint local_res18 [2];
+  _LIB_IOCTL_CONTEXT *local_res20;
+  void *local_58;
+  _OVERLAPPED local_50;
+  
+                    /* 0x12bd0  154  VmsIfSwitchSendIcmpEcho */
+  local_res10[0] = 0;
+  p_Var6 = (_LIB_IOCTL_CONTEXT *)0x0;
+  local_res18[0] = 0;
+  local_58 = (void *)0x0;
+  local_res20 = (_LIB_IOCTL_CONTEXT *)0x0;
+  local_50.Internal = 0;
+  local_50.InternalHigh = 0;
+  local_50.u.Pointer = (PVOID)0x0;
+  local_50.hEvent = (HANDLE)0x0;
+  if (((param_2 == (undefined8 *)0x0) || (0xfffffffffffffffd < (longlong)param_1 - 1U)) ||
+     (*(uint *)(param_2 + 2) < 0x13c)) {
+    DVar5 = 0x57;
+  }
+  else {
+    p_Var6 = (_LIB_IOCTL_CONTEXT *)0x0;
+    if (*(uint *)param_2[3] < 4) {
+      *(uint *)param_2[3] = 4;
+      DVar5 = 0xea;
+    }
+    else {
+      pvVar4 = CreateEventW((LPSECURITY_ATTRIBUTES)0x0,1,0,(LPCWSTR)0x0);
+      if (pvVar4 == (HANDLE)0x0) {
+        DVar5 = GetLastError();
+      }
+      else {
+        local_50.hEvent = (HANDLE)((ulonglong)pvVar4 | 1);
+        local_50.InternalHigh = 0;
+        local_50.u.Pointer = (PVOID)0x0;
+        DVar5 = LibIoctlPrivInitializeOperation
+                          (param_1,&local_res20,0x223544,0,1,&local_50,0,(longlong *)0x0);
+        p_Var6 = local_res20;
+        if (DVar5 == 0) {
+          DVar5 = VmsIfIoctlAddToInputBuffer
+                            ((longlong)local_res20,(void *)*param_2,0x57,1,0x13c,
+                             *(int *)(param_2 + 2) + -0x13c);
+          if (DVar5 == 0) {
+            uVar1 = 0;
+LAB_180012cef:
+            uVar1 = uVar1 + 1;
+            DVar5 = LibIoctlDeviceIoControl((undefined8 *)p_Var6);
+LAB_180012cf9:
+            do {
+              if ((DVar5 != 0x3e5) || (2 < uVar1)) break;
+              DVar2 = WaitForSingleObject(local_50.hEvent,5000);
+              if (DVar2 != 0) {
+                if (DVar2 != 0x80) {
+                  if (DVar2 == 0x102) {
+                    CancelIoEx(param_1,&local_50);
+                    GetOverlappedResult(param_1,&local_50,local_res10,1);
+                    DVar5 = 0x102;
+                    goto LAB_180012cf9;
+                  }
+                  if (DVar2 != 0xffffffff) goto LAB_180012cf9;
+                }
+                DVar5 = 0x2df;
+                goto LAB_180012cf9;
+              }
+              BVar3 = GetOverlappedResult(param_1,&local_50,local_res10,1);
+              if (BVar3 == 0) goto code_r0x000180012d9a;
+              DVar5 = LibIoctlGetRecordEx((longlong)p_Var6,local_res10[0],0x58,(undefined4 *)0x0,
+                                          local_res18,(int *)0x0,(longlong *)&local_58);
+              if (DVar5 != 0) break;
+              if (3 < local_res18[0]) {
+                local_res18[0] = 4;
+              }
+              memcpy((void *)param_2[1],local_58,(ulonglong)local_res18[0]);
+            } while( true );
+          }
+        }
+      }
+    }
+  }
+LAB_180012e34:
+  LibIoctlDeinitializeOperation((longlong)p_Var6);
+  return DVar5;
+code_r0x000180012d9a:
+  DVar5 = GetLastError();
+  if (DVar5 != 0xea) goto LAB_180012e34;
+  DVar5 = VmsIfSwitchIoctlHandleErrorMoreData(p_Var6,local_res10[0]);
+  if (DVar5 != 0) goto LAB_180012e34;
+  ResetEvent(local_50.hEvent);
+  goto LAB_180012cef;
+}
+
+
+
+////////// DECOMP VmsIfNicSendStatus @ 18000d7b0 //////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VmsIfNicSendStatus(_VMSIF_HANDLE *param_1,ushort *param_2,undefined4 param_3)
+
+{
+  long lVar1;
+  int iVar2;
+  undefined1 auStack_158 [32];
+  undefined4 local_138;
+  undefined4 local_134;
+  undefined4 local_130;
+  undefined4 local_128;
+  ushort local_124 [128];
+  undefined4 local_24;
+  ulonglong local_18;
+  
+                    /* 0xd7b0  78  VmsIfNicSendStatus */
+  local_18 = __security_cookie ^ (ulonglong)auStack_158;
+  if (param_2 != (ushort *)0x0) {
+    memset(local_124,0,0x100);
+    local_24 = 0;
+    local_128 = param_3;
+    lVar1 = StringCchCopyW(local_124,0x80,param_2);
+    if (-1 < lVar1) {
+      local_130 = 0;
+      local_138 = 3;
+      local_134 = 0x108;
+      iVar2 = VmsIfNicSendStatusEx(param_1,&local_128,(_VMSIF_IOCTL_INFO *)&local_138);
+      goto LAB_18000d844;
+    }
+  }
+  iVar2 = 0x57;
+LAB_18000d844:
+  VmsIfIoFinalize(0,iVar2);
+  return;
+}
+
+
+
+////////// DECOMP VmsIfSwitchShutdown @ 18000eaa0 //////////
+
+void VmsIfSwitchShutdown(_VMSIF_HANDLE *param_1)
+
+{
+  DWORD DVar1;
+  _LIB_IOCTL_CONTEXT *local_res10 [3];
+  
+                    /* 0xeaa0  158  VmsIfSwitchShutdown */
+  local_res10[0] = (_LIB_IOCTL_CONTEXT *)0x0;
+  DVar1 = VmsIfIoPrepareEx(param_1,local_res10,1,0x2233fc,(_OVERLAPPED *)0x0,0,0,0,0,(void **)0x0);
+  if (DVar1 == 0) {
+    DVar1 = VmsIfIoExecuteEx((undefined8 *)local_res10[0],0,0,(longlong *)0x0,(longlong *)0x0);
+  }
+  VmsIfIoFinalize((longlong)local_res10[0],DVar1);
+  return;
+}
+
+
+
+////////// DECOMP VmsIfNicConnect @ 18001f450 //////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VmsIfNicConnect(_tlgProvider_t *param_1,wchar_t *param_2,wchar_t *param_3,wchar_t *param_4)
+
+{
+  long lVar1;
+  int iVar2;
+  _tlgProvider_t *_Dst;
+  _GUID *p_Var3;
+  _GUID *p_Var4;
+  ulonglong uVar5;
+  undefined1 auStackY_398 [32];
+  int local_358 [2];
+  wchar_t *local_350;
+  uchar local_348 [8];
+  wchar_t *local_340;
+  wchar_t *local_338 [2];
+  _tlgProvider_t local_328 [256];
+  _tlgProvider_t local_228 [256];
+  _tlgProvider_t local_128 [256];
+  ulonglong local_28;
+  
+                    /* 0x1f450  36  VmsIfNicConnect */
+  local_28 = __security_cookie ^ (ulonglong)auStackY_398;
+  p_Var3 = (_GUID *)0x300;
+  _Dst = local_328;
+  p_Var4 = (_GUID *)param_4;
+  memset(_Dst,0,0x300);
+  if (((param_2 != (wchar_t *)0x0) && (param_3 != (wchar_t *)0x0)) && (param_4 != (wchar_t *)0x0)) {
+    uVar5 = 0x80;
+    _Dst = local_328;
+    p_Var3 = (_GUID *)param_2;
+    lVar1 = StringCchCopyW((ushort *)_Dst,0x80,(ushort *)param_2);
+    if (-1 < lVar1) {
+      _Dst = local_228;
+      p_Var3 = (_GUID *)param_3;
+      lVar1 = StringCchCopyW((ushort *)_Dst,uVar5 & 0xffffffff,(ushort *)param_3);
+      if (-1 < lVar1) {
+        _Dst = local_128;
+        p_Var3 = (_GUID *)param_4;
+        lVar1 = StringCchCopyW((ushort *)_Dst,uVar5 & 0xffffffff,(ushort *)param_4);
+        if (-1 < lVar1) {
+          local_348[0] = '\0';
+          local_348[1] = '\0';
+          local_348[2] = '\0';
+          local_348[3] = '\0';
+          p_Var3 = (_GUID *)&local_350;
+          local_350 = (wchar_t *)0x30000000001;
+          iVar2 = VmsIfNicConnectEx((_VMSIF_HANDLE *)param_1,(wchar_t *)local_328,p_Var3,p_Var4);
+          goto LAB_18001f51e;
+        }
+      }
+    }
+  }
+  param_1 = _Dst;
+  iVar2 = 0x57;
+LAB_18001f51e:
+  if (5 < DAT_180043b68) {
+    if (param_4 == (wchar_t *)0x0) {
+      param_4 = L"";
+    }
+    if (param_3 == (wchar_t *)0x0) {
+      param_3 = L"";
+    }
+    if (param_2 == (wchar_t *)0x0) {
+      param_2 = L"";
+    }
+    local_358[0] = iVar2;
+    local_350 = param_2;
+    local_340 = param_4;
+    local_338[0] = param_3;
+    _tlgWriteTemplate<long___cdecl(_tlgProvider_t_const*___ptr64,void_const*___ptr64,_GUID_const*___ptr64,_GUID_const*___ptr64,unsigned_int,_EVENT_DATA_DESCRIPTOR*___ptr64),&long___cdecl__tlgWriteTransfer_EventWriteTransfer(struct__tlgProvider_t_const*___ptr64,void_const*___ptr64,struct__GUID_const*___ptr64,struct__GUID_const*___ptr64,unsigned_int,struct__EVENT_DATA_DESCRIPTOR*___ptr64),_GUID_const*___ptr64,_GUID_const*___ptr64>
+    ::
+    Write<_tlgWrapSz<unsigned_short>,_tlgWrapSz<unsigned_short>,_tlgWrapSz<unsigned_short>,_tlgWrapperByVal<4>_>
+              (param_1,&DAT_18003be7d,p_Var3,p_Var4,(_tlgWrapSz<unsigned_short> *)&local_350,
+               (_tlgWrapSz<unsigned_short> *)local_338,(_tlgWrapSz<unsigned_short> *)&local_340,
+               (_tlgWrapperByVal<4> *)local_358);
+  }
+  VmsIfIoFinalize(0,iVar2);
+  return;
+}
+
+
+
+////////// DECOMP VmsIfPortCreate @ 180020c90 //////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VmsIfPortCreate(_tlgProvider_t *param_1,wchar_t *param_2,wchar_t *param_3,_GUID *param_4,
+                    uint param_5,int param_6,undefined4 param_7)
+
+{
+  long lVar1;
+  int iVar2;
+  _tlgProvider_t *_Dst;
+  _GUID *p_Var3;
+  _GUID *p_Var4;
+  ulonglong uVar5;
+  undefined1 auStackY_4a8 [32];
+  int local_468;
+  uint local_464;
+  wchar_t *local_460;
+  uchar local_458 [8];
+  wchar_t *local_450;
+  _tlgProvider_t local_448 [256];
+  _tlgProvider_t local_348 [256];
+  _tlgProvider_t local_248 [512];
+  uint local_48;
+  undefined4 local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  undefined1 local_38;
+  undefined4 local_30;
+  undefined2 local_2c;
+  ulonglong local_28;
+  
+                    /* 0x20c90  87  VmsIfPortCreate */
+  local_28 = __security_cookie ^ (ulonglong)auStackY_4a8;
+  p_Var3 = (_GUID *)0x420;
+  _Dst = local_448;
+  p_Var4 = param_4;
+  memset(_Dst,0,0x420);
+  if ((param_2 != (wchar_t *)0x0) && (param_3 != (wchar_t *)0x0)) {
+    uVar5 = 0x80;
+    _Dst = local_448;
+    p_Var3 = (_GUID *)param_2;
+    lVar1 = StringCchCopyW((ushort *)_Dst,0x80,(ushort *)param_2);
+    if (-1 < lVar1) {
+      _Dst = local_348;
+      p_Var3 = (_GUID *)param_3;
+      lVar1 = StringCchCopyW((ushort *)_Dst,uVar5 & 0xffffffff,(ushort *)param_3);
+      if (-1 < lVar1) {
+        if (param_4 != (_GUID *)0x0) {
+          _Dst = local_248;
+          lVar1 = StringCchCopyW((ushort *)_Dst,0x100,(ushort *)param_4);
+          p_Var3 = param_4;
+          if (lVar1 < 0) goto LAB_180020db7;
+        }
+        local_44 = 0;
+        p_Var3 = (_GUID *)&local_460;
+        local_3c = 0;
+        local_38 = param_6 != 0;
+        local_48 = param_5;
+        local_458[0] = '\0';
+        local_458[1] = '\0';
+        local_458[2] = '\0';
+        local_458[3] = '\0';
+        local_40 = 100;
+        local_30 = param_7;
+        local_2c = 0x100;
+        local_460 = (wchar_t *)0x42000000003;
+        iVar2 = VmsIfPortCreateEx((_VMSIF_HANDLE *)param_1,(wchar_t *)local_448,p_Var3,p_Var4);
+        goto LAB_180020dbc;
+      }
+    }
+  }
+LAB_180020db7:
+  param_1 = _Dst;
+  iVar2 = 0x57;
+LAB_180020dbc:
+  if (5 < DAT_180043b68) {
+    local_464 = param_5 >> 0x10;
+    if (param_3 == (wchar_t *)0x0) {
+      param_3 = L"";
+    }
+    if (param_2 == (wchar_t *)0x0) {
+      param_2 = L"";
+    }
+    local_468 = iVar2;
+    local_460 = param_2;
+    local_450 = param_3;
+    _tlgWriteTemplate<long___cdecl(_tlgProvider_t_const*___ptr64,void_const*___ptr64,_GUID_const*___ptr64,_GUID_const*___ptr64,unsigned_int,_EVENT_DATA_DESCRIPTOR*___ptr64),&long___cdecl__tlgWriteTransfer_EventWriteTransfer(struct__tlgProvider_t_const*___ptr64,void_const*___ptr64,struct__GUID_const*___ptr64,struct__GUID_const*___ptr64,unsigned_int,struct__EVENT_DATA_DESCRIPTOR*___ptr64),_GUID_const*___ptr64,_GUID_const*___ptr64>
+    ::
+    Write<_tlgWrapSz<unsigned_short>,_tlgWrapSz<unsigned_short>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>_>
+              (param_1,&DAT_18003c1f7,p_Var3,p_Var4,(_tlgWrapSz<unsigned_short> *)&local_460,
+               (_tlgWrapSz<unsigned_short> *)&local_450,(_tlgWrapperByVal<4> *)&local_464,
+               (_tlgWrapperByVal<4> *)&local_468);
+  }
+  VmsIfIoFinalize(0,iVar2);
+  return;
+}
+
+
+
+////////// DECOMP VmsIfSwitchCreate @ 180024010 //////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+ulong VmsIfSwitchCreate(_GUID *param_1,_GUID *param_2,_GUID *param_3,_GUID *param_4,
+                       undefined4 param_5,undefined4 param_6,_GUID *param_7,undefined4 param_8,
+                       ulonglong param_9)
+
+{
+  char cVar1;
+  long lVar2;
+  ulong uVar3;
+  _GUID *_Dst;
+  _GUID *p_Var4;
+  undefined4 uVar5;
+  undefined1 auStackY_4d8 [32];
+  char *local_488;
+  _GUID *local_480;
+  _GUID *local_478;
+  _GUID *local_470;
+  _GUID local_468;
+  _GUID local_458 [16];
+  _GUID local_358 [32];
+  undefined4 local_158;
+  undefined4 local_154;
+  _GUID local_150 [16];
+  undefined4 local_50;
+  undefined4 local_4c;
+  undefined4 local_48;
+  undefined4 local_44;
+  ulonglong local_38;
+  
+                    /* 0x24010  125  VmsIfSwitchCreate */
+  uVar5 = SUB84(param_4,0);
+  local_38 = __security_cookie ^ (ulonglong)auStackY_4d8;
+  p_Var4 = (_GUID *)0x418;
+  _Dst = local_458;
+  memset(_Dst,0,0x418);
+  if (4 < DAT_180043b68) {
+    local_480 = (_GUID *)param_9;
+    local_488 = "VmsIfSwitchCreate call started";
+    local_478 = param_3;
+    local_470 = param_2;
+    _tlgWriteTemplate<long___cdecl(_tlgProvider_t_const*___ptr64,void_const*___ptr64,_GUID_const*___ptr64,_GUID_const*___ptr64,unsigned_int,_EVENT_DATA_DESCRIPTOR*___ptr64),&long___cdecl__tlgWriteTransfer_EventWriteTransfer(struct__tlgProvider_t_const*___ptr64,void_const*___ptr64,struct__GUID_const*___ptr64,struct__GUID_const*___ptr64,unsigned_int,struct__EVENT_DATA_DESCRIPTOR*___ptr64),_GUID_const*___ptr64,_GUID_const*___ptr64>
+    ::
+    Write<_tlgWrapSz<unsigned_short>,_tlgWrapSz<unsigned_short>,_tlgWrapperByVal<8>,_tlgWrapSz<char>_>
+              ((_tlgProvider_t *)_Dst,&DAT_18003ca58,p_Var4,param_4,
+               (_tlgWrapSz<unsigned_short> *)&local_470,(_tlgWrapSz<unsigned_short> *)&local_478,
+               (_tlgWrapperByVal<8> *)&local_480,(_tlgWrapSz<char> *)&local_488);
+  }
+  if ((param_2 != (_GUID *)0x0) && (param_7 != (_GUID *)0x0)) {
+    _Dst = local_458;
+    local_154 = param_5;
+    local_50 = (undefined4)((param_9 & 0xff) >> 7);
+    local_48 = (undefined4)param_9;
+    local_4c = param_6;
+    local_44 = param_8;
+    p_Var4 = param_2;
+    local_158 = uVar5;
+    lVar2 = StringCchCopyW((ushort *)_Dst,0x80,(ushort *)param_2);
+    if (-1 < lVar2) {
+      _Dst = local_150;
+      lVar2 = StringCchCopyW((ushort *)_Dst,0x80,(ushort *)param_7);
+      p_Var4 = param_7;
+      if (-1 < lVar2) {
+        if (param_3 != (_GUID *)0x0) {
+          _Dst = local_358;
+          p_Var4 = param_3;
+          lVar2 = StringCchCopyW((ushort *)_Dst,0x100,(ushort *)param_3);
+          if (lVar2 < 0) goto LAB_180024190;
+        }
+        local_468.Data4[0] = '\0';
+        local_468.Data4[1] = '\0';
+        local_468.Data4[2] = '\0';
+        local_468.Data4[3] = '\0';
+        p_Var4 = &local_468;
+        local_468.Data1 = 1;
+        local_468.Data2 = 0x418;
+        local_468.Data3 = 0;
+        uVar3 = VmsIfSwitchCreateLiteEx
+                          ((_VMSIF_HANDLE *)param_1,(_VMS_SWITCH_CREATE_INFO_IN *)local_458,
+                           (_VMSIF_IOCTL_INFO *)p_Var4);
+        if (uVar3 == 0) {
+          param_1 = param_2;
+          VmsIfNotifySwitchCreated((ushort *)param_2,(ushort *)param_3);
+        }
+        goto LAB_180024195;
+      }
+    }
+  }
+LAB_180024190:
+  param_1 = _Dst;
+  uVar3 = 0x57;
+LAB_180024195:
+  if (5 < DAT_180043b68) {
+    cVar1 = _tlgKeywordOn(param_1,0x400000000000);
+    if (cVar1 != '\0') {
+      local_488 = (char *)CONCAT44(local_488._4_4_,uVar3);
+      local_470 = (_GUID *)0x180031238;
+      local_468.Data1 = 0x800;
+      local_468.Data2 = 0;
+      local_468.Data3 = 0;
+      local_480 = param_2;
+      local_478 = param_3;
+      _tlgWriteTemplate<long___cdecl(_tlgProvider_t_const*___ptr64,void_const*___ptr64,_GUID_const*___ptr64,_GUID_const*___ptr64,unsigned_int,_EVENT_DATA_DESCRIPTOR*___ptr64),&long___cdecl__tlgWriteTransfer_EventWriteTransfer(struct__tlgProvider_t_const*___ptr64,void_const*___ptr64,struct__GUID_const*___ptr64,struct__GUID_const*___ptr64,unsigned_int,struct__EVENT_DATA_DESCRIPTOR*___ptr64),_GUID_const*___ptr64,_GUID_const*___ptr64>
+      ::
+      Write<_tlgWrapperByVal<8>,_tlgWrapSz<unsigned_short>,_tlgWrapSz<unsigned_short>,_tlgWrapperByVal<4>,_tlgWrapSz<char>_>
+                ((_tlgProvider_t *)param_1,&DAT_18003c953,p_Var4,param_4,
+                 (_tlgWrapperByVal<8> *)&local_468,(_tlgWrapSz<unsigned_short> *)&local_480,
+                 (_tlgWrapSz<unsigned_short> *)&local_478,(_tlgWrapperByVal<4> *)&local_488,
+                 (_tlgWrapSz<char> *)&local_470);
+    }
+  }
+  return uVar3;
+}
+
+

@@ -1,0 +1,187 @@
+INFO  Using log config file: jar:file:/D:/Tools/AI/Msrc/lab/tools/re-suite/ghidra-home/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (755 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (1979 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\vmdynmem.dll\work
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\vmdynmem.dll\ghidra-proj\HVEntry (HeadlessAnalyzer)  
+INFO  Opening project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\vmdynmem.dll\ghidra-proj\HVEntry (HeadlessProject)  
+INFO  REPORT: Processing project file: /vmdynmem.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: CombinedDump.java 'D:/Tools/AI/Msrc/hyper-v/06-target-binaries-26100.34029/vmdynmem.dll/work'  (HeadlessAnalyzer)  
+INFO  SCRIPT: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\vmdynmem.dll\work\CombinedDump.java (HeadlessAnalyzer)  
+INFO  CombinedDump.java> === VTABLE DynMemDevice_IVMBusPipeIOCallbacks @ 18003a990 ===
+  [0] 18003a990 -> OnClientConnected @ 18001b9c0
+  [1] 18003a998 -> OnClientDisconnected @ 18001ba40
+  [2] 18003a9a0 -> SendNextMessage @ 180024100
+  [3] 18003a9a8 -> OnMessageReceived @ 18001bd80
+  [4] 18003a9b0 -> OnMessageSent @ 18001be50
+  [5] 18003a9b8 -> OnError @ 18001ba70
+  [6] 18003a9c0 -> 180043908 (not a function)
+  [7] 18003a9c8 -> QueryInterface @ 180020280
+ (GhidraScript)  
+INFO  CombinedDump.java> === VTABLE VMBusPipeIO_IVMBusTransportClient @ 18003ac80 ===
+  [0] 18003ac80 -> OnCompletion @ 180031c10
+  [1] 18003ac88 -> 180044d08 (not a function)
+  [2] 18003ac90 -> `vector_deleting_destructor'`vtordisp{4294967292,40}' @ 180030b90
+  [3] 18003ac98 -> PrepareSelf`vtordisp{4294967292,0}' @ 180032560
+  [4] 18003aca0 -> UnprepareSelf`vtordisp{4294967292,0}' @ 1800335b0
+  [5] 18003aca8 -> QuiesceSelf @ 1800215a0
+  [6] 18003acb0 -> ReleaseInstance @ 18000d400
+  [7] 18003acb8 -> ReleaseInstance @ 18000d400
+  [8] 18003acc0 -> 180044b48 (not a function)
+  [9] 18003acc8 -> `vector_deleting_destructor' @ 180014680
+  [10] 18003acd0 -> PrepareSelf @ 18001fc80
+  [11] 18003acd8 -> UnprepareSelf @ 1800260e0
+ (GhidraScript)  
+INFO  CombinedDump.java> === VTABLE IDynMemDevice_area @ 18003a8c0 ===
+  [0] 18003a8c0 -> ReturnPages @ 180023910
+  [1] 18003a8c8 -> PassComplete @ 18001ce10
+  [2] 18003a8d0 -> StatusReportReceived @ 1800256a0
+  [3] 18003a8d8 -> SendProtocolMessage @ 1800241d0
+  [4] 18003a8e0 -> LogProtocolVersionMismatch @ 18001acc0
+  [5] 18003a8e8 -> ProtocolIsReady @ 1800201e0
+  [6] 18003a8f0 -> SetCapabilities @ 1800247d0
+  [7] 18003a8f8 -> SuppressPressureReportsOnGuest @ 1800259c0
+  [8] 18003a900 -> DeviceVersionSupportsNonBalancedPressureReports @ 1800162f0
+  [9] 18003a908 -> DeviceVersionSupportsNonBalancedPressureReports @ 1800162f0
+  [10] 18003a910 -> DeviceVersionMaxSupportedProtocolVersion @ 1800162d0
+  [11] 18003a918 -> GetMemoryOperationAlignmentPageCount @ 1800182b0
+  [12] 18003a920 -> 1800438e0 (not a function)
+  [13] 18003a928 -> CreateFastDispatchContext @ 1800159d0
+  [14] 18003a930 -> DeleteFastDispatchContext @ 180016250
+  [15] 18003a938 -> FastDispatch @ 180016eb0
+  [16] 18003a940 -> Dispatch @ 180016310
+  [17] 18003a948 -> SetMaximumThreadCount @ 180024a90
+ (GhidraScript)  
+INFO  CombinedDump.java> === VTABLE IMemoryOperations @ 18003a488 ===
+  [0] 18003a488 -> QueryInterface`adjustor{320}' @ 180020330
+  [1] 18003a490 -> AddRef`adjustor{320}' @ 180014b60
+  [2] 18003a498 -> Release`adjustor{320}' @ 180021fd0
+  [3] 18003a4a0 -> IncreaseMemory @ 180019290
+  [4] 18003a4a8 -> DecreaseMemory @ 180015d20
+  [5] 18003a4b0 -> OnServiceReset @ 18001beb0
+  [6] 18003a4b8 -> OnMemoryParametersUpdated @ 18001bd60
+  [7] 18003a4c0 -> 180043ad0 (not a function)
+  [8] 18003a4c8 -> `vector_deleting_destructor'`vtordisp{4294967292,0}' @ 1800145e0
+  [9] 18003a4d0 -> ReleaseInstance @ 18000d400
+  [10] 18003a4d8 -> UnprepareSelf`vtordisp{4294967292,0}' @ 180026130
+ (GhidraScript)  
+INFO  CombinedDump.java> === VTABLE VirtualDevice_vt @ 18003a628 ===
+  [0] 18003a628 -> QueryInterface @ 180020300
+  [1] 18003a630 -> AddRef @ 180014b20
+  [2] 18003a638 -> Release @ 180021f80
+  [3] 18003a640 -> GetDependencies @ 180017da0
+  [4] 18003a648 -> Initialize @ 180019a90
+  [5] 18003a650 -> Teardown @ 180025a40
+  [6] 18003a658 -> StartReservingResources @ 180025630
+  [7] 18003a660 -> FinishReservingResources @ 180017220
+  [8] 18003a668 -> FreeReservedResources @ 180017340
+  [9] 18003a670 -> SaveReservedResources @ 1800240b0
+  [10] 18003a678 -> PowerOnCold @ 18001f380
+  [11] 18003a680 -> PowerOnRestore @ 18001fb70
+  [12] 18003a688 -> PowerOff @ 18001f2a0
+  [13] 18003a690 -> Save @ 180023b00
+  [14] 18003a698 -> Resume @ 180023810
+  [15] 18003a6a0 -> Pause @ 18001d3b0
+  [16] 18003a6a8 -> EnableOptimizations @ 180016aa0
+  [17] 18003a6b0 -> StartDisableOptimizations @ 180025590
+ (GhidraScript)  
+INFO  CombinedDump.java> === VTABLE VmDispatcher_vt @ 18003a870 ===
+  [0] 18003a870 -> _o__purecall @ 1800038c0
+  [1] 18003a878 -> _o__purecall @ 1800038c0
+  [2] 18003a880 -> _o__purecall @ 1800038c0
+  [3] 18003a888 -> _o__purecall @ 1800038c0
+  [4] 18003a890 -> _o__purecall @ 1800038c0
+  [5] 18003a898 -> _o__purecall @ 1800038c0
+ (GhidraScript)  
+INFO  CombinedDump.java> === VTABLE ClassFactory_IClassFactory @ 18003aa38 ===
+  [0] 18003aa38 -> QueryInterface @ 180029b60
+  [1] 18003aa40 -> AddRef @ 1800296a0
+  [2] 18003aa48 -> Release @ 180029c00
+  [3] 18003aa50 -> CreateInstance @ 1800296d0
+  [4] 18003aa58 -> LockServer @ 180029980
+  [5] 18003aa60 -> 180044478 (not a function)
+ (GhidraScript)  
+INFO  CombinedDump.java> === VTABLE IModifiableResourceDevice @ 18003a5b8 ===
+  [0] 18003a5b8 -> QueryInterface`adjustor{344}' @ 180020370
+  [1] 18003a5c0 -> AddRef`adjustor{344}' @ 180014ba0
+  [2] 18003a5c8 -> Release`adjustor{344}' @ 180022010
+  [3] 18003a5d0 -> AddResource @ 180014be0
+  [4] 18003a5d8 -> RemoveResource @ 180022180
+  [5] 18003a5e0 -> ModifyResource @ 18001adf0
+  [6] 18003a5e8 -> 1800421c8 (not a function)
+ (GhidraScript)  
+INFO  CombinedDump.java> GUID DYNMEM_DEVICE_ID @ 180040358 = {E3C82929-EDB4-475E-85A4-29AAA2A30C2D} (GhidraScript)  
+INFO  CombinedDump.java> GUID DAT_after_DYNMEM_DEVICE_ID @ 180040360 = {AA29A485-A3A2-2D0C-6F6E-65636F72655C} (GhidraScript)  
+INFO  CombinedDump.java> GUID GUID_20beef08 @ 180040120 = {20BEEF08-C3AB-44D8-92C3-03EC0CF398DC} (GhidraScript)  
+INFO  CombinedDump.java> GUID GUID_a5008a47 @ 180040130 = {A5008A47-067A-4B5C-9BAF-14BF60599BE7} (GhidraScript)  
+INFO  CombinedDump.java> GUID GUID_758f8814 @ 18003ffa0 = {758F8814-50A5-44FE-8266-C908CDE5E74D} (GhidraScript)  
+INFO  CombinedDump.java> GUID GUID_35edffbf @ 18003fb48 = {35EDFFBF-52D9-4144-83D5-0043FA2D74DA} (GhidraScript)  
+INFO  CombinedDump.java> GUID GUID_0693ed7d @ 18003fbc8 = {0693ED7D-8A8A-4D87-A468-1103B8C63D9C} (GhidraScript)  
+INFO  CombinedDump.java> GUID GUID_7f2d6c5b @ 18003d5a0 = {7F2D6C5B-34C5-4ECA-A216-859249AFF423} (GhidraScript)  
+INFO  CombinedDump.java> GUID GUID_0c27cfdd @ 18003fe10 = {0C27CFDD-1613-4A0C-BD12-E8D369669152} (GhidraScript)  
+INFO  CombinedDump.java> GUID GUID_2e223c59 @ 18003fc38 = {2E223C59-62C4-4D03-93E4-05674B3B94EB} (GhidraScript)  
+INFO  CombinedDump.java> GUID GUID_7279fc81 @ 18003fcd8 = {7279FC81-709D-4095-B63D-69FE4B0D9030} (GhidraScript)  
+INFO  CombinedDump.java> dec2 cb_OnClientConnected ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 cb_OnClientDisconnected ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 cb_OnError ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 cb_OnMessageSent ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 ProcessCompletionList ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 CompletionDispatcher ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 Initialize ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 PowerOnHandler ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 Dev_Restore ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 PH_Restore ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 PH_Save ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 EvtReceivedVersionRequest ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 EvtReceivedBalloonResponse ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 EvtReceivedStatusReport ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 DispatchTask ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 Dispatch ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 Resume ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 Pause ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 exp_DllGetClassObject ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 exp_DllRegisterServer ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 exp_DllUnregisterServer ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 exp_DllCanUnloadNow ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 entry_DllMain ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 tls_callback_0 ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 cb4_0_OnClientConnected ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 cb4_1_OnClientDisconnected ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 cb4_2_SendNextMessage ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 cb4_3_OnMessageReceived ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 cb4_4_OnMessageSent ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 cb4_5_OnError ok (GhidraScript)  
+INFO  CombinedDump.java> dec2 tc_0_OnCompletion ok (GhidraScript)  
+INFO  CombinedDump.java> [DONE] CombinedDump (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /vmdynmem.dll (HeadlessAnalyzer)  

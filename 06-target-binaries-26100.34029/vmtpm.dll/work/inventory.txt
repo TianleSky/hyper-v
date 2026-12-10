@@ -1,0 +1,1355 @@
+=== PROGRAM: vmtpm.dll  imageBase=180000000 ===
+
+--- EXPORTS ---
+[EXPORT] 180001840  tls_callback_0
+[EXPORT] 18000c520  DllCanUnloadNow
+[EXPORT] 18000c550  DllGetClassObject
+[EXPORT] 18000c580  DllRegisterServer
+[EXPORT] 18000c590  DllUnregisterServer
+[EXPORT] 1800017f0  entry
+
+[STAT] totalFunctions=697 named=697 unnamedFUN_=0 thunks=39
+
+--- NAMED FUNCTIONS ---
+180001010  _tlgEnableCallback
+180001090  tls_TraceContext''
+1800010f0  `dynamic_initializer_for_'g_featureStateManager''
+180001190  `dynamic_initializer_for_'g_header_init_InitializeResultExceptions''
+1800011d0  `dynamic_initializer_for_'g_header_init_InitializeResultHeader''
+180001210  `dynamic_initializer_for_'g_header_init_InitializeStagingHeaderInternalApi''
+180001250  `dynamic_initializer_for_'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''
+1800012c0  `dynamic_initializer_for_'g_processLocalData''
+1800012e0  `dynamic_atexit_destructor_for_'g_threadFailureCallbacks''
+180001300  gm_SingletonLock''
+180001330  `dynamic_initializer_for_'g_Module''
+180001350  `dynamic_initializer_for_'g_VmTpmVmlEtwTrace''
+180001440  initialize_legacy_wide_specifiers
+180001464  __local_stdio_printf_options
+180001474  __local_stdio_scanf_options
+180001490  initialize_msvcrt_compatibility
+1800014c0  dllmain_crt_dispatch
+180001518  dllmain_crt_process_attach
+180001630  dllmain_crt_process_detach
+1800016b8  dllmain_dispatch
+1800017f0  entry
+180001840  tls_callback_0
+1800018c0  __security_check_cookie
+1800018e4  __scrt_acquire_startup_lock
+180001924  __scrt_dllmain_after_initialize_c
+180001960  __scrt_dllmain_before_initialize_c
+18000197c  __scrt_dllmain_crt_thread_attach
+1800019ac  __scrt_dllmain_crt_thread_detach
+1800019c8  __scrt_dllmain_exception_filter
+180001a30  __scrt_dllmain_uninitialize_c
+180001a68  __scrt_dllmain_uninitialize_critical
+180001a84  __scrt_initialize_crt
+180001ac4  __scrt_initialize_onexit_tables
+180001b58  __scrt_is_nonwritable_in_current_image
+180001bf8  __scrt_release_startup_lock
+180001c24  __scrt_uninitialize_crt
+180001c54  _onexit
+180001c94  atexit
+180001cb4  operator_delete[]
+180001cc0  `vector_deleting_destructor'
+180001cec  operator_new
+180001d30  operator_new
+180001d54  `eh_vector_destructor_iterator'
+180001dc4  __ArrayUnwind
+180001e2c  operator_new[]
+180001e38  `eh_vector_constructor_iterator'
+180001eac  __security_init_cookie
+180001f64  __scrt_initialize_type_info
+180001f78  __scrt_uninitialize_type_info
+180001f8c  __scrt_initialize_default_local_stdio_options
+180001fb0  __scrt_get_dyn_tls_init_callback
+180001fc0  __crt_debugger_hook
+180001fd0  __scrt_fastfail
+180002138  _RTC_Initialize
+18000217c  _RTC_Terminate
+1800021c8  __raise_securityfailure
+180002210  __report_gsfailure
+1800022e8  capture_previous_context
+180002374  __isa_available_init
+180002528  _get_startup_argv_mode
+180002534  __scrt_is_ucrt_dll_in_use
+180002548  operator_delete
+180002554  __scrt_throw_std_bad_alloc
+180002580  _guard_check_icall
+18000258c  __castguard_check_failure_fastfail
+1800025b6  _initterm  [thunk]
+1800025c2  _initterm_e  [thunk]
+1800025ce  __CxxFrameHandler4  [thunk]
+1800025da  __C_specific_handler  [thunk]
+1800025f2  __std_exception_copy  [thunk]
+1800025fe  _o___std_exception_destroy  [thunk]
+18000260a  _o___std_type_info_destroy_list  [thunk]
+180002616  _o___stdio_common_vsnwprintf_s  [thunk]
+180002622  __stdio_common_vswprintf  [thunk]
+18000262e  __stdio_common_vswprintf_s  [thunk]
+18000263a  _callnewh  [thunk]
+180002646  _cexit  [thunk]
+180002652  _configure_narrow_argv  [thunk]
+18000265e  _crt_atexit  [thunk]
+18000266a  _execute_onexit_table  [thunk]
+180002676  _o__initialize_narrow_environment  [thunk]
+180002682  _initialize_onexit_table  [thunk]
+18000268e  _invalid_parameter_noinfo  [thunk]
+1800026a0  _o__purecall  [thunk]
+1800026ac  _o__register_onexit_function  [thunk]
+1800026b8  _o__seh_filter_dll  [thunk]
+1800026c4  free  [thunk]
+1800026d0  _o_malloc  [thunk]
+1800026dc  terminate  [thunk]
+1800026f4  __current_exception  [thunk]
+180002700  __current_exception_context  [thunk]
+18000270c  memset  [thunk]
+180002718  _CxxThrowException  [thunk]
+180002724  _vsnwprintf_s
+180002794  _vsnwprintf
+1800027fc  vswprintf_s
+180002860  NdrServerCallAll  [thunk]
+180002870  NdrServerCall2  [thunk]
+180002876  __tailMerge_ext_ms_win_hyperv_hgs_l1_1_0_dll
+1800028f5  DelayLoad_HgsIssueCertificate
+180002908  __scrt_stub_for_acrt_thread_attach
+180002914  _is_c_termination_complete
+180002920  <lambda_invoker_cdecl>
+180002950  <lambda_invoker_cdecl>
+180002980  <lambda_invoker_cdecl>
+180002a00  <lambda_invoker_cdecl>
+180002a94  ReportFailure_Base<1,0>
+180002aa0  ReportFailure_Base<2,0>
+180002ae8  ReportFailure_Base<3,0>
+180002b20  ReportFailure_GetLastError<3>
+180002ba4  ReportFailure_GetLastErrorHr<1>
+180002c6c  ReportFailure_Hr<1>
+180002cc4  ReportFailure_Hr<2>
+180002d28  ReportFailure_Hr<3>
+180002d8c  ReportFailure_NoReturn<3>
+180003020  ReportFailure_Return<1>
+1800032e0  ReportFailure_Return<2>
+1800033fc  WriteResultString<unsigned_short_const*___ptr64>
+180003484  swprintf_s<10>
+1800034d0  verify_hresult<long>
+1800034dc  ResultException
+180003530  ResultException
+180003644  UsageIndexes
+180003704  exception
+180003740  ~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder*___ptr64>
+1800037bc  ~ThreadLocalStorage<wil::details_abi::ThreadLocalData>
+180003840  ~function<bool___cdecl(void*___ptr64,unsigned___int64,void*___ptr64,unsigned___int64,unsigned_int)>
+180003868  ~FeatureStateData
+1800038e4  ~FeatureStateManager
+180003ac4  ~RawUsageIndex
+180003b08  ~ResultException
+180003b90  ~SemaphoreValue
+180003bf8  ~StoredFailureInfo
+180003c68  ~ThreadLocalData
+180003d1c  ~UsageIndexes
+180003dd0  operator()
+180003e40  `scalar_deleting_destructor'
+180003e80  `scalar_deleting_destructor'
+180003ec0  `scalar_deleting_destructor'
+180003f00  `scalar_deleting_destructor'
+180003f4c  Acquire
+18000434c  Acquire
+180004760  CreateFromPointer
+180004930  DebugBreak
+180004944  EnsureStateData
+180004a24  EnsureTimerUnderLock
+180004af0  _FailFast_Unexpected
+180004b14  FindInsertionPointOrIncrement
+180004da0  FormatNtStatusMsg
+180004e20  FromResult
+180004e50  GetContextAndNotifyFailure
+180004fc0  GetCurrentModuleName
+180005004  GetFailureLogString
+1800052cc  GetLastErrorFail
+180005338  GetLastErrorFailHr
+180005394  GetThreadContext
+18000548c  GetThreadLocalDataCache
+180005558  GetValueFromSemaphore
+1800056f4  HrToNtStatus
+1800058c4  K32GetModuleInformation
+180005a08  LogFailure
+180005d20  LogStringPrintf
+180005dbc  LowerBound
+180005ec0  MicrosoftInternalNotifyFailure
+180005ffc  NtStatusToHr
+180006058  OnSignaled
+18000616c  ProcessHeapAlloc
+18000622c  ProcessShutdown
+1800062d4  QueueBackgroundSRUMUsageReporting
+180006420  Read
+180006568  RecognizeCaughtExceptionFromCallback
+1800065b4  Record
+1800066c4  RecordException
+1800066f0  RecordFailFast
+180006704  RecordFeatureUsage
+180006840  RecordLog
+180006860  RecordReturn
+180006880  RecordUsage
+1800068d4  RecordUsage
+18000692c  RecordUsage
+1800069f0  RecordUsage
+180006b6c  RecordUsageInternal
+180006f84  RecordWnfUsageIndex
+18000733c  Release
+1800074d8  Release
+180007690  ResultFromCaughtExceptionInternal
+180007790  Rethrow
+1800077a4  Return_GetLastError
+1800077c4  Return_Hr
+1800077f0  RtlDllShutdownInProgress
+180007870  RtlNtStatusToDosErrorNoTeb
+1800078f0  Set
+180007b04  SetBuffer
+180007c38  SetFailureInfo
+180008168  SetLastError
+18000825c  StringCchCatW
+180008304  StringCchPrintfW
+180008394  SubscribeToEnabledStateChanges
+18000848c  SubscribeToUsageFlush
+1800085a0  SubscribeUnderLock
+180008638  Swap
+18000871c  ThrowResultException
+180008740  ThrowResultExceptionInternal
+18000876c  TryGetValueInternal
+180008a44  UnregisterWilFeatureConfigurationChange
+180008ab8  Unsubscribe
+180008b44  VmlDebugSetDefaultTraceFilter
+180008e60  VmlpTraceWilFailure
+180008f00  WilApiImpl_RecordFeatureUsage
+180009050  WilApiImpl_SubscribeFeatureStateChangeNotification
+180009090  WilApiImpl_UnsubscribeFeatureStateChangeNotification
+1800090f0  WilDynamicLoadRaiseFailFastException
+18000915c  WilFailFast
+18000920c  WilRaiseFailFastException
+180009238  Write
+180009344  _FailFastImmediate_Unexpected
+180009354  _FailFast_GetLastError
+180009370  __clone
+180009394  create
+180009490  ReleaseInstance
+18000949c  push_back
+180009540  reserve
+180009630  reset
+1800096c8  reset
+180009750  what
+180009860  what
+18000987c  wil_details_WriteSRUMWnfUsageBuffer
+180009a70  VmlDebugTrace
+180009b44  VmlDebugTraceWithError
+180009d3c  VmlIsDebugTraceEnabled
+180009db4  VmlpDebugTraceCaptureStackTrace
+180009e0c  memcpy_s
+180009ea8  wil_details_NtQueryWnfStateData
+180009f50  wil_details_NtUpdateWnfStateData
+18000a00c  RpcVTpmExecuteCommand
+18000a06c  RpcVTpmInitialize
+18000a0c0  ReportFailure_Base<0,0>
+18000a0ec  ReportFailure_CaughtException<1>
+18000a234  ReportFailure_GetLastError<0>
+18000a2b0  ReportFailure_Hr<0>
+18000a30c  ReportFailure_NoReturn<0>
+18000a5d0  ReportFailure_Win32<0>
+18000a63c  _Allocate_for_capacity<0>
+18000a6bc  _Erase_tree<std::allocator<std::_Tree_node<std::pair<void*___ptr64_const,Vml::VmpModuleInfo>,void*___ptr64>_>_>
+18000a720  _Reallocate_grow_by<<lambda_b70241e9b5ebaad244db3e52d52cab17>,unsigned___int64,unsigned_short>
+18000a85c  insert<std::pair<void*___ptr64,Vml::VmpModuleInfo>,0>
+18000a990  basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+18000aa58  bad_alloc
+18000aa9c  bad_array_new_length
+18000aae0  bad_array_new_length
+18000ab08  ~VmComPtr<IVmErrInfo>
+18000ab2c  ~_Tree_temp_node_alloc<std::allocator<std::_Tree_node<std::pair<void*___ptr64_const,Vml::VmpModuleInfo>,void*___ptr64>_>_>
+18000ab50  ~_Tree<std::_Tmap_traits<void*___ptr64,Vml::VmpModuleInfo,std::less<void*___ptr64>,std::allocator<std::pair<void*___ptr64_const,Vml::VmpModuleInfo>_>,0>_>
+18000abc0  ~basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+18000ac30  ~pair<void*___ptr64,Vml::VmpModuleInfo>
+18000ac40  ~VmRegistryKey
+18000ac70  ~VmpModuleInfo
+18000ac7c  ~bad_array_new_length
+18000ac98  ~init_once_completer
+18000acb4  AttachToProcess
+18000ae90  CacheModulePath
+18000afa4  Create
+18000b038  DllGetClassObject
+18000b144  DllMain
+18000b1a8  DllRegisterServer
+18000b344  DllUnregisterServer
+18000b384  Finalize
+18000b478  GetCurrentModuleName
+18000b494  GetModuleInfoFromPc
+18000b790  Initalize
+18000b820  RaiseExceptionAndTerminate
+18000b8b8  Return_CaughtException
+18000b8d8  Throw_GetLastError
+18000b900  VmlEtwTraceFilterCallback
+18000b990  VmlIsEtwTraceEnabled
+18000ba74  VmlpEtwInitializeModuleDescriptors
+18000bbe0  VmlpEtwUnifiedTraceOutput
+18000bf9c  WaitUntilAllocatedObjectCountIsZero
+18000c1a8  _Insert_node
+18000c3d8  _Throw_GetLastError
+18000c400  _Throw_Hr
+18000c420  _Throw_Win32
+18000c440  __scrt_throw_std_bad_array_new_length
+18000c468  _Throw_tree_length_error
+18000c480  _Xlen_string
+18000c498  resize
+18000c520  DllCanUnloadNow
+18000c550  DllGetClassObject
+18000c564  DllMain
+18000c580  DllRegisterServer  [thunk]
+18000c590  DllUnregisterServer  [thunk]
+18000c59c  RtlpImageNtHeader
+18000c600  ~ComPtr<IUnknown>
+18000c62c  DefineNvIndex
+18000c864  Tpm2Clear
+18000c9f4  Tpm2ClearControl
+18000cb8c  Tpm2GetPcrSha384Enabled
+18000cd74  Tpm2HierarchyControl
+18000cf14  Tpm2LogResponse
+18000cf88  Tpm2ResetDevice
+18000d104  Tpm2SetPcrBanks
+18000d3bc  TrustletExecuteCommand
+18000d490  UndefineNvIndex
+18000d700  WriteNvIndex
+18000db18  ReportFailure_CaughtException<2>
+18000dc74  VmCreateDataDescriptors<unsigned_short_const*___ptr64,_GUID_const&___ptr64,unsigned_short_const*___ptr64,0,1,2>
+18000ddc0  ComPtr<IUnknown>
+18000ddd0  basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+18000deb4  VTpmDevice
+18000e1b0  VmSharableObject
+18000e254  ~Mixin<VirtualDeviceBaseLegacy>
+18000e2c0  ~VmComObjectBase<VTpmDevice,Vml::VmComMultiInstanceObject<VTpmDevice>,0>
+18000e320  ~unique_ptr<unsigned_char_[0],std::default_delete<unsigned_char_[0]>_>
+18000e340  ~vector<unsigned_char,std::allocator<unsigned_char>_>
+18000e3a8  ~VTpmDevice
+18000e50c  ~VirtualDeviceBase
+18000e53c  ~VmAutoLock
+18000e56c  ~VmBstr
+18000e590  ~VmCriticalSection
+18000e5a4  ~VmSharableObject
+18000e6b4  operator=
+18000e760  `vector_deleting_destructor'`adjustor{24}'
+18000e770  `vector_deleting_destructor'`adjustor{712}'
+18000e790  `vector_deleting_destructor'
+18000e7e0  `scalar_deleting_destructor'
+18000e840  AddRef
+18000e880  AddRef`adjustor{256}'
+18000e8a0  AddRef`adjustor{264}'
+18000e8c0  AddRef`adjustor{248}'
+18000e8d4  AddWeakUserInternal
+18000ea10  CancelTpmCommand
+18000eb10  CleanupDeviceState
+18000ec48  ConnectTrustlet
+18000f05c  DecrementContainedObjectCount
+18000f150  DecrementUserCount
+18000f268  DecrementWeakUserCount
+18000f3c4  DefineNvRamForEkCert
+18000f4d0  EnableOptimizations
+18000f538  ExecutePendingPPI
+18000f604  ExecuteTpmCommandFromGuest
+18000f730  Resume
+18000f7a0  FinishReservingResources
+18000f810  FreeReservedResources
+18000f880  GetDependencies
+18000f95c  GuidToString
+18000fe68  IncrementWeakUserCount
+18000ff94  Initialize
+180010160  Initialize
+180010628  Initialize
+18001090c  Initialize
+180010964  InitializeDeviceStateCold
+180010b88  InitializeDeviceStateRestore
+180010ff0  InnerAddRef
+180011020  InnerQueryInterface
+180011110  InnerRelease
+18001114c  IsSupportedPPIOperation
+1800111ac  LogEkPubHash
+180011408  Log_CaughtException
+180011428  Log_Hr
+180011468  NotifyUnprepared
+180011510  NotifyUnregistered`adjustor{8}'
+180011520  OnAddRefBounce
+180011560  OnFirstContainedObjectAdded
+180011618  OnLastUserRemoved
+180011720  OnReleaseUnderflow
+180011760  Pause
+180011800  PersistState
+180011880  PostReset
+180011960  PowerOff
+180011a60  PowerOn
+180011c20  PowerOnCold
+180011d10  PowerOnRestore
+180011de4  ProcessPPIOperations
+180011e40  QueryInterface
+180011e70  QueryInterface`adjustor{256}'
+180011e90  QueryInterface`adjustor{264}'
+180011eb0  QueryInterface`adjustor{248}'
+180011ed0  QuiesceSelf
+180011f40  Release
+180011f90  Release`adjustor{256}'
+180011fb0  Release`adjustor{264}'
+180011fd0  Release`adjustor{248}'
+180011fe4  RenewEkCert
+1800124e0  Reset
+180012570  Save
+180012904  Save
+180012950  SaveCompatibilityInfo
+180012b30  SaveReservedResources
+180012b74  SetVirtualMachineId
+180012bac  Sha256Hash
+180012d00  StartDisableOptimizations
+180012d68  StartIo
+180013010  StartReservingResources
+180013078  Teardown
+1800130f0  Teardown
+180013344  ToStringInternal
+1800133c8  VerifyVdevVersion
+1800134e8  VmEventReportCommon
+1800135f0  _AddRef
+180013690  s_ExecuteTpmCommand
+1800137a0  MIDL_user_allocate  [thunk]
+1800137c0  MIDL_user_free
+1800137f0  RpcPersistVTpmDataCallback
+180013810  MapSharedMemory
+180013a60  NotifyIoPortRead
+180013ba0  NotifyIoPortWrite
+180013cc0  NotifyMmioRead
+180013db0  NotifyMmioWrite
+180013f50  NotifyUnregistered
+180013f5c  UnmapSharedMemory
+180014078  ~VmComClassObject<VTpmDevice>
+180014110  `vector_deleting_destructor'`vtordisp{4294967292,32}'
+180014130  `vector_deleting_destructor'
+180014180  `vector_deleting_destructor'
+1800141c0  AddRef
+1800141e4  AddUserInternal
+180014370  CreateInstance
+180014500  CreateUnknown
+1800145fc  IncrementUserCount
+180014780  InnerQueryInterface
+180014800  LockServer
+180014870  LockServerForClassObject
+180014888  OnFirstUserAdded
+180014910  OpenSharedInternal
+180014a60  QueryInterface
+180014a70  QuiesceSelf`vtordisp{4294967292,8}'
+180014a88  QuiesceSelf
+180014b00  Release
+180014b40  ResultFromCaughtException
+180014bb0  UnprepareSelf`vtordisp{4294967292,8}'
+180014bc8  UnprepareSelf
+180014bd4  UnprepareSelf
+180014c30  _FailFast_Hr
+180014c60  _RegisterClass
+180015170  _UnregisterClass
+180015690  TpmApiAllocImpl
+1800156d0  TpmApiCallvTpm
+1800156e0  TpmApiFreeImpl
+1800156f8  bad_alloc
+180015720  length_error
+180015764  length_error
+1800157c0  logic_error
+180015804  _Xlength_error
+180015830  ReportFailure_CustomExceptionHelper<VmHostGuardianService::HgsException>
+180015ac8  ReportFailure_CustomExceptionMsg<VmHostGuardianService::HgsException>
+180015b34  assign<unsigned_char*___ptr64,0>
+180015bc0  HgsException
+180015c10  HgsException
+180015d2c  ~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<unsigned_char*___ptr64,void*___ptr64_(__cdecl*)(void*___ptr64),&void*___ptr64___cdecl_LocalFree(void*___ptr64),wistd::integral_constant<unsigned___int64,0>,unsigned_char*___ptr64,unsigned_char*___ptr64,0,std::nullptr_t>_>_>
+180015d50  ~HgsException
+180015d80  `vector_deleting_destructor'
+180015dcc  PrintLoggingMessage
+180015e70  SetFailureInfo
+180015e88  _Clear_and_reserve_geometric
+180015f88  _Xlength
+180015fa0  get
+180015fac  TPMW8_NV_ReadPublic
+180016024  ~TPMW8_NV_ReadPublic
+180016090  `vector_deleting_destructor'
+1800160d0  Clear
+180016150  Deserialize
+180016290  Serialize
+1800162c0  Validate
+180016328  TPMW8_NV_UndefineSpace
+1800163e0  ~TPMW8_NV_UndefineSpace
+180016470  `vector_deleting_destructor'
+1800164b0  Clear
+180016580  Deserialize
+1800165b0  Serialize
+180016610  Validate
+18001667c  ~TPMW82B_BUFFER
+1800166f0  ~TPMW8S_NV_PUBLIC
+180016740  ~TPMW8T_SYM_DEF
+180016770  `vector_deleting_destructor'
+180016800  `scalar_deleting_destructor'
+180016840  `vector_deleting_destructor'
+180016878  Allocate
+1800168fc  Append
+1800169b0  Clear
+180016a10  Clear
+180016a60  Clear
+180016aa8  CopyFrom
+180016b00  Deserialize
+180016bc0  Deserialize
+180016c30  Deserialize
+180016ce0  Resize
+180016d90  Serialize
+180016de0  Serialize
+180016e50  Serialize
+180016ec0  Validate
+180016ef0  Validate
+180016f00  Validate
+180016f9c  TPMW8_AUTH_PROVIDER
+18001711c  TPMW8_COMMAND
+180017198  TPMW8_SESSION
+1800175b4  ~TPMW8_AUTH_PROVIDER
+180017608  ~TPMW8_COMMAND
+1800176d8  ~TPMW8_SESSION
+180017790  `vector_deleting_destructor'
+1800177d0  `scalar_deleting_destructor'
+180017810  `scalar_deleting_destructor'
+180017848  AddHandle
+180017990  AddSession
+180017b4c  AddSessions
+180017c10  Authenticate
+180017f0c  CalcParamEncryptionKey
+18001809c  CalcSessionKey
+180018230  Clear
+180018314  Clear
+180018398  Create
+1800186f8  DecryptFirstRspParameter
+180018aa0  Deserialize
+180018b28  EncryptFirstParameter
+180018e34  Execute
+180019070  Finalize
+1800192c0  Get
+180019354  GetParameterSize
+1800193f4  InitNonceCaller
+18001951c  KDFa
+18001993c  Refresh
+1800199f4  Release
+180019ae0  Serialize
+180019b38  Set
+180019c38  SymSign
+180019f90  Validate
+180019fd0  Validate
+18001a47c  TPMW8_NV_DefineSpace
+18001a5c0  ~TPMW8_NV_DefineSpace
+18001a640  `vector_deleting_destructor'
+18001a680  Clear
+18001a740  Serialize
+18001a7f0  Validate
+18001a85c  ~TPMW8_NV_Write
+18001a920  `vector_deleting_destructor'
+18001a960  Clear
+18001aa60  Serialize
+18001aae0  Validate
+18001ab70  `scalar_deleting_destructor'
+18001abb4  AddData
+18001ac10  AddData
+18001ac6c  AddData
+18001acc8  AddData
+18001ad3c  AddDataToBuffer
+18001adfc  AddDataToBuffer
+18001aec4  AddDataToBuffer
+18001af88  AddDataToBuffer
+18001b090  Clear
+18001b110  Get
+18001b194  Get
+18001b20c  GetData
+18001b27c  GetData
+18001b314  GetData
+18001b398  GetData
+18001b43c  GetDataBuffer
+18001b490  GetDigest
+18001b538  GetHashBuffer
+18001b590  Set
+18001b604  Set
+18001b684  SetStore
+18001b6f0  UpdateStore
+18001b740  PlatformHash
+18001b7b8  TPMW8_StartAuthSession
+18001b8fc  ~TPMW8_StartAuthSession
+18001b990  `vector_deleting_destructor'
+18001b9d0  Clear
+18001ba30  Deserialize
+18001ba80  Serialize
+18001bb30  Validate
+18001bb98  TPMW8_FlushContext
+18001bbe0  `vector_deleting_destructor'
+18001bc30  Clear
+18001bc80  Deserialize
+18001bc90  Serialize
+18001bcd0  Validate
+18001bd38  PrepareAesCfb
+18001bea0  TpmApiPlatformAesCfbDecrypt
+18001c060  TpmApiPlatformAesCfbEncrypt
+18001c220  TpmApiPlatformGetRandom
+18001c260  TpmApiPlatformHash
+18001c4a0  TpmApiPlatformW8TbsSubmit
+18001c4d8  TpmApiCallbackFree
+18001c518  TpmApiCallbackTpmCall
+18001c790  TpmApiGetRandom
+18001c86c  TpmApipSelfTest
+18001c970  TpmApiCleanupCmdBuf
+18001c9cc  TpmApiCreateCmdBuf
+18001cad4  CmdBufAddUint16
+18001cb34  CmdBufAddUint32
+18001cbbc  CmdBufCheckResponse
+18001cc4c  CmdBufFinishCommand
+18001cca4  CmdBufFinishResult
+18001cccc  CmdBufGetUint16
+18001cd40  CmdBufGetUint32
+18001cdd0  CmdBufStartCommand
+18001ce30  CmdBufStartResult
+18001ce70  __delayLoadHelper2
+18001ceb4  __GSHandlerCheck
+18001ced8  __GSHandlerCheckCommon
+18001cf3c  __GSHandlerCheck_EH4
+18001cfc4  __GSHandlerCheck_SEH
+18001d060  __chkstk
+18001d0b4  memcmp  [thunk]
+18001d0c0  memcpy  [thunk]
+18001d0cc  memmove  [thunk]
+18001d100  _guard_dispatch_icall  [thunk]
+18001d120  _guard_dispatch_icall
+18001d140  _guard_xfg_dispatch_icall_nop  [thunk]
+18001d14c  fin$0
+18001d169  fin$0
+18001d182  fin$1
+18001d19c  filt$0
+18001d1d8  __scrt_is_nonwritable_in_current_image$filt$0
+18001d1f6  catch$0
+18001d217  fin$0
+18001d249  filt$0
+18001d2ae  fin$0
+18001d2e0  dtor$0
+18001d2f2  catch$0
+18001d357  catch$1
+18001d37b  dtor$0
+18001d38d  dtor$4
+18001d39f  catch$0
+18001d408  catch$1
+18001d47b  catch$2
+18001d4d3  catch$3
+18001d53c  catch$4
+18001d5af  catch$5
+18001d622  catch$6
+18001d646  VmlDebugTraceWithError$filt$0
+18001d66c  dtor$2
+18001d67e  catch$0
+18001d6a6  dtor$0
+18001d6b8  dtor$0
+18001d6ca  catch$1
+18001d706  dtor$0
+18001d718  dtor$1
+18001d72a  catch$2
+18001d766  catch$0
+18001d7a2  dtor$0
+18001d7b4  dtor$1
+18001d7c6  dtor$2
+18001d7d8  dtor$0
+18001d7fc  dtor$0
+18001d80e  dtor$1
+18001d820  dtor$2
+18001d844  dtor$0
+18001d856  dtor$1
+18001d868  dtor$0
+18001d87a  dtor$1
+18001d88c  dtor$0
+18001d8c9  dtor$1
+18001d8db  dtor$13
+18001d8ed  dtor$14
+18001d906  catch$0
+18001d940  dtor$0
+18001d952  dtor$0
+18001d964  dtor$3
+18001d991  dtor$7
+18001d9be  catch$11
+18001d9fd  catch$0
+18001da39  dtor$0
+18001da4b  catch$1
+18001da8f  dtor$0
+18001daa1  dtor$1
+18001dab3  dtor$2
+18001dac5  dtor$3
+18001dad7  dtor$4
+18001dae9  catch$18
+18001db2b  dtor$0
+18001db3d  dtor$0
+18001db4f  dtor$0
+18001db61  dtor$0
+18001db85  catch$1
+18001dbc1  catch$0
+18001dbfd  catch$0
+18001dc38  catch$0
+18001dcb2  dtor$0
+18001dcc4  dtor$1
+18001dcd6  dtor$3
+18001dce8  dtor$4
+18001dcfa  dtor$5
+18001dd0c  dtor$6
+18001dd1e  dtor$7
+18001dd30  dtor$8
+18001dd42  catch$9
+18001dd82  catch$5
+18001ddbc  dtor$0
+18001ddce  dtor$0
+18001dde0  dtor$0
+18001ddf2  filt$0
+18001de30  `dynamic_atexit_destructor_for_'g_featureStateManager''
+18001de90  `dynamic_atexit_destructor_for_'g_processLocalData''
+18001dec0  `dynamic_atexit_destructor_for_'g_threadFailureCallbacks''
+18001dee0  gm_SingletonLock''
+18001df00  `dynamic_atexit_destructor_for_'g_Module''
+18001df20  `dynamic_atexit_destructor_for_'g_VmTpmVmlEtwTrace''
+18001e010  _guard_dispatch_icall$thunk$10345483385596137414  [thunk]
+
+--- VTABLE SYMBOLS ---
+[VTABLE] 18001f008  vftable_meta_ptr
+[VTABLE] 18001f010  ??_7type_info@@6B@
+[VTABLE] 18001f010  vftable
+[VTABLE] 18001f028  vftable_meta_ptr
+[VTABLE] 18001f030  ??_7exception@std@@6B@
+[VTABLE] 18001f030  vftable
+[VTABLE] 18001f040  vftable_meta_ptr
+[VTABLE] 18001f048  ??_7bad_alloc@std@@6B@
+[VTABLE] 18001f048  vftable
+[VTABLE] 18001f058  vftable_meta_ptr
+[VTABLE] 18001f060  ??_7bad_array_new_length@std@@6B@
+[VTABLE] 18001f060  vftable
+[VTABLE] 18001f070  vftable_meta_ptr
+[VTABLE] 18001f078  ??_7?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@6B@
+[VTABLE] 18001f078  vftable
+[VTABLE] 18001f090  vftable[3]
+[VTABLE] 18001f098  vftable[4]
+[VTABLE] 18001f0a0  vftable_meta_ptr
+[VTABLE] 18001f0a8  ??_7?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@6B@
+[VTABLE] 18001f0a8  vftable
+[VTABLE] 18001f0d0  vftable_meta_ptr
+[VTABLE] 18001f0d8  ??_7ResultException@wil@@6B@
+[VTABLE] 18001f0d8  vftable
+[VTABLE] 18001f1a8  vftable_meta_ptr
+[VTABLE] 18001f1b0  ??_7VTpmDevice@@6BVmSharableObject@Vml@@@
+[VTABLE] 18001f1b0  vftable{for_Vml::VmSharableObject}
+[VTABLE] 18001f1e0  vftable_meta_ptr
+[VTABLE] 18001f1e8  ??_7VTpmDevice@@6BVmComObject@Vml@@@
+[VTABLE] 18001f1e8  vftable{for_Vml::VmComObject}
+[VTABLE] 18001f220  vftable_meta_ptr
+[VTABLE] 18001f228  ??_7VmAutoLock@Vml@@6B@
+[VTABLE] 18001f228  vftable
+[VTABLE] 18001f230  vftable_meta_ptr
+[VTABLE] 18001f238  ??_7?$VmComClassObject@VVTpmDevice@@@Vml@@6B?$VmSingletonObject@V?$VmComClassObject@VVTpmDevice@@@Vml@@V12@@1@@
+[VTABLE] 18001f238  vftable{for_Vml::VmSingletonObject<Vml::VmComClassObject<VTpmDevice>,Vml::VmComClassObject<class_VTpmDevice>_>}
+[VTABLE] 18001f268  vftable_meta_ptr
+[VTABLE] 18001f270  ??_7?$VmComClassObject@VVTpmDevice@@@Vml@@6BVmComObject@1@@
+[VTABLE] 18001f270  vftable{for_Vml::VmComObject}
+[VTABLE] 18001f2a0  vftable_meta_ptr
+[VTABLE] 18001f2a8  ??_7VmTpmModule@@6B@
+[VTABLE] 18001f2a8  vftable
+[VTABLE] 18001f2d0  vftable[5]
+[VTABLE] 18001f2d8  vftable[6]
+[VTABLE] 18001f2e0  vftable_meta_ptr
+[VTABLE] 18001f2e8  ??_7length_error@std@@6B@
+[VTABLE] 18001f2e8  vftable
+[VTABLE] 18001f2f8  vftable_meta_ptr
+[VTABLE] 18001f300  ??_7logic_error@std@@6B@
+[VTABLE] 18001f300  vftable
+[VTABLE] 18001f310  vftable_meta_ptr
+[VTABLE] 18001f318  ??_7HgsException@VmHostGuardianService@@6B@
+[VTABLE] 18001f318  vftable
+[VTABLE] 18001f328  ??_7TPMW8_NV_ReadPublic@tpm12class@@6B@
+[VTABLE] 18001f328  `vftable'
+[VTABLE] 18001f358  ??_7TPMW8_NV_UndefineSpace@tpm12class@@6B@
+[VTABLE] 18001f358  `vftable'
+[VTABLE] 18001f388  ??_7TPMW8S_NV_PUBLIC@tpm12class@@6B@
+[VTABLE] 18001f388  `vftable'
+[VTABLE] 18001f3b0  ??_7TPMW8T_SYM_DEF@tpm12class@@6B@
+[VTABLE] 18001f3b0  `vftable'
+[VTABLE] 18001f3d8  ??_7TPMW82B_BUFFER@tpm12class@@6B@
+[VTABLE] 18001f3d8  `vftable'
+[VTABLE] 18001f400  ??_7TPMW8_COMMAND@tpm12class@@6B@
+[VTABLE] 18001f400  `vftable'
+[VTABLE] 18001f430  ??_7TPMW8_SESSION@tpm12class@@6B@
+[VTABLE] 18001f430  `vftable'
+[VTABLE] 18001f440  ??_7TPMW8_AUTH_PROVIDER@tpm12class@@6B@
+[VTABLE] 18001f440  `vftable'
+[VTABLE] 18001f448  ??_7TPMW8_NV_DefineSpace@tpm12class@@6B@
+[VTABLE] 18001f448  `vftable'
+[VTABLE] 18001f478  ??_7TPMW8_NV_Write@tpm12class@@6B@
+[VTABLE] 18001f478  `vftable'
+[VTABLE] 18001f4a8  ??_7TpmDataObject@tpm12class@@6B@
+[VTABLE] 18001f4a8  `vftable'
+[VTABLE] 18001f4d0  ??_7TPMW8_StartAuthSession@tpm12class@@6B@
+[VTABLE] 18001f4d0  `vftable'
+[VTABLE] 18001f500  ??_7TPMW8_FlushContext@tpm12class@@6B@
+[VTABLE] 18001f500  `vftable'
+[VTABLE] 180025600  vftable_meta_ptr
+[VTABLE] 180025608  ??_7?$VmComClassObject@VVTpmDevice@@@Vml@@6B@
+[VTABLE] 180025608  vftable
+[VTABLE] 180025630  vftable_meta_ptr
+[VTABLE] 180025638  ??_7VTpmDevice@@6B?$VirtualDevice@U?$ServiceDependencies@UISecurityManager@@UIVmAmd64EmulationServices@@UIVmGuestMemoryAccess@@@@@@@
+[VTABLE] 180025638  vftable{for_VirtualDevice<ServiceDependencies<ISecurityManager,IVmAmd64EmulationServices,IVmGuestMemoryAccess>_>}
+[VTABLE] 1800256e8  vftable_meta_ptr
+[VTABLE] 1800256f0  ??_7VTpmDevice@@6BIVndMmioHandler@@@
+[VTABLE] 1800256f0  vftable{for_IVndMmioHandler}
+[VTABLE] 180025720  vftable_meta_ptr
+[VTABLE] 180025728  ??_7VTpmDevice@@6BIVndIoPortHandler@@@
+[VTABLE] 180025728  vftable{for_IVndIoPortHandler}
+[VTABLE] 180025758  vftable_meta_ptr
+[VTABLE] 180025760  ??_7VTpmDevice@@6BIOnlineCompatibilityInfo@@@
+[VTABLE] 180025760  vftable{for_IOnlineCompatibilityInfo}
+
+--- RTTI TYPE DESCRIPTORS ---
+[RTTI] 180020400  __imp__o___std_type_info_destroy_list  0002af04
+[RTTI] 18002c1d0  RTTI_Type_Descriptor  null
+[RTTI] 18002c1f8  RTTI_Type_Descriptor  null
+[RTTI] 18002c228  RTTI_Type_Descriptor  null
+[RTTI] 18002c250  RTTI_Type_Descriptor  null
+[RTTI] 18002c280  RTTI_Type_Descriptor  null
+[RTTI] 18002c2e0  RTTI_Type_Descriptor  null
+[RTTI] 18002c308  RTTI_Type_Descriptor  null
+[RTTI] 18002c330  RTTI_Type_Descriptor  null
+[RTTI] 18002c370  RTTI_Type_Descriptor  null
+[RTTI] 18002c390  RTTI_Type_Descriptor  null
+[RTTI] 18002c3e0  RTTI_Type_Descriptor  null
+[RTTI] 18002c450  RTTI_Type_Descriptor  null
+[RTTI] 18002c500  RTTI_Type_Descriptor  null
+[RTTI] 18002c5a0  RTTI_Type_Descriptor  null
+[RTTI] 18002c630  RTTI_Type_Descriptor  null
+[RTTI] 18002c6a0  RTTI_Type_Descriptor  null
+[RTTI] 18002c6e0  RTTI_Type_Descriptor  null
+[RTTI] 18002c728  RTTI_Type_Descriptor  null
+[RTTI] 18002c758  RTTI_Type_Descriptor  null
+[RTTI] 18002c780  RTTI_Type_Descriptor  null
+[RTTI] 18002c7b0  RTTI_Type_Descriptor  null
+[RTTI] 18002c7d8  RTTI_Type_Descriptor  null
+[RTTI] 18002c800  RTTI_Type_Descriptor  null
+[RTTI] 18002c840  RTTI_Type_Descriptor  null
+[RTTI] 18002c870  RTTI_Type_Descriptor  null
+[RTTI] 18002c898  RTTI_Type_Descriptor  null
+[RTTI] 18002c8c0  RTTI_Type_Descriptor  null
+[RTTI] 18002c8e8  RTTI_Type_Descriptor  null
+[RTTI] 18002c910  RTTI_Type_Descriptor  null
+[RTTI] 18002c930  RTTI_Type_Descriptor  null
+[RTTI] 18002c960  RTTI_Type_Descriptor  null
+[RTTI] 18002c9c0  RTTI_Type_Descriptor  null
+[RTTI] 18002c9f8  RTTI_Type_Descriptor  null
+[RTTI] 18002ca30  RTTI_Type_Descriptor  null
+[RTTI] 18002ca60  RTTI_Type_Descriptor  null
+[RTTI] 18002cb00  RTTI_Type_Descriptor  null
+[RTTI] 18002cb40  RTTI_Type_Descriptor  null
+[RTTI] 18002cba0  RTTI_Type_Descriptor  null
+[RTTI] 18002cc00  RTTI_Type_Descriptor  null
+[RTTI] 18002cc40  RTTI_Type_Descriptor  null
+[RTTI] 18002cc68  RTTI_Type_Descriptor  null
+[RTTI] 180034f80  __type_info_root_node  null
+
+--- STRINGS ---
+[STR] 180020b90  ext-ms-win-hyperv-hgs-l1-1-0.dll
+[STR] 180020bb8  Unknown exception
+[STR] 180020bd0  Exception
+[STR] 180020be0  ReturnNt
+[STR] 180020bf0  ReturnHr
+[STR] 180020bfc  LogNt
+[STR] 180020c04  LogHr
+[STR] 180020c10  FailFast
+[STR] 180020c20  %hs(%u)\%hs!%p: 
+[STR] 180020c48  %hs!%p: 
+[STR] 180020c60  (caller: %p) 
+[STR] 180020c80  %hs(%d) tid(%x) %08X %ws
+[STR] 180020cc8  Msg:[%ws] 
+[STR] 180020ce0  CallContext:[%hs] 
+[STR] 180020d08  [%hs(%hs)]\n
+[STR] 180020d20  [%hs]\n
+[STR] 180020d38  ntdll.dll
+[STR] 180020d50  RtlDisownModuleHeapAllocation
+[STR] 180020d70  kernelbase.dll
+[STR] 180020d90  RaiseFailFastException
+[STR] 180020da8  WIL Exception
+[STR] 180020dc0  std::exception: %hs
+[STR] 180020de8  onecore\internal\sdk\inc\wil\opensource\wil\resource.h
+[STR] 180020e30  WilError_03
+[STR] 180020e40  RtlNtStatusToDosErrorNoTeb
+[STR] 180020e60  RtlDllShutdownInProgress
+[STR] 180020e80  WilFailureNotifyWatchers
+[STR] 180020ea0  TraceFlags
+[STR] 180020eb8  StopLevel
+[STR] 180020ed0  DebugBreakEnabled
+[STR] 180020ef8  TraceLevel
+[STR] 180020f10  TraceLevelsEnabled
+[STR] 180020f38  Trace%i
+[STR] 180020f48  unknown error
+[STR] 180020f68  [%hs()@%d] %ls: %ls (0x%08x)\n
+[STR] 180020fa8  RtlRegisterFeatureConfigurationChangeNotification
+[STR] 180020fe0  RtlUnregisterFeatureConfigurationChangeNotification
+[STR] 180021018  RtlNotifyFeatureUsage
+[STR] 180021030  NtQueryWnfStateData
+[STR] 180021048  NtUpdateWnfStateData
+[STR] 180021060  onecore\internal\sdk\inc\wil/Staging.h
+[STR] 180021088  WilStaging_02
+[STR] 180021098  LeakWaitSeconds
+[STR] 1800210b8  Local\SM0:%lu:%lu:%hs
+[STR] 180021138  ClientAssertMask
+[STR] 180021170  SOFTWARE\Microsoft\Windows NT\CurrentVersion\Virtualization\VML
+[STR] 1800211f0  SOFTWARE\Microsoft\Windows NT\CurrentVersion\Virtualization
+[STR] 180021988  InprocHandler32
+[STR] 1800219a8  InprocServer32
+[STR] 1800219d8  ThreadingModel
+[STR] 1800219f8  Vml::VmSharableObject::WaitUntilAllocatedObjectCountIsZero
+[STR] 180021a40  %hs is taking a long time - giving up on module: %ws\n
+[STR] 180021ab0  Detected a leaked instance - this leak should be fixed ASAP - terminating process rather than waiting forever or risking crash during module cleanup due to invalid state.\n
+[STR] 180021c10  map/set too long
+[STR] 180021c28  string too long
+[STR] 180021c38  bad array new length
+[STR] 180021c50  onecore\vm\common\vml\VmRegistry.h
+[STR] 180021c78  onecore\internal\sdk\inc\wil\opensource/wil/win32_helpers.h
+[STR] 180021cb8  onecore\vm\common\vml\VmModuleUtils.h
+[STR] 180021ce0  onecore\vm\common/vml/VmCom.h
+[STR] 180021d00  RpcVTpmShutdown in Tpm2ResetDevice FAILED (0x%x)
+[STR] 180021d70  RpcVTpmInitialize in Tpm2ResetDevice failed (0x%x).
+[STR] 180021de0  RpcVTpmExecuteCommand failed (0x%x).
+[STR] 180021e30  TPM2_CC_GetCapability replySize (%d), HeaderSize (%d).
+[STR] 180021ea0  TPM2_CC_PCR_Allocate replySize (%d), HeaderSize (%d).
+[STR] 180021f10  Tpm2ResetDevice failed (0x%x).
+[STR] 180021f50  TPM2_CC_PCR_Allocate failed (0x%x).
+[STR] 180021f98  Tpm2Clear failed (0x%x).
+[STR] 180021fd0  Tpm2ClearControl failed (0x%x).
+[STR] 180022010  Tpm2HierarchyControl failed (0x%x).
+[STR] 180022060  Command/Response: Command = 0x%x, Session Tag = 0x%x, Size = 0x%x, Response Code = 0x%x.\n
+[STR] 180022120  NV index handle not found (0x%x).
+[STR] 180022170  nv_ReadPublic.Execute failed (0x%x).
+[STR] 1800221c0  nv_UndefineSpace.Execute failed (0x%x).
+[STR] 180022210  nv_DefineSpace.Execute failed (0x%x)
+[STR] 180022260  nv_ReadPublic.Execute failed (0x%x)
+[STR] 1800222b0  Size of Defined NV space is too small. Existing size:(0x%04x). Size to be written:(0x%04x)
+[STR] 180022368  nv_Write.Execute failed (0x%x)
+[STR] 1800223a8  Microsoft Virtual TPM Device
+[STR] 1800223f0  %hs(%u) : assertion failed : %hs\n
+[STR] 180022438  onecore\vm\dv\inc\VirtualDevice.h
+[STR] 180022460  VTpmDevice::Initialize
+[STR] 180022490  onecore\vm\dv\tpm\vdev\dll\vtpmdevice.cpp
+[STR] 1800224c0  VTpmDevice configure repository vDev version check failed.
+[STR] 180022540  VTpmDevice runtime repository vDev version check failed.
+[STR] 1800225c0  VTpmDevice vDev version check (%d) (%d).
+[STR] 180022618  ConnectTrustlet failed (0x%x).
+[STR] 180022660  VTpmDevice::Initialize failed (0x%x).
+[STR] 1800226b0  VTpmDevice::Teardown
+[STR] 1800226e0  VTpmDevice::Teardown failed to close secure context handle (0x%x).
+[STR] 180022770  VTpmDevice::Teardown failed to free the VTpm binding (0x%x).
+[STR] 1800227f0  GetEgress FAILED (0x%x)
+[STR] 180022820  Open LM repository failed (0x%x).
+[STR] 180022870  Write version LM repository failed (0x%x).
+[STR] 1800228d0  Write KP LM repository failed (0x%x).
+[STR] 180022920  VTpmDevice::PowerOnCold
+[STR] 180022950  VTpmDevice::PowerOnCold failed (0x%x).
+[STR] 1800229a0  VTpmDevice::PowerOnRestore
+[STR] 1800229e0  VTpmDevice::PowerOnRestore failed (0x%x).
+[STR] 180022a38  VTpmDevice::Reset
+[STR] 180022a60  VTpmDevice::PostReset
+[STR] 180022a90  VTpmDevice::PostReset failed (0x%x).
+[STR] 180022ae0  VTpmDevice::PowerOn
+[STR] 180022b08  VTpmDevice::PowerOff
+[STR] 180022b38  VTpmDevice::Save
+[STR] 180022b60  RpcVTpmGetRuntimeSize failed (0x%x).
+[STR] 180022bb0  RpcVTpmGetRuntimeState failed (0x%x).
+[STR] 180022c00  VTpmDevice::Save failed (0x%x).
+[STR] 180022c40  SHA256
+[STR] 180022c50  HashDigestLength
+[STR] 180022c78  VTpmDevice::Pause
+[STR] 180022ca0  VTpmDevice::InitializeDeviceStateCold
+[STR] 180022cf0  RpcVTpmInitialize failed (0x%x).
+[STR] 180022d40  DefineNvRamForEkCert failed (0x%x).
+[STR] 180022d88  StartIo failed (0x%x).
+[STR] 180022dc0  VTpmDevice::InitializeDeviceStateCold failed (0x%x).
+[STR] 180022e30  VTpmDevice::LogEkPubHash m_UserData is null.
+[STR] 180022e90  VTpmDevice::LogEkPubHash calls CryptEncodeObject first failed with error code(0x%x).
+[STR] 180022f40  VTpmDevice::LogEkPubHash failed to allocate memory.
+[STR] 180022fb0  VTpmDevice::LogEkPubHash calls CryptEncodeObject second failed with error code(0x%x).
+[STR] 180023060  VTpmDevice::LogEkPubHash calls Sha256Hash failed with error code(0x%x).
+[STR] 1800230f0  Starting VM {%ws} with vTPM public key %ws hash %ws.
+[STR] 180023170  VTpmDevice::ByteArrayToString calls StringCchPrintf failed with error code(0x%x).
+[STR] 180023220  VTpmDevice::InitializeDeviceStateRestore
+[STR] 180023280  Engine runtime hash size not expected (0x%x).
+[STR] 1800232e0  Engine runtime state corrupted.
+[STR] 180023320  VTpmDevice::InitializeDeviceStateRestore failed (0x%x).
+[STR] 180023390  RpcVTpmShutdown FAILED (0x%x)
+[STR] 1800233d0  VTpmDevice::CancelTpmCommand Cancel Flag : %d -> %d
+[STR] 180023440  RpcVTpmSetCancelFlag FAILED (0x%x)
+[STR] 180023488  VTpmDevice::TerminateService
+[STR] 1800234c8  Start == 1
+[STR] 1800234e0  WaitForMultipleObjects FAILED (0x%x)
+[STR] 180023530  VTpmDevice::ExecutePendingPPI failed (0x%x).
+[STR] 180023590  %016llX
+[STR] 1800235a0  ncalrpc
+[STR] 1800235b0  RpcStringBindingCompose FAILED (0x%x)
+[STR] 180023600  RpcBindingFromStringBinding FAILED (0x%x)
+[STR] 180023660  RpcEpResolveBinding FAILED (0x%x)
+[STR] 1800236b0  RpcBindingSetOption FAILED (0x%x)
+[STR] 180023700  RpcBindingSetAuthInfoEx FAILED (0x%x)
+[STR] 180023750  VTpmDevice GetSecurityCookie FAILED (0x%x)
+[STR] 1800237b0  RpcVmspOpenSecureHandle FAILED (0x%x)
+[STR] 180023800  RpcVTpmSetTargetVersion FAILED (0x%x)
+[STR] 180023850  WriteNvIndex[EKCert 0x%x] failed (0x%x).
+[STR] 1800238b0  WriteNvIndex[CA Cert] size (0x%x) failed (0x%x).
+[STR] 180023920  Timer or worker thread exists, not expected (0x%x).
+[STR] 180023990  RpcVTpmCreateReport failed (0x%x).
+[STR] 1800239e0  UndefineNvIndex[EkCert] failed (0x%x)
+[STR] 180023a30  UndefineNvIndex[CaCert] failed (0x%x)
+[STR] 180023a80  DefineNvIndex[EkCert 0x%x] failed (0x%x)
+[STR] 180023ae0  DefineNvIndex[CaCert 0x%x] failed (0x%x)
+[STR] 180023b38  onecore\vm\dv\inc\VirtualDeviceServices.h
+[STR] 180023b70  A derivative of VmModuleBase has not been constructed!\n   This usually occurs because a portion of the VML has been\n   used in a component that is not built from one of the VML\n   module classes.\n
+[STR] 180023d00  onecore\vm\common\vml\VmModules.h
+[STR] 180023d58  20beef08-c3ab-44d8-92c3-03ec0cf398dc
+[STR] 180023d70  dcf3c21f-a132-4220-a215-483ecb01c00a
+[STR] 180023d80  52604d3a-b620-4cb7-ab32-9950e6f4a809
+[STR] 180023d90  0693ed7d-8a8a-4d87-a468-1103b8c63d9c
+[STR] 180023da0  IUnknown 00000000-0000-0000-c000-000000000046
+[STR] 180023db0  lifecycleState
+[STR] 180023dc0  Reference count on COM object underflowed!\n
+[STR] 180023e18  onecore\vm\common\vml\VmSharableObject.h
+[STR] 180023e50  Reference count on COM object bounced!\n
+[STR] 180023ea8  0c27cfdd-1613-4a0c-bd12-e8d369669152
+[STR] 180023eb8  758f8814-50a5-44fe-8266-c908cde5e74d
+[STR] 180023ec8  vtpm_device_saved_state
+[STR] 180023ef8  vtpm_engine_runtime_state_hash
+[STR] 180023f38  vtpm_engine_runtime_state
+[STR] 180023f70  vtpm_protection_descriptor
+[STR] 180023fb0  %hs(%u) : unexpected integer value : %hs == %d\n
+[STR] 180024010  onecore\vm\dv\tpm\vdev\dll\vtpmemulator.cpp
+[STR] 180024040  VTpmDevice::NotifyIoPortRead failed.
+[STR] 180024090  VTpmDevice::NotifyIoPortWrite failed.
+[STR] 1800240f0  VTpmDevice::MapSharedMemory failed (0x%x).
+[STR] 180024148  VTpmVdev.1
+[STR] 180024160  VTpmVdev
+[STR] 180024178  SOFTWARE\Classes
+[STR] 1800241a0  CLSID
+[STR] 1800241b0  ProgID
+[STR] 1800241c0  VersionIndependentProgID
+[STR] 1800241f8  CurVer
+[STR] 180024208  LocalServer32
+[STR] 180024230  Vml::VmSingletonObject<class Vml::VmComClassObject<class VTpmDevice>,class Vml::VmComClassObject<class VTpmDevice> >::OpenSharedInternal
+[STR] 1800242c0  %hs failed!\n
+[STR] 1800242e8  Caught exception
+[STR] 180024310  IClassFactory 00000001-0000-0000-c000-000000000046
+[STR] 180024330  bad allocation
+[STR] 180024350  onecore\vm\common\hgs\lib\hostguardianserviceextensionwrapper.cpp
+[STR] 180024398  vector too long
+[STR] 1800243b8  SHA384
+[STR] 1800243c8  SHA512
+[STR] 1800253e0  Microsoft Primitive Provider
+[STR] 180025420  ObjectLength
+[STR] 180025448  ChainingModeCFB
+[STR] 180025468  ChainingMode
+[STR] 180025488  MessageBlockLength
+[STR] 180027358  .gehcont
+[STR] 18002738c  .rdata
+[STR] 18002739c  .rdata$CastGuardVftablesA
+[STR] 1800273c0  .rdata$CastGuardVftablesB
+[STR] 1800273e4  .rdata$CastGuardVftablesC
+[STR] 18002741c  .rdata$voltmd
+[STR] 180027558  .edata
+[STR] 1800275f8  .data
+[STR] 180027618  .pdata
+[STR] 18002a580  vmtpm.dll
+[STR] 18002a58a  DllCanUnloadNow
+[STR] 18002a59a  DllGetClassObject
+[STR] 18002a5ac  DllRegisterServer
+[STR] 18002a5be  DllUnregisterServer
+[STR] 18002ae52  _initterm
+[STR] 18002ae5e  _initterm_e
+[STR] 18002ae6a  api-ms-win-crt-runtime-l1-1-0.dll
+[STR] 18002ae8e  __CxxFrameHandler4
+[STR] 18002aea4  __C_specific_handler
+[STR] 18002aebc  __std_terminate
+[STR] 18002aece  _o___std_exception_copy
+[STR] 18002aee8  _o___std_exception_destroy
+[STR] 18002af06  _o___std_type_info_destroy_list
+[STR] 18002af28  _o___stdio_common_vsnwprintf_s
+[STR] 18002af4a  _o___stdio_common_vswprintf
+[STR] 18002af68  _o___stdio_common_vswprintf_s
+[STR] 18002af88  _o__callnewh
+[STR] 18002af98  _o__cexit
+[STR] 18002afa4  _o__configure_narrow_argv
+[STR] 18002afc0  _o__crt_atexit
+[STR] 18002afd2  _o__errno
+[STR] 18002afde  _o__execute_onexit_table
+[STR] 18002affa  _o__initialize_narrow_environment
+[STR] 18002b01e  _o__initialize_onexit_table
+[STR] 18002b03c  _o__invalid_parameter_noinfo
+[STR] 18002b05c  _o__invalid_parameter_noinfo_noreturn
+[STR] 18002b084  _o__purecall
+[STR] 18002b094  _o__register_onexit_function
+[STR] 18002b0b4  _o__resetstkoflw
+[STR] 18002b0c8  _o__seh_filter_dll
+[STR] 18002b0de  _o_free
+[STR] 18002b0e8  _o_malloc
+[STR] 18002b0f4  _o_terminate
+[STR] 18002b104  _o_wcscpy_s
+[STR] 18002b112  __CxxFrameHandler3
+[STR] 18002b128  __current_exception
+[STR] 18002b13e  __current_exception_context
+[STR] 18002b15c  memset
+[STR] 18002b166  _CxxThrowException
+[STR] 18002b17a  api-ms-win-crt-private-l1-1-0.dll
+[STR] 18002b19c  api-ms-win-crt-string-l1-1-0.dll
+[STR] 18002b1c0  GetModuleFileNameA
+[STR] 18002b1d6  CreateSemaphoreExW
+[STR] 18002b1ec  HeapFree
+[STR] 18002b1f8  SetLastError
+[STR] 18002b208  EnterCriticalSection
+[STR] 18002b220  ReleaseSemaphore
+[STR] 18002b234  GetModuleHandleExW
+[STR] 18002b24a  RegGetValueW
+[STR] 18002b25a  RegOpenKeyExW
+[STR] 18002b26a  LeaveCriticalSection
+[STR] 18002b282  InitializeCriticalSectionEx
+[STR] 18002b2a0  WaitForThreadpoolTimerCallbacks
+[STR] 18002b2c2  WaitForSingleObject
+[STR] 18002b2d8  GetCurrentThreadId
+[STR] 18002b2ee  ReleaseMutex
+[STR] 18002b2fe  RtlCaptureStackBackTrace
+[STR] 18002b31a  FormatMessageW
+[STR] 18002b32c  GetLastError
+[STR] 18002b33c  ReleaseSRWLockExclusive
+[STR] 18002b356  OutputDebugStringW
+[STR] 18002b36c  CloseThreadpoolTimer
+[STR] 18002b384  AcquireSRWLockExclusive
+[STR] 18002b39e  WaitForSingleObjectEx
+[STR] 18002b3b6  OpenSemaphoreW
+[STR] 18002b3c8  CloseHandle
+[STR] 18002b3d6  SetThreadpoolTimer
+[STR] 18002b3ec  ReleaseSRWLockShared
+[STR] 18002b404  CreateThreadpoolTimer
+[STR] 18002b41c  HeapAlloc
+[STR] 18002b428  GetProcAddress
+[STR] 18002b43a  CreateMutexExW
+[STR] 18002b44c  AcquireSRWLockShared
+[STR] 18002b464  DeleteCriticalSection
+[STR] 18002b47c  GetCurrentProcessId
+[STR] 18002b492  GetProcessHeap
+[STR] 18002b4a4  GetModuleHandleW
+[STR] 18002b4b8  WideCharToMultiByte
+[STR] 18002b4ce  RegCloseKey
+[STR] 18002b4dc  DebugBreak
+[STR] 18002b4ea  IsDebuggerPresent
+[STR] 18002b4fe  NdrClientCall3
+[STR] 18002b510  NdrServerCallAll
+[STR] 18002b524  NdrServerCall2
+[STR] 18002b536  GetModuleFileNameW
+[STR] 18002b54c  InitOnceComplete
+[STR] 18002b560  InitOnceBeginInitialize
+[STR] 18002b57a  RegCreateKeyExW
+[STR] 18002b58c  RegSetValueExW
+[STR] 18002b59e  EventEnabled
+[STR] 18002b5ae  EventWrite
+[STR] 18002b5bc  K32GetModuleInformation
+[STR] 18002b5d6  GetCurrentProcess
+[STR] 18002b5ea  RtlPcToFileHeader
+[STR] 18002b5fe  EventRegister
+[STR] 18002b60e  InitializeSRWLock
+[STR] 18002b622  EventSetInformation
+[STR] 18002b638  RaiseFailFastException
+[STR] 18002b652  GetTickCount
+[STR] 18002b662  SleepConditionVariableSRW
+[STR] 18002b67e  EventUnregister
+[STR] 18002b690  CoTaskMemFree
+[STR] 18002b6a0  CoCreateInstance
+[STR] 18002b6b4  InitializeCriticalSection
+[STR] 18002b6d0  WakeAllConditionVariable
+[STR] 18002b6ec  ResetEvent
+[STR] 18002b6fa  SetEvent
+[STR] 18002b706  CoTaskMemAlloc
+[STR] 18002b718  BCryptGenRandom
+[STR] 18002b72a  CreateEventW
+[STR] 18002b73a  RpcBindingFree
+[STR] 18002b74c  BCryptOpenAlgorithmProvider
+[STR] 18002b76a  BCryptGetProperty
+[STR] 18002b77e  BCryptCreateHash
+[STR] 18002b792  BCryptHashData
+[STR] 18002b7a4  BCryptFinishHash
+[STR] 18002b7b8  BCryptDestroyHash
+[STR] 18002b7cc  BCryptCloseAlgorithmProvider
+[STR] 18002b7ec  CryptEncodeObject
+[STR] 18002b800  RtlCompareMemory
+[STR] 18002b814  WaitForMultipleObjects
+[STR] 18002b82e  RpcStringBindingComposeW
+[STR] 18002b84a  RpcBindingFromStringBindingW
+[STR] 18002b86a  RpcEpResolveBinding
+[STR] 18002b880  RpcBindingSetOption
+[STR] 18002b896  RpcBindingSetAuthInfoExW
+[STR] 18002b8b2  RpcStringFreeW
+[STR] 18002b8c4  SetWaitableTimer
+[STR] 18002b8d8  CreateWaitableTimerW
+[STR] 18002b8f0  CreateThread
+[STR] 18002b900  StringFromCLSID
+[STR] 18002b912  RegDeleteKeyExW
+[STR] 18002b924  QueryPerformanceCounter
+[STR] 18002b93e  GetSystemTimeAsFileTime
+[STR] 18002b958  InitializeSListHead
+[STR] 18002b96e  RtlCaptureContext
+[STR] 18002b982  RtlLookupFunctionEntry
+[STR] 18002b99c  RtlVirtualUnwind
+[STR] 18002b9b0  UnhandledExceptionFilter
+[STR] 18002b9cc  SetUnhandledExceptionFilter
+[STR] 18002b9ea  IsProcessorFeaturePresent
+[STR] 18002ba06  TerminateProcess
+[STR] 18002ba18  api-ms-win-core-libraryloader-l1-2-0.dll
+[STR] 18002ba42  api-ms-win-core-synch-l1-1-0.dll
+[STR] 18002ba64  api-ms-win-core-heap-l1-1-0.dll
+[STR] 18002ba84  api-ms-win-core-errorhandling-l1-1-0.dll
+[STR] 18002baae  api-ms-win-core-registry-l1-1-0.dll
+[STR] 18002bad2  api-ms-win-core-threadpool-l1-2-0.dll
+[STR] 18002baf8  api-ms-win-core-processthreads-l1-1-0.dll
+[STR] 18002bb22  api-ms-win-core-rtlsupport-l1-1-0.dll
+[STR] 18002bb48  api-ms-win-core-localization-l1-2-0.dll
+[STR] 18002bb70  api-ms-win-core-debug-l1-1-0.dll
+[STR] 18002bb92  api-ms-win-core-handle-l1-1-0.dll
+[STR] 18002bbb4  api-ms-win-core-string-l1-1-0.dll
+[STR] 18002bbd6  RPCRT4.dll
+[STR] 18002bbe2  api-ms-win-core-synch-l1-2-0.dll
+[STR] 18002bc04  api-ms-win-eventing-provider-l1-1-0.dll
+[STR] 18002bc2c  api-ms-win-core-psapi-l1-1-0.dll
+[STR] 18002bc4e  api-ms-win-core-errorhandling-l1-1-2.dll
+[STR] 18002bc78  api-ms-win-core-sysinfo-l1-1-0.dll
+[STR] 18002bc9c  api-ms-win-core-com-l1-1-0.dll
+[STR] 18002bcbc  OLEAUT32.dll
+[STR] 18002bcca  bcrypt.dll
+[STR] 18002bcd6  CRYPT32.dll
+[STR] 18002bce2  api-ms-win-core-synch-l1-2-1.dll
+[STR] 18002bd04  api-ms-win-core-profile-l1-1-0.dll
+[STR] 18002bd28  api-ms-win-core-interlocked-l1-1-0.dll
+[STR] 18002bd50  api-ms-win-core-processthreads-l1-1-1.dll
+[STR] 18002bd7c  SetVmErrInfo
+[STR] 18002bd8a  vmprox.dll
+[STR] 18002bd98  LocalFree
+[STR] 18002bda4  BCryptEncrypt
+[STR] 18002bdb4  BCryptDestroyKey
+[STR] 18002bdc8  BCryptDecrypt
+[STR] 18002bdd8  BCryptSetProperty
+[STR] 18002bdec  BCryptGenerateSymmetricKey
+[STR] 18002be0a  Sleep
+[STR] 18002be12  RtlNtStatusToDosError
+[STR] 18002be28  api-ms-win-core-heap-l2-1-0.dll
+[STR] 18002be48  ntdll.dll
+[STR] 18002be54  ResolveDelayLoadedAPI
+[STR] 18002be6c  DelayLoadFailureHook
+[STR] 18002be82  api-ms-win-core-delayload-l1-1-1.dll
+[STR] 18002bea8  api-ms-win-core-delayload-l1-1-0.dll
+[STR] 18002bed0  memcmp
+[STR] 18002beda  memcpy
+[STR] 18002bee4  memmove
+[STR] 18002c1e0  .?AVbad_alloc@std@@
+[STR] 18002c208  .?AVResultException@wil@@
+[STR] 18002c238  .?AVexception@std@@
+[STR] 18002c260  .?AVbad_array_new_length@std@@
+[STR] 18002c290  .?AUIsWeaklyUsedQualifier@?$WhileQualifier@PEAVVmSharableObject@Vml@@@Vml@@
+[STR] 18002c2f0  .?AVlength_error@std@@
+[STR] 18002c318  .?AVlogic_error@std@@
+[STR] 18002c340  .?AVHgsException@VmHostGuardianService@@
+[STR] 18002c380  .?AVtype_info@@
+[STR] 18002c3a0  .?AV?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@
+[STR] 18002c3f0  .?AV?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@
+[STR] 18002c460  .?AV?$VirtualDeviceEx@VVirtualDeviceBaseLegacy@@U?$ServiceDependencies@UISecurityManager@@UIVmAmd64EmulationServices@@UIVmGuestMemoryAccess@@@@@@
+[STR] 18002c510  .?AV?$Mixin@VVirtualDeviceBaseLegacy@@@?$ServiceDependencies@UISecurityManager@@UIVmAmd64EmulationServices@@UIVmGuestMemoryAccess@@@@
+[STR] 18002c5b0  .?AV?$VirtualDevice@U?$ServiceDependencies@UISecurityManager@@UIVmAmd64EmulationServices@@UIVmGuestMemoryAccess@@@@@@
+[STR] 18002c640  .?AV?$VmComObjectBase@VVTpmDevice@@V?$VmComMultiInstanceObject@VVTpmDevice@@@Vml@@$0A@@Vml@@
+[STR] 18002c6b0  .?AV?$VmComLockServerImp@$0A@@Vml@@
+[STR] 18002c6f0  .?AV?$VmComMultiInstanceObject@VVTpmDevice@@@Vml@@
+[STR] 18002c738  .?AVVmSharableObject@Vml@@
+[STR] 18002c768  .?AVVTpmDevice@@
+[STR] 18002c790  .?AUIOnlineCompatibilityInfo@@
+[STR] 18002c7c0  .?AUIVndIoPortHandler@@
+[STR] 18002c7e8  .?AUIVndMmioHandler@@
+[STR] 18002c810  .?AUIVndAsynchronouslyUnregisteredHandler@@
+[STR] 18002c850  .?AVVirtualDeviceBaseLegacy@@
+[STR] 18002c880  .?AVVirtualDeviceBase@@
+[STR] 18002c8a8  .?AUIVirtualDevice@@
+[STR] 18002c8d0  .?AVVmComObject@Vml@@
+[STR] 18002c8f8  .?AUIVmInnerUnknown@@
+[STR] 18002c920  .?AUIUnknown@@
+[STR] 18002c940  .?AVVmAutoLock@Vml@@
+[STR] 18002c970  .?AV?$VmComDllModule@VVmTpmModule@@V?$VmDllModule@VVmTpmModule@@@Vml@@@Vml@@
+[STR] 18002c9d0  .?AV?$VmDllModule@VVmTpmModule@@@Vml@@
+[STR] 18002ca08  .?AV?$VmModule@VVmTpmModule@@@Vml@@
+[STR] 18002ca40  .?AVVmTpmModule@@
+[STR] 18002ca70  .?AV?$VmComObjectBase@V?$VmComClassObject@VVTpmDevice@@@Vml@@V?$VmComSingletonObject@V?$VmComClassObject@VVTpmDevice@@@Vml@@@2@$00@Vml@@
+[STR] 18002cb10  .?AV?$VmComLockServerImp@$00@Vml@@
+[STR] 18002cb50  .?AV?$VmComSingletonObject@V?$VmComClassObject@VVTpmDevice@@@Vml@@@Vml@@
+[STR] 18002cbb0  .?AV?$VmSingletonObject@V?$VmComClassObject@VVTpmDevice@@@Vml@@V12@@Vml@@
+[STR] 18002cc10  .?AV?$VmComClassObject@VVTpmDevice@@@Vml@@
+[STR] 18002cc50  .?AVVmModuleBase@Vml@@
+[STR] 18002cc78  .?AUIClassFactory@@
+[STR] 180039172  StringFileInfo
+[STR] 180039196  040904B0
+[STR] 1800391ae  CompanyName
+[STR] 1800391c8  Microsoft Corporation
+[STR] 1800391fa  FileDescription
+[STR] 18003921c  Microsoft TPM Device
+[STR] 18003924e  FileVersion
+[STR] 180039268  10.0.26100.33296 (WinBuild.160101.0800)
+[STR] 1800392be  InternalName
+[STR] 1800392d8  vmtpm.dll
+[STR] 1800392f2  LegalCopyright
+[STR] 180039310  © Microsoft Corporation. All rights reserved.
+[STR] 180039372  OriginalFilename
+[STR] 180039394  vmtpm.dll
+[STR] 1800393ae  ProductName
+[STR] 1800393c8  Microsoft® Windows® Operating System
+[STR] 18003941a  ProductVersion
+[STR] 180039438  10.0.26100.33296
+[STR] 180039462  VarFileInfo
+[STR] 180039482  Translation
+[STR] 180039544  Microsoft-Windows-Hyper-V-Worker-Admin
+[STR] 180039598  Microsoft-Windows-Hyper-V-Worker-Analytic
+[STR] 18003962f  VmlEventLog
+[STR] 1800396d8  VmName
+[STR] 180039712  Device
+[STR] 18003972f  ServerVersion
+[STR] 18003975c  ClientVersion
+[STR] 1800397ec  VmName
+[STR] 180039810  Device
+[STR] 180039824  ServerVersion
+[STR] 180039844  ClientVersion
+[STR] 180039897  VmlEventLog
+[STR] 180039940  VmName
+[STR] 1800399a0  VmName
+[STR] 1800399f5  VmlDebugTrace
+[STR] 180039aa2  	TraceData
+[STR] 180039ac9  VmName
+[STR] 180039b03  StackFrameCount
+[STR] 180039b32  \nStackFrame
+[STR] 180039b5b  ModuleCount
+[STR] 180039b84  Module
+[STR] 180039c7c  TraceData
+[STR] 180039c94  VmName
+[STR] 180039cb8  StackFrameCount
+[STR] 180039cdc  StackFrame
+[STR] 180039cf8  ModuleCount
+[STR] 180039d14  Module
+[STR] 180039d38  BaseAddress
+[STR] 180039d54  SizeOfImage
+[STR] 180039d70  TimeDateStamp
+[STR] 180039dc3  VmlEventLog
+[STR] 180039e6c  VmName
+[STR] 180039ea6  String
+[STR] 180039ec5  ErrorCodeString
+[STR] 180039ef4  	ErrorCode
+[STR] 180039f1b  Param1
+[STR] 180039fe0  VmName
+[STR] 18003a004  String
+[STR] 18003a018  ErrorCodeString
+[STR] 18003a03c  ErrorCode
+[STR] 18003a054  Param1
+[STR] 18003a078  PRVAP
+[STR] 18003a08c  Microsoft-Windows-Hyper-V-Tpm
+[STR] 18003a114  win:Critical
+[STR] 18003a134  win:Error
+[STR] 18003a14c  win:Warning
+[STR] 18003a168  win:Informational
+[STR] ff00001710  00000000-0000-0000-0000-000000000000

@@ -1,0 +1,3667 @@
+
+////////// VmsIfMemFree @ 180002560 //////////
+
+void VmsIfMemFree(LPVOID param_1)
+
+{
+  HANDLE hHeap;
+  
+                    /* 0x2560  17  VmsIfMemFree */
+  hHeap = GetProcessHeap();
+                    /* WARNING: Could not recover jumptable at 0x000180002582. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  HeapFree(hHeap,0,param_1);
+  return;
+}
+
+
+////////// VmsIfCapsFindCapability @ 1800025a0 //////////
+
+ulonglong VmsIfCapsFindCapability(_VMSIF_HANDLE *param_1,int param_2,ulonglong *param_3)
+
+{
+  ulong uVar1;
+  uint *puVar2;
+  ulonglong uVar3;
+  char cVar4;
+  ulonglong uVar5;
+  uchar local_res20 [8];
+  void *local_18 [2];
+  
+                    /* 0x25a0  1  VmsIfCapsFindCapability */
+  uVar3 = 0;
+  uVar1 = VmsIfpIsValidHandle(param_1,local_18,local_res20);
+  if (uVar1 == 0) {
+    uVar5 = 0;
+    puVar2 = NvLibCapsFindCapability(param_2);
+    if (puVar2 == (uint *)0x0) {
+      cVar4 = '\0';
+    }
+    else {
+      cVar4 = '\x01';
+      uVar5 = uVar3;
+      if (puVar2[1] == 0) {
+        uVar5 = (ulonglong)(*puVar2 - 0x10);
+      }
+    }
+    uVar3 = NvLibGetInferredSize(param_2,cVar4);
+    if (uVar5 <= uVar3) {
+      uVar5 = uVar3;
+    }
+    if (param_3 != (ulonglong *)0x0) {
+      *param_3 = uVar5;
+    }
+    uVar3 = (ulonglong)(uVar5 != 0);
+  }
+  return uVar3;
+}
+
+
+////////// VmsIfCapsGetCapability @ 180002620 //////////
+
+ulonglong VmsIfCapsGetCapability
+                    (_VMSIF_HANDLE *param_1,int param_2,ulonglong param_3,undefined4 *param_4)
+
+{
+  byte bVar1;
+  ulong uVar2;
+  ulonglong uVar3;
+  uchar local_18 [8];
+  void *local_10;
+  
+                    /* 0x2620  2  VmsIfCapsGetCapability */
+  uVar3 = 0;
+  uVar2 = VmsIfpIsValidHandle(param_1,&local_10,local_18);
+  if (uVar2 == 0) {
+    bVar1 = NvLibCapsGetEffectiveCapability(param_2,param_3,param_4);
+    uVar3 = (ulonglong)bVar1;
+  }
+  return uVar3 & 0xffffffff;
+}
+
+
+////////// VmsIfCapsInitializeLibrary @ 180002680 //////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+ulonglong VmsIfCapsInitializeLibrary(undefined8 param_1,undefined8 param_2)
+
+{
+  ushort uVar1;
+  BOOL BVar2;
+  uint uVar3;
+  uint *puVar4;
+  uint *puVar5;
+  uint *puVar6;
+  ulonglong uVar7;
+  ushort uVar8;
+  ulonglong uVar9;
+  undefined4 *puVar10;
+  uint *puVar11;
+  bool bVar12;
+  bool bVar13;
+  undefined1 auStack_158 [32];
+  _OSVERSIONINFOW local_138;
+  ulonglong local_18;
+  
+                    /* 0x2680  3  VmsIfCapsInitializeLibrary */
+  local_18 = __security_cookie ^ (ulonglong)auStack_158;
+  memset(&local_138.dwMajorVersion,0,0x110);
+  local_138.dwOSVersionInfoSize = 0x114;
+  BVar2 = GetVersionExW(&local_138);
+  uVar9 = -(ulonglong)(BVar2 != 0) & (ulonglong)&local_138;
+  DAT_18001f1b8 = param_2;
+  DAT_18001f1c0 = param_1;
+  puVar4 = NvLibCapsFindCapability(1);
+  puVar11 = (uint *)0x0;
+  if (puVar4 != (uint *)0x0) {
+    if (*puVar4 < 0x14) {
+      puVar4 = (uint *)0x0;
+    }
+    else {
+      puVar5 = puVar4 + 4;
+      if (puVar4[1] != 0) {
+        puVar5 = puVar11;
+      }
+      g_Version = *puVar5;
+    }
+  }
+  bVar12 = puVar4 != (uint *)0x0;
+  g_VersionIsPresent = bVar12;
+  puVar5 = NvLibCapsFindCapability(6);
+  bVar13 = puVar5 == (uint *)0x0;
+  if (!bVar13) {
+    puVar6 = puVar11;
+    if (0x13 < *puVar5) {
+      puVar6 = puVar5 + 4;
+      if (puVar5[1] != (uint)puVar11) {
+        puVar6 = puVar11;
+      }
+      g_SynthVDevVersion = *puVar6;
+      puVar6 = puVar5;
+    }
+    bVar13 = puVar6 == (uint *)0x0;
+  }
+  g_SynthVDevVersionIsPresent = !bVar13;
+  if (((puVar4 == (uint *)0x0) && (uVar9 != 0)) && (*(int *)(uVar9 + 4) == 10)) {
+    puVar4 = &DAT_18001c780;
+    uVar7 = (ulonglong)puVar11 & 0xffffffff;
+    do {
+      if (*(uint *)(uVar9 + 0xc) <= *puVar4) {
+        g_Version = *(uint *)(&DAT_18001c784 + uVar7 * 8);
+        uVar8 = (ushort)g_Version;
+        goto LAB_1800027b6;
+      }
+      uVar3 = (int)uVar7 + 1;
+      uVar7 = (ulonglong)uVar3;
+      puVar4 = puVar4 + 2;
+    } while (uVar3 < 0xb);
+    uVar8 = 0x13;
+    g_Version = 0x13;
+LAB_1800027b6:
+    bVar12 = true;
+    g_VersionIsPresent = 1;
+  }
+  else {
+    uVar8 = (ushort)g_Version;
+  }
+  if ((bool)g_SynthVDevVersionIsPresent) {
+LAB_180002812:
+    if (bVar12) goto LAB_18000281d;
+  }
+  else if (bVar12) {
+    uVar9 = (ulonglong)puVar11 & 0xffffffff;
+    puVar10 = &DAT_18001c768;
+    do {
+      uVar1 = (ushort)*puVar10;
+      if ((uVar8 <= uVar1) &&
+         ((uVar8 != uVar1 || (g_Version._2_2_ < (ushort)((uint)*puVar10 >> 0x10))))) {
+        g_SynthVDevVersion = *(uint *)(&DAT_18001c76c + uVar9 * 8);
+        goto LAB_180002805;
+      }
+      uVar3 = (int)uVar9 + 1;
+      uVar9 = (ulonglong)uVar3;
+      puVar10 = puVar10 + 2;
+    } while (uVar3 < 3);
+    g_SynthVDevVersion = 0x300;
+LAB_180002805:
+    g_SynthVDevVersionIsPresent = true;
+    goto LAB_180002812;
+  }
+  puVar11 = (uint *)0xd;
+LAB_18000281d:
+  return (ulonglong)puVar11 & 0xffffffff;
+}
+
+
+////////// VmsIfCapsIsFeaturePresent @ 180002860 //////////
+
+ulonglong VmsIfCapsIsFeaturePresent(_VMSIF_HANDLE *param_1,uint param_2)
+
+{
+  byte bVar1;
+  ulong uVar2;
+  ulonglong uVar3;
+  uchar local_res18 [8];
+  void *local_res20;
+  
+                    /* 0x2860  4  VmsIfCapsIsFeaturePresent */
+  uVar3 = 0;
+  uVar2 = VmsIfpIsValidHandle(param_1,&local_res20,local_res18);
+  if (uVar2 == 0) {
+    bVar1 = NvLibCapsIsFeaturePresent(param_2);
+    uVar3 = (ulonglong)bVar1;
+  }
+  return uVar3 & 0xffffffff;
+}
+
+
+////////// VmsIfCapsIsFixPresent @ 1800028a0 //////////
+
+ulonglong VmsIfCapsIsFixPresent(_VMSIF_HANDLE *param_1,uint param_2)
+
+{
+  byte bVar1;
+  ulong uVar2;
+  ulonglong uVar3;
+  uchar local_res18 [8];
+  void *local_res20;
+  
+                    /* 0x28a0  5  VmsIfCapsIsFixPresent */
+  uVar3 = 0;
+  uVar2 = VmsIfpIsValidHandle(param_1,&local_res20,local_res18);
+  if (uVar2 == 0) {
+    bVar1 = NvLibCapsIsFixPresent(param_2);
+    uVar3 = (ulonglong)bVar1;
+  }
+  return uVar3 & 0xffffffff;
+}
+
+
+////////// VmsIfCapsQueryCapabilities @ 1800028e0 //////////
+
+DWORD VmsIfCapsQueryCapabilities(HANDLE param_1,undefined8 *param_2,ulonglong *param_3)
+
+{
+  BOOL BVar1;
+  DWORD DVar2;
+  void *pvVar3;
+  uint local_res20 [2];
+  DWORD local_28 [2];
+  void *local_20;
+  
+                    /* 0x28e0  6  VmsIfCapsQueryCapabilities */
+  local_res20[0] = 0;
+  local_28[0] = 0;
+  pvVar3 = (LPVOID)0x0;
+  local_20 = (LPVOID)0x0;
+  BVar1 = DeviceIoControl(param_1,0x223050,(LPVOID)0x0,0,local_res20,4,local_28,(LPOVERLAPPED)0x0);
+  if (BVar1 != 0) {
+    return 0xe8;
+  }
+  DVar2 = GetLastError();
+  if (DVar2 == 0xea) {
+    if (local_28[0] != 4) {
+      return 0xea;
+    }
+    if (local_res20[0] == 0) {
+      return 0xea;
+    }
+    DVar2 = VmsIfpMemAlloc((ulonglong)local_res20[0],&local_20);
+    pvVar3 = local_20;
+    if (DVar2 != 0) goto LAB_1800029d7;
+    BVar1 = DeviceIoControl(param_1,0x223050,(LPVOID)0x0,0,local_20,local_res20[0],local_28,
+                            (LPOVERLAPPED)0x0);
+    if (BVar1 != 0) {
+      *param_2 = pvVar3;
+      *param_3 = (ulonglong)local_res20[0];
+      return 0;
+    }
+    DVar2 = GetLastError();
+  }
+  if (DVar2 == 0) {
+    return 0;
+  }
+LAB_1800029d7:
+  if (pvVar3 != (LPVOID)0x0) {
+    VmsIfMemFree(pvVar3);
+  }
+  return DVar2;
+}
+
+
+////////// VmsIfDriverClose @ 180009d40 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+void VmsIfDriverClose(HANDLE param_1)
+
+{
+  bool bVar1;
+  
+                    /* 0x9d40  9  VmsIfDriverClose */
+  bVar1 = false;
+  if ((longlong)param_1 - 1U < 0xfffffffffffffffe) {
+    EnterCriticalSection(&g_VmsIfHandleCountLock);
+    if (DAT_18001f0f0 == 0) {
+      (*(code *)VmsIfCoreTrace)(1,L"Underflow VmsIfOutstanding handle count!");
+    }
+    else {
+      DAT_18001f0f0 = DAT_18001f0f0 + -1;
+      bVar1 = DAT_18001f0f0 == 0;
+    }
+    CloseHandle(param_1);
+    if (bVar1) {
+      (*(code *)VmsIfCoreCapabilitiesChanged)(0,0);
+    }
+    LeaveCriticalSection(&g_VmsIfHandleCountLock);
+  }
+  return;
+}
+
+
+////////// VmsIfDriverOpen @ 180009df0 //////////
+
+void VmsIfDriverOpen(_VMSIF_HANDLE **param_1,ulong param_2,ulong param_3,
+                    _SECURITY_ATTRIBUTES *param_4)
+
+{
+  void *in_stack_ffffffffffffffe8;
+  
+                    /* 0x9df0  10  VmsIfDriverOpen */
+  VmsIfDriverOpenRaw((ushort *)L"\\\\.\\VmSwitch",param_2,param_3,param_4,3,0x100080,
+                     in_stack_ffffffffffffffe8,param_1);
+  return;
+}
+
+
+////////// VmsIfDriverOpenWithFileName @ 180009e30 //////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+ulong VmsIfDriverOpenWithFileName
+                (_VMSIF_HANDLE **param_1,int param_2,ushort *param_3,_SECURITY_ATTRIBUTES *param_4)
+
+{
+  ulonglong uVar1;
+  char cVar2;
+  longlong lVar3;
+  ulong uVar4;
+  ushort ****ppppuVar5;
+  ulong uVar6;
+  size_t _Size;
+  longlong lVar8;
+  undefined1 auStackY_a8 [32];
+  void *in_stack_ffffffffffffff88;
+  ushort ***local_68 [2];
+  longlong local_58;
+  ulonglong local_50;
+  ulonglong local_48;
+  ushort *puVar7;
+  
+                    /* 0x9e30  11  VmsIfDriverOpenWithFileName */
+  local_48 = __security_cookie ^ (ulonglong)auStackY_a8;
+  uVar4 = 0x80010de8;
+  cVar2 = (char)param_4;
+  puVar7 = param_3;
+  std::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+  ::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+            ((basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+              *)local_68,(ushort *)L"\\\\.\\VmSwitch");
+  uVar6 = (ulong)puVar7;
+  if (param_2 - 1U < 3) {
+    std::
+    basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>::
+    operator+=((basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+                *)local_68,(ushort *)L"\\");
+    lVar3 = local_58;
+    lVar8 = (longlong)param_2 * 0x20;
+    param_4 = (_SECURITY_ATTRIBUTES *)(&DAT_18001ef80 + lVar8);
+    uVar1 = *(ulonglong *)(&DAT_18001ef90 + lVar8);
+    if (7 < *(ulonglong *)(&DAT_18001ef98 + lVar8)) {
+      param_4 = *(_SECURITY_ATTRIBUTES **)param_4;
+    }
+    if (local_50 - local_58 < uVar1) {
+      std::
+      basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+      ::
+      _Reallocate_grow_by<<lambda_7030d12a21dba11210293044e97fe9c7>,unsigned_short_const*___ptr64,unsigned___int64>
+                ((basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+                  *)local_68,uVar1);
+    }
+    else {
+      ppppuVar5 = local_68;
+      if (7 < local_50) {
+        ppppuVar5 = (ushort ****)local_68[0];
+      }
+      _Size = uVar1 * 2;
+      lVar8 = local_58 * 2;
+      local_58 = local_58 + uVar1;
+      memmove((ushort *)((longlong)ppppuVar5 + lVar8),param_4,_Size);
+      uVar6 = (ulong)_Size;
+      *(ushort *)((longlong)ppppuVar5 + (uVar1 + lVar3) * 2) = 0;
+    }
+    std::
+    basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>::
+    operator+=((basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+                *)local_68,(ushort *)L"\\");
+    std::
+    basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>::
+    operator+=((basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+                *)local_68,param_3);
+    uVar4 = (ulong)param_3;
+  }
+  ppppuVar5 = local_68;
+  if (7 < local_50) {
+    ppppuVar5 = (ushort ****)local_68[0];
+  }
+  uVar4 = VmsIfDriverOpenRaw((ushort *)ppppuVar5,uVar4,uVar6,param_4,
+                             (-(uint)(cVar2 != '\0') & 2) + 1,0x80,in_stack_ffffffffffffff88,param_1
+                            );
+  std::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+  ::~basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+            ((basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+              *)local_68);
+  return uVar4;
+}
+
+
+////////// VmsIfIoEnumeratorExecuteEx @ 18000a640 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+DWORD VmsIfIoEnumeratorExecuteEx
+                (undefined8 *param_1,uint *param_2,undefined8 *param_3,uint param_4,
+                undefined8 *param_5)
+
+{
+  undefined *puVar1;
+  DWORD DVar2;
+  DWORD DVar3;
+  uint *puVar4;
+  wchar_t *pwVar5;
+  void **ppvVar6;
+  uint uVar7;
+  void *pvVar8;
+  void *pvVar10;
+  uint local_res8 [2];
+  uint *local_res10;
+  undefined8 *local_res18;
+  uint local_68;
+  undefined4 local_64;
+  void **local_60;
+  uint *local_58;
+  void *local_50;
+  undefined4 local_48;
+  uint uStack_44;
+  void *pvVar9;
+  
+                    /* 0xa640  12  VmsIfIoEnumeratorExecuteEx */
+  local_res8[0] = 0;
+  pvVar9 = (void *)0x0;
+  pvVar8 = (void *)0x0;
+  uStack_44 = 0;
+  local_48 = 0;
+  local_60 = (void **)0x0;
+  local_68 = 0;
+  local_64 = 0;
+  local_50 = (void *)0x0;
+  if (param_2 != (uint *)0x0) {
+    *param_2 = 0;
+  }
+  if (param_3 != (undefined8 *)0x0) {
+    *param_3 = 0;
+  }
+  pvVar10 = pvVar9;
+  local_res10 = param_2;
+  local_res18 = param_3;
+  if ((param_1 == (undefined8 *)0x0) || (param_2 == (uint *)0x0)) {
+    DVar2 = 0x57;
+LAB_18000a8db:
+    pvVar9 = pvVar10;
+    if (param_5 == (undefined8 *)0x0) goto LAB_18000a8ed;
+  }
+  else {
+    if (*(char *)((longlong)param_1 + 0x11) == '\0') {
+      DVar2 = 0x54f;
+      goto LAB_18000a8db;
+    }
+    local_58 = (uint *)param_1[0xd];
+    if (param_3 == (undefined8 *)0x0) {
+      param_5 = (undefined8 *)0x0;
+      param_4 = 0;
+LAB_18000a6ed:
+      uVar7 = *(uint *)(param_1 + 0xb);
+      puVar4 = param_2;
+      DVar2 = LibIoctlDeviceIoControl(param_1);
+      if ((DVar2 == 0) &&
+         (DVar2 = LibIoctlGetRecordEx((longlong)param_1,puVar4,local_58[2],&local_64,&local_68,
+                                      (int *)0x0,(longlong *)&local_60), puVar4 = local_58,
+         DVar2 == 0)) {
+        pvVar10 = pvVar8;
+        if (local_68 == 4) {
+          local_res8[0] = *(uint *)local_60;
+          if ((param_3 == (undefined8 *)0x0) || (local_res8[0] == 0)) {
+            *param_2 = local_res8[0];
+            goto LAB_18000a8c2;
+          }
+          pwVar5 = (wchar_t *)(ulonglong)local_58[3];
+          DVar2 = LibIoctlReInitializeOperation(param_1,local_58[3],(uVar7 & 4) != 0);
+          if (DVar2 == 0) {
+            do {
+              puVar1 = PTR_DAT_18001c488;
+              if (param_1[3] != 0) {
+                pwVar5 = L"LibIoctlSetOutputBufferSizeIfLegacy: OutputBufferSize=%d";
+                *(uint *)((longlong)param_1 + 0x4c) = local_res8[0] * param_4;
+                (**(code **)(puVar1 + 0x18))
+                          (3,L"LibIoctlSetOutputBufferSizeIfLegacy: OutputBufferSize=%d",
+                           local_res8[0] * param_4);
+              }
+              DVar2 = LibIoctlDeviceIoControl(param_1);
+              local_res8[0] = local_res8[0] * 2;
+            } while ((DVar2 == 0x7a) || (DVar2 == 0xea));
+            if (DVar2 == 0) {
+              DVar3 = LibIoctlGetArrayRecordInfoEx
+                                ((longlong)param_1,pwVar5,puVar4[4],&local_64,&local_68,
+                                 (longlong)local_res8);
+              if (DVar3 == 0) {
+                if (local_68 < *puVar4) goto LAB_18000a740;
+                if (local_res8[0] != 0) {
+                  ppvVar6 = &local_50;
+                  DVar2 = VmsIfpMemAlloc((ulonglong)(local_res8[0] * param_4),ppvVar6);
+                  pvVar9 = local_50;
+                  pvVar10 = pvVar9;
+                  if (DVar2 != 0) goto LAB_18000a8db;
+                  if (param_4 <= local_68) {
+                    local_68 = param_4;
+                  }
+                  uVar7 = 0;
+                  pvVar8 = local_50;
+                  if (local_res8[0] != 0) {
+                    do {
+                      DVar2 = LibIoctlGetArrayRecordElementEx
+                                        ((longlong)param_1,ppvVar6,local_58[4],uVar7,(int *)0x0,
+                                         (longlong *)&local_60);
+                      if (DVar2 != 0) goto LAB_18000a8db;
+                      ppvVar6 = local_60;
+                      memcpy(pvVar8,local_60,(ulonglong)local_68);
+                      uVar7 = uVar7 + 1;
+                      pvVar8 = (void *)((longlong)pvVar8 + (ulonglong)param_4);
+                    } while (uVar7 < local_res8[0]);
+                  }
+                  local_48 = local_64;
+                  *local_res18 = pvVar9;
+                  *local_res10 = local_res8[0];
+                  uStack_44 = local_68;
+                }
+LAB_18000a8c2:
+                pvVar10 = pvVar9;
+                DVar2 = 0;
+              }
+              else if (DVar3 != 2) {
+                DVar2 = DVar3;
+              }
+            }
+          }
+        }
+        else {
+LAB_18000a740:
+          DVar2 = 0xd;
+        }
+      }
+      goto LAB_18000a8db;
+    }
+    if (param_5 == (undefined8 *)0x0) {
+      return 0x57;
+    }
+    if (*local_58 <= param_4) goto LAB_18000a6ed;
+    DVar2 = 0x5b6;
+  }
+  *param_5 = CONCAT44(uStack_44,local_48);
+  *(undefined4 *)(param_5 + 1) = 0;
+LAB_18000a8ed:
+  if ((DVar2 != 0) && (pvVar9 != (LPVOID)0x0)) {
+    VmsIfMemFree(pvVar9);
+  }
+  return DVar2;
+}
+
+
+////////// VmsIfIoEnumeratorPrepareEx @ 18000a920 //////////
+
+ulong VmsIfIoEnumeratorPrepareEx
+                (_VMSIF_HANDLE *param_1,undefined *param_2,longlong *param_3,uint param_4,
+                int param_5,undefined4 param_6,undefined4 param_7,longlong *param_8)
+
+{
+  uint uVar1;
+  ulong uVar2;
+  uint *puVar3;
+  uint uVar4;
+  ulonglong uVar5;
+  longlong lVar6;
+  byte local_res10 [8];
+  void *local_res18;
+  undefined8 in_stack_ffffffffffffffb8;
+  longlong *local_38;
+  longlong local_30;
+  
+                    /* 0xa920  13  VmsIfIoEnumeratorPrepareEx */
+  local_38 = (longlong *)0x0;
+  local_res18 = (void *)0x0;
+  local_30 = 0;
+  *param_3 = 0;
+  local_res10[0] = 0;
+  if (param_8 != (longlong *)0x0) {
+    *param_8 = 0;
+  }
+  lVar6 = 0x180000000;
+  if (param_2 < (undefined *)0xd) {
+    param_2 = &DAT_180012860 + (longlong)param_2 * 0x14;
+  }
+  uVar2 = VmsIfpIsValidHandle(param_1,&local_res18,local_res10);
+  if (uVar2 == 0) {
+    uVar1 = *(uint *)(param_2 + 4);
+    puVar3 = &DAT_18001b044;
+    uVar5 = 0;
+    do {
+      if ((puVar3[-1] == uVar1) || (*puVar3 == uVar1)) {
+        lVar6 = lVar6 + 0x1b040 + uVar5 * 0x18;
+        if ((*(char *)(lVar6 + 0x10) == '\0') && ((param_4 & 1) == 0)) {
+          return 0x3ec;
+        }
+        uVar2 = LibIoctlPrivInitializeOperation
+                          (local_res18,param_3,uVar1,(byte)(param_4 >> 2) & 1,local_res10[0],0,
+                           in_stack_ffffffffffffffb8,(longlong *)&local_38);
+        if (uVar2 != 0) {
+          return uVar2;
+        }
+        *local_38 = lVar6;
+        *(uint *)(local_38 + 1) = param_4;
+        local_38[2] = (longlong)param_1;
+        local_38[3] = (longlong)param_2;
+        if (param_8 != (longlong *)0x0) {
+          uVar2 = LibIoctlAddRecordEx(*param_3,param_5,param_6,param_7,0,&local_30);
+          if (uVar2 != 0) {
+            return uVar2;
+          }
+          *param_8 = local_30;
+        }
+        return 0;
+      }
+      uVar4 = (int)uVar5 + 1;
+      uVar5 = (ulonglong)uVar4;
+      puVar3 = puVar3 + 6;
+    } while (uVar4 < 0x71);
+    uVar2 = 0x75;
+  }
+  return uVar2;
+}
+
+
+////////// VmsIfIoExecuteEx @ 18000a440 //////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+DWORD VmsIfIoExecuteEx(undefined8 *param_1,undefined8 param_2,uint param_3,undefined8 *param_4,
+                      longlong *param_5)
+
+{
+  bool bVar1;
+  DWORD DVar2;
+  undefined8 uVar3;
+  undefined8 *puVar4;
+  undefined1 auStackY_98 [32];
+  undefined8 local_58;
+  int local_50 [2];
+  ulonglong local_48;
+  
+                    /* 0xa440  14  VmsIfIoExecuteEx */
+  local_48 = __security_cookie ^ (ulonglong)auStackY_98;
+  puVar4 = (undefined8 *)0x0;
+  bVar1 = true;
+  if ((param_1 != (undefined8 *)0x0) &&
+     (puVar4 = (undefined8 *)0x0, *(char *)((longlong)param_1 + 0x11) != '\0')) {
+    puVar4 = param_1 + 10;
+    bVar1 = true;
+    if ((*(byte *)(param_1 + 0xb) & 2) != 0) {
+      bVar1 = false;
+    }
+  }
+  local_58 = 0;
+  local_50[0] = 0;
+  uVar3 = param_2;
+  if (param_5 != (longlong *)0x0) {
+    *param_5 = 0;
+  }
+  do {
+    do {
+      DVar2 = LibIoctlDeviceIoControl(param_1);
+    } while (DVar2 == 0x7a);
+  } while ((bVar1) && (DVar2 == 0xea));
+  if (DVar2 == 0x1ac6) {
+    EnterCriticalSection(&g_VmsIfHandleCountLock);
+    VmsIfpCoreQueryVmswitchCapabilities((_VMSIF_HANDLE *)puVar4[2]);
+    LeaveCriticalSection(&g_VmsIfHandleCountLock);
+  }
+  else if ((DVar2 == 0) && (param_5 != (longlong *)0x0)) {
+    DVar2 = LibIoctlGetRecordEx((longlong)param_1,uVar3,(int)param_2,(undefined4 *)&local_58,
+                                (uint *)((longlong)&local_58 + 4),local_50,param_5);
+    if ((DVar2 == 0) && (local_58._4_4_ < param_3)) {
+      DVar2 = 0xd;
+    }
+  }
+  if (param_4 != (undefined8 *)0x0) {
+    *param_4 = local_58;
+    *(int *)(param_4 + 1) = local_50[0];
+  }
+  return DVar2;
+}
+
+
+////////// VmsIfIoFinalize @ 18000a590 //////////
+
+int VmsIfIoFinalize(longlong param_1,int param_2)
+
+{
+                    /* 0xa590  15  VmsIfIoFinalize */
+  if ((((param_1 != 0) && (*(char *)(param_1 + 0x11) != '\0')) &&
+      (*(char *)(*(longlong *)(param_1 + 0x50) + 0x10) != '\0')) && (param_2 == 0)) {
+    param_2 = 0;
+  }
+  LibIoctlDeinitializeOperation(param_1);
+  return param_2;
+}
+
+
+////////// VmsIfIoPrepareEx @ 18000a5d0 //////////
+
+void VmsIfIoPrepareEx(_VMSIF_HANDLE *param_1,_LIB_IOCTL_CONTEXT **param_2,ulong param_3,
+                     ulong param_4,_OVERLAPPED *param_5,_VMS_IOCTL_RECORD_TYPE param_6,
+                     undefined4 param_7,undefined4 param_8,undefined4 param_9,void **param_10)
+
+{
+  void *in_stack_ffffffffffffffd0;
+  undefined4 local_18;
+  undefined4 local_14;
+  undefined4 local_10;
+  
+                    /* 0xa5d0  16  VmsIfIoPrepareEx */
+  local_18 = param_7;
+  local_14 = param_8;
+  local_10 = param_9;
+  VmsIfpIoPrepareEx2(param_1,param_2,param_3,param_4,param_5,param_6,(_VMSIF_IOCTL_INFO *)&local_18,
+                     in_stack_ffffffffffffffd0,param_10);
+  return;
+}
+
+
+////////// VmsIfCoreDeinitialize @ 18000a3c0 //////////
+
+void VmsIfCoreDeinitialize(void)
+
+{
+                    /* 0xa3c0  7  VmsIfCoreDeinitialize */
+  if (g_VmsIfCapabilitiesBlob != (void *)0x0) {
+    VmsIfMemFree(g_VmsIfCapabilitiesBlob);
+    g_VmsIfCapabilitiesBlob = (void *)0x0;
+  }
+                    /* WARNING: Could not recover jumptable at 0x00018000a3e8. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  DeleteCriticalSection(&g_VmsIfHandleCountLock);
+  return;
+}
+
+
+////////// VmsIfCoreInitialize @ 18000a400 //////////
+
+undefined8 VmsIfCoreInitialize(undefined *param_1,undefined *param_2)
+
+{
+                    /* 0xa400  8  VmsIfCoreInitialize */
+  if (param_1 != (undefined *)0x0) {
+    VmsIfCoreTrace = param_1;
+  }
+  if (param_2 != (undefined *)0x0) {
+    VmsIfCoreCapabilitiesChanged = param_2;
+  }
+  InitializeCriticalSection(&g_VmsIfHandleCountLock);
+  return 0;
+}
+
+
+////////// VmsIfRegisterHandle @ 180009f80 //////////
+
+undefined4 VmsIfRegisterHandle(ulonglong param_1,ulonglong *param_2)
+
+{
+  ulonglong uVar1;
+  undefined4 uVar2;
+  
+                    /* 0x9f80  18  VmsIfRegisterHandle */
+  if (param_1 == 0xffffffffffffffff) {
+    uVar2 = 6;
+  }
+  else {
+    uVar2 = 0;
+    if (param_2 == (ulonglong *)0x0) {
+      uVar2 = 0x57;
+    }
+    else {
+      *param_2 = 0xffffffffffffffff;
+      EnterCriticalSection(&g_VmsIfHandleCountLock);
+      if (param_1 == 0) {
+        uVar1 = 0xffffffffffffffff;
+      }
+      else {
+        uVar1 = param_1 & 0xfffffffffffffffe | 2;
+      }
+      DAT_18001f0f0 = DAT_18001f0f0 + 1;
+      *param_2 = uVar1;
+    }
+  }
+  LeaveCriticalSection(&g_VmsIfHandleCountLock);
+  return uVar2;
+}
+
+
+////////// VmsIfDriverOpenRaw @ 180008db8 //////////
+
+/* unsigned long __cdecl VmsIfDriverOpenRaw(unsigned short const * __ptr64,unsigned long,unsigned
+   long,struct _SECURITY_ATTRIBUTES * __ptr64,unsigned long,unsigned long,void * __ptr64,struct
+   _VMSIF_HANDLE * __ptr64 * __ptr64) */
+
+ulong __cdecl
+VmsIfDriverOpenRaw(ushort *param_1,ulong param_2,ulong param_3,_SECURITY_ATTRIBUTES *param_4,
+                  ulong param_5,ulong param_6,void *param_7,_VMSIF_HANDLE **param_8)
+
+{
+  BOOL BVar1;
+  _VMSIF_HANDLE *p_Var2;
+  HANDLE pvVar3;
+  DWORD DVar4;
+  _VMSIF_HANDLE *hDevice;
+  ulong local_res18 [2];
+  
+  p_Var2 = (_VMSIF_HANDLE *)0xffffffffffffffff;
+  pvVar3 = (HANDLE)0xffffffffffffffff;
+  hDevice = (_VMSIF_HANDLE *)0xffffffffffffffff;
+  local_res18[0] = param_3;
+  EnterCriticalSection(&g_VmsIfHandleCountLock);
+  DVar4 = 3;
+  if (DAT_18001f0f0 == 0) {
+    hDevice = CreateFileW(L"\\\\.\\VmSwitch",0xc0000000,3,(LPSECURITY_ATTRIBUTES)0x0,3,0x80000080,
+                          (HANDLE)0x0);
+    if (hDevice != (_VMSIF_HANDLE *)0xffffffffffffffff) {
+      local_res18[0] = 0;
+      BVar1 = DeviceIoControl(hDevice,0x22207c,(LPVOID)0x0,0,local_res18,4,(LPDWORD)0x0,
+                              (LPOVERLAPPED)0x0);
+      if ((char)BVar1 == '\0') {
+        CloseHandle(hDevice);
+        hDevice = (_VMSIF_HANDLE *)0xffffffffffffffff;
+        goto LAB_180008efe;
+      }
+      VmsIfpInitialQueryVmswitchCapabilities(hDevice);
+      goto LAB_180008eb1;
+    }
+  }
+  else {
+LAB_180008eb1:
+    pvVar3 = CreateFileW((LPCWSTR)param_1,0xc0000000,3,(LPSECURITY_ATTRIBUTES)0x0,param_5,
+                         param_6 | 0x80000000,(HANDLE)0x0);
+    if (pvVar3 != (HANDLE)0xffffffffffffffff) {
+      DAT_18001f0f0 = DAT_18001f0f0 + 1;
+      DVar4 = 0;
+      goto LAB_180008efe;
+    }
+  }
+  DVar4 = GetLastError();
+LAB_180008efe:
+  LeaveCriticalSection(&g_VmsIfHandleCountLock);
+  if (hDevice != (_VMSIF_HANDLE *)0xffffffffffffffff) {
+    CloseHandle(hDevice);
+  }
+  if ((longlong)pvVar3 - 1U < 0xfffffffffffffffe) {
+    p_Var2 = (_VMSIF_HANDLE *)
+             (((ulonglong)~param_6 | 0x80000000) >> 0x1e | (ulonglong)pvVar3 & 0xfffffffffffffffe);
+  }
+  *param_8 = p_Var2;
+  return DVar4;
+}
+
+
+////////// VmsIfpCoreNotifyCapabilityChangeFn @ 180008f80 //////////
+
+/* void __cdecl VmsIfpCoreNotifyCapabilityChangeFn(unsigned char,struct _VMSIF_HANDLE * __ptr64) */
+
+void __cdecl VmsIfpCoreNotifyCapabilityChangeFn(uchar param_1,_VMSIF_HANDLE *param_2)
+
+{
+  return;
+}
+
+
+////////// VmsIfpCoreQueryVmswitchCapabilities @ 180008f8c //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* unsigned long __cdecl VmsIfpCoreQueryVmswitchCapabilities(struct _VMSIF_HANDLE * __ptr64) */
+
+ulong __cdecl VmsIfpCoreQueryVmswitchCapabilities(_VMSIF_HANDLE *param_1)
+
+{
+  DWORD DVar1;
+  ulonglong uVar2;
+  
+  if (g_VmsIfCapabilitiesBlob != (void *)0x0) {
+    VmsIfMemFree(g_VmsIfCapabilitiesBlob);
+    g_VmsIfCapabilitiesBlob = (void *)0x0;
+  }
+  DVar1 = VmsIfCapsQueryCapabilities(param_1,&g_VmsIfCapabilitiesBlob,&g_VmsIfCapabilitiesSize);
+  if (DVar1 == 0) {
+    uVar2 = VmsIfCapsInitializeLibrary(g_VmsIfCapabilitiesBlob,g_VmsIfCapabilitiesSize);
+    DVar1 = (DWORD)uVar2;
+  }
+  if (DVar1 != 0) {
+    (*(code *)VmsIfCoreTrace)
+              (3,
+               L"Failed to query vmswitch capabilities, expected for TH, non-AZURE RS1, or RS2..RS3 vmswitch. Initializing VMSIF with no vmswitch capabilities. Status=0x%x"
+               ,DVar1);
+  }
+  else {
+    (*(code *)VmsIfCoreTrace)
+              (3,
+               L"Successfully query vmswitch capabilities. Initializing VMSIF with those capabilities."
+              );
+  }
+  (*(code *)VmsIfCoreCapabilitiesChanged)(DVar1 == 0,param_1);
+  return DVar1;
+}
+
+
+////////// VmsIfpInitialQueryVmswitchCapabilities @ 180009038 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+/* void __cdecl VmsIfpInitialQueryVmswitchCapabilities(struct _VMSIF_HANDLE * __ptr64) */
+
+void __cdecl VmsIfpInitialQueryVmswitchCapabilities(_VMSIF_HANDLE *param_1)
+
+{
+  undefined *puVar1;
+  ulong uVar2;
+  ulonglong uVar3;
+  undefined8 uVar4;
+  char cVar5;
+  uint uVar6;
+  
+  uVar2 = VmsIfpCoreQueryVmswitchCapabilities(param_1);
+  if (uVar2 == 0) {
+    uVar3 = VmsIfCapsIsFeaturePresent(param_1,8);
+    cVar5 = (char)uVar3;
+  }
+  else {
+    cVar5 = '\0';
+  }
+  puVar1 = VmsIfCoreTrace;
+  uVar3 = 0;
+  do {
+    uVar4 = LibIoctlValidateLegacyInfo(&g_VmsIoctlLegacyInfo + uVar3 * 0x19);
+    if ((char)uVar4 == '\0') {
+      return;
+    }
+    uVar6 = (int)uVar3 + 1;
+    uVar3 = (ulonglong)uVar6;
+  } while (uVar6 < 0x54);
+  _g_VmsIoctlDispatchTable = 1;
+  _DAT_18001f1d0 = VmsIfIoctlMemAlloc;
+  _DAT_18001f1d8 = VmsIfMemFree;
+  _DAT_18001f1e8 = VmsIoctlGetLegacyInfo;
+  PTR_DAT_18001c488 = &g_VmsIoctlDispatchTable;
+  _DAT_18001f1e0 = (code *)puVar1;
+  if (puVar1 == (undefined *)0x0) {
+    _DAT_18001f1e0 = VmsIfpCoreLogFn;
+  }
+  DAT_18001f188 = 1;
+  DAT_18001f158 = 0;
+  g_LibIoctlLibraryContext = 1;
+  DAT_18001c481 = cVar5 == '\0';
+  (*_DAT_18001f1e0)(3,L"Initialize library context, IsLegacy=%d",DAT_18001c481);
+  return;
+}
+
+
+////////// VmsIfpIsValidHandle @ 180009140 //////////
+
+/* unsigned long __cdecl VmsIfpIsValidHandle(struct _VMSIF_HANDLE * __ptr64,void * __ptr64 *
+   __ptr64,unsigned char * __ptr64) */
+
+ulong __cdecl VmsIfpIsValidHandle(_VMSIF_HANDLE *param_1,void **param_2,uchar *param_3)
+
+{
+  ulong uVar1;
+  
+  if (((ulonglong)(param_1 + 1) & 0xfffffffffffffffe) == 0) {
+    uVar1 = 6;
+  }
+  else {
+    uVar1 = 0;
+    *param_3 = '\0';
+    if (((byte)param_1 >> 1 & 1) != 0) {
+      *param_3 = ~(byte)param_1 & 1;
+    }
+    *param_2 = (void *)((ulonglong)param_1 & 0xfffffffffffffffc);
+  }
+  return uVar1;
+}
+
+
+////////// VmsIfpCoreLogFn @ 18000a210 //////////
+
+/* void __cdecl VmsIfpCoreLogFn(unsigned long,unsigned short const * __ptr64,...) */
+
+void __cdecl VmsIfpCoreLogFn(ulong param_1,ushort *param_2,...)
+
+{
+  return;
+}
+
+
+////////// VmsIfpIoPrepareEx2 @ 18000a224 //////////
+
+/* unsigned long __cdecl VmsIfpIoPrepareEx2(struct _VMSIF_HANDLE * __ptr64,struct _LIB_IOCTL_CONTEXT
+   * __ptr64 * __ptr64,unsigned long,unsigned long,struct _OVERLAPPED * __ptr64,enum
+   _VMS_IOCTL_RECORD_TYPE,struct _VMSIF_IOCTL_INFO const * __ptr64,void const * __ptr64,void *
+   __ptr64 * __ptr64) */
+
+ulong __cdecl
+VmsIfpIoPrepareEx2(_VMSIF_HANDLE *param_1,_LIB_IOCTL_CONTEXT **param_2,ulong param_3,ulong param_4,
+                  _OVERLAPPED *param_5,_VMS_IOCTL_RECORD_TYPE param_6,_VMSIF_IOCTL_INFO *param_7,
+                  void *param_8,void **param_9)
+
+{
+  bool bVar1;
+  void **ppvVar2;
+  ulong uVar3;
+  uint *puVar4;
+  uint uVar5;
+  byte local_res10 [8];
+  undefined8 in_stack_ffffffffffffffb8;
+  longlong *local_38;
+  void *local_30;
+  ulonglong uVar6;
+  
+  ppvVar2 = param_9;
+  uVar6 = 0;
+  local_38 = (longlong *)0x0;
+  bVar1 = false;
+  local_res10[0] = 0;
+  param_8 = (void *)0x0;
+  local_30 = (void *)0x0;
+  *param_2 = (_LIB_IOCTL_CONTEXT *)0x0;
+  if (param_9 != (void **)0x0) {
+    *param_9 = (void *)0x0;
+  }
+  uVar3 = VmsIfpIsValidHandle(param_1,&param_8,local_res10);
+  if (uVar3 == 0) {
+    if ((ppvVar2 == (void **)0x0) ||
+       ((bVar1 = true, param_7 != (_VMSIF_IOCTL_INFO *)0x0 &&
+        (*(uint *)(param_7 + 4) <= (uint)(*(int *)(param_7 + 8) + *(int *)(param_7 + 4)))))) {
+      puVar4 = &DAT_18001b044;
+      do {
+        if ((puVar4[-1] == param_4) || (*puVar4 == param_4)) {
+          if (((&DAT_18001b052)[uVar6 * 0x18] != '\0') && (local_res10[0] == 0)) {
+            return 0x72;
+          }
+          if (((&DAT_18001b050)[uVar6 * 0x18] == '\0') && ((param_3 & 1) == 0)) {
+            return 0x3ec;
+          }
+          uVar3 = LibIoctlPrivInitializeOperation
+                            (param_8,param_2,param_4,(byte)(param_3 >> 2) & 1,local_res10[0],param_5
+                             ,in_stack_ffffffffffffffb8,(longlong *)&local_38);
+          if (uVar3 != 0) {
+            return uVar3;
+          }
+          *local_38 = (longlong)(&DAT_18001b040 + uVar6 * 6);
+          *(ulong *)(local_38 + 1) = param_3;
+          local_38[2] = (longlong)param_1;
+          if (bVar1) {
+            uVar3 = LibIoctlAddRecordEx((longlong)*param_2,param_6,*(undefined4 *)param_7,
+                                        *(undefined4 *)(param_7 + 4),*(int *)(param_7 + 8),
+                                        (longlong *)&local_30);
+            if (uVar3 != 0) {
+              return uVar3;
+            }
+            if (ppvVar2 != (void **)0x0) {
+              *ppvVar2 = local_30;
+            }
+          }
+          return 0;
+        }
+        uVar5 = (int)uVar6 + 1;
+        uVar6 = (ulonglong)uVar5;
+        puVar4 = puVar4 + 6;
+      } while (uVar5 < 0x71);
+      uVar3 = 0x75;
+    }
+    else {
+      uVar3 = 0x57;
+    }
+  }
+  return uVar3;
+}
+
+
+////////// DllMain @ 180001ca4 //////////
+
+undefined8 DllMain(HMODULE param_1,int param_2)
+
+{
+  if (param_2 == 1) {
+    DisableThreadLibraryCalls(param_1);
+  }
+  return 1;
+}
+
+
+////////// VmsIfIoctlMemAlloc @ 1800024c0 //////////
+
+/* void * __ptr64 __cdecl VmsIfIoctlMemAlloc(unsigned __int64) */
+
+void * __cdecl VmsIfIoctlMemAlloc(__uint64 param_1)
+
+{
+  ulong uVar1;
+  void *local_res10 [3];
+  
+  local_res10[0] = (void *)0x0;
+  uVar1 = VmsIfpMemAlloc(param_1,local_res10);
+  if (uVar1 != 0) {
+    local_res10[0] = (void *)0x0;
+  }
+  return local_res10[0];
+}
+
+
+////////// VmsIfpMemAlloc @ 1800024f4 //////////
+
+/* unsigned long __cdecl VmsIfpMemAlloc(unsigned __int64,void * __ptr64 * __ptr64) */
+
+ulong __cdecl VmsIfpMemAlloc(__uint64 param_1,void **param_2)
+
+{
+  HANDLE hHeap;
+  LPVOID pvVar1;
+  ulong uVar2;
+  
+  hHeap = GetProcessHeap();
+  uVar2 = 8;
+  pvVar1 = HeapAlloc(hHeap,8,param_1);
+  if (pvVar1 != (LPVOID)0x0) {
+    *param_2 = pvVar1;
+    uVar2 = 0;
+  }
+  return uVar2;
+}
+
+
+////////// NvLibCapsFillFromInferenceDb @ 18000abbc //////////
+
+byte NvLibCapsFillFromInferenceDb
+               (undefined4 param_1,longlong param_2,uint param_3,ulonglong param_4,longlong param_5)
+
+{
+  byte *pbVar1;
+  bool bVar2;
+  ushort uVar3;
+  ushort uVar5;
+  ulonglong uVar6;
+  ulonglong uVar7;
+  undefined4 *puVar8;
+  ulonglong uVar9;
+  byte bVar10;
+  ushort uStackX_a;
+  ushort uVar4;
+  
+  bVar10 = 1;
+  if (param_3 != 0) {
+    puVar8 = (undefined4 *)(param_2 + 6);
+    uVar9 = (ulonglong)param_3;
+    do {
+      uVar3 = (ushort)*puVar8;
+      uVar5 = (ushort)param_1;
+      uVar4 = (ushort)((uint)*puVar8 >> 0x10);
+      uStackX_a = (ushort)((uint)param_1 >> 0x10);
+      if (*(char *)((longlong)puVar8 + -2) == '\0') {
+        if ((uVar3 < uVar5) || ((uVar5 == uVar3 && (uVar4 <= uStackX_a)))) goto LAB_18000ac13;
+LAB_18000abfe:
+        bVar2 = false;
+      }
+      else {
+        if ((uVar5 != uVar3) || (uStackX_a != uVar4)) goto LAB_18000abfe;
+LAB_18000ac13:
+        bVar2 = true;
+      }
+      if (bVar2) {
+        uVar6 = (ulonglong)(*(uint *)((longlong)puVar8 + -6) >> 6);
+        uVar7 = (ulonglong)(*(uint *)((longlong)puVar8 + -6) & 0x3f);
+        bVar10 = bVar10 & -(uVar6 < param_4 >> 3);
+        pbVar1 = (byte *)(param_5 + uVar6 * 8 + ((longlong)uVar7 >> 3));
+        *pbVar1 = *pbVar1 | '\x01' << (uVar7 & 7);
+      }
+      puVar8 = puVar8 + 8;
+      uVar9 = uVar9 - 1;
+    } while (uVar9 != 0);
+  }
+  return bVar10;
+}
+
+
+////////// NvLibCapsFindCapability @ 18000ac54 //////////
+
+uint * NvLibCapsFindCapability(int param_1)
+
+{
+  uint *puVar1;
+  uint *puVar2;
+  ulonglong uVar3;
+  ulonglong uVar4;
+  
+  if (((DAT_18001f1c0 != (uint *)0x0) && (DAT_18001f1b8 != 0)) &&
+     (uVar4 = (ulonglong)*DAT_18001f1c0, puVar2 = DAT_18001f1c0, uVar3 = DAT_18001f1b8,
+     uVar4 <= DAT_18001f1b8)) {
+    do {
+      if ((uint)uVar4 < 0x10) {
+        return (uint *)0x0;
+      }
+      if (*(longlong *)(puVar2 + 2) == (longlong)param_1) {
+        puVar1 = puVar2 + 4;
+        if (puVar2[1] != 0) {
+          puVar1 = (uint *)0x0;
+        }
+        if (puVar1 != (uint *)0x0) {
+          return puVar2;
+        }
+      }
+      puVar2 = (uint *)((longlong)puVar2 + uVar4);
+      uVar3 = uVar3 - uVar4;
+      uVar4 = (ulonglong)*puVar2;
+    } while (*puVar2 <= uVar3);
+  }
+  return (uint *)0x0;
+}
+
+
+////////// NvLibCapsGetEffectiveCapability @ 18000acb8 //////////
+
+byte NvLibCapsGetEffectiveCapability(int param_1,ulonglong param_2,undefined4 *param_3)
+
+{
+  undefined4 uVar1;
+  byte bVar2;
+  uint *puVar3;
+  uint *_Src;
+  undefined *puVar4;
+  byte bVar5;
+  uint *puVar6;
+  uint uVar8;
+  uint *_Size;
+  uint *puVar7;
+  
+  memset(param_3,0,param_2);
+  puVar3 = NvLibCapsFindCapability(param_1);
+  puVar7 = (uint *)0x0;
+  puVar6 = (uint *)0x0;
+  bVar5 = 0;
+  if (puVar3 != (uint *)0x0) {
+    bVar5 = 1;
+    _Size = puVar7;
+    if (puVar3[1] == 0) {
+      _Size = (uint *)(ulonglong)(*puVar3 - 0x10);
+    }
+    _Src = puVar3 + 4;
+    if (puVar3[1] != 0) {
+      _Src = puVar7;
+    }
+    memcpy(param_3,_Src,(size_t)_Size);
+  }
+  if ((g_VersionIsPresent == '\0') || (param_2 == 0)) goto LAB_18000addb;
+  if (param_1 == 1) {
+    puVar7 = puVar6;
+    uVar1 = g_Version;
+    if (bVar5 != 0) goto LAB_18000addb;
+joined_r0x00018000adce:
+    puVar7 = puVar6;
+    if (3 < param_2) {
+      *param_3 = uVar1;
+      puVar7 = (uint *)0x1;
+    }
+  }
+  else {
+    if (param_1 == 2) {
+      uVar8 = 0x11;
+      puVar4 = &DAT_18001c260;
+    }
+    else if (param_1 == 3) {
+      uVar8 = 0x37;
+      puVar4 = &DAT_18001bb40;
+    }
+    else if (param_1 == 4) {
+      uVar8 = 2;
+      puVar4 = &DAT_18001c220;
+    }
+    else {
+      if (param_1 != 5) {
+        if (((param_1 != 6) || (puVar7 = puVar6, bVar5 != 0)) ||
+           (uVar1 = g_SynthVDevVersion, g_SynthVDevVersionIsPresent == '\0')) goto LAB_18000addb;
+        goto joined_r0x00018000adce;
+      }
+      uVar8 = 3;
+      puVar4 = &DAT_18001bae0;
+    }
+    bVar2 = NvLibCapsFillFromInferenceDb(g_Version,(longlong)puVar4,uVar8,param_2,(longlong)param_3)
+    ;
+    puVar7 = (uint *)(ulonglong)bVar2;
+  }
+LAB_18000addb:
+  return (byte)puVar7 | bVar5;
+}
+
+
+////////// NvLibCapsGetMaxIdFromInferenceDb @ 18000ae04 //////////
+
+char NvLibCapsGetMaxIdFromInferenceDb
+               (undefined4 param_1,longlong param_2,uint param_3,uint *param_4)
+
+{
+  bool bVar1;
+  ushort uVar2;
+  ushort uVar4;
+  undefined4 *puVar5;
+  ulonglong uVar6;
+  uint uVar7;
+  char cVar8;
+  ushort uStackX_a;
+  ushort uVar3;
+  
+  uVar7 = 0;
+  cVar8 = '\0';
+  if (param_3 != 0) {
+    puVar5 = (undefined4 *)(param_2 + 6);
+    uVar6 = (ulonglong)param_3;
+    do {
+      uVar2 = (ushort)*puVar5;
+      uVar4 = (ushort)param_1;
+      uVar3 = (ushort)((uint)*puVar5 >> 0x10);
+      uStackX_a = (ushort)((uint)param_1 >> 0x10);
+      if (*(char *)((longlong)puVar5 + -2) == '\0') {
+        if ((uVar2 < uVar4) || ((uVar4 == uVar2 && (uVar3 <= uStackX_a)))) goto LAB_18000ae46;
+LAB_18000ae31:
+        bVar1 = false;
+      }
+      else {
+        if ((uVar4 != uVar2) || (uStackX_a != uVar3)) goto LAB_18000ae31;
+LAB_18000ae46:
+        bVar1 = true;
+      }
+      if (bVar1) {
+        cVar8 = '\x01';
+        if (uVar7 < *(uint *)((longlong)puVar5 + -6)) {
+          uVar7 = *(uint *)((longlong)puVar5 + -6);
+        }
+      }
+      puVar5 = puVar5 + 8;
+      uVar6 = uVar6 - 1;
+    } while (uVar6 != 0);
+    if (cVar8 != '\0') {
+      *param_4 = uVar7;
+    }
+  }
+  return cVar8;
+}
+
+
+////////// NvLibCapsIsFeatureDeprecated @ 18000ae78 //////////
+
+char NvLibCapsIsFeatureDeprecated(uint param_1)
+
+{
+  char cVar1;
+  uint *puVar2;
+  uint *puVar3;
+  int iVar4;
+  
+  iVar4 = 3;
+  cVar1 = NvLibCapsIsPresentInInferenceDb(0x18001bae0,3,param_1);
+  if (cVar1 == '\0') {
+    puVar2 = NvLibCapsFindCapability(iVar4 + 2);
+    if ((puVar2 != (uint *)0x0) &&
+       ((ulonglong)((longlong)(((int)(param_1 + ((int)param_1 >> 0x1f & 0x3fU)) >> 6) + 1) << 3) <=
+        (ulonglong)*puVar2)) {
+      puVar3 = puVar2 + 4;
+      if (puVar2[1] != 0) {
+        puVar3 = (uint *)0x0;
+      }
+      cVar1 = (*(byte *)((longlong)puVar3 + ((longlong)(ulonglong)(param_1 & 0x3f) >> 3)) >>
+               ((ulonglong)(param_1 & 0x3f) & 7) & 1) != 0;
+    }
+  }
+  return cVar1;
+}
+
+
+////////// NvLibCapsIsFeaturePresent @ 18000af04 //////////
+
+undefined1 NvLibCapsIsFeaturePresent(uint param_1)
+
+{
+  char cVar1;
+  char cVar2;
+  uint *puVar3;
+  uint *puVar4;
+  int iVar5;
+  int iVar6;
+  
+  iVar5 = 0x37;
+  cVar1 = NvLibCapsIsPresentInInferenceDb(0x18001bb40,0x37,param_1);
+  iVar6 = iVar5 + -0x36;
+  if (cVar1 == '\0') {
+    puVar3 = NvLibCapsFindCapability(iVar5 + -0x34);
+    if ((puVar3 != (uint *)0x0) &&
+       ((ulonglong)((longlong)(((int)(param_1 + ((int)param_1 >> 0x1f & 0x3fU)) >> 6) + iVar6) << 3)
+        <= (ulonglong)*puVar3)) {
+      puVar4 = puVar3 + 4;
+      if (puVar3[1] != 0) {
+        puVar4 = (uint *)0x0;
+      }
+      cVar1 = (*(byte *)((longlong)puVar4 + ((longlong)(ulonglong)(param_1 & 0x3f) >> 3)) >>
+               ((ulonglong)(param_1 & 0x3f) & 7) & 1) != 0;
+    }
+  }
+  cVar2 = NvLibCapsIsFeatureDeprecated(param_1);
+  if ((cVar1 == '\0') || (cVar2 != '\0')) {
+    iVar6 = 0;
+  }
+  return (char)iVar6;
+}
+
+
+////////// NvLibCapsIsFixDeprecated @ 18000afb0 //////////
+
+char NvLibCapsIsFixDeprecated(uint param_1)
+
+{
+  char cVar1;
+  uint *puVar2;
+  uint *puVar3;
+  int iVar4;
+  
+  iVar4 = 2;
+  cVar1 = NvLibCapsIsPresentInInferenceDb(0x18001c220,2,param_1);
+  if (cVar1 == '\0') {
+    puVar2 = NvLibCapsFindCapability(iVar4 + 2);
+    if ((puVar2 != (uint *)0x0) &&
+       ((ulonglong)((longlong)(((int)(param_1 + ((int)param_1 >> 0x1f & 0x3fU)) >> 6) + 1) << 3) <=
+        (ulonglong)*puVar2)) {
+      puVar3 = puVar2 + 4;
+      if (puVar2[1] != 0) {
+        puVar3 = (uint *)0x0;
+      }
+      cVar1 = (*(byte *)((longlong)puVar3 + ((longlong)(ulonglong)(param_1 & 0x3f) >> 3)) >>
+               ((ulonglong)(param_1 & 0x3f) & 7) & 1) != 0;
+    }
+  }
+  return cVar1;
+}
+
+
+////////// NvLibCapsIsFixPresent @ 18000b03c //////////
+
+undefined1 NvLibCapsIsFixPresent(uint param_1)
+
+{
+  char cVar1;
+  char cVar2;
+  uint *puVar3;
+  uint *puVar4;
+  int iVar5;
+  int iVar6;
+  
+  iVar5 = 0x11;
+  cVar1 = NvLibCapsIsPresentInInferenceDb(0x18001c260,0x11,param_1);
+  iVar6 = iVar5 + -0x10;
+  if (cVar1 == '\0') {
+    puVar3 = NvLibCapsFindCapability(iVar5 + -0xf);
+    if ((puVar3 != (uint *)0x0) &&
+       ((ulonglong)((longlong)(((int)(param_1 + ((int)param_1 >> 0x1f & 0x3fU)) >> 6) + iVar6) << 3)
+        <= (ulonglong)*puVar3)) {
+      puVar4 = puVar3 + 4;
+      if (puVar3[1] != 0) {
+        puVar4 = (uint *)0x0;
+      }
+      cVar1 = (*(byte *)((longlong)puVar4 + ((longlong)(ulonglong)(param_1 & 0x3f) >> 3)) >>
+               ((ulonglong)(param_1 & 0x3f) & 7) & 1) != 0;
+    }
+  }
+  cVar2 = NvLibCapsIsFixDeprecated(param_1);
+  if ((cVar1 == '\0') || (cVar2 != '\0')) {
+    iVar6 = 0;
+  }
+  return (char)iVar6;
+}
+
+
+////////// NvLibCapsIsPresentInInferenceDb @ 18000b0e8 //////////
+
+void NvLibCapsIsPresentInInferenceDb(longlong param_1,uint param_2,int param_3)
+
+{
+  ushort uVar1;
+  bool bVar2;
+  ushort uVar3;
+  ushort uVar5;
+  undefined4 *puVar6;
+  uint uVar7;
+  ushort uVar4;
+  
+  if ((g_VersionIsPresent != '\0') && (uVar7 = 0, param_2 != 0)) {
+    uVar1 = (ushort)((uint)g_Version >> 0x10);
+    puVar6 = (undefined4 *)(param_1 + 6);
+    do {
+      if (*(int *)((longlong)puVar6 + -6) == param_3) {
+        uVar3 = (ushort)*puVar6;
+        uVar5 = (ushort)g_Version;
+        uVar4 = (ushort)((uint)*puVar6 >> 0x10);
+        if (*(char *)((longlong)puVar6 + -2) == '\0') {
+          if ((uVar5 <= uVar3) && ((uVar5 != uVar3 || (uVar1 < uVar4)))) goto LAB_18000b12c;
+LAB_18000b140:
+          bVar2 = true;
+        }
+        else {
+          if ((uVar5 == uVar3) && (uVar1 == uVar4)) goto LAB_18000b140;
+LAB_18000b12c:
+          bVar2 = false;
+        }
+        if (bVar2) {
+          return;
+        }
+      }
+      uVar7 = uVar7 + 1;
+      puVar6 = puVar6 + 8;
+    } while (uVar7 < param_2);
+  }
+  return;
+}
+
+
+////////// NvLibGetInferredSize @ 18000b15c //////////
+
+longlong NvLibGetInferredSize(int param_1,char param_2)
+
+{
+  char cVar1;
+  undefined *puVar2;
+  longlong lVar3;
+  uint uVar4;
+  uint local_res18 [4];
+  
+  local_res18[0] = 0;
+  lVar3 = 0;
+  if (g_VersionIsPresent != '\0') {
+    lVar3 = 0;
+    if (param_1 == 1) {
+      if (param_2 == '\0') {
+        lVar3 = 4;
+      }
+    }
+    else {
+      if (param_1 == 2) {
+        uVar4 = 0x11;
+        puVar2 = &DAT_18001c260;
+      }
+      else if (param_1 == 3) {
+        uVar4 = 0x37;
+        puVar2 = &DAT_18001bb40;
+      }
+      else if (param_1 == 4) {
+        uVar4 = 2;
+        puVar2 = &DAT_18001c220;
+      }
+      else {
+        if (param_1 != 5) {
+          if (param_1 != 6) {
+            return 0;
+          }
+          if (param_2 != '\0') {
+            return 0;
+          }
+          if (g_SynthVDevVersionIsPresent == '\0') {
+            return 0;
+          }
+          return 4;
+        }
+        uVar4 = 3;
+        puVar2 = &DAT_18001bae0;
+      }
+      cVar1 = NvLibCapsGetMaxIdFromInferenceDb(g_Version,(longlong)puVar2,uVar4,local_res18);
+      if (cVar1 != '\0') {
+        lVar3 = (ulonglong)((local_res18[0] >> 6) + 1) << 3;
+      }
+    }
+  }
+  return lVar3;
+}
+
+
+////////// LibIoctlAddArrayRecordEx @ 18000b220 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+int LibIoctlAddArrayRecordEx(longlong param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  if ((param_1 == 0) || (param_2 == 0)) {
+    iVar1 = 0x57;
+    (**(code **)(PTR_DAT_18001c488 + 0x18))
+              (1,
+               L"LibIoctlAddArrayRecordEx: Invalid parameter. OperationContext=%p, RecordType=%d. error=%d"
+               ,param_1,param_2,0x57);
+  }
+  else {
+    iVar1 = LibIoctlHelperAddArrayRecord(param_1,param_2,param_3,param_4);
+    if (iVar1 == 0) {
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (4,L"LibIoctlAddArrayRecordEx: RecordType=%d, RecordVersion=%d, FixedSize=%d",
+                 param_2,param_3,param_4);
+    }
+  }
+  return iVar1;
+}
+
+
+////////// LibIoctlAddRecordEx @ 18000b2c0 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+int LibIoctlAddRecordEx(longlong param_1,int param_2,undefined4 param_3,undefined4 param_4,
+                       int param_5,longlong *param_6)
+
+{
+  undefined *puVar1;
+  int iVar2;
+  longlong lVar3;
+  undefined8 uVar4;
+  longlong local_res8;
+  undefined8 in_stack_ffffffffffffff98;
+  undefined4 uVar5;
+  
+  uVar5 = (undefined4)((ulonglong)in_stack_ffffffffffffff98 >> 0x20);
+  uVar4 = 0;
+  if (((param_1 == 0) || (param_2 == 0)) || (param_6 == (longlong *)0x0)) {
+    iVar2 = 0x57;
+    (**(code **)(PTR_DAT_18001c488 + 0x18))
+              (1,
+               L"LibIoctlAddRecordEx: Invalid parameter. OperationContext=%p, RecordType=%d, Record=%p, error=%d"
+               ,param_1,param_2,param_6,0x57);
+  }
+  else {
+    uVar4 = *(undefined8 *)(param_1 + 0x30);
+    iVar2 = LibIoctlAddArrayRecordEx(param_1,param_2,param_3,param_4);
+    if (iVar2 == 0) {
+      local_res8 = 0;
+      iVar2 = LibIoctlHelperAddArrayRecordElement(param_1,param_5,&local_res8);
+      if (iVar2 == 0) {
+        lVar3 = local_res8 + 0xc;
+        (**(code **)(PTR_DAT_18001c488 + 0x18))
+                  (4,L"LibIoctlAddArrayRecordElement: VariableBufferSize=%d",param_5);
+        puVar1 = PTR_DAT_18001c488;
+        *param_6 = lVar3;
+        (**(code **)(puVar1 + 0x18))
+                  (4,
+                   L"LibIoctlAddRecordEx: RecordType=%d, RecordVersion=%d, FixedSize=%d, VariableBufferSize=%d"
+                   ,param_2,param_3,CONCAT44(uVar5,param_4),param_5);
+      }
+      goto LAB_18000b3de;
+    }
+  }
+  if (param_1 == 0) {
+    return iVar2;
+  }
+LAB_18000b3de:
+  *(undefined8 *)(param_1 + 0x30) = uVar4;
+  return iVar2;
+}
+
+
+////////// LibIoctlDeinitializeOperation @ 18000b404 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+void LibIoctlDeinitializeOperation(longlong param_1)
+
+{
+  if (param_1 != 0) {
+    (**(code **)(PTR_DAT_18001c488 + 0x18))
+              (4,
+               L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+               ,param_1,*(uint *)(param_1 + 0x14) >> 2 & 0xfff,*(undefined8 *)(param_1 + 0x18),
+               *(undefined8 *)(param_1 + 0x38),*(undefined4 *)(param_1 + 0x48),
+               *(undefined8 *)(param_1 + 0x40),*(undefined4 *)(param_1 + 0x4c));
+    (**(code **)(PTR_DAT_18001c488 + 0x18))(3,L"<===== DeInitializing IOCTL operation");
+    if (*(longlong *)(param_1 + 0x40) != 0) {
+      (**(code **)(PTR_DAT_18001c488 + 0x10))();
+      *(undefined8 *)(param_1 + 0x40) = 0;
+      *(undefined4 *)(param_1 + 0x4c) = 0;
+    }
+    LibIoctlHelperDeinitializeOperation(param_1);
+  }
+  return;
+}
+
+
+////////// LibIoctlDeviceIoControl @ 18000b4c0 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+DWORD LibIoctlDeviceIoControl(undefined8 *param_1)
+
+{
+  longlong lVar1;
+  DWORD DVar2;
+  
+  if (param_1 == (undefined8 *)0x0) {
+    DVar2 = 0x57;
+    (**(code **)(PTR_DAT_18001c488 + 0x18))
+              (1,L"LibIoctlDeviceIoControl: Invalid parameter: NULL OperationContext");
+  }
+  else {
+    DVar2 = LibIoctlPrivConstructInputBuffer((longlong)param_1);
+    if (DVar2 == 0) {
+      if (*(int *)((longlong)param_1 + 0x4c) == -1) {
+        DVar2 = 0x10dd;
+        (**(code **)(PTR_DAT_18001c488 + 0x18))
+                  (1,
+                   L"LibIoctlDeviceIoControl: legacy output buffer size is specified as LIB_IOCTL_LEGACY_REQUESTED_SIZE, and user failed to call SetOutputBufferSizeIfLegacy() before calling this function. error=%d"
+                   ,0x10dd);
+        (**(code **)(PTR_DAT_18001c488 + 0x18))
+                  (1,
+                   L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+                   ,param_1,*(uint *)((longlong)param_1 + 0x14) >> 2 & 0xfff,param_1[3],param_1[7],
+                   *(undefined4 *)(param_1 + 9),param_1[8],*(undefined4 *)((longlong)param_1 + 0x4c)
+                  );
+      }
+      else {
+        if (*(int *)((longlong)param_1 + 0x4c) != 0) {
+          if (param_1[8] != 0) {
+            (**(code **)(PTR_DAT_18001c488 + 0x10))();
+            param_1[8] = 0;
+          }
+          lVar1 = (**(code **)(PTR_DAT_18001c488 + 8))(*(undefined4 *)((longlong)param_1 + 0x4c));
+          param_1[8] = lVar1;
+          if (lVar1 == 0) {
+            (**(code **)(PTR_DAT_18001c488 + 0x18))
+                      (1,
+                       L"LibIoctlDeviceIoControl: Fail to allocate initial output buffer of size %d, error=%d"
+                       ,*(undefined4 *)((longlong)param_1 + 0x4c),0xe);
+            (**(code **)(PTR_DAT_18001c488 + 0x18))
+                      (1,
+                       L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+                       ,param_1,*(uint *)((longlong)param_1 + 0x14) >> 2 & 0xfff,param_1[3],
+                       param_1[7],*(undefined4 *)(param_1 + 9),param_1[8],
+                       *(undefined4 *)((longlong)param_1 + 0x4c));
+            *(undefined4 *)((longlong)param_1 + 0x4c) = 0;
+            return 0xe;
+          }
+        }
+        DVar2 = LibIoctlPrivSendIoctl(param_1);
+      }
+    }
+  }
+  return DVar2;
+}
+
+
+////////// LibIoctlGetRecordEx @ 18000b670 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+int LibIoctlGetRecordEx(longlong param_1,undefined8 param_2,int param_3,undefined4 *param_4,
+                       uint *param_5,int *param_6,longlong *param_7)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int local_res10 [2];
+  undefined8 in_stack_ffffffffffffffb8;
+  undefined4 uVar4;
+  
+  uVar4 = (undefined4)((ulonglong)in_stack_ffffffffffffffb8 >> 0x20);
+  uVar3 = 0;
+  local_res10[0] = 0;
+  if ((((param_1 == 0) || (param_3 == 0)) || (param_5 == (uint *)0x0)) ||
+     (param_7 == (longlong *)0x0)) {
+    iVar1 = 0x57;
+    (**(code **)(PTR_DAT_18001c488 + 0x18))
+              (1,
+               L"LibIoctlGetRecordEx: Invalid parameter. OperationContext=%p, RecordType=%d, RecordVersion=%p, FixedSize=%p, Record=%p, error=%d"
+               ,param_1,param_3,param_4,param_5,param_7,0x57);
+  }
+  else {
+    iVar1 = LibIoctlGetArrayRecordInfoEx
+                      (param_1,param_2,param_3,param_4,param_5,(longlong)local_res10);
+    if (iVar1 == 0) {
+      if (local_res10[0] == 1) {
+        iVar1 = LibIoctlGetArrayRecordElementEx(param_1,param_2,param_3,0,param_6,param_7);
+        if (iVar1 == 0) {
+          if (param_6 == (int *)0x0) {
+            iVar2 = 0;
+          }
+          else {
+            iVar2 = *param_6;
+          }
+          if (param_4 != (undefined4 *)0x0) {
+            uVar3 = *param_4;
+          }
+          (**(code **)(PTR_DAT_18001c488 + 0x18))
+                    (4,
+                     L"LibIoctlGetRecordEx: RecordType=%d. Got record with info: RecordVersion=%d, FixedSize=%d, VariableBufferSize=%d, Record=%p"
+                     ,param_3,uVar3,*param_5,iVar2,param_7);
+        }
+      }
+      else {
+        iVar1 = 2;
+        (**(code **)(PTR_DAT_18001c488 + 0x18))
+                  (1,
+                   L"LibIoctlGetRecordEx: Found more than 1 element (%d) for the record RecordType=%d, error=%d"
+                   ,local_res10[0],param_3,2);
+        (**(code **)(PTR_DAT_18001c488 + 0x18))
+                  (1,
+                   L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+                   ,param_1,*(uint *)(param_1 + 0x14) >> 2 & 0xfff,*(undefined8 *)(param_1 + 0x18),
+                   *(undefined8 *)(param_1 + 0x38),CONCAT44(uVar4,*(undefined4 *)(param_1 + 0x48)),
+                   *(undefined8 *)(param_1 + 0x40),*(undefined4 *)(param_1 + 0x4c));
+      }
+    }
+  }
+  return iVar1;
+}
+
+
+////////// LibIoctlPrivAllocateLegacyInputBuffer @ 18000b850 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+int LibIoctlPrivAllocateLegacyInputBuffer(longlong param_1)
+
+{
+  int iVar1;
+  code *pcVar2;
+  undefined8 uVar3;
+  wchar_t *pwVar4;
+  int iVar5;
+  undefined8 *puVar6;
+  undefined8 *puVar7;
+  int local_res8 [2];
+  int local_res10 [2];
+  
+  iVar5 = 0;
+  local_res10[0] = 0;
+  local_res8[0] = 0;
+  if (*(int *)(*(longlong *)(param_1 + 0x18) + 0xc) == -1) {
+    iVar5 = *(int *)(param_1 + 0x48);
+    pcVar2 = *(code **)(PTR_DAT_18001c488 + 0x18);
+    if (iVar5 == 0) {
+      (*pcVar2)(1,
+                L"LibIoctlPrivAllocateLegacyInputBuffer: legacy input buffer size is specified as LIB_IOCTL_LEGACY_REQUESTED_SIZE, and user failed to call SetInputBufferSizeIfLegacy() before calling LibIoctlDeviceIoControl. error=%d"
+                ,0x10dd);
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (1,
+                 L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+                 ,param_1,*(uint *)(param_1 + 0x14) >> 2 & 0xfff,*(undefined8 *)(param_1 + 0x18),
+                 *(undefined8 *)(param_1 + 0x38),*(undefined4 *)(param_1 + 0x48),
+                 *(undefined8 *)(param_1 + 0x40),*(undefined4 *)(param_1 + 0x4c));
+      return 0x10dd;
+    }
+    pwVar4 = 
+    L"LibIoctlPrivAllocateLegacyInputBuffer: Using user-requested size for input buffer: %d";
+  }
+  else {
+    for (puVar6 = *(undefined8 **)(param_1 + 0x20); puVar6 != (undefined8 *)0x0;
+        puVar6 = (undefined8 *)*puVar6) {
+      for (puVar7 = (undefined8 *)puVar6[3]; puVar7 != (undefined8 *)0x0;
+          puVar7 = (undefined8 *)*puVar7) {
+        iVar1 = LibIoctlHelperCalculateSizeInLegacyBuffer
+                          (param_1,(longlong)puVar6,puVar7,local_res10,local_res8);
+        if (iVar1 != 0) {
+          return iVar1;
+        }
+        if ((((local_res10[0] == -2) || (local_res8[0] == -2)) || (local_res10[0] == -1)) ||
+           (local_res8[0] == -1)) {
+          iVar1 = 0x54f;
+          (**(code **)(PTR_DAT_18001c488 + 0x18))
+                    (1,
+                     L"LibIoctlHelperCalculateSizeInLegacyBuffer does not return actual value for buffer size. legacy fixedSize=%d, legacy variableBufferSize=%d. error=%d"
+                     ,local_res10[0],local_res8[0],0x54f);
+          (**(code **)(PTR_DAT_18001c488 + 0x18))
+                    (1,
+                     L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+                     ,param_1,*(uint *)(param_1 + 0x14) >> 2 & 0xfff,*(undefined8 *)(param_1 + 0x18)
+                     ,*(undefined8 *)(param_1 + 0x38),*(undefined4 *)(param_1 + 0x48),
+                     *(undefined8 *)(param_1 + 0x40),*(undefined4 *)(param_1 + 0x4c));
+          (**(code **)(PTR_DAT_18001c488 + 0x18))
+                    (1,L"RecordType=%d, RecordVersion=%d, FixedSize=%d",*(undefined4 *)(puVar6 + 1),
+                     *(undefined4 *)((longlong)puVar6 + 0xc),*(undefined4 *)(puVar6 + 2));
+          pwVar4 = L"ElementVariableBufferSize=%d";
+          iVar5 = *(int *)(puVar7 + 1);
+          uVar3 = 1;
+          pcVar2 = *(code **)(PTR_DAT_18001c488 + 0x18);
+          goto LAB_18000b9a6;
+        }
+        iVar5 = iVar5 + local_res8[0] + local_res10[0];
+      }
+    }
+    iVar1 = LibIoctlPrivReAllocateInputBuffer(param_1,iVar5);
+    if (iVar1 != 0) {
+      return iVar1;
+    }
+    pwVar4 = L"LibIoctlPrivAllocateLegacyInputBuffer size=%d";
+    pcVar2 = *(code **)(PTR_DAT_18001c488 + 0x18);
+  }
+  iVar1 = 0;
+  uVar3 = 4;
+LAB_18000b9a6:
+  (*pcVar2)(uVar3,pwVar4,iVar5);
+  return iVar1;
+}
+
+
+////////// LibIoctlPrivConstructInputBuffer @ 18000ba8c //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+int LibIoctlPrivConstructInputBuffer(longlong param_1)
+
+{
+  undefined8 *puVar1;
+  int iVar2;
+  int iVar3;
+  undefined8 *puVar4;
+  wchar_t *pwVar5;
+  
+  iVar3 = 0;
+  if (*(char *)(param_1 + 0x12) == '\0') {
+    if (*(longlong *)(param_1 + 0x18) == 0) {
+      iVar3 = 0;
+      for (puVar4 = *(undefined8 **)(param_1 + 0x20); puVar4 != (undefined8 *)0x0;
+          puVar4 = (undefined8 *)*puVar4) {
+        iVar2 = iVar3 + 0x24;
+        for (puVar1 = (undefined8 *)puVar4[3]; puVar1 != (undefined8 *)0x0;
+            puVar1 = (undefined8 *)*puVar1) {
+          iVar2 = iVar2 + 4 + *(int *)(puVar1 + 1) + *(int *)(puVar4 + 2);
+          iVar3 = iVar2;
+        }
+      }
+      iVar2 = LibIoctlPrivReAllocateInputBuffer(param_1,iVar3);
+      if (iVar2 == 0) {
+        (**(code **)(PTR_DAT_18001c488 + 0x18))
+                  (4,L"LibIoctlPrivAllocateVersionedInputBuffer, size=%d",iVar3);
+      }
+    }
+    else {
+      iVar2 = LibIoctlPrivAllocateLegacyInputBuffer(param_1);
+    }
+    if (iVar2 != 0) {
+      return iVar2;
+    }
+    if (*(longlong *)(param_1 + 0x18) == 0) {
+      LibIoctlHelperCopyRecordToVersionedBuffer(param_1);
+      iVar3 = 0;
+    }
+    else {
+      iVar3 = LibIoctlHelperCopyRecordToLegacyBuffer(param_1);
+    }
+    pwVar5 = L"LibIoctlPrivConstructInputBuffer - input buffer constructed";
+  }
+  else {
+    pwVar5 = L"LibIoctlPrivConstructInputBuffer - input bufer was already constructed";
+  }
+  (**(code **)(PTR_DAT_18001c488 + 0x18))(4,pwVar5);
+  return iVar3;
+}
+
+
+////////// LibIoctlPrivInitializeLegacyInfo @ 18000bb74 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+undefined4 * LibIoctlPrivInitializeLegacyInfo(longlong param_1,uint param_2)
+
+{
+  longlong lVar1;
+  undefined4 *puVar2;
+  undefined4 in_register_00000014;
+  undefined4 *puVar3;
+  
+  lVar1 = (**(code **)(PTR_DAT_18001c488 + 0x20))
+                    (param_2,CONCAT71((int7)(CONCAT44(in_register_00000014,param_2) >> 8),1));
+  puVar3 = (undefined4 *)0x0;
+  if (lVar1 == 0) {
+    puVar2 = puVar3;
+    if (DAT_18001c481 != '\0') {
+      puVar2 = (undefined4 *)(**(code **)(PTR_DAT_18001c488 + 0x20))(param_2,0);
+      if (puVar2 == (undefined4 *)0x0) {
+        (**(code **)(PTR_DAT_18001c488 + 0x18))
+                  (1,
+                   L"LibIoctlInitializeOperation: Unable to find legacy IOCTL code for %x to communicate with legacy driver. error=%d"
+                   ,param_2 >> 2 & 0xfff,0xd);
+        (**(code **)(PTR_DAT_18001c488 + 0x18))
+                  (1,
+                   L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+                   ,param_1,*(uint *)(param_1 + 0x14) >> 2 & 0xfff,*(undefined8 *)(param_1 + 0x18),
+                   *(undefined8 *)(param_1 + 0x38),*(undefined4 *)(param_1 + 0x48),
+                   *(undefined8 *)(param_1 + 0x40),*(undefined4 *)(param_1 + 0x4c));
+        return (undefined4 *)0xd;
+      }
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (3,L"LibIoctlInitializeOperation: Use legacy IOCTL (0x%x) instead of IOCTL (0x%x)",
+                 *puVar2,param_2);
+      *(undefined4 *)(param_1 + 0x14) = *puVar2;
+    }
+    *(undefined4 **)(param_1 + 0x18) = puVar2;
+  }
+  else {
+    puVar3 = (undefined4 *)0x57;
+    (**(code **)(PTR_DAT_18001c488 + 0x18))
+              (1,L"LibIoctlInitializeOperation: Called with legacy IOCTL code 0x%x error=%d",
+               param_2 >> 2 & 0xfff,0x57);
+  }
+  return puVar3;
+}
+
+
+////////// LibIoctlPrivInitializeOperation @ 18000bcc8 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+int LibIoctlPrivInitializeOperation
+              (undefined8 param_1,undefined8 *param_2,uint param_3,undefined1 param_4,byte param_5,
+              undefined8 param_6,undefined8 param_7,longlong *param_8)
+
+{
+  undefined4 *puVar1;
+  wchar_t *pwVar2;
+  undefined8 *puVar3;
+  int iVar4;
+  undefined8 *local_res10;
+  undefined8 in_stack_ffffffffffffffb8;
+  undefined8 uVar5;
+  
+  local_res10 = (undefined8 *)0x0;
+  uVar5 = CONCAT44((int)((ulonglong)in_stack_ffffffffffffffb8 >> 0x20),(uint)param_5);
+  (**(code **)(PTR_DAT_18001c488 + 0x18))
+            (3,L"=====> Initialized IOCTL 0x%x, DriverHandle=0x%p, IsOverlappedHandle=%d",
+             param_3 >> 2 & 0xfff,param_1);
+  if (g_LibIoctlLibraryContext == '\0') {
+    iVar4 = 0x25c;
+    pwVar2 = 
+    L"LibIoctlInitializeOperation: IOCTL library either failed, or has not been initialized.";
+LAB_18000bd3d:
+    (**(code **)(PTR_DAT_18001c488 + 0x18))(1,pwVar2);
+  }
+  else {
+    if (param_2 == (undefined8 *)0x0) {
+      iVar4 = 0x57;
+      pwVar2 = L"LibIoctlInitializeOperation: OperationContext is NULL";
+      goto LAB_18000bd3d;
+    }
+    iVar4 = LibIoctlHelperInitializeOperation
+                      (&local_res10,param_3,DAT_18001c481,param_4,uVar5,param_8);
+    puVar3 = local_res10;
+    if (iVar4 == 0) {
+      *local_res10 = param_1;
+      *(byte *)(local_res10 + 2) = param_5;
+      local_res10[1] = param_6;
+      puVar1 = LibIoctlPrivInitializeLegacyInfo((longlong)local_res10,param_3);
+      iVar4 = (int)puVar1;
+      if (iVar4 == 0) {
+        iVar4 = LibIoctlPrivSetInitialOutputBuffer((longlong)puVar3);
+        if (iVar4 == 0) {
+          (**(code **)(PTR_DAT_18001c488 + 0x18))
+                    (4,
+                     L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+                     ,puVar3,*(uint *)((longlong)puVar3 + 0x14) >> 2 & 0xfff,puVar3[3],puVar3[7],
+                     *(undefined4 *)(puVar3 + 9),puVar3[8],*(undefined4 *)((longlong)puVar3 + 0x4c))
+          ;
+          goto LAB_18000be31;
+        }
+      }
+    }
+    if (puVar3 != (undefined8 *)0x0) {
+      LibIoctlHelperDeinitializeOperation((longlong)puVar3);
+    }
+  }
+  puVar3 = (undefined8 *)0x0;
+LAB_18000be31:
+  *param_2 = puVar3;
+  return iVar4;
+}
+
+
+////////// LibIoctlPrivReAllocateInputBuffer @ 18000be58 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+undefined4 LibIoctlPrivReAllocateInputBuffer(longlong param_1,int param_2)
+
+{
+  undefined *puVar1;
+  longlong lVar2;
+  undefined4 uVar3;
+  
+  uVar3 = 0;
+  if (param_2 != *(int *)(param_1 + 0x48)) {
+    *(undefined1 *)(param_1 + 0x12) = 0;
+    if (*(longlong *)(param_1 + 0x38) != 0) {
+      (**(code **)(PTR_DAT_18001c488 + 0x10))();
+      *(undefined4 *)(param_1 + 0x48) = 0;
+      *(undefined8 *)(param_1 + 0x38) = 0;
+    }
+    puVar1 = PTR_DAT_18001c488;
+    if (param_2 != 0) {
+      *(int *)(param_1 + 0x48) = param_2;
+      lVar2 = (**(code **)(puVar1 + 8))(param_2);
+      *(longlong *)(param_1 + 0x38) = lVar2;
+      if (lVar2 == 0) {
+        *(undefined4 *)(param_1 + 0x48) = 0;
+        uVar3 = 0xe;
+        (**(code **)(PTR_DAT_18001c488 + 0x18))
+                  (1,L"Failed to allocate memory for input buffer with size %d",param_2);
+        (**(code **)(PTR_DAT_18001c488 + 0x18))
+                  (1,
+                   L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+                   ,param_1,*(uint *)(param_1 + 0x14) >> 2 & 0xfff,*(undefined8 *)(param_1 + 0x18),
+                   *(undefined8 *)(param_1 + 0x38),*(undefined4 *)(param_1 + 0x48),
+                   *(undefined8 *)(param_1 + 0x40),*(undefined4 *)(param_1 + 0x4c));
+      }
+    }
+  }
+  return uVar3;
+}
+
+
+////////// LibIoctlPrivSendIoctl @ 18000bf58 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+DWORD LibIoctlPrivSendIoctl(undefined8 *param_1)
+
+{
+  DWORD nOutBufferSize;
+  undefined *puVar1;
+  BOOL BVar2;
+  DWORD DVar3;
+  DWORD DVar4;
+  HANDLE hObject;
+  LPVOID lpOutBuffer;
+  DWORD local_res8 [2];
+  undefined8 in_stack_ffffffffffffff98;
+  undefined4 uVar5;
+  LPDWORD lpBytesReturned;
+  _OVERLAPPED local_48;
+  
+  puVar1 = PTR_DAT_18001c488;
+  uVar5 = (undefined4)((ulonglong)in_stack_ffffffffffffff98 >> 0x20);
+  DVar4 = 0;
+  local_res8[0] = 0;
+  local_48.Internal = 0;
+  local_48.InternalHigh = 0;
+  hObject = (HANDLE)0x0;
+  local_48.u.Pointer = (PVOID)0x0;
+  local_48.hEvent = (HANDLE)0x0;
+  (**(code **)(PTR_DAT_18001c488 + 0x18))(3,L"LibIoctlPrivSendIoctl");
+  (**(code **)(PTR_DAT_18001c488 + 0x18))
+            (4,
+             L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+             ,param_1,*(uint *)((longlong)param_1 + 0x14) >> 2 & 0xfff,param_1[3],param_1[7],
+             CONCAT44(uVar5,*(undefined4 *)(param_1 + 9)),param_1[8],
+             *(undefined4 *)((longlong)param_1 + 0x4c));
+  DVar3 = *(uint *)((longlong)param_1 + 0x14) & 0xffffdfff;
+  if (*(char *)((longlong)param_1 + 0x13) == '\0') {
+    DVar3 = *(DWORD *)((longlong)param_1 + 0x14);
+  }
+  if ((LPOVERLAPPED)param_1[1] != (LPOVERLAPPED)0x0) {
+    BVar2 = DeviceIoControl((HANDLE)*param_1,DVar3,(LPVOID)param_1[7],*(DWORD *)(param_1 + 9),
+                            (LPVOID)param_1[8],*(DWORD *)((longlong)param_1 + 0x4c),(LPDWORD)0x0,
+                            (LPOVERLAPPED)param_1[1]);
+    if (BVar2 != 0) {
+      return 0;
+    }
+    DVar3 = GetLastError();
+    return DVar3;
+  }
+  if (*(char *)(param_1 + 2) != '\0') {
+    hObject = CreateEventA((LPSECURITY_ATTRIBUTES)0x0,0,0,(LPCSTR)0x0);
+    if (hObject == (HANDLE)0x0) {
+      DVar3 = GetLastError();
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (1,L"Failed to create event for overlapped object. error=%d",DVar3);
+      return DVar3;
+    }
+    local_48.hEvent = (HANDLE)((ulonglong)hObject | 1);
+    local_48.InternalHigh = 0;
+    local_48.u.Pointer = (PVOID)0x0;
+  }
+  BVar2 = DeviceIoControl((HANDLE)*param_1,DVar3,(LPVOID)param_1[7],*(DWORD *)(param_1 + 9),
+                          (LPVOID)param_1[8],*(DWORD *)((longlong)param_1 + 0x4c),local_res8,
+                          (LPOVERLAPPED)
+                          (-(ulonglong)(*(char *)(param_1 + 2) != '\0') & (ulonglong)&local_48));
+  if (BVar2 == 0) {
+    DVar4 = GetLastError();
+    if ((*(char *)(param_1 + 2) == '\0') || (DVar4 != 0x3e5)) {
+LAB_18000c15f:
+      if (DVar4 != 0xea) goto LAB_18000c168;
+    }
+    else {
+      BVar2 = GetOverlappedResult((HANDLE)*param_1,&local_48,local_res8,1);
+      if (BVar2 == 0) {
+        DVar4 = GetLastError();
+        goto LAB_18000c15f;
+      }
+      DVar4 = 0;
+LAB_18000c168:
+      if ((param_1[3] == 0) || (DVar4 != 0x7a)) goto LAB_18000c337;
+    }
+    if (local_res8[0] == 4) {
+      DVar4 = 0;
+      nOutBufferSize = *(DWORD *)param_1[8];
+      (**(code **)(puVar1 + 0x10))();
+      lpOutBuffer = (LPVOID)(**(code **)(puVar1 + 8))(nOutBufferSize);
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (4,L"LibIoctlPrivSendIoctl: First IOCTL returns output buffersize needed=%d",
+                 nOutBufferSize);
+      if (lpOutBuffer == (LPVOID)0x0) {
+        *(undefined4 *)((longlong)param_1 + 0x4c) = 0;
+        param_1[8] = 0;
+        DVar4 = 0xe;
+        (**(code **)(PTR_DAT_18001c488 + 0x18))
+                  (1,L"LibIoctlPrivSendIoctl: Failed to allocate IOCTL output buffer with size %d",
+                   nOutBufferSize);
+        goto LAB_18000c35c;
+      }
+      param_1[8] = lpOutBuffer;
+      *(DWORD *)((longlong)param_1 + 0x4c) = nOutBufferSize;
+      lpBytesReturned = local_res8;
+      BVar2 = DeviceIoControl((HANDLE)*param_1,DVar3,(LPVOID)param_1[7],*(DWORD *)(param_1 + 9),
+                              lpOutBuffer,nOutBufferSize,lpBytesReturned,
+                              (LPOVERLAPPED)
+                              (-(ulonglong)(*(char *)(param_1 + 2) != '\0') & (ulonglong)&local_48))
+      ;
+      uVar5 = (undefined4)((ulonglong)lpBytesReturned >> 0x20);
+      if (BVar2 == 0) {
+        DVar4 = GetLastError();
+        if ((*(char *)(param_1 + 2) != '\0') && (DVar4 == 0x3e5)) {
+          BVar2 = GetOverlappedResult((HANDLE)*param_1,&local_48,local_res8,1);
+          if (BVar2 != 0) {
+            DVar4 = 0;
+            goto LAB_18000c318;
+          }
+          DVar4 = GetLastError();
+        }
+        if (DVar4 != 0) {
+          (**(code **)(PTR_DAT_18001c488 + 0x18))
+                    (2,L"IOCTL returned from kernel with error %d",DVar4);
+          (**(code **)(PTR_DAT_18001c488 + 0x18))
+                    (2,
+                     L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+                     ,param_1,*(uint *)((longlong)param_1 + 0x14) >> 2 & 0xfff,param_1[3],param_1[7]
+                     ,CONCAT44(uVar5,*(undefined4 *)(param_1 + 9)),param_1[8],
+                     *(undefined4 *)((longlong)param_1 + 0x4c));
+        }
+      }
+LAB_18000c318:
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (4,L"LibIoctlPrivSendIoctl: Second IOCTL returns with error=%d",DVar4);
+    }
+  }
+LAB_18000c337:
+  (**(code **)(PTR_DAT_18001c488 + 0x18))
+            (3,L"LibIoctlPrivSendIoctl: IOCTL returns with error=%d",DVar4);
+  *(DWORD *)((longlong)param_1 + 0x4c) = local_res8[0];
+LAB_18000c35c:
+  if (hObject != (HANDLE)0x0) {
+    CloseHandle(hObject);
+  }
+  return DVar4;
+}
+
+
+////////// LibIoctlPrivSetInitialOutputBuffer @ 18000c394 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+undefined4 LibIoctlPrivSetInitialOutputBuffer(longlong param_1)
+
+{
+  undefined *puVar1;
+  int iVar2;
+  undefined4 uVar3;
+  
+  uVar3 = 0;
+  if (*(longlong *)(param_1 + 0x18) == 0) {
+    iVar2 = 4;
+  }
+  else {
+    iVar2 = *(int *)(*(longlong *)(param_1 + 0x18) + 0x38);
+    uVar3 = 0;
+    if (iVar2 == -2) {
+      uVar3 = 0xd;
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (1,
+                 L"Invalid legacy output buffer size specified: LIB_IOCTL_LEGACY_BUFFER_SIZE. error=%d"
+                );
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (1,
+                 L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+                 ,param_1,*(uint *)(param_1 + 0x14) >> 2 & 0xfff,*(undefined8 *)(param_1 + 0x18),
+                 *(undefined8 *)(param_1 + 0x38),*(undefined4 *)(param_1 + 0x48),
+                 *(undefined8 *)(param_1 + 0x40),*(undefined4 *)(param_1 + 0x4c));
+    }
+  }
+  puVar1 = PTR_DAT_18001c488;
+  *(int *)(param_1 + 0x4c) = iVar2;
+  (**(code **)(puVar1 + 0x18))(4,L"LibIoctlPrivSetInitialOutputBuffer with size=%d",iVar2);
+  return uVar3;
+}
+
+
+////////// LibIoctlReInitializeOperation @ 18000c480 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+int LibIoctlReInitializeOperation(undefined8 *param_1,uint param_2,undefined1 param_3)
+
+{
+  undefined *puVar1;
+  code *pcVar2;
+  undefined8 uVar3;
+  undefined4 *puVar4;
+  wchar_t *pwVar5;
+  int iVar6;
+  
+  pcVar2 = *(code **)(PTR_DAT_18001c488 + 0x18);
+  if (param_1 == (undefined8 *)0x0) {
+    iVar6 = 0x57;
+    pwVar5 = L"LibIoctlInitializeOperation: OperationContext is NULL";
+  }
+  else {
+    (*pcVar2)(3,L"=====> ReInitialize IOCTL 0x%x, DriverHandle=0x%p, IsOverlappedHandle=%d",
+              param_2 >> 2 & 0xfff,*param_1,*(undefined1 *)(param_1 + 2));
+    puVar1 = PTR_DAT_18001c488;
+    if (g_LibIoctlLibraryContext != '\0') {
+      if ((DAT_18001c481 == '\0') || (*(longlong *)(PTR_DAT_18001c488 + 0x20) != 0)) {
+        *(undefined4 *)((longlong)param_1 + 0x4c) = 0;
+        *(uint *)((longlong)param_1 + 0x14) = param_2;
+        *(undefined1 *)((longlong)param_1 + 0x13) = param_3;
+        if (param_1[8] != 0) {
+          (**(code **)(puVar1 + 0x10))();
+          param_1[8] = 0;
+        }
+        iVar6 = 0;
+      }
+      else {
+        iVar6 = 4;
+        (**(code **)(PTR_DAT_18001c488 + 0x18))
+                  (1,
+                   L"LibIoctlHelperInitializeOperation: IsLegacy specified, but DispatchTable->GetLegacyInfo is NULL. error=%d"
+                   ,4);
+      }
+      uVar3 = LibIoctlHelperPrivConvertError(iVar6);
+      if ((int)uVar3 != 0) {
+        return (int)uVar3;
+      }
+      puVar4 = LibIoctlPrivInitializeLegacyInfo((longlong)param_1,param_2);
+      if ((int)puVar4 != 0) {
+        return (int)puVar4;
+      }
+      iVar6 = LibIoctlPrivSetInitialOutputBuffer((longlong)param_1);
+      if (iVar6 != 0) {
+        return iVar6;
+      }
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (4,
+                 L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+                 ,param_1,*(uint *)((longlong)param_1 + 0x14) >> 2 & 0xfff,param_1[3],param_1[7],
+                 *(undefined4 *)(param_1 + 9),param_1[8],*(undefined4 *)((longlong)param_1 + 0x4c));
+      return 0;
+    }
+    pcVar2 = *(code **)(PTR_DAT_18001c488 + 0x18);
+    pwVar5 = 
+    L"LibIoctlInitializeOperation: IOCTL library either failed, or has not been initialized.";
+    iVar6 = 0x25c;
+  }
+  (*pcVar2)(1,pwVar5);
+  return iVar6;
+}
+
+
+////////// LibIoctlGetArrayRecordElementEx @ 18000c5f8 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+void LibIoctlGetArrayRecordElementEx
+               (longlong param_1,undefined8 param_2,int param_3,uint param_4,int *param_5,
+               longlong *param_6)
+
+{
+  ulonglong uVar1;
+  int iVar2;
+  longlong lVar3;
+  int *piVar4;
+  int *piVar5;
+  ulonglong uVar6;
+  uint local_res8 [2];
+  uint local_res10 [2];
+  undefined8 uVar7;
+  undefined8 uVar8;
+  undefined4 uVar11;
+  undefined8 uVar9;
+  longlong *plVar10;
+  undefined8 uVar12;
+  undefined4 uVar13;
+  int local_48;
+  undefined4 local_44;
+  longlong local_40;
+  longlong local_38 [2];
+  
+  local_38[0] = 0;
+  local_48 = 0;
+  local_res8[0] = 0;
+  local_res10[0] = 0;
+  uVar1 = (ulonglong)param_4;
+  if (((param_1 == 0) || (param_3 == 0)) || (param_6 == (longlong *)0x0)) {
+    iVar2 = 3;
+    goto LAB_18000c817;
+  }
+  local_40 = *(longlong *)(param_1 + 0x40);
+  if (*(longlong *)(param_1 + 0x18) == 0) {
+    plVar10 = local_38;
+    iVar2 = LibIoctlHelperPrivGetVersionedArrayRecordInfo
+                      (param_1,param_2,param_3,&local_44,local_res8,local_res10,plVar10);
+    uVar11 = (undefined4)((ulonglong)plVar10 >> 0x20);
+    if (iVar2 != 0) goto LAB_18000c817;
+    if (param_4 < local_res10[0]) {
+      lVar3 = (ulonglong)*(uint *)(local_38[0] + 8) + local_38[0];
+      piVar4 = (int *)((ulonglong)*(uint *)(local_38[0] + 0x20) + local_38[0]);
+      piVar5 = piVar4;
+      uVar6 = uVar1;
+      if (param_4 != 0) {
+        do {
+          lVar3 = lVar3 + (ulonglong)(*piVar5 + local_res8[0]);
+          uVar6 = uVar6 - 1;
+          piVar5 = piVar5 + 1;
+        } while (uVar6 != 0);
+      }
+      *param_6 = lVar3;
+      if (param_5 != (int *)0x0) {
+        *param_5 = piVar4[uVar1];
+      }
+      goto LAB_18000c817;
+    }
+    (**(code **)(PTR_DAT_18001c488 + 0x18))
+              (1,
+               L"LibIoctlGetArrayRecordElementEx: request for element index (%d) exceeding numElements(%d) for RecordType=%d, error=%d"
+               ,uVar1,local_res10[0],param_3,1);
+    uVar13 = *(undefined4 *)(param_1 + 0x4c);
+    uVar12 = *(undefined8 *)(param_1 + 0x40);
+    uVar9 = CONCAT44(uVar11,*(undefined4 *)(param_1 + 0x48));
+    uVar8 = *(undefined8 *)(param_1 + 0x38);
+    uVar7 = *(undefined8 *)(param_1 + 0x18);
+  }
+  else {
+    piVar5 = &local_48;
+    iVar2 = LibIoctlHelperPrivGetRecordInfoFromLegacyBuffer
+                      (param_1,param_2,param_3,&local_44,local_res8,(int *)local_res10,piVar5,
+                       &local_40);
+    uVar11 = (undefined4)((ulonglong)piVar5 >> 0x20);
+    if (iVar2 != 0) goto LAB_18000c817;
+    if (param_4 < local_res10[0]) {
+      *param_6 = (ulonglong)((local_res8[0] + local_48) * param_4) + local_40;
+      if (param_5 != (int *)0x0) {
+        *param_5 = local_48;
+      }
+      goto LAB_18000c817;
+    }
+    (**(code **)(PTR_DAT_18001c488 + 0x18))
+              (1,
+               L"LibIoctlGetArrayRecordElementEx: request for element index (%d) exceeding numElements(%d) for RecordType=%d, error=%d"
+               ,uVar1,local_res10[0],param_3,1);
+    uVar13 = *(undefined4 *)(param_1 + 0x4c);
+    uVar12 = *(undefined8 *)(param_1 + 0x40);
+    uVar9 = CONCAT44(uVar11,*(undefined4 *)(param_1 + 0x48));
+    uVar8 = *(undefined8 *)(param_1 + 0x38);
+    uVar7 = *(undefined8 *)(param_1 + 0x18);
+  }
+  iVar2 = 1;
+  (**(code **)(PTR_DAT_18001c488 + 0x18))
+            (1,
+             L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+             ,param_1,*(uint *)(param_1 + 0x14) >> 2 & 0xfff,uVar7,uVar8,uVar9,uVar12,uVar13);
+LAB_18000c817:
+  LibIoctlHelperPrivConvertError(iVar2);
+  return;
+}
+
+
+////////// LibIoctlGetArrayRecordInfoEx @ 18000c838 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+void LibIoctlGetArrayRecordInfoEx
+               (longlong param_1,undefined8 param_2,int param_3,undefined4 *param_4,uint *param_5,
+               longlong param_6)
+
+{
+  int iVar1;
+  
+  if ((((param_1 == 0) || (param_3 == 0)) || (param_5 == (uint *)0x0)) || (param_6 == 0)) {
+    iVar1 = 3;
+    (**(code **)(PTR_DAT_18001c488 + 0x18))
+              (1,
+               L"LibIoctlGetArrayRecordInfoEx: Invalid parameter. OperationContext=%p, RecordType=%d, RecordVersion=%p, FixedSize=%p, NumElements=%p, error=%d"
+               ,param_1,param_3,param_4,param_5,param_6,3);
+  }
+  else if (*(longlong *)(param_1 + 0x18) == 0) {
+    iVar1 = LibIoctlHelperPrivGetVersionedArrayRecordInfo
+                      (param_1,param_6,param_3,param_4,param_5,(undefined4 *)param_6,(longlong *)0x0
+                      );
+  }
+  else {
+    iVar1 = LibIoctlHelperPrivGetRecordInfoFromLegacyBuffer
+                      (param_1,param_6,param_3,param_4,param_5,(int *)param_6,(int *)0x0,
+                       (longlong *)0x0);
+  }
+  LibIoctlHelperPrivConvertError(iVar1);
+  return;
+}
+
+
+////////// LibIoctlHelperAddArrayRecord @ 18000c8e8 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+void LibIoctlHelperAddArrayRecord
+               (longlong param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined8 *puVar1;
+  int iVar2;
+  
+  iVar2 = 0;
+  puVar1 = (undefined8 *)(**(code **)(PTR_DAT_18001c488 + 8))(0x28);
+  if (puVar1 == (undefined8 *)0x0) {
+    iVar2 = 2;
+    (**(code **)(PTR_DAT_18001c488 + 0x18))
+              (1,
+               L"LibIoctlHelperAddArrayRecord: Fail to allocate memory for temp record for RecordType=%d, error=%d"
+               ,param_2);
+    (**(code **)(PTR_DAT_18001c488 + 0x18))
+              (1,
+               L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+               ,param_1,*(uint *)(param_1 + 0x14) >> 2 & 0xfff,*(undefined8 *)(param_1 + 0x18),
+               *(undefined8 *)(param_1 + 0x38),*(undefined4 *)(param_1 + 0x48),
+               *(undefined8 *)(param_1 + 0x40),*(undefined4 *)(param_1 + 0x4c));
+  }
+  else {
+    *puVar1 = 0;
+    *(undefined8 *)((longlong)puVar1 + 0x14) = 0;
+    *(undefined4 *)((longlong)puVar1 + 0x1c) = 0;
+    *(undefined4 *)(puVar1 + 1) = param_2;
+    *(undefined4 *)((longlong)puVar1 + 0xc) = param_3;
+    *(undefined4 *)(puVar1 + 2) = param_4;
+    puVar1[4] = puVar1 + 3;
+    **(undefined8 **)(param_1 + 0x28) = puVar1;
+    *(undefined8 **)(param_1 + 0x28) = puVar1;
+    *puVar1 = 0;
+    *(undefined8 **)(param_1 + 0x30) = puVar1;
+    *(undefined1 *)(param_1 + 0x12) = 0;
+  }
+  LibIoctlHelperPrivConvertError(iVar2);
+  return;
+}
+
+
+////////// LibIoctlHelperAddArrayRecordElement @ 18000ca00 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+void LibIoctlHelperAddArrayRecordElement(longlong param_1,int param_2,undefined8 *param_3)
+
+{
+  code *pcVar1;
+  void *_Dst;
+  int iVar2;
+  uint uVar3;
+  undefined8 in_stack_ffffffffffffffb8;
+  undefined8 uVar4;
+  undefined8 uVar5;
+  undefined4 uVar6;
+  undefined8 uVar7;
+  undefined4 uVar8;
+  
+  uVar8 = (undefined4)((ulonglong)in_stack_ffffffffffffffb8 >> 0x20);
+  iVar2 = 0;
+  _Dst = (void *)0x0;
+  if (*(longlong *)(param_1 + 0x30) == 0) {
+    iVar2 = 1;
+    (**(code **)(PTR_DAT_18001c488 + 0x18))
+              (1,
+               L"LibIoctlHelperAddArrayRecordElement: Failed to find in-progress array operation. error=%d"
+               ,1);
+    pcVar1 = *(code **)(PTR_DAT_18001c488 + 0x18);
+    uVar8 = *(undefined4 *)(param_1 + 0x4c);
+    uVar7 = *(undefined8 *)(param_1 + 0x40);
+    uVar6 = *(undefined4 *)(param_1 + 0x48);
+    uVar5 = *(undefined8 *)(param_1 + 0x38);
+    uVar4 = *(undefined8 *)(param_1 + 0x18);
+  }
+  else {
+    uVar3 = *(int *)(*(longlong *)(param_1 + 0x30) + 0x10) + 0x10 + param_2;
+    _Dst = (void *)(**(code **)(PTR_DAT_18001c488 + 8))(uVar3);
+    if (_Dst != (void *)0x0) {
+      **(undefined8 **)(*(longlong *)(param_1 + 0x30) + 0x20) = _Dst;
+      *(void **)(*(longlong *)(param_1 + 0x30) + 0x20) = _Dst;
+      memset(_Dst,0,(ulonglong)uVar3);
+      *(int *)((longlong)_Dst + 8) = param_2;
+      *(undefined1 *)(param_1 + 0x12) = 0;
+      goto LAB_18000cb67;
+    }
+    iVar2 = 2;
+    (**(code **)(PTR_DAT_18001c488 + 0x18))
+              (1,
+               L"LibIoctlHelperAddArrayRecordElement: Failed to allocate memory for array element, size=%d, RecordType=%d, error=%d"
+               ,uVar3,*(undefined4 *)(*(longlong *)(param_1 + 0x30) + 8),CONCAT44(uVar8,2));
+    uVar8 = *(undefined4 *)(param_1 + 0x4c);
+    uVar7 = *(undefined8 *)(param_1 + 0x40);
+    uVar6 = *(undefined4 *)(param_1 + 0x48);
+    pcVar1 = *(code **)(PTR_DAT_18001c488 + 0x18);
+    uVar5 = *(undefined8 *)(param_1 + 0x38);
+    uVar4 = *(undefined8 *)(param_1 + 0x18);
+  }
+  (*pcVar1)(1,
+            L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+            ,param_1,*(uint *)(param_1 + 0x14) >> 2 & 0xfff,uVar4,uVar5,uVar6,uVar7,uVar8);
+LAB_18000cb67:
+  *param_3 = _Dst;
+  LibIoctlHelperPrivConvertError(iVar2);
+  return;
+}
+
+
+////////// LibIoctlHelperCalculateSizeInLegacyBuffer @ 18000cb98 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+void LibIoctlHelperCalculateSizeInLegacyBuffer
+               (longlong param_1,longlong param_2,undefined8 *param_3,int *param_4,int *param_5)
+
+{
+  int *piVar1;
+  int *piVar2;
+  undefined8 *puVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  int iVar7;
+  uint uVar8;
+  ulonglong uVar9;
+  bool bVar10;
+  undefined4 *local_res8;
+  
+  piVar1 = *(int **)(param_1 + 0x18);
+  iVar4 = 0;
+  iVar6 = 0;
+  uVar9 = 0;
+  piVar2 = piVar1;
+  do {
+    piVar2 = piVar2 + 5;
+    iVar5 = 0;
+    iVar7 = 0;
+    if (*piVar2 == 0) break;
+    iVar5 = iVar4;
+    if (*piVar2 == *(int *)(param_2 + 8)) {
+      puVar3 = *(undefined8 **)(param_2 + 0x18);
+      uVar8 = 0;
+      goto LAB_18000cc0a;
+    }
+    uVar8 = (int)uVar9 + 1;
+    uVar9 = (ulonglong)uVar8;
+    iVar7 = 0;
+  } while (uVar8 < 2);
+LAB_18000ccb0:
+  *param_4 = iVar6;
+  *param_5 = iVar7;
+  LibIoctlHelperPrivConvertError(iVar5);
+  return;
+LAB_18000cc0a:
+  iVar7 = 0;
+  if (puVar3 == (undefined8 *)0x0) goto code_r0x00018000cc0f;
+  if (puVar3 == param_3) {
+    if ((uint)piVar1[uVar9 * 5 + 8] < uVar8 + 1) {
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (2,
+                 L"LibIoctlHelperCalculateSizeInLegacyBuffer: element index (%d)exceeds num elements specified in legacy database (%d). Element not added."
+                 ,uVar8);
+      goto LAB_18000ccb0;
+    }
+    iVar4 = piVar1[uVar9 * 5 + 6];
+    iVar6 = *(int *)(param_2 + 0x10);
+    if ((iVar4 != -1) && (bVar10 = iVar4 != iVar6, iVar6 = iVar4, bVar10)) {
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (2,
+                 L"LibIoctlHelperCalculateSizeInLegacyBuffer: legacy fixedSize (%d) is not same as record\'s size (%d)"
+                 ,iVar4);
+    }
+    iVar7 = piVar1[uVar9 * 5 + 7];
+    piVar2 = (int *)(param_3 + 1);
+    if (iVar7 == -1) {
+      iVar7 = *piVar2;
+    }
+    else if (iVar7 != *piVar2) {
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (2,
+                 L"LibIoctlHelperCalculateSizeInLegacyBuffer: legacy variableBufferSize (%d) is not same as element\'s size (%d)"
+                 ,iVar7,*piVar2);
+    }
+    local_res8 = (undefined4 *)(param_2 + 0x10);
+    if (((iVar6 == -2) || (iVar7 == -2)) && (piVar1[3] != -1)) {
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (1,
+                 L"LibIoctlHelperCalculateSizeInLegacyBuffer: invalid legacy database. fixedSize=%d, variableBufferSize=%d, error=%d"
+                 ,iVar6,iVar7,4);
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (1,
+                 L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+                 ,param_1,*(uint *)(param_1 + 0x14) >> 2 & 0xfff,*(undefined8 *)(param_1 + 0x18),
+                 *(undefined8 *)(param_1 + 0x38),*(undefined4 *)(param_1 + 0x48),
+                 *(undefined8 *)(param_1 + 0x40),*(undefined4 *)(param_1 + 0x4c));
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (1,L"RecordType=%d, RecordVersion=%d, FixedSize=%d",*(undefined4 *)(param_2 + 8),
+                 *(undefined4 *)(param_2 + 0xc),*(undefined4 *)(param_2 + 0x10));
+    }
+    else {
+      if (iVar6 == -2) {
+        if (iVar7 != 0) {
+          (**(code **)(PTR_DAT_18001c488 + 0x18))
+                    (1,
+                     L"LibIoctlHelperCalculateSizeInLegacyBuffer: invalid legacy database. fixedSize=LIB_IOCTL_LEGACY_BUFFER_SIZE, variableBufferSize=%d, error=%d"
+                     ,iVar7);
+          (**(code **)(PTR_DAT_18001c488 + 0x18))
+                    (1,
+                     L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+                     ,param_1,*(uint *)(param_1 + 0x14) >> 2 & 0xfff,*(undefined8 *)(param_1 + 0x18)
+                     ,*(undefined8 *)(param_1 + 0x38),*(undefined4 *)(param_1 + 0x48),
+                     *(undefined8 *)(param_1 + 0x40),*(undefined4 *)(param_1 + 0x4c));
+          (**(code **)(PTR_DAT_18001c488 + 0x18))
+                    (1,L"RecordType=%d, RecordVersion=%d, FixedSize=%d",*(undefined4 *)(param_2 + 8)
+                     ,*(undefined4 *)(param_2 + 0xc),*local_res8);
+          goto LAB_18000cea8;
+        }
+      }
+      else if (iVar7 != -2) goto LAB_18000ccb0;
+      uVar8 = (int)uVar9 + 1;
+      if ((1 < uVar8) || (piVar1[(ulonglong)uVar8 * 5 + 5] == 0)) goto LAB_18000ccb0;
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (1,
+                 L"LibIoctlHelperCalculateSizeInLegacyBuffer: invalid legacy database. Record with LIB_IOCTL_LEGACY_BUFFER_SIZE is not last record. error=%d"
+                );
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (1,
+                 L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+                 ,param_1,*(uint *)(param_1 + 0x14) >> 2 & 0xfff,*(undefined8 *)(param_1 + 0x18),
+                 *(undefined8 *)(param_1 + 0x38),*(undefined4 *)(param_1 + 0x48),
+                 *(undefined8 *)(param_1 + 0x40),*(undefined4 *)(param_1 + 0x4c));
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (1,L"RecordType=%d, RecordVersion=%d, FixedSize=%d",*(undefined4 *)(param_2 + 8),
+                 *(undefined4 *)(param_2 + 0xc),*(undefined4 *)(param_2 + 0x10));
+    }
+LAB_18000cea8:
+    (**(code **)(PTR_DAT_18001c488 + 0x18))
+              (1,L"ElementVariableBufferSize=%d",*(undefined4 *)(param_3 + 1));
+    iVar5 = 4;
+    goto LAB_18000ccb0;
+  }
+  puVar3 = (undefined8 *)*puVar3;
+  uVar8 = uVar8 + 1;
+  goto LAB_18000cc0a;
+code_r0x00018000cc0f:
+  (**(code **)(PTR_DAT_18001c488 + 0x18))
+            (1,
+             L"LibIoctlHelperCalculateSizeInLegacyBuffer: element (%p) does not exist in record. error=%d"
+             ,param_3,1);
+  (**(code **)(PTR_DAT_18001c488 + 0x18))
+            (1,
+             L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+             ,param_1,*(uint *)(param_1 + 0x14) >> 2 & 0xfff,*(undefined8 *)(param_1 + 0x18),
+             *(undefined8 *)(param_1 + 0x38),*(undefined4 *)(param_1 + 0x48),
+             *(undefined8 *)(param_1 + 0x40),*(undefined4 *)(param_1 + 0x4c));
+  (**(code **)(PTR_DAT_18001c488 + 0x18))
+            (1,L"RecordType=%d, RecordVersion=%d, FixedSize=%d",*(undefined4 *)(param_2 + 8),
+             *(undefined4 *)(param_2 + 0xc),*(undefined4 *)(param_2 + 0x10));
+  iVar5 = 1;
+  goto LAB_18000ccb0;
+}
+
+
+////////// LibIoctlHelperCopyRecordToLegacyBuffer @ 18000d080 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+void LibIoctlHelperCopyRecordToLegacyBuffer(longlong param_1)
+
+{
+  longlong lVar1;
+  void *_Dst;
+  ulonglong uVar2;
+  uint uVar3;
+  longlong *plVar4;
+  uint *puVar5;
+  uint uVar6;
+  uint uVar7;
+  longlong *plVar8;
+  uint uVar9;
+  longlong *plVar10;
+  uint uVar11;
+  int local_res8;
+  uint local_res10 [2];
+  uint local_res18 [2];
+  uint local_res20;
+  uint *puVar12;
+  uint local_78;
+  uint local_74;
+  undefined4 uVar13;
+  
+  local_res20 = *(uint *)(param_1 + 0x48);
+  lVar1 = *(longlong *)(param_1 + 0x18);
+  local_res10[0] = 0;
+  local_res18[0] = 0;
+  _Dst = *(void **)(param_1 + 0x38);
+  local_res8 = 0;
+  memset(_Dst,0,(ulonglong)local_res20);
+  uVar11 = 0;
+  puVar5 = (uint *)(lVar1 + 0x20);
+  local_74 = 0;
+LAB_18000d0e8:
+  if (puVar5[-3] != 0) {
+    plVar8 = *(longlong **)(param_1 + 0x20);
+    if (plVar8 != (longlong *)0x0) {
+      do {
+        if (*(uint *)(plVar8 + 1) == puVar5[-3]) {
+          plVar10 = (longlong *)plVar8[3];
+          uVar6 = 0;
+          plVar4 = plVar10;
+          if (plVar10 != (longlong *)0x0) goto LAB_18000d126;
+          break;
+        }
+        plVar8 = (longlong *)*plVar8;
+      } while (plVar8 != (longlong *)0x0);
+    }
+    goto LAB_18000d31b;
+  }
+  goto LAB_18000d333;
+LAB_18000d126:
+  do {
+    plVar4 = (longlong *)*plVar4;
+    uVar6 = uVar6 + 1;
+    local_78 = uVar6;
+  } while (plVar4 != (longlong *)0x0);
+  do {
+    puVar12 = local_res18;
+    local_res8 = LibIoctlHelperCalculateSizeInLegacyBuffer
+                           (param_1,(longlong)plVar8,plVar10,(int *)local_res10,(int *)puVar12);
+    uVar9 = local_res10[0];
+    uVar13 = (undefined4)((ulonglong)puVar12 >> 0x20);
+    if (local_res8 != 0) goto LAB_18000d337;
+    if ((local_res10[0] == 0xfffffffe) || (uVar7 = local_res18[0], local_res18[0] == 0xfffffffe)) {
+      if ((local_74 + 1 < 2) && (*(int *)(lVar1 + 0x14 + (ulonglong)(local_74 + 1) * 0x14) != 0)) {
+        (**(code **)(PTR_DAT_18001c488 + 0x18))
+                  (1,
+                   L"LibIoctlHelperCopyRecordToLegacyBuffer: invalid legacy database. Record with LIB_IOCTL_LEGACY_BUFFER_SIZE is not last record. error=%d"
+                  );
+        (**(code **)(PTR_DAT_18001c488 + 0x18))
+                  (1,
+                   L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+                   ,param_1,*(uint *)(param_1 + 0x14) >> 2 & 0xfff,*(undefined8 *)(param_1 + 0x18),
+                   *(undefined8 *)(param_1 + 0x38),*(undefined4 *)(param_1 + 0x48),
+                   *(undefined8 *)(param_1 + 0x40),*(undefined4 *)(param_1 + 0x4c));
+        uVar11 = *(uint *)(plVar8 + 2);
+      }
+      else {
+        uVar7 = *puVar5;
+        if (uVar7 != 0xffffffff) {
+          if (local_78 != uVar7) {
+            (**(code **)(PTR_DAT_18001c488 + 0x18))
+                      (2,
+                       L"LibIoctlHelperCopyRecordToLegacyBuffer: legacy numElements (%d) is not same as record info (%d)"
+                       ,uVar7,local_78);
+            uVar7 = *puVar5;
+            local_78 = uVar7;
+          }
+          if (uVar7 <= uVar6) {
+            uVar6 = uVar7;
+          }
+        }
+        uVar2 = (ulonglong)(local_res20 - uVar11) / (ulonglong)uVar6;
+        uVar3 = (uint)uVar2;
+        if (uVar9 == 0xfffffffe) {
+          uVar7 = 0;
+          uVar9 = uVar3;
+          local_res10[0] = uVar3;
+LAB_18000d228:
+          local_res18[0] = uVar7;
+          if (uVar9 != *(uint *)(plVar8 + 2)) {
+            (**(code **)(PTR_DAT_18001c488 + 0x18))
+                      (2,
+                       L"LibIoctlHelperCopyRecordToLegacyBuffer: legacy fixedSize (%d) is not same as record fixedSize (%d)"
+                       ,uVar9,*(uint *)(plVar8 + 2));
+          }
+          if (uVar7 != *(uint *)(plVar10 + 1)) {
+            (**(code **)(PTR_DAT_18001c488 + 0x18))
+                      (2,
+                       L"LibIoctlHelperCopyRecordToLegacyBuffer: legacy variableBufferSize (%d) is not same as element\'s variableBufferSize (%d)"
+                       ,uVar7);
+          }
+          uVar6 = uVar6 - 1;
+          goto LAB_18000d287;
+        }
+        if (uVar9 <= uVar3) {
+          uVar7 = uVar3 - uVar9;
+          goto LAB_18000d228;
+        }
+        (**(code **)(PTR_DAT_18001c488 + 0x18))
+                  (1,
+                   L"LibIoctlHelperCopyRecordToLegacyBuffer: invalid legacy database. fixedSize(%d) > maxElementSize(%d), error=%d"
+                   ,uVar9,uVar2,CONCAT44(uVar13,4));
+LAB_18000d523:
+        (**(code **)(PTR_DAT_18001c488 + 0x18))
+                  (1,
+                   L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+                   ,param_1,*(uint *)(param_1 + 0x14) >> 2 & 0xfff,*(undefined8 *)(param_1 + 0x18),
+                   *(undefined8 *)(param_1 + 0x38),*(undefined4 *)(param_1 + 0x48),
+                   *(undefined8 *)(param_1 + 0x40),*(undefined4 *)(param_1 + 0x4c));
+        uVar11 = *(uint *)(plVar8 + 2);
+      }
+LAB_18000d3dd:
+      local_res8 = 4;
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (1,L"RecordType=%d, RecordVersion=%d, FixedSize=%d",(int)plVar8[1],
+                 *(undefined4 *)((longlong)plVar8 + 0xc),uVar11);
+      (**(code **)(PTR_DAT_18001c488 + 0x18))(1,L"ElementVariableBufferSize=%d",(int)plVar10[1]);
+      goto LAB_18000d337;
+    }
+LAB_18000d287:
+    puVar12 = (uint *)(plVar8 + 2);
+    if (uVar9 != 0) {
+      if (local_res20 < uVar11 + uVar9) {
+        (**(code **)(PTR_DAT_18001c488 + 0x18))
+                  (1,
+                   L"LibIoctlHelperCopyRecordToLegacyBuffer: invalid legacy database. fixedSize exceeds buffer size. OffsetFromStart=%d, fixedSize=%d, bufferSize=%d, error=%d"
+                   ,uVar11,uVar9,CONCAT44(uVar13,local_res20),4);
+        (**(code **)(PTR_DAT_18001c488 + 0x18))
+                  (1,
+                   L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+                   ,param_1,*(uint *)(param_1 + 0x14) >> 2 & 0xfff,*(undefined8 *)(param_1 + 0x18),
+                   *(undefined8 *)(param_1 + 0x38),*(undefined4 *)(param_1 + 0x48),
+                   *(undefined8 *)(param_1 + 0x40),*(undefined4 *)(param_1 + 0x4c));
+        uVar11 = *puVar12;
+        goto LAB_18000d3dd;
+      }
+      uVar3 = *puVar12;
+      if (uVar9 < *puVar12) {
+        uVar3 = uVar9;
+      }
+      memcpy((void *)((ulonglong)uVar11 + (longlong)_Dst),(void *)((longlong)plVar10 + 0xc),
+             (ulonglong)uVar3);
+    }
+    uVar11 = uVar11 + uVar9;
+    if (uVar7 != 0) {
+      if (local_res20 < uVar11 + uVar7) {
+        (**(code **)(PTR_DAT_18001c488 + 0x18))
+                  (1,
+                   L"LibIoctlHelperCopyRecordToLegacyBuffer: invalid legacy database. variableBufferSize exceeds buffer size. OffsetFromStart=%d, variableBufferSize=%d, bufferSize=%d, error=%d"
+                   ,uVar11,uVar7,local_res20,4);
+        goto LAB_18000d523;
+      }
+      uVar9 = *(uint *)(plVar10 + 1);
+      if (uVar7 < *(uint *)(plVar10 + 1)) {
+        uVar9 = uVar7;
+      }
+      memcpy((void *)((ulonglong)uVar11 + (longlong)_Dst),
+             (void *)((longlong)plVar10 + 0xc + (ulonglong)*puVar12),(ulonglong)uVar9);
+    }
+    plVar10 = (longlong *)*plVar10;
+    uVar11 = uVar11 + uVar7;
+  } while (plVar10 != (longlong *)0x0);
+LAB_18000d31b:
+  local_74 = local_74 + 1;
+  puVar5 = puVar5 + 5;
+  if (1 < local_74) {
+LAB_18000d333:
+    *(undefined1 *)(param_1 + 0x12) = 1;
+LAB_18000d337:
+    LibIoctlHelperPrivConvertError(local_res8);
+    return;
+  }
+  goto LAB_18000d0e8;
+}
+
+
+////////// LibIoctlHelperCopyRecordToVersionedBuffer @ 18000d58c //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+void LibIoctlHelperCopyRecordToVersionedBuffer(longlong param_1)
+
+{
+  uint uVar1;
+  longlong *plVar2;
+  int iVar3;
+  uint uVar4;
+  undefined4 *_Dst;
+  undefined4 *puVar5;
+  undefined8 *puVar6;
+  ulonglong uVar7;
+  undefined8 *puVar8;
+  uint uVar9;
+  
+  uVar1 = *(uint *)(param_1 + 0x48);
+  puVar6 = *(undefined8 **)(param_1 + 0x20);
+  puVar5 = *(undefined4 **)(param_1 + 0x38);
+  uVar9 = uVar1;
+  while( true ) {
+    if (puVar6 == (undefined8 *)0x0) {
+      *(undefined1 *)(param_1 + 0x12) = 1;
+      return;
+    }
+    if (uVar9 < 0x24) break;
+    plVar2 = (longlong *)puVar6[3];
+    _Dst = puVar5;
+    if (plVar2 != (longlong *)0x0) {
+      iVar3 = 0;
+      do {
+        plVar2 = (longlong *)*plVar2;
+        iVar3 = iVar3 + 1;
+      } while (plVar2 != (longlong *)0x0);
+      *puVar5 = 0x10c74ead;
+      uVar4 = iVar3 * 4 + 0x24;
+      puVar5[2] = uVar4;
+      puVar5[1] = 1;
+      puVar5[3] = 1;
+      puVar5[4] = *(undefined4 *)(puVar6 + 1);
+      puVar5[5] = *(undefined4 *)((longlong)puVar6 + 0xc);
+      puVar5[6] = *(undefined4 *)(puVar6 + 2);
+      puVar5[7] = iVar3;
+      puVar5[8] = 0x24;
+      if (uVar9 < uVar4) break;
+      uVar9 = uVar9 - uVar4;
+      _Dst = (undefined4 *)((longlong)puVar5 + (ulonglong)uVar4);
+      uVar7 = 0;
+      for (puVar8 = (undefined8 *)puVar6[3]; puVar8 != (undefined8 *)0x0;
+          puVar8 = (undefined8 *)*puVar8) {
+        puVar5[uVar7 + 9] = *(undefined4 *)(puVar8 + 1);
+        uVar4 = *(int *)(puVar8 + 1) + *(int *)(puVar6 + 2);
+        if (uVar9 < uVar4) goto LAB_18000d6ab;
+        if (uVar4 != 0) {
+          memcpy(_Dst,(void *)((longlong)puVar8 + 0xc),(ulonglong)uVar4);
+          _Dst = (undefined4 *)((longlong)_Dst + (ulonglong)uVar4);
+          uVar9 = uVar9 - uVar4;
+        }
+        uVar7 = (ulonglong)((int)uVar7 + 1);
+      }
+    }
+    puVar6 = (undefined8 *)*puVar6;
+    puVar5 = _Dst;
+  }
+LAB_18000d6ab:
+  (**(code **)(PTR_DAT_18001c488 + 0x18))
+            (1,
+             L"LibIoctlHelperCopyRecordToVersionedBuffer: Failed to copy data to buffer (buffer too small). BufferSize=%d"
+             ,uVar1);
+  return;
+}
+
+
+////////// LibIoctlHelperDeinitializeOperation @ 18000d6d4 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+void LibIoctlHelperDeinitializeOperation(longlong param_1)
+
+{
+  code *pcVar1;
+  undefined8 *puVar2;
+  undefined8 uVar3;
+  undefined8 *puVar4;
+  
+  pcVar1 = *(code **)(PTR_DAT_18001c488 + 0x10);
+  if (*(longlong *)(param_1 + 0x38) != 0) {
+    (*pcVar1)();
+    *(undefined8 *)(param_1 + 0x38) = 0;
+    *(undefined4 *)(param_1 + 0x48) = 0;
+  }
+  puVar4 = *(undefined8 **)(param_1 + 0x20);
+  while (puVar4 != (undefined8 *)0x0) {
+    puVar2 = (undefined8 *)*puVar4;
+    while (puVar4[3] != 0) {
+      uVar3 = *(undefined8 *)puVar4[3];
+      (*pcVar1)();
+      *(undefined8 *)(*(longlong *)(param_1 + 0x20) + 0x18) = uVar3;
+      puVar4 = *(undefined8 **)(param_1 + 0x20);
+    }
+    (*pcVar1)();
+    *(undefined8 **)(param_1 + 0x20) = puVar2;
+    puVar4 = puVar2;
+  }
+  (*pcVar1)(param_1);
+  return;
+}
+
+
+////////// LibIoctlHelperInitializeOperation @ 18000d778 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+void LibIoctlHelperInitializeOperation
+               (undefined8 *param_1,undefined4 param_2,char param_3,undefined1 param_4,
+               undefined8 param_5,longlong *param_6)
+
+{
+  void *_Dst;
+  size_t _Size;
+  int iVar1;
+  
+  iVar1 = 0;
+  if (param_6 == (longlong *)0x0) {
+    _Size = 0x50;
+  }
+  else {
+    *param_6 = 0;
+    _Size = 0x70;
+  }
+  _Dst = (void *)(**(code **)(PTR_DAT_18001c488 + 8))(_Size);
+  if (_Dst == (void *)0x0) {
+    iVar1 = 2;
+    (**(code **)(PTR_DAT_18001c488 + 0x18))
+              (1,
+               L"LibIoctlHelperInitializeOperation: Fail to allocate memory for operation context (size=%d). error=%d"
+               ,0x50);
+  }
+  else {
+    memset(_Dst,0,_Size);
+    *(undefined4 *)((longlong)_Dst + 0x14) = param_2;
+    *(longlong *)((longlong)_Dst + 0x28) = (longlong)_Dst + 0x20;
+    *(undefined1 *)((longlong)_Dst + 0x13) = param_4;
+    if ((param_3 == '\0') || (*(longlong *)(PTR_DAT_18001c488 + 0x20) != 0)) {
+      if (param_6 != (longlong *)0x0) {
+        *(undefined1 *)((longlong)_Dst + 0x11) = 1;
+        *param_6 = (longlong)_Dst + 0x50;
+      }
+    }
+    else {
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (1,
+                 L"LibIoctlHelperInitializeOperation: IsLegacy specified, but DispatchTable->GetLegacyInfo is NULL. error=%d"
+                 ,4);
+      (**(code **)(PTR_DAT_18001c488 + 0x10))(_Dst);
+      iVar1 = 4;
+      _Dst = (void *)0x0;
+    }
+  }
+  *param_1 = _Dst;
+  LibIoctlHelperPrivConvertError(iVar1);
+  return;
+}
+
+
+////////// LibIoctlHelperPrivConvertError @ 18000d8a8 //////////
+
+undefined8 LibIoctlHelperPrivConvertError(int param_1)
+
+{
+  if (param_1 == 0) {
+    return 0;
+  }
+  if (param_1 == 1) {
+    return 2;
+  }
+  if (param_1 == 2) {
+    return 0xe;
+  }
+  if (param_1 != 3) {
+    if (param_1 == 4) {
+      return 0xd;
+    }
+    if (param_1 != 5) {
+      return 0x1f;
+    }
+    return 0x10dd;
+  }
+  return 0x57;
+}
+
+
+////////// LibIoctlHelperPrivGetRecordInfoFromLegacyBuffer @ 18000d8fc //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+undefined4
+LibIoctlHelperPrivGetRecordInfoFromLegacyBuffer
+          (longlong param_1,undefined8 param_2,int param_3,undefined4 *param_4,uint *param_5,
+          int *param_6,int *param_7,longlong *param_8)
+
+{
+  int iVar1;
+  longlong lVar2;
+  longlong lVar3;
+  uint uVar4;
+  uint uVar5;
+  int iVar6;
+  undefined4 uVar7;
+  undefined8 uVar8;
+  uint uVar9;
+  ulonglong uVar10;
+  code *pcVar11;
+  uint uVar12;
+  uint uVar13;
+  int *piVar14;
+  uint uVar15;
+  undefined8 uVar16;
+  undefined8 uVar17;
+  undefined4 uVar18;
+  undefined8 uVar19;
+  undefined4 uVar20;
+  
+  lVar2 = *(longlong *)(param_1 + 0x40);
+  uVar13 = *(uint *)(param_1 + 0x4c);
+  lVar3 = *(longlong *)(param_1 + 0x18);
+  if (uVar13 == 0xffffffff) {
+    uVar13 = 0xffffffff;
+  }
+  else if (uVar13 == 0) {
+    return 1;
+  }
+  piVar14 = (int *)(lVar3 + 0x44);
+  uVar12 = 0;
+  uVar15 = 0;
+  uVar8 = 1;
+  do {
+    uVar7 = 1;
+    if (piVar14[-1] == 0) break;
+    if (uVar13 < uVar12) {
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (1,
+                 L"LibIoctlHelperPrivGetRecordInfoFromLegacyBuffer: error in legacy database. RecordType=%d, record offset (%d) exceeds bufferSize (%d). error=%d"
+                 ,param_3,uVar12,uVar13,4);
+LAB_18000dbb5:
+      uVar7 = 4;
+      pcVar11 = *(code **)(PTR_DAT_18001c488 + 0x18);
+      uVar20 = *(undefined4 *)(param_1 + 0x4c);
+      uVar19 = *(undefined8 *)(param_1 + 0x40);
+      uVar18 = *(undefined4 *)(param_1 + 0x48);
+      uVar17 = *(undefined8 *)(param_1 + 0x38);
+      uVar16 = *(undefined8 *)(param_1 + 0x18);
+      goto LAB_18000da84;
+    }
+    iVar6 = *piVar14;
+    if ((iVar6 == -1) || (iVar1 = piVar14[1], iVar1 == -1)) {
+LAB_18000db6d:
+      uVar10 = (ulonglong)uVar15;
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (1,
+                 L"LibIoctlHelperPrivGetRecordInfoFromLegacyBuffer: invalid legacy info for RecordType=%d. FixedSize=%d, VariableBufferSize=%d, NumElements=%d, error=%d"
+                 ,param_3,*(undefined4 *)(lVar3 + 0x44 + uVar10 * 0x14),
+                 *(undefined4 *)(lVar3 + 0x48 + uVar10 * 0x14),
+                 *(undefined4 *)(lVar3 + 0x4c + uVar10 * 0x14),4);
+      goto LAB_18000dbb5;
+    }
+    uVar5 = piVar14[2];
+    uVar10 = (ulonglong)uVar5;
+    if (uVar5 == 0xffffffff) goto LAB_18000db6d;
+    if ((iVar6 == -2) || (iVar1 == -2)) {
+      if (uVar5 == 0xfffffffe) goto LAB_18000db6d;
+      uVar10 = 1;
+      uVar5 = uVar13 - uVar12;
+      uVar9 = uVar5;
+    }
+    else {
+      uVar9 = iVar1 + iVar6;
+      if (uVar5 == 0xfffffffe) {
+        uVar5 = uVar13 - uVar12;
+        uVar10 = (ulonglong)uVar5 / (ulonglong)uVar9;
+      }
+      else {
+        uVar5 = uVar13 - uVar12;
+      }
+    }
+    iVar6 = (int)uVar10;
+    uVar4 = iVar6 * uVar9;
+    if (piVar14[-1] == param_3) {
+      if (uVar4 < uVar5) {
+        uVar5 = uVar4;
+      }
+      if (uVar5 <= uVar9) {
+        uVar9 = uVar5;
+      }
+      if (iVar6 != 0) {
+        uVar9 = (uint)(uVar5 / uVar10);
+      }
+      if (uVar5 != 0) {
+        if (param_4 != (undefined4 *)0x0) {
+          *param_4 = *(undefined4 *)(lVar3 + 0x3c + (ulonglong)uVar15 * 0x14);
+        }
+        *param_6 = iVar6;
+        uVar13 = *(uint *)(lVar3 + 0x44 + (ulonglong)uVar15 * 0x14);
+        uVar15 = uVar9;
+        if (uVar13 == 0xfffffffe) {
+          iVar6 = 0;
+        }
+        else {
+          if (uVar13 < uVar9) {
+            uVar15 = uVar13;
+          }
+          iVar6 = uVar9 - uVar15;
+        }
+        *param_5 = uVar15;
+        if (param_8 != (longlong *)0x0) {
+          *param_8 = (ulonglong)uVar12 + lVar2;
+        }
+        if (param_7 == (int *)0x0) {
+          return 0;
+        }
+        *param_7 = iVar6;
+        return 0;
+      }
+      break;
+    }
+    uVar12 = uVar12 + uVar4;
+    uVar15 = uVar15 + 1;
+    piVar14 = piVar14 + 5;
+  } while (uVar15 < 2);
+  uVar8 = 2;
+  (**(code **)(PTR_DAT_18001c488 + 0x18))
+            (2,
+             L"LibIoctlHelperPrivGetRecordInfoFromLegacyBuffer: RecordType=%d not found in legacy database"
+             ,param_3);
+  uVar18 = *(undefined4 *)(param_1 + 0x48);
+  pcVar11 = *(code **)(PTR_DAT_18001c488 + 0x18);
+  uVar20 = *(undefined4 *)(param_1 + 0x4c);
+  uVar19 = *(undefined8 *)(param_1 + 0x40);
+  uVar17 = *(undefined8 *)(param_1 + 0x38);
+  uVar16 = *(undefined8 *)(param_1 + 0x18);
+LAB_18000da84:
+  (*pcVar11)(uVar8,
+             L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+             ,param_1,*(uint *)(param_1 + 0x14) >> 2 & 0xfff,uVar16,uVar17,uVar18,uVar19,uVar20);
+  return uVar7;
+}
+
+
+////////// LibIoctlHelperPrivGetVersionedArrayRecordInfo @ 18000dc28 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+undefined4
+LibIoctlHelperPrivGetVersionedArrayRecordInfo
+          (longlong param_1,undefined8 param_2,int param_3,undefined4 *param_4,undefined4 *param_5,
+          undefined4 *param_6,longlong *param_7)
+
+{
+  uint uVar1;
+  int iVar2;
+  longlong lVar3;
+  ulonglong uVar4;
+  uint uVar5;
+  ulonglong uVar6;
+  ulonglong uVar7;
+  int *piVar8;
+  
+  lVar3 = *(longlong *)(param_1 + 0x40);
+  uVar6 = 0xffffffff;
+  if (0xfffffffe < *(uint *)(param_1 + 0x4c)) goto LAB_18000dc67;
+  uVar5 = *(uint *)(param_1 + 0x4c);
+  if (uVar5 != 0) {
+    for (; uVar6 = (ulonglong)uVar5, 0x24 < uVar5; uVar5 = (uint)uVar6 - uVar5) {
+LAB_18000dc67:
+      uVar5 = *(uint *)(lVar3 + 0x1c);
+      uVar7 = (ulonglong)uVar5;
+      if (uVar6 < uVar7 * 4 + 0x24) break;
+      uVar1 = *(uint *)(lVar3 + 0x20);
+      uVar4 = (ulonglong)*(uint *)(lVar3 + 8);
+      if (uVar4 < (ulonglong)uVar1 + uVar7 * 4) {
+        (**(code **)(PTR_DAT_18001c488 + 0x18))
+                  (1,
+                   L"LibIoctlHelperPrivGetRecordSize: Invalid record header format. HeaderSize=%d, VariableBufferSizeArrayOffset=%d, NumElements=%d"
+                   ,uVar4,uVar1,uVar5);
+LAB_18000ddc4:
+        (**(code **)(PTR_DAT_18001c488 + 0x18))
+                  (1,
+                   L"LibIoctlHelperPrivGetVersionedArrayRecordInfo: Buffer contains record of size 0"
+                  );
+        return 4;
+      }
+      piVar8 = (int *)((ulonglong)uVar1 + lVar3);
+      if (uVar5 != 0) {
+        do {
+          iVar2 = *piVar8;
+          piVar8 = piVar8 + 1;
+          uVar4 = (ulonglong)(uint)((int)uVar4 + iVar2 + *(int *)(lVar3 + 0x18));
+          uVar7 = uVar7 - 1;
+        } while (uVar7 != 0);
+      }
+      uVar5 = (uint)uVar4;
+      if (uVar5 == 0) goto LAB_18000ddc4;
+      if ((uint)uVar6 < uVar5) break;
+      if ((*(int *)(lVar3 + 0xc) == 1) && (*(int *)(lVar3 + 0x10) == param_3)) {
+        if (param_4 != (undefined4 *)0x0) {
+          *param_4 = *(undefined4 *)(lVar3 + 0x14);
+        }
+        *param_5 = *(undefined4 *)(lVar3 + 0x18);
+        *param_6 = *(undefined4 *)(lVar3 + 0x1c);
+        if (param_7 != (longlong *)0x0) {
+          *param_7 = lVar3;
+          return 0;
+        }
+        return 0;
+      }
+      lVar3 = lVar3 + uVar4;
+    }
+    (**(code **)(PTR_DAT_18001c488 + 0x18))
+              (2,L"LibIoctlHelperPrivGetVersionedArrayRecordInfo: RecordType=%d not found in buffer"
+               ,param_3);
+    (**(code **)(PTR_DAT_18001c488 + 0x18))
+              (2,
+               L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+               ,param_1,*(uint *)(param_1 + 0x14) >> 2 & 0xfff,*(undefined8 *)(param_1 + 0x18),
+               *(undefined8 *)(param_1 + 0x38),*(undefined4 *)(param_1 + 0x48),
+               *(undefined8 *)(param_1 + 0x40),*(undefined4 *)(param_1 + 0x4c));
+  }
+  return 1;
+}
+
+
+////////// LibIoctlHelperPrivValidateLegacyBufferInfo @ 18000ddf0 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+undefined1 LibIoctlHelperPrivValidateLegacyBufferInfo(longlong param_1,uint param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  ulonglong uVar3;
+  undefined1 uVar4;
+  
+  uVar3 = (ulonglong)param_2;
+  uVar4 = 0;
+  if ((*(int *)(param_1 + 8 + uVar3 * 0x14) == 0) || (*(int *)(param_1 + 0x14 + uVar3 * 0x14) != 0))
+  {
+    uVar1 = *(uint *)(param_1 + 0xc + uVar3 * 0x14);
+    if ((uVar1 < 0xfffffffe) &&
+       ((uVar2 = *(uint *)(param_1 + 0x10 + uVar3 * 0x14), uVar2 < 0xfffffffe &&
+        (uVar2 + uVar1 < uVar1)))) {
+      (**(code **)(PTR_DAT_18001c488 + 0x18))
+                (1,
+                 L"LibIoctlHelperPrivValidateLegacyBufferInfo: overflow fixedSize=%d, variableBufferSize=%d"
+                );
+      return 0;
+    }
+    uVar4 = 1;
+  }
+  else {
+    (**(code **)(PTR_DAT_18001c488 + 0x18))
+              (1,
+               L"LibIoctlHelperPrivValidateLegacyBufferInfo: Index=%d. Legacy info contains 0 element"
+               ,param_2);
+  }
+  return uVar4;
+}
+
+
+////////// LibIoctlValidateLegacyInfo @ 18000de7c //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+undefined8 LibIoctlValidateLegacyInfo(uint *param_1)
+
+{
+  char cVar1;
+  uint uVar2;
+  undefined8 in_RAX;
+  undefined7 extraout_var;
+  code *pcVar3;
+  wchar_t *pwVar4;
+  uint *puVar5;
+  uint *puVar6;
+  ulonglong uVar7;
+  ulonglong uVar8;
+  uint uVar9;
+  uint uVar10;
+  
+  uVar7 = 0;
+  if (param_1 != (uint *)0x0) {
+    uVar9 = *param_1;
+    uVar10 = param_1[1];
+    if (uVar9 == uVar10) {
+      pwVar4 = 
+      L"LibIoctlValidateLegacyInfo: Invalid legacy database LegacyIoct(0x%x) = NewIoctl(0x%x)";
+      uVar8 = (ulonglong)(uVar9 >> 2 & 0xfff);
+      pcVar3 = *(code **)(PTR_DAT_18001c488 + 0x18);
+LAB_18000e069:
+      in_RAX = (*pcVar3)(1,pwVar4,uVar8,uVar10 >> 2 & 0xfff);
+    }
+    else {
+      puVar6 = param_1 + 3;
+      if (*puVar6 - 1 < 0xfffffffe) {
+        in_RAX = (**(code **)(PTR_DAT_18001c488 + 0x18))
+                           (1,
+                            L"LibIoctlValidateLegacyInfo: Invalid legacy database inputBuffer size != 0 or LIB_IOCTL_LEGACY_REQUESTED_SIZE for IOCTL 0x%x"
+                            ,uVar9 >> 2 & 0xfff);
+      }
+      else {
+        puVar5 = param_1 + 7;
+        uVar8 = uVar7;
+        do {
+          if ((*puVar6 != 0xffffffff) &&
+             (((puVar5[-1] == 0xfffffffe || (*puVar5 == 0xfffffffe)) || (puVar5[1] == 0xfffffffe))))
+          {
+            pwVar4 = 
+            L"LibIoctlValidateLegacyInfo: Invalid legacy input info for IOCTL 0x%x, FixedSize=%d, VariableBufferSize=%d, NumElements=%d"
+            ;
+            pcVar3 = *(code **)(PTR_DAT_18001c488 + 0x18);
+            uVar10 = param_1[uVar8 * 5 + 8];
+            uVar2 = param_1[uVar8 * 5 + 7];
+            uVar9 = param_1[uVar8 * 5 + 6];
+            goto LAB_18000dfab;
+          }
+          cVar1 = LibIoctlHelperPrivValidateLegacyBufferInfo((longlong)puVar6,(uint)uVar8);
+          if (cVar1 == '\0') {
+            pwVar4 = 
+            L"LibIoctlValidateLegacyInfo: validation for index %d failed for input info for IOCTL 0x%x"
+            ;
+            pcVar3 = *(code **)(PTR_DAT_18001c488 + 0x18);
+            goto LAB_18000e064;
+          }
+          uVar9 = (uint)uVar8 + 1;
+          uVar8 = (ulonglong)uVar9;
+          puVar5 = puVar5 + 5;
+        } while (uVar9 < 2);
+        if (param_1[0xe] != 0xfffffffe) {
+          puVar6 = param_1 + 0x12;
+          uVar8 = uVar7;
+LAB_18000dfd3:
+          if (((puVar6[-1] == 0xffffffff) || (*puVar6 == 0xffffffff)) || (puVar6[1] == 0xffffffff))
+          {
+            pwVar4 = 
+            L"LibIoctlValidateLegacyInfo: Invalid legacy output info for IOCTL 0x%x, FixedSize=%d, VariableBufferSize=%d, NumElements=%d"
+            ;
+            pcVar3 = *(code **)(PTR_DAT_18001c488 + 0x18);
+            uVar10 = param_1[uVar8 * 5 + 0x13];
+            uVar2 = param_1[uVar8 * 5 + 0x12];
+            uVar9 = param_1[uVar8 * 5 + 0x11];
+LAB_18000dfab:
+            in_RAX = (*pcVar3)(1,pwVar4,*param_1 >> 2 & 0xfff,uVar9,uVar2,uVar10);
+            uVar7 = 0;
+            goto LAB_18000e079;
+          }
+          cVar1 = LibIoctlHelperPrivValidateLegacyBufferInfo((longlong)(param_1 + 0xe),(uint)uVar8);
+          in_RAX = CONCAT71(extraout_var,cVar1);
+          if (cVar1 != '\0') goto code_r0x00018000dff5;
+          pwVar4 = 
+          L"LibIoctlValidateLegacyInfo: validation for index %d failed for output info for IOCTL 0x%x"
+          ;
+          pcVar3 = *(code **)(PTR_DAT_18001c488 + 0x18);
+LAB_18000e064:
+          uVar10 = *param_1;
+          goto LAB_18000e069;
+        }
+        in_RAX = (**(code **)(PTR_DAT_18001c488 + 0x18))
+                           (1,
+                            L"LibIoctlValidateLegacyInfo: Invalid legacy output buffersize (LIB_IOCTL_LEGACY_BUFFER_SIZE)"
+                           );
+        uVar7 = 0;
+      }
+    }
+  }
+LAB_18000e079:
+  return CONCAT71((int7)((ulonglong)in_RAX >> 8),(char)uVar7);
+code_r0x00018000dff5:
+  uVar9 = (uint)uVar8 + 1;
+  uVar8 = (ulonglong)uVar9;
+  puVar6 = puVar6 + 5;
+  if (1 < uVar9) goto code_r0x00018000e002;
+  goto LAB_18000dfd3;
+code_r0x00018000e002:
+  uVar7 = 1;
+  goto LAB_18000e079;
+}
+
+
+////////// VmsIoctlGetLegacyInfo @ 18000e0b0 //////////
+
+undefined4 * VmsIoctlGetLegacyInfo(int param_1,char param_2)
+
+{
+  int iVar1;
+  int *piVar2;
+  uint uVar3;
+  
+  uVar3 = 0;
+  piVar2 = (int *)&DAT_18001c7e4;
+  while( true ) {
+    if (param_2 == '\0') {
+      iVar1 = *piVar2;
+    }
+    else {
+      iVar1 = piVar2[-1];
+    }
+    if (iVar1 == param_1) break;
+    uVar3 = uVar3 + 1;
+    piVar2 = piVar2 + 0x19;
+    if (0x53 < uVar3) {
+      return (undefined4 *)0x0;
+    }
+  }
+  return &g_VmsIoctlLegacyInfo + (ulonglong)uVar3 * 0x19;
+}
+

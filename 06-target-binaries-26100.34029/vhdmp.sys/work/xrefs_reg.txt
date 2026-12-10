@@ -1,0 +1,46 @@
+[XREF] IoWMIRegistrationControl @ 140098700 <- ?
+[XREF] IoWMIRegistrationControl @ 1400c9ff5 <- WppCleanupKm@1400c9fb8
+[XREF] IoWMIRegistrationControl @ 1400ca0fa <- WppInitKm@1400ca068
+[XREF] PcwRegister @ 140098690 <- ?
+[XREF] PcwRegister @ 140041e04 <- VhdmpiInitializeIoPerf@140041d28
+[XREF] PsCreateSystemThread @ 1400988a8 <- ?
+[XREF] PsCreateSystemThread @ 1400ae3be <- VhdmpiTryInitializeMergeAsyncCopyContext@1400ae140
+[XREF] PsCreateSystemThread @ 1400de4d3 <- VhdmpiInitializeNestingLevel@1400de39c
+[XREF] PsCreateSystemThread @ 14009d7ef <- VhdmpiStartAsyncOp@14009d634
+[XREF] PsCreateSystemThread @ 1400b28c7 <- VhdmpiTryInitializeMirrorAsyncCopyContext@1400b270c
+[XREF] IoCsqInitializeEx @ 140098370 <- ?
+[XREF] IoCsqInitializeEx @ 1400ac698 <- VhdmpiInitializeIoctlQueue@1400ac5ec
+[XREF] KeInitializeDpc @ 140098480 <- ?
+[XREF] KeInitializeDpc @ 140056b59 <- AeAllocateTimer@140056b0c
+[XREF] KeInitializeDpc @ 140023cc4 <- VhdmpiCTLogInitTracking@140023b60
+[XREF] KeInitializeDpc @ 1400b4e8f <- VhdmpFindAdapter@1400b4d10
+[XREF] KeInitializeDpc @ 1400b64f1 <- VhdmpiAllocateSurface@1400b6424
+[XREF] KeInitializeDpc @ 1400b78c9 <- VhdmpiInitializeScsiStateForSurface@1400b7520
+[XREF] ExSetTimer @ 140098a00 <- ?
+[XREF] ExSetTimer @ 1400603c5 <- EnableFlushTimer@140060390
+[XREF] KeSetTimer @ 140098538 <- ?
+[XREF] KeSetTimer @ 140034db3 <- VhdmpiCompletionTimerExpired@140034ce0
+[XREF] KeSetTimer @ 140035487 <- VhdmpiReportLoopbackSurfaceAndQueueIrp@1400353b4
+[XREF] KeInitializeTimer @ 140098478 <- ?
+[XREF] KeInitializeTimer @ 140056b3f <- AeAllocateTimer@140056b0c
+[XREF] KeInitializeTimer @ 1400b4e6b <- VhdmpFindAdapter@1400b4d10
+[XREF] KeInitializeTimer @ 1400b64d4 <- VhdmpiAllocateSurface@1400b6424
+[XREF] KeInitializeTimer @ 1400b78ac <- VhdmpiInitializeScsiStateForSurface@1400b7520
+[XREF] IoCreateDevice @ 140098828 <- ?
+[XREF] IoCreateDevice @ 1400d14b9 <- IoDevObjCreateDeviceSecure@1400d13a0
+[XREF] IoCreateDevice @ 1400ce7dc <- VhdmpiNonPnpCreateDevice@1400ce5a4
+[XREF] IoCreateSymbolicLink @ 140098490 <- ?
+[XREF] IoCreateSymbolicLink @ 1400b3c10 <- VhdmpCreateControlObject@1400b3ac4
+[XREF] IoCreateSymbolicLink @ 1400ce8d7 <- VhdmpiNonPnpCreateDevice@1400ce5a4
+[XREF] ExQueueWorkItem @ 140098848 <- ?
+[XREF] ExQueueWorkItem @ 14006096b <- TlgAggregateInternalFlushTimerCallbackKernelMode@140060950
+[missing] IoSetCompletionRoutine
+[XREF] ExInitializeLookasideListEx @ 140098708 <- ?
+[XREF] ExInitializeLookasideListEx @ 1400ee4bd <- DriverEntry@1400ee440
+[XREF] IoInvalidateDeviceRelations @ 1400984d8 <- ?
+[XREF] IoInvalidateDeviceRelations @ 1400b4c26 <- VhdmpiUnitPnp@1400b44ec
+[SYMBOL] StorportIrpHandler @ 14008e240
+[SYMBOL] VhdmpControlExtension @ 14008b260
+[SYMBOL] VhdmpAdapterExtension @ 14008b258
+[SYMBOL] VhdScsiDispatchTable @ 14008d000
+[SYMBOL] IsoScsiDispatchTable @ 14008a000

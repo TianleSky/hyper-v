@@ -1,0 +1,37 @@
+PULL-REPORT - 赏金入口二进制，全部从赏金靶机本体里拉出来
+拉取时间  : 2026-12-10 00:56（重新拉取的那一次；之前混进别处副本的 95 个文件夹已全部删除）
+机器      : MSRC-WS2025-HVHost（靶机本体），客体计算机名 MSRC-HVHOST，构建 26100.34029
+            BuildLabEx 26100.1.amd64fre.ge_release.240331-1435
+怎么拉的  : 每个文件只在靶机里面找：5 个取自 System32，16 个取自 WinSxS 组件存储
+            （Hyper-V 角色已装、还没重启时，角色文件只在那里）
+            找不到就报 MISSING，不从 lab\bins 暂存、物理机自己的 System32 或任何别的副本补
+核对过什么: 1) 拉取时在每个文件上比过：靶机里算的 SHA-256 = 拷到这里之后算的 SHA-256，21/21 相同
+            2) 和角色装完之后的 System32 副本逐字节比过（同一构建、第一次建出的那台靶机上拉的），21/21 相同
+            3) 下面这张表里的 SHA-256 是 2026-12-10 04:09 在本文件夹里重新算的
+说明      : 文件版本不一定等于构建号，累积更新没动过的文件保留旧版本号（例如 vmsif.dll），身份以 SHA-256 为准
+            没有公开 PDB：hvax64.exe, hvix64.exe
+
+模块                 文件版本                   SHA-256                                                          PDB
+hvax64.exe         10.0.26100.34029 (WinBuild.160101.0800) 2b3612031cee64bfde46dc605cb45c732f5f21942a0d66e7ab5ceb898f912f35 (无)
+hvix64.exe         10.0.26100.34029 (WinBuild.160101.0800) b767991bdad3bd89a979bcb55c828b5fe869e50717259aa9d6918a6cf3e29f2c (无)
+storvsp.sys        10.0.26100.34029 (WinBuild.160101.0800) 0b132cfae737b8380913f74e4a70b50739337e3a1e67f039876cfbf688794125 storvsp.pdb
+vhdmp.sys          10.0.26100.34029 (WinBuild.160101.0800) 9a3f501cc2944401b7b295a1993783e453aeea98b624145bd631c258aa2f96b0 vhdmp.pdb
+vhdparser.sys      10.0.26100.4202 (WinBuild.160101.0800) 6ad1dc3421d544ee11075b80fc8376837679f96379596383f4ce6d400ac4da3c vhdparser.pdb
+Vid.sys            10.0.26100.34029 (WinBuild.160101.0800) f22a84b4c972d77e5be689813fd4e617172aac989dd012c494c8eacb51128847 Vid.pdb
+vmbkmclr.sys       10.0.26100.34029 (WinBuild.160101.0800) 82bc712cb7f0f913abeaeb76f1c32c6793da8a0b0d083b1800290f205122abc8 vmbkmclr.pdb
+vmbus.sys          10.0.26100.34029 (WinBuild.160101.0800) 5d8b89ff8071cfcc1eefa5030d9be25f9cd4cdef821ad5c3bac474061b6c1857 vmbus.pdb
+vmbusr.sys         10.0.26100.34029 (WinBuild.160101.0800) 46063832b5ff2451a7e5e8b1452cb16eeaffa4246ff52cc90a7c0fb6f87e02ba vmbusr.pdb
+vmbusvdev.dll      10.0.26100.33296 (WinBuild.160101.0800) fe5f0f839f54fdc48665dd19fc08ea19a87cdf289488bdcc29e832e9ef6e1cd2 vmbusvdev.pdb
+vmdynmem.dll       10.0.26100.34029 (WinBuild.160101.0800) e0c9f5e65f8446faec6902fb291df1523bc49c7a93d568a075c20a71bcbb7411 vmdynmem.pdb
+vmicvdev.dll       10.0.26100.33822 (WinBuild.160101.0800) e51939e9e4bca63b583824c84f3ab5ff8a7c5888377642077817234644a097bc vmicvdev.pdb
+vmsif.dll          10.0.26100.7309 (WinBuild.160101.0800) db2a391f85df7ce7b1faa36daca9012ea27e3546ec48828759e17ccfc3abab71 vmsif.pdb
+vmsifcore.dll      10.0.26100.7309 (WinBuild.160101.0800) ddef3b890f56e112408ec225e1663acaac96d95927894321dea6e1132906a4a5 vmsifcore.pdb
+vmsifproxystub.dll 10.0.26100.3037 (WinBuild.160101.0800) f91e571226c0f6bb089d579ca0064fa30dbbaab2ebbf16d7f78262410a27b438 vmsifproxystub.pdb
+VmsProxy.sys       10.0.26100.34029 (WinBuild.160101.0800) 60ab2f0ad4f21ace7c6a90cdeae18c091177bc32747f38e6cba13f47f4c6fb7b VmsProxy.pdb
+VmsProxyHNic.sys   10.0.26100.34029 (WinBuild.160101.0800) 8d64dd7cee14dc6046529c6af6fecd08e15485331f3c249a2b68c65296da2a4f VmsProxyHNic.pdb
+vmswitch.sys       10.0.26100.34029 (WinBuild.160101.0800) 67dadcf490dbb6295946e9ebaa23fd787e6d7e6f60fc9a2edd386844dcbbb47c vmswitch.pdb
+vmtpm.dll          10.0.26100.33296 (WinBuild.160101.0800) 1a3ff76be0091a2fbe5c20018208ecbf2f146def4cf7ed5fe6786ec78699b97b vmtpm.pdb
+vmwp.exe           10.0.26100.34029 (WinBuild.160101.0800) 910920daa8a02925b83aa00dcb9ad7e2a9d538d9a9997ec0eadb259d6db1f84c vmwp.pdb
+winhv.sys          10.0.26100.4768 (WinBuild.160101.0800) c8149595ba9bcd4b6431a963706afbf616fe783ab54f7639248541ff5c7ce9b4 winhv.pdb
+
+小计      : 21 个模块，19 个带 PDB

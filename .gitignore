@@ -1,0 +1,6 @@
+# pestrings.py 失控产物（曾达 42GB），不纳入版本库
+06-target-binaries-26100.34029/hvax64.exe/work/strings.txt
+
+# 超过 GitHub 单文件 100MB 上限的 Ghidra 数据库文件
+06-target-binaries-26100.34029/vmwp.exe/ghidra-proj/HVEntry.rep/idata/00/~00000000.db/db.10.gbf
+06-target-binaries-26100.34029/vmwp.exe/ghidra-proj/HVEntry.rep/idata/00/~00000000.db/db.11.gbf

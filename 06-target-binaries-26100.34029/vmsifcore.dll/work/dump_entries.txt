@@ -1,0 +1,435 @@
+=== PROGRAM: vmsifcore.dll  base=180000000 ===
+ExecutableFormat: Portable Executable (PE)
+[STATS] totalFunctions=314 named=314 defaultFUN=0 external=0 thunks=32
+
+=== ALL FUNCTIONS ===
+180001010	`dynamic_initializer_for_'VmsIfHandleTypeName''
+180001090	`dynamic_initializer_for_'g_featureStateManager''
+180001130	`dynamic_initializer_for_'g_header_init_InitializeResultExceptions''
+180001160	`dynamic_initializer_for_'g_header_init_InitializeResultHeader''
+1800011a0	`dynamic_initializer_for_'g_header_init_InitializeStagingHeaderInternalApi''
+1800011e0	`dynamic_initializer_for_'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''
+180001250	`dynamic_initializer_for_'g_processLocalData''
+180001270	`dynamic_atexit_destructor_for_'g_threadFailureCallbacks''
+180001290	initialize_legacy_wide_specifiers
+1800012b4	__local_stdio_printf_options
+1800012c4	__local_stdio_scanf_options
+1800012e0	initialize_msvcrt_compatibility
+180001310	dllmain_crt_dispatch
+180001368	dllmain_crt_process_attach
+180001480	dllmain_crt_process_detach
+180001508	dllmain_dispatch
+180001640	entry
+180001684	operator_delete
+1800016a0	__security_check_cookie
+1800016c4	operator_new
+180001708	`eh_vector_destructor_iterator'
+180001778	__ArrayUnwind
+1800017e0	__scrt_acquire_startup_lock
+180001820	__scrt_dllmain_after_initialize_c
+18000185c	__scrt_dllmain_before_initialize_c
+180001878	__scrt_dllmain_crt_thread_attach
+1800018a8	__scrt_dllmain_crt_thread_detach
+1800018c4	__scrt_dllmain_exception_filter
+18000192c	__scrt_dllmain_uninitialize_c
+180001964	__scrt_dllmain_uninitialize_critical
+180001980	__scrt_initialize_crt
+1800019c0	__scrt_initialize_onexit_tables
+180001a54	__scrt_is_nonwritable_in_current_image
+180001af4	__scrt_release_startup_lock
+180001b20	__scrt_uninitialize_crt
+180001b50	_onexit
+180001b90	atexit
+180001bb0	operator_delete
+180001bc0	`vector_deleting_destructor'
+180001bec	__security_init_cookie
+180001ca4	DllMain
+180001cd0	__scrt_initialize_type_info
+180001ce4	__scrt_uninitialize_type_info
+180001cf8	__scrt_initialize_default_local_stdio_options
+180001d1c	__scrt_get_dyn_tls_init_callback
+180001d2c	__crt_debugger_hook
+180001d3c	__scrt_fastfail
+180001ea4	_RTC_Initialize
+180001ee8	_RTC_Terminate
+180001f38	__raise_securityfailure
+180001f80	__report_gsfailure
+180002058	capture_previous_context
+1800020e4	__scrt_throw_std_bad_alloc
+18000210c	__isa_available_init
+1800022c0	_get_startup_argv_mode
+1800022cc	__scrt_is_ucrt_dll_in_use
+1800022e0	_guard_check_icall
+1800022f6	_initterm	THUNK->_initterm
+180002302	_initterm_e	THUNK->_initterm_e
+18000230e	__CxxFrameHandler3	THUNK->__CxxFrameHandler3
+18000231a	__std_exception_copy	THUNK->_o___std_exception_copy
+180002326	__std_exception_destroy	THUNK->_o___std_exception_destroy
+180002332	_o___std_type_info_destroy_list	THUNK->_o___std_type_info_destroy_list
+18000233e	__stdio_common_vswprintf	THUNK->_o___stdio_common_vswprintf
+18000234a	_callnewh	THUNK->_o__callnewh
+180002356	_cexit	THUNK->_o__cexit
+180002362	_configure_narrow_argv	THUNK->_o__configure_narrow_argv
+18000236e	_o__crt_atexit	THUNK->_o__crt_atexit
+18000237a	_o__execute_onexit_table	THUNK->_o__execute_onexit_table
+180002386	_o__initialize_narrow_environment	THUNK->_o__initialize_narrow_environment
+180002392	_o__initialize_onexit_table	THUNK->_o__initialize_onexit_table
+18000239e	_o__invalid_parameter_noinfo	THUNK->_o__invalid_parameter_noinfo
+1800023b0	_o__purecall	THUNK->_o__purecall
+1800023bc	_register_onexit_function	THUNK->_o__register_onexit_function
+1800023c8	_seh_filter_dll	THUNK->_o__seh_filter_dll
+1800023d4	_o_free	THUNK->_o_free
+1800023e0	malloc	THUNK->_o_malloc
+1800023ec	terminate	THUNK->_o_terminate
+1800023f8	__C_specific_handler	THUNK->__C_specific_handler
+180002404	__current_exception	THUNK->__current_exception
+180002410	__current_exception_context	THUNK->__current_exception_context
+18000241c	memset	THUNK->memset
+180002428	_CxxThrowException	THUNK->_CxxThrowException
+180002434	_vsnwprintf
+18000249c	__vcrt_thread_attach
+1800024a8	_is_c_termination_complete
+1800024c0	VmsIfIoctlMemAlloc
+1800024f4	VmsIfpMemAlloc
+180002560	VmsIfMemFree
+1800025a0	VmsIfCapsFindCapability
+180002620	VmsIfCapsGetCapability
+180002680	VmsIfCapsInitializeLibrary
+180002860	VmsIfCapsIsFeaturePresent
+1800028a0	VmsIfCapsIsFixPresent
+1800028e0	VmsIfCapsQueryCapabilities
+180002a20	<lambda_invoker_cdecl>
+180002a50	<lambda_invoker_cdecl>
+180002a80	<lambda_invoker_cdecl>
+180002b00	<lambda_invoker_cdecl>
+180002ba0	ReportFailure_Base<1,0>
+180002bac	ReportFailure_Base<2,0>
+180002bf0	ReportFailure_Base<3,0>
+180002c1c	ReportFailure_GetLastError<3>
+180002c9c	ReportFailure_GetLastErrorHr<1>
+180002d5c	ReportFailure_Hr<1>
+180002db0	ReportFailure_Hr<2>
+180002e10	ReportFailure_Hr<3>
+180002e6c	ReportFailure_NoReturn<3>
+1800030f4	ReportFailure_Return<1>
+1800033b0	ReportFailure_Return<2>
+1800034cc	WriteResultString<unsigned_short_const*___ptr64>
+180003554	_Reallocate_grow_by<<lambda_7030d12a21dba11210293044e97fe9c7>,unsigned_short_const*___ptr64,unsigned___int64>
+180003714	basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+18000386c	ResultException
+1800038c0	ResultException
+1800039d4	UsageIndexes
+180003a94	bad_alloc
+180003ad8	bad_array_new_length
+180003b1c	bad_array_new_length
+180003b44	exception
+180003b80	~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder*___ptr64>
+180003bfc	~ThreadLocalStorage<wil::details_abi::ThreadLocalData>
+180003c80	~basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+180003cf0	~function<bool___cdecl(void*___ptr64,unsigned___int64,void*___ptr64,unsigned___int64,unsigned_int)>
+180003d18	~FeatureStateData
+180003d9c	~FeatureStateManager
+180003f84	~RawUsageIndex
+180003fc8	~ResultException
+180004050	~SemaphoreValue
+1800040b8	~StoredFailureInfo
+180004128	~ThreadLocalData
+1800041e8	~UsageIndexes
+180004298	~bad_alloc
+1800042c0	operator()
+180004328	operator+=
+1800043c0	`scalar_deleting_destructor'
+180004400	`scalar_deleting_destructor'
+180004440	`vector_deleting_destructor'
+180004480	`scalar_deleting_destructor'
+1800044cc	Acquire
+180004890	Acquire
+180004c68	CreateFromPointer
+180004e30	DebugBreak
+180004e44	EnsureStateData
+180004f24	EnsureTimerUnderLock
+180004fd4	FailFast_Unexpected
+180005004	FindInsertionPointOrIncrement
+1800052e0	FormatNtStatusMsg
+180005360	FromResult
+180005390	GetContextAndNotifyFailure
+180005500	GetCurrentModuleName
+180005544	GetFailureLogString
+180005818	GetLastErrorFail
+180005890	GetLastErrorFailHr
+1800058f4	GetModuleInformation
+180005a38	GetThreadContext
+180005b30	GetThreadLocalDataCache
+180005bfc	GetValueFromSemaphore
+180005d74	HrToNtStatus
+180005f44	LogFailure
+18000625c	LogStringPrintf
+1800062e0	MicrosoftInternalNotifyFailure
+18000640c	NtStatusToHr
+180006474	OnSignaled
+1800065a0	ProcessHeapAlloc
+180006668	ProcessShutdown
+1800066f8	QueueBackgroundSRUMUsageReporting
+180006848	Read
+180006974	Record
+180006a84	RecordException
+180006ab0	RecordFailFast
+180006ac4	RecordFeatureUsage
+180006c18	RecordLog
+180006c38	RecordReturn
+180006c58	RecordUsage
+180006c90	RecordUsage
+180006cc8	RecordUsage
+180006d74	RecordUsage
+180006eec	RecordUsageInternal
+1800072e0	RecordWnfUsageIndex
+1800076b0	Release
+180007840	Release
+1800079e0	Rethrow
+1800079f4	Return_GetLastError
+180007a20	Return_Hr
+180007a50	RtlDllShutdownInProgress
+180007ad0	RtlNtStatusToDosErrorNoTeb
+180007b5c	Set
+180007d70	SetBuffer
+180007e98	SetFailureInfo
+1800083c8	SetLastError
+1800084cc	StringCchCatW
+180008574	StringCchPrintfW
+1800085e8	SubscribeToEnabledStateChanges
+1800086f8	SubscribeToUsageFlush
+18000881c	SubscribeUnderLock
+1800088b4	Swap
+1800089b0	ThrowResultExceptionInternal
+1800089dc	TryGetValueInternal
+180008ca4	UnregisterWilFeatureConfigurationChange
+180008d18	Unsubscribe
+180008db8	VmsIfDriverOpenRaw
+180008f80	VmsIfpCoreNotifyCapabilityChangeFn
+180008f8c	VmsIfpCoreQueryVmswitchCapabilities
+180009038	VmsIfpInitialQueryVmswitchCapabilities
+180009140	VmsIfpIsValidHandle
+180009180	WilApiImpl_RecordFeatureUsage
+1800092c0	WilApiImpl_SubscribeFeatureStateChangeNotification
+180009300	WilApiImpl_UnsubscribeFeatureStateChangeNotification
+180009360	WilDynamicLoadRaiseFailFastException
+1800093cc	WilFailFast
+18000947c	WilRaiseFailFastException
+1800094a8	Write
+1800095b4	__throw_bad_function_call
+1800095c4	_FailFast_GetLastError
+1800095e8	_FailFast_Unexpected
+180009618	_Throw_bad_array_new_length
+180009640	_Xlen_string
+180009650	__clone
+180009674	create
+180009770	push_back
+180009814	reserve
+180009904	reset
+18000999c	reset
+180009a20	what
+180009b30	what
+180009b4c	wil_details_WriteSRUMWnfUsageBuffer
+180009d40	VmsIfDriverClose
+180009df0	VmsIfDriverOpen
+180009e30	VmsIfDriverOpenWithFileName
+180009f80	VmsIfRegisterHandle
+18000a00c	memcpy_s
+18000a0a8	wil_details_NtQueryWnfStateData
+18000a150	wil_details_NtUpdateWnfStateData
+18000a210	VmsIfpCoreLogFn
+18000a224	VmsIfpIoPrepareEx2
+18000a3c0	VmsIfCoreDeinitialize
+18000a400	VmsIfCoreInitialize
+18000a440	VmsIfIoExecuteEx
+18000a590	VmsIfIoFinalize
+18000a5d0	VmsIfIoPrepareEx
+18000a640	VmsIfIoEnumeratorExecuteEx
+18000a920	VmsIfIoEnumeratorPrepareEx
+18000aa80	bad_alloc
+18000aaa8	length_error
+18000aaec	length_error
+18000ab50	logic_error
+18000ab94	_Xlength_error
+18000abbc	NvLibCapsFillFromInferenceDb
+18000ac54	NvLibCapsFindCapability
+18000acb8	NvLibCapsGetEffectiveCapability
+18000ae04	NvLibCapsGetMaxIdFromInferenceDb
+18000ae78	NvLibCapsIsFeatureDeprecated
+18000af04	NvLibCapsIsFeaturePresent
+18000afb0	NvLibCapsIsFixDeprecated
+18000b03c	NvLibCapsIsFixPresent
+18000b0e8	NvLibCapsIsPresentInInferenceDb
+18000b15c	NvLibGetInferredSize
+18000b220	LibIoctlAddArrayRecordEx
+18000b2c0	LibIoctlAddRecordEx
+18000b404	LibIoctlDeinitializeOperation
+18000b4c0	LibIoctlDeviceIoControl
+18000b670	LibIoctlGetRecordEx
+18000b850	LibIoctlPrivAllocateLegacyInputBuffer
+18000ba8c	LibIoctlPrivConstructInputBuffer
+18000bb74	LibIoctlPrivInitializeLegacyInfo
+18000bcc8	LibIoctlPrivInitializeOperation
+18000be58	LibIoctlPrivReAllocateInputBuffer
+18000bf58	LibIoctlPrivSendIoctl
+18000c394	LibIoctlPrivSetInitialOutputBuffer
+18000c480	LibIoctlReInitializeOperation
+18000c5f8	LibIoctlGetArrayRecordElementEx
+18000c838	LibIoctlGetArrayRecordInfoEx
+18000c8e8	LibIoctlHelperAddArrayRecord
+18000ca00	LibIoctlHelperAddArrayRecordElement
+18000cb98	LibIoctlHelperCalculateSizeInLegacyBuffer
+18000d080	LibIoctlHelperCopyRecordToLegacyBuffer
+18000d58c	LibIoctlHelperCopyRecordToVersionedBuffer
+18000d6d4	LibIoctlHelperDeinitializeOperation
+18000d778	LibIoctlHelperInitializeOperation
+18000d8a8	LibIoctlHelperPrivConvertError
+18000d8fc	LibIoctlHelperPrivGetRecordInfoFromLegacyBuffer
+18000dc28	LibIoctlHelperPrivGetVersionedArrayRecordInfo
+18000ddf0	LibIoctlHelperPrivValidateLegacyBufferInfo
+18000de7c	LibIoctlValidateLegacyInfo
+18000e0b0	VmsIoctlGetLegacyInfo
+18000e0f4	__GSHandlerCheck
+18000e118	__GSHandlerCheckCommon
+18000e17c	__GSHandlerCheck_EH
+18000e210	__chkstk
+18000e264	memcmp	THUNK->memcmp
+18000e270	memcpy	THUNK->memcpy
+18000e27c	memmove	THUNK->memmove
+18000e2b0	_guard_dispatch_icall	THUNK->_guard_dispatch_icall
+18000e2d0	_guard_dispatch_icall
+18000e2f0	_guard_xfg_dispatch_icall_nop	THUNK->_guard_dispatch_icall
+18000e2fc	fin$0
+18000e319	fin$0
+18000e332	fin$1
+18000e34c	filt$0
+18000e388	fin$0
+18000e3ba	filt$0
+18000e41f	__scrt_is_nonwritable_in_current_image$filt$0
+18000e43d	dtor$0
+18000e44f	dtor$1
+18000e461	dtor$2
+18000e473	dtor$0
+18000e485	dtor$0
+18000e497	dtor$4
+18000e4b0	`dynamic_atexit_destructor_for_'VmsIfHandleTypeName''
+18000e4e0	`dynamic_atexit_destructor_for_'g_featureStateManager''
+18000e540	`dynamic_atexit_destructor_for_'g_processLocalData''
+18000e570	`dynamic_atexit_destructor_for_'g_threadFailureCallbacks''
+18000f010	_guard_dispatch_icall$thunk$10345483385596137414	THUNK->_guard_dispatch_icall
+
+=== EXTERNAL ENTRY POINTS ===
+1800025a0	VmsIfCapsFindCapability
+180002620	VmsIfCapsGetCapability
+180002680	VmsIfCapsInitializeLibrary
+180002860	VmsIfCapsIsFeaturePresent
+1800028a0	VmsIfCapsIsFixPresent
+1800028e0	VmsIfCapsQueryCapabilities
+18000a3c0	VmsIfCoreDeinitialize
+18000a400	VmsIfCoreInitialize
+180009d40	VmsIfDriverClose
+180009df0	VmsIfDriverOpen
+180009e30	VmsIfDriverOpenWithFileName
+18000a640	VmsIfIoEnumeratorExecuteEx
+18000a920	VmsIfIoEnumeratorPrepareEx
+18000a440	VmsIfIoExecuteEx
+18000a590	VmsIfIoFinalize
+18000a5d0	VmsIfIoPrepareEx
+180002560	VmsIfMemFree
+180009f80	VmsIfRegisterHandle
+180001640	entry
+
+=== IMPORTS AND CALLERS ===
+_initterm_e  (API-MS-WIN-CRT-RUNTIME-L1-1-0.DLL)  [180010548 in ?]  [180002302 in _initterm_e@180002302]
+_initterm  (API-MS-WIN-CRT-RUNTIME-L1-1-0.DLL)  [180010550 in ?]  [1800022f6 in _initterm@1800022f6]
+_o__callnewh  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [180010460 in ?]  [18000234a in _callnewh@18000234a]
+_o__cexit  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [180010468 in ?]  [180002356 in _cexit@180002356]
+_o__configure_narrow_argv  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [180010470 in ?]  [180002362 in _configure_narrow_argv@180002362]
+_o__crt_atexit  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [180010478 in ?]  [18000236e in _o__crt_atexit@18000236e]
+_o__errno  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [180010480 in ?]  [18000a079 in memcpy_s@18000a00c]  [18000a032 in memcpy_s@18000a00c]  [18000529b in FindInsertionPointOrIncrement@180005004]  [1800050aa in FindInsertionPointOrIncrement@180005004]  [180005256 in FindInsertionPointOrIncrement@180005004]  [180006925 in Read@180006848]  [180006894 in Read@180006848]  [1800068de in Read@180006848]  [180009514 in Write@1800094a8]  [180007288 in RecordUsageInternal@180006eec]  [18000720d in RecordUsageInternal@180006eec]  [180007221 in RecordUsageInternal@180006eec]  [180006fdd in RecordUsageInternal@180006eec]  [18000707f in RecordUsageInternal@180006eec]
+_o__execute_onexit_table  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [180010488 in ?]  [18000237a in _o__execute_onexit_table@18000237a]
+_o__initialize_narrow_environment  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [180010490 in ?]  [180002386 in _o__initialize_narrow_environment@180002386]
+_o__initialize_onexit_table  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [180010498 in ?]  [180002392 in _o__initialize_onexit_table@180002392]
+_o__invalid_parameter_noinfo  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [1800104a0 in ?]  [18000239e in _o__invalid_parameter_noinfo@18000239e]
+_o__invalid_parameter_noinfo_noreturn  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [1800104a8 in ?]  [180003cdc in ~basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>@180003c80]  [1800037fd in basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>@180003714]  [1800036b3 in _Reallocate_grow_by<<lambda_7030d12a21dba11210293044e97fe9c7>,unsigned_short_const*___ptr64,unsigned___int64>@180003554]
+_o__purecall  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [1800104b0 in ?]  [1800023b0 in _o__purecall@1800023b0]
+_o__register_onexit_function  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [1800104b8 in ?]  [1800023bc in _register_onexit_function@1800023bc]
+_o__seh_filter_dll  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [1800104c0 in ?]  [1800023c8 in _seh_filter_dll@1800023c8]
+memmove  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [1800104c8 in ?]  [18000e27c in memmove@18000e27c]
+_o_free  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [1800104d0 in ?]  [1800023d4 in _o_free@1800023d4]
+_o_malloc  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [1800104d8 in ?]  [1800023e0 in malloc@1800023e0]
+_o_terminate  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [1800104e0 in ?]  [1800023ec in terminate@1800023ec]
+__C_specific_handler  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [1800104e8 in ?]  [1800023f8 in __C_specific_handler@1800023f8]
+__current_exception  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [1800104f0 in ?]  [180002404 in __current_exception@180002404]
+__current_exception_context  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [1800104f8 in ?]  [180002410 in __current_exception_context@180002410]
+_CxxThrowException  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [180010500 in ?]  [180002428 in _CxxThrowException@180002428]
+_o___stdio_common_vswprintf  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [180010508 in ?]  [18000233e in __stdio_common_vswprintf@18000233e]
+_o___std_type_info_destroy_list  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [180010510 in ?]  [180002332 in _o___std_type_info_destroy_list@180002332]
+_o___std_exception_destroy  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [180010518 in ?]  [180002326 in __std_exception_destroy@180002326]
+_o___std_exception_copy  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [180010520 in ?]  [18000231a in __std_exception_copy@18000231a]
+__CxxFrameHandler3  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [180010528 in ?]  [18000230e in __CxxFrameHandler3@18000230e]
+memcmp  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [180010530 in ?]  [18000e264 in memcmp@18000e264]
+memcpy  (API-MS-WIN-CRT-PRIVATE-L1-1-0.DLL)  [180010538 in ?]  [18000e270 in memcpy@18000e270]
+memset  (API-MS-WIN-CRT-STRING-L1-1-0.DLL)  [180010560 in ?]  [18000241c in memset@18000241c]
+HeapAlloc  (API-MS-WIN-CORE-HEAP-L1-1-0.DLL)  [1800102b0 in ?]  [1800096ef in create@180009674]  [180002522 in VmsIfpMemAlloc@1800024f4]  [1800065d5 in ProcessHeapAlloc@1800065a0]
+GetProcessHeap  (API-MS-WIN-CORE-HEAP-L1-1-0.DLL)  [1800102b8 in ?]  [1800098a1 in reserve@180009814]  [180007935 in Release@180007840]  [1800096aa in create@180009674]  [1800096da in create@180009674]  [18000971d in create@180009674]  [180004a99 in Acquire@180004890]  [1800080ae in SetFailureInfo@180007e98]  [1800040e4 in ~StoredFailureInfo@1800040b8]  [180008911 in Swap@1800088b4]  [180008952 in Swap@1800088b4]  [1800077a5 in Release@1800076b0]  [1800046da in Acquire@1800044cc]  [18000250b in VmsIfpMemAlloc@1800024f4]  [180003d4e in ~FeatureStateData@180003d18]  [180007616 in RecordWnfUsageIndex@1800072e0]  [180007658 in RecordWnfUsageIndex@1800072e0]  [180004166 in ~ThreadLocalData@180004128]  [18000419e in ~ThreadLocalData@180004128]  [180007c4f in Set@180007b5c]  [180006e2c in RecordUsage@180006d74]  [180006e5c in RecordUsage@180006d74]  [180007dae in SetBuffer@180007d70]  [180002569 in VmsIfMemFree@180002560]  [180003ded in ~FeatureStateManager@180003d9c]  [180003e9a in ~FeatureStateManager@180003d9c]  [180003e46 in ~FeatureStateManager@180003d9c]  [180003f98 in ~RawUsageIndex@180003f84]  [180003bac in ~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder*___ptr64>@180003b80]  [1800065be in ProcessHeapAlloc@1800065a0]  [180003ff4 in ~ResultException@180003fc8]  [180003c31 in ~ThreadLocalStorage<wil::details_abi::ThreadLocalData>@180003bfc]  [180004209 in ~UsageIndexes@1800041e8]  [180004265 in ~UsageIndexes@1800041e8]  [180004237 in ~UsageIndexes@1800041e8]
+HeapFree  (API-MS-WIN-CORE-HEAP-L1-1-0.DLL)  [1800102c0 in ?]  [1800098b5 in reserve@180009814]  [180007949 in Release@180007840]  [1800096be in create@180009674]  [180009731 in create@180009674]  [1800080c2 in SetFailureInfo@180007e98]  [180004aad in Acquire@180004890]  [1800040f8 in ~StoredFailureInfo@1800040b8]  [180008925 in Swap@1800088b4]  [180008966 in Swap@1800088b4]  [1800077b9 in Release@1800076b0]  [1800046ee in Acquire@1800044cc]  [18000762a in RecordWnfUsageIndex@1800072e0]  [180003d62 in ~FeatureStateData@180003d18]  [18000766c in RecordWnfUsageIndex@1800072e0]  [18000417a in ~ThreadLocalData@180004128]  [1800041b2 in ~ThreadLocalData@180004128]  [180007c63 in Set@180007b5c]  [180006e40 in RecordUsage@180006d74]  [180006e70 in RecordUsage@180006d74]  [180007dc2 in SetBuffer@180007d70]  [180002582 in VmsIfMemFree@180002560]  [180003e01 in ~FeatureStateManager@180003d9c]  [180003e5a in ~FeatureStateManager@180003d9c]  [180003eae in ~FeatureStateManager@180003d9c]  [180003fac in ~RawUsageIndex@180003f84]  [180003bc0 in ~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder*___ptr64>@180003b80]  [180004008 in ~ResultException@180003fc8]  [180003c45 in ~ThreadLocalStorage<wil::details_abi::ThreadLocalData>@180003bfc]  [18000421d in ~UsageIndexes@1800041e8]  [18000424b in ~UsageIndexes@1800041e8]  [180004279 in ~UsageIndexes@1800041e8]
+GetOverlappedResult  (API-MS-WIN-CORE-IO-L1-1-0.DLL)  [1800102e0 in ?]  [18000c13f in LibIoctlPrivSendIoctl@18000bf58]  [18000c273 in LibIoctlPrivSendIoctl@18000bf58]
+DeviceIoControl  (API-MS-WIN-CORE-IO-L1-1-0.DLL)  [1800102e8 in ?]  [18000293e in VmsIfCapsQueryCapabilities@1800028e0]  [1800029b5 in VmsIfCapsQueryCapabilities@1800028e0]  [18000c233 in LibIoctlPrivSendIoctl@18000bf58]  [18000c101 in LibIoctlPrivSendIoctl@18000bf58]  [18000c03b in LibIoctlPrivSendIoctl@18000bf58]  [180008e88 in VmsIfDriverOpenRaw@180008db8]
+GetSystemTimeAsFileTime  (API-MS-WIN-CORE-SYSINFO-L1-1-0.DLL)  [180010420 in ?]  [180001c1d in __security_init_cookie@180001bec]
+GetVersionExW  (API-MS-WIN-CORE-SYSINFO-L1-1-0.DLL)  [180010428 in ?]  [1800026c9 in VmsIfCapsInitializeLibrary@180002680]
+GetLastError  (API-MS-WIN-CORE-ERRORHANDLING-L1-1-0.DLL)  [180010268 in ?]  [180005839 in GetLastErrorFail@180005818]  [180009842 in reserve@180009814]  [180004e66 in EnsureStateData@180004e44]  [1800078d7 in Release@180007840]  [180004dd2 in CreateFromPointer@180004c68]  [180004d63 in CreateFromPointer@180004c68]  [180002cbd in ReportFailure_GetLastErrorHr<1>@180002c9c]  [1800058a4 in GetLastErrorFailHr@180005890]  [180007747 in Release@1800076b0]  [1800067a4 in QueueBackgroundSRUMUsageReporting@1800066f8]  [180002952 in VmsIfCapsQueryCapabilities@1800028e0]  [1800029c5 in VmsIfCapsQueryCapabilities@1800028e0]  [180009926 in reset@180009904]  [180004f46 in EnsureTimerUnderLock@180004f24]  [18000c04f in LibIoctlPrivSendIoctl@18000bf58]  [18000c086 in LibIoctlPrivSendIoctl@18000bf58]  [18000c115 in LibIoctlPrivSendIoctl@18000bf58]  [18000c247 in LibIoctlPrivSendIoctl@18000bf58]  [18000c28a in LibIoctlPrivSendIoctl@18000bf58]  [18000c153 in LibIoctlPrivSendIoctl@18000bf58]  [1800099be in reset@18000999c]  [180008e44 in VmsIfDriverOpenRaw@180008db8]  [180008bdf in TryGetValueInternal@1800089dc]  [180005c93 in GetValueFromSemaphore@180005bfc]  [180005d00 in GetValueFromSemaphore@180005bfc]
+SetLastError  (API-MS-WIN-CORE-ERRORHANDLING-L1-1-0.DLL)  [180010270 in ?]  [18000986c in reserve@180009814]  [1800098d6 in reserve@180009814]  [180004ef3 in EnsureStateData@180004e44]  [1800078fe in Release@180007840]  [18000776e in Release@1800076b0]  [1800067d8 in QueueBackgroundSRUMUsageReporting@1800066f8]  [180009970 in reset@180009904]  [180004f7a in EnsureTimerUnderLock@180004f24]  [1800099e1 in reset@18000999c]
+SetUnhandledExceptionFilter  (API-MS-WIN-CORE-ERRORHANDLING-L1-1-0.DLL)  [180010278 in ?]  [180001f43 in __raise_securityfailure@180001f38]  [180001e69 in __scrt_fastfail@180001d3c]
+UnhandledExceptionFilter  (API-MS-WIN-CORE-ERRORHANDLING-L1-1-0.DLL)  [180010280 in ?]  [180001f4c in __raise_securityfailure@180001f38]  [180001e74 in __scrt_fastfail@180001d3c]
+GetProcAddress  (API-MS-WIN-CORE-LIBRARYLOADER-L1-2-0.DLL)  [1800102f8 in ?]  [180007a9d in RtlDllShutdownInProgress@180007a50]  [18000a0f4 in wil_details_NtQueryWnfStateData@18000a0a8]  [180008ce9 in UnregisterWilFeatureConfigurationChange@180008ca4]  [180007b24 in RtlNtStatusToDosErrorNoTeb@180007ad0]  [180006395 in MicrosoftInternalNotifyFailure@1800062e0]  [18000a1a4 in wil_details_NtUpdateWnfStateData@18000a150]  [180009395 in WilDynamicLoadRaiseFailFastException@180009360]  [180009278 in WilApiImpl_RecordFeatureUsage@180009180]  [18000661a in ProcessHeapAlloc@1800065a0]  [180008679 in SubscribeToEnabledStateChanges@1800085e8]
+GetModuleHandleW  (API-MS-WIN-CORE-LIBRARYLOADER-L1-2-0.DLL)  [180010300 in ?]  [180007a80 in RtlDllShutdownInProgress@180007a50]  [18000a0d7 in wil_details_NtQueryWnfStateData@18000a0a8]  [180008ccc in UnregisterWilFeatureConfigurationChange@180008ca4]  [180007b07 in RtlNtStatusToDosErrorNoTeb@180007ad0]  [18000530a in FormatNtStatusMsg@1800052e0]  [180006373 in MicrosoftInternalNotifyFailure@1800062e0]  [18000a187 in wil_details_NtUpdateWnfStateData@18000a150]  [18000937f in WilDynamicLoadRaiseFailFastException@180009360]  [18000925b in WilApiImpl_RecordFeatureUsage@180009180]  [1800065ff in ProcessHeapAlloc@1800065a0]  [18000865c in SubscribeToEnabledStateChanges@1800085e8]
+DisableThreadLibraryCalls  (API-MS-WIN-CORE-LIBRARYLOADER-L1-2-0.DLL)  [180010308 in ?]  [180001cb7 in DllMain@180001ca4]
+GetModuleHandleExW  (API-MS-WIN-CORE-LIBRARYLOADER-L1-2-0.DLL)  [180010310 in ?]  [18000593b in GetModuleInformation@1800058f4]
+GetModuleFileNameA  (API-MS-WIN-CORE-LIBRARYLOADER-L1-2-0.DLL)  [180010318 in ?]  [18000597d in GetModuleInformation@1800058f4]
+InitializeCriticalSection  (API-MS-WIN-CORE-SYNCH-L1-1-0.DLL)  [180010390 in ?]  [18000a423 in VmsIfCoreInitialize@18000a400]
+CreateSemaphoreExW  (API-MS-WIN-CORE-SYNCH-L1-1-0.DLL)  [180010398 in ?]  [180004da9 in CreateFromPointer@180004c68]  [180004d2a in CreateFromPointer@180004c68]
+EnterCriticalSection  (API-MS-WIN-CORE-SYNCH-L1-1-0.DLL)  [1800103a0 in ?]  [18000a4d3 in VmsIfIoExecuteEx@18000a440]  [1800064dd in OnSignaled@180006474]  [180008d39 in Unsubscribe@180008d18]  [180009d60 in VmsIfDriverClose@180009d40]  [180009fb7 in VmsIfRegisterHandle@180009f80]  [180008de8 in VmsIfDriverOpenRaw@180008db8]
+DeleteCriticalSection  (API-MS-WIN-CORE-SYNCH-L1-1-0.DLL)  [1800103a8 in ?]  [180003d71 in ~FeatureStateData@180003d18]  [180003ebe in ~FeatureStateManager@180003d9c]  [180003e69 in ~FeatureStateManager@180003d9c]  [18000a3e8 in VmsIfCoreDeinitialize@18000a3c0]
+AcquireSRWLockShared  (API-MS-WIN-CORE-SYNCH-L1-1-0.DLL)  [1800103b0 in ?]  [18000649d in OnSignaled@180006474]
+CreateMutexExW  (API-MS-WIN-CORE-SYNCH-L1-1-0.DLL)  [1800103b8 in ?]  [18000490d in Acquire@180004890]  [18000454d in Acquire@1800044cc]
+CreateEventA  (API-MS-WIN-CORE-SYNCH-L1-1-0.DLL)  [1800103c0 in ?]  [18000c072 in LibIoctlPrivSendIoctl@18000bf58]
+ReleaseSRWLockShared  (API-MS-WIN-CORE-SYNCH-L1-1-0.DLL)  [1800103c8 in ?]  [1800064bd in OnSignaled@180006474]
+ReleaseSemaphore  (API-MS-WIN-CORE-SYNCH-L1-1-0.DLL)  [1800103d0 in ?]  [180005c83 in GetValueFromSemaphore@180005bfc]  [180005cbe in GetValueFromSemaphore@180005bfc]  [180005cf0 in GetValueFromSemaphore@180005bfc]  [180005c5e in GetValueFromSemaphore@180005bfc]
+OpenSemaphoreW  (API-MS-WIN-CORE-SYNCH-L1-1-0.DLL)  [1800103d8 in ?]  [180008a7b in TryGetValueInternal@1800089dc]  [180008afc in TryGetValueInternal@1800089dc]
+WaitForSingleObjectEx  (API-MS-WIN-CORE-SYNCH-L1-1-0.DLL)  [1800103e0 in ?]  [18000788a in Release@180007840]  [180004943 in Acquire@180004890]  [1800076fa in Release@1800076b0]  [180004583 in Acquire@1800044cc]
+AcquireSRWLockExclusive  (API-MS-WIN-CORE-SYNCH-L1-1-0.DLL)  [1800103e8 in ?]  [180004ec6 in EnsureStateData@180004e44]  [1800064ec in OnSignaled@180006474]  [180002a9e in <lambda_invoker_cdecl>@180002a80]  [180006ceb in RecordUsage@180006cc8]  [180006bcc in RecordFeatureUsage@180006ac4]  [180006b39 in RecordFeatureUsage@180006ac4]  [18000675e in QueueBackgroundSRUMUsageReporting@1800066f8]  [180008763 in SubscribeToUsageFlush@1800086f8]  [18000878c in SubscribeToUsageFlush@1800086f8]  [180008d48 in Unsubscribe@180008d18]  [180002b23 in <lambda_invoker_cdecl>@180002b00]  [180008620 in SubscribeToEnabledStateChanges@1800085e8]
+LeaveCriticalSection  (API-MS-WIN-CORE-SYNCH-L1-1-0.DLL)  [1800103f0 in ?]  [18000a4ef in VmsIfIoExecuteEx@18000a440]  [18000656b in OnSignaled@180006474]  [180008d93 in Unsubscribe@180008d18]  [180009dc4 in VmsIfDriverClose@180009d40]  [180009fe6 in VmsIfRegisterHandle@180009f80]  [180008f05 in VmsIfDriverOpenRaw@180008db8]
+ReleaseSRWLockExclusive  (API-MS-WIN-CORE-SYNCH-L1-1-0.DLL)  [1800103f8 in ?]  [180004ee5 in EnsureStateData@180004e44]  [180006547 in OnSignaled@180006474]  [180002ad9 in <lambda_invoker_cdecl>@180002a80]  [180006d42 in RecordUsage@180006cc8]  [180006be8 in RecordFeatureUsage@180006ac4]  [180006b8d in RecordFeatureUsage@180006ac4]  [18000681b in QueueBackgroundSRUMUsageReporting@1800066f8]  [1800087b4 in SubscribeToUsageFlush@1800086f8]  [1800087f0 in SubscribeToUsageFlush@1800086f8]  [180008d7f in Unsubscribe@180008d18]  [180002b3b in <lambda_invoker_cdecl>@180002b00]  [1800086cb in SubscribeToEnabledStateChanges@1800085e8]
+ReleaseMutex  (API-MS-WIN-CORE-SYNCH-L1-1-0.DLL)  [180010400 in ?]  [1800078e8 in Release@180007840]  [18000795f in Release@180007840]  [1800049c8 in Acquire@180004890]  [180004ad5 in Acquire@180004890]  [180004b94 in Acquire@180004890]  [180007758 in Release@1800076b0]  [1800077cf in Release@1800076b0]  [180004607 in Acquire@1800044cc]  [180004716 in Acquire@1800044cc]  [1800047bb in Acquire@1800044cc]
+InitializeCriticalSectionEx  (API-MS-WIN-CORE-SYNCH-L1-1-0.DLL)  [180010408 in ?]  [1800010a0 in `dynamic_initializer_for_'g_featureStateManager''@180001090]  [1800010d6 in `dynamic_initializer_for_'g_featureStateManager''@180001090]  [180004b63 in Acquire@180004890]
+WaitForSingleObject  (API-MS-WIN-CORE-SYNCH-L1-1-0.DLL)  [180010410 in ?]  [180005c0e in GetValueFromSemaphore@180005bfc]  [180005d18 in GetValueFromSemaphore@180005bfc]
+SetThreadpoolTimer  (API-MS-WIN-CORE-THREADPOOL-L1-2-0.DLL)  [180010438 in ?]  [180006803 in QueueBackgroundSRUMUsageReporting@1800066f8]  [18000993f in reset@180009904]  [180004fab in EnsureTimerUnderLock@180004f24]  [180003ee3 in ~FeatureStateManager@180003d9c]  [180003f23 in ~FeatureStateManager@180003d9c]
+CloseThreadpoolTimer  (API-MS-WIN-CORE-THREADPOOL-L1-2-0.DLL)  [180010440 in ?]  [180009962 in reset@180009904]  [180003f03 in ~FeatureStateManager@180003d9c]  [180003f43 in ~FeatureStateManager@180003d9c]
+CreateThreadpoolTimer  (API-MS-WIN-CORE-THREADPOOL-L1-2-0.DLL)  [180010448 in ?]  [1800067bf in QueueBackgroundSRUMUsageReporting@1800066f8]  [180004f61 in EnsureTimerUnderLock@180004f24]
+WaitForThreadpoolTimerCallbacks  (API-MS-WIN-CORE-THREADPOOL-L1-2-0.DLL)  [180010450 in ?]  [180009953 in reset@180009904]  [180003ef4 in ~FeatureStateManager@180003d9c]  [180003f34 in ~FeatureStateManager@180003d9c]
+CreateFileW  (API-MS-WIN-CORE-FILE-L1-1-0.DLL)  [180010290 in ?]  [180008e30 in VmsIfDriverOpenRaw@180008db8]  [180008ede in VmsIfDriverOpenRaw@180008db8]
+GetCurrentThreadId  (API-MS-WIN-CORE-PROCESSTHREADS-L1-1-0.DLL)  [180010338 in ?]  [180002f1a in ReportFailure_NoReturn<3>@180002e6c]  [1800031ab in ReportFailure_Return<1>@1800030f4]  [180005b8a in GetThreadLocalDataCache@180005b30]  [180005706 in GetFailureLogString@180005544]  [18000606b in LogFailure@180005f44]  [1800053d0 in GetContextAndNotifyFailure@180005390]  [180005485 in GetContextAndNotifyFailure@180005390]  [180001c2b in __security_init_cookie@180001bec]
+GetCurrentProcessId  (API-MS-WIN-CORE-PROCESSTHREADS-L1-1-0.DLL)  [180010340 in ?]  [1800048c6 in Acquire@180004890]  [180004502 in Acquire@1800044cc]  [180001c37 in __security_init_cookie@180001bec]
+TerminateProcess  (API-MS-WIN-CORE-PROCESSTHREADS-L1-1-0.DLL)  [180010348 in ?]  [180001f65 in __raise_securityfailure@180001f38]
+GetCurrentProcess  (API-MS-WIN-CORE-PROCESSTHREADS-L1-1-0.DLL)  [180010350 in ?]  [180001f52 in __raise_securityfailure@180001f38]
+FormatMessageW  (API-MS-WIN-CORE-LOCALIZATION-L1-2-0.DLL)  [180010328 in ?]  [18000533d in FormatNtStatusMsg@1800052e0]  [18000567f in GetFailureLogString@180005544]
+IsDebuggerPresent  (API-MS-WIN-CORE-DEBUG-L1-1-0.DLL)  [180010248 in ?]  [180003023 in ReportFailure_NoReturn<3>@180002e6c]  [1800032ac in ReportFailure_Return<1>@1800030f4]  [180001e4c in __scrt_fastfail@180001d3c]  [18000618f in LogFailure@180005f44]
+OutputDebugStringW  (API-MS-WIN-CORE-DEBUG-L1-1-0.DLL)  [180010250 in ?]  [1800030b3 in ReportFailure_NoReturn<3>@180002e6c]  [18000333c in ReportFailure_Return<1>@1800030f4]  [180006208 in LogFailure@180005f44]
+DebugBreak  (API-MS-WIN-CORE-DEBUG-L1-1-0.DLL)  [180010258 in ?]  [180004e30 in DebugBreak@180004e30]
+CloseHandle  (API-MS-WIN-CORE-HANDLE-L1-1-0.DLL)  [1800102a0 in ?]  [180004062 in ~SemaphoreValue@180004050]  [18000407a in ~SemaphoreValue@180004050]  [180007925 in Release@180007840]  [1800049df in Acquire@180004890]  [180004bb0 in Acquire@180004890]  [180004af1 in Acquire@180004890]  [180007795 in Release@1800076b0]  [18000461e in Acquire@1800044cc]  [1800047d7 in Acquire@1800044cc]  [180004732 in Acquire@1800044cc]  [18000c364 in LibIoctlPrivSendIoctl@18000bf58]  [180009d9d in VmsIfDriverClose@180009d40]  [1800099cf in reset@18000999c]  [180008f19 in VmsIfDriverOpenRaw@180008db8]  [180008e9b in VmsIfDriverOpenRaw@180008db8]  [180008ac7 in TryGetValueInternal@1800089dc]  [180008b3e in TryGetValueInternal@1800089dc]  [180008b55 in TryGetValueInternal@1800089dc]  [180008b73 in TryGetValueInternal@1800089dc]  [180008b9e in TryGetValueInternal@1800089dc]  [180008bca in TryGetValueInternal@1800089dc]
+WideCharToMultiByte  (API-MS-WIN-CORE-STRING-L1-1-0.DLL)  [180010380 in ?]  [180009a8d in what@180009a20]  [180009ae6 in what@180009a20]
+QueryPerformanceCounter  (API-MS-WIN-CORE-PROFILE-L1-1-0.DLL)  [180010370 in ?]  [180001c47 in __security_init_cookie@180001bec]
+InitializeSListHead  (API-MS-WIN-CORE-INTERLOCKED-L1-1-0.DLL)  [1800102d0 in ?]  [180001cd7 in __scrt_initialize_type_info@180001cd0]
+RtlCaptureContext  (NTDLL.DLL)  [180010570 in ?]  [180002075 in capture_previous_context@180002058]  [180001d85 in __scrt_fastfail@180001d3c]
+RtlLookupFunctionEntry  (NTDLL.DLL)  [180010578 in ?]  [18000208f in capture_previous_context@180002058]  [180001da7 in __scrt_fastfail@180001d3c]
+RtlVirtualUnwind  (NTDLL.DLL)  [180010580 in ?]  [1800020c6 in capture_previous_context@180002058]  [180001df8 in __scrt_fastfail@180001d3c]
+IsProcessorFeaturePresent  (API-MS-WIN-CORE-PROCESSTHREADS-L1-1-1.DLL)  [180010360 in ?]  [180001d58 in __scrt_fastfail@180001d3c]  [180001f8e in __report_gsfailure@180001f80]
+
+=== DEFINED STRINGS ===
+180018af4	.gehcont
+180018b18	.rdata
+180018b3c	.rdata$voltmd
+180018be0	.edata
+180018c80	.data
+180018ca0	.pdata

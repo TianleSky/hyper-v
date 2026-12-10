@@ -1,0 +1,6 @@
+180002a70	tls_callback_0
+18000da60	DllCanUnloadNow
+18000da90	DllGetClassObject
+18000dac0	DllRegisterServer
+18000dad0	DllUnregisterServer
+180002a20	entry

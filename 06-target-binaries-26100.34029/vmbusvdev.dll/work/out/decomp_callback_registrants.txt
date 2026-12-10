@@ -1,0 +1,1233 @@
+CALLER COUNT: 18
+
+//////// CALLER TraceLoggingRegisterEx_EventRegister_EventSetInformation @ 1800015c0 ////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+ULONG TraceLoggingRegisterEx_EventRegister_EventSetInformation(PVOID param_1)
+
+{
+  PREGHANDLE RegHandle;
+  undefined2 uVar1;
+  longlong lVar2;
+  undefined2 *puVar3;
+  ULONGLONG UVar4;
+  code *pcVar5;
+  ULONG UVar6;
+  undefined1 *puVar7;
+  undefined1 auStack_48 [8];
+  undefined1 auStack_40 [24];
+  undefined4 local_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  ulonglong local_18;
+  
+  puVar7 = auStack_48;
+  local_18 = __security_cookie ^ (ulonglong)auStack_48;
+  lVar2 = *(longlong *)((longlong)param_1 + 8);
+  RegHandle = (PREGHANDLE)((longlong)param_1 + 0x20);
+  local_28 = *(undefined4 *)(lVar2 + -0x10);
+  uStack_24 = *(undefined4 *)(lVar2 + -0xc);
+  uStack_20 = *(undefined4 *)(lVar2 + -8);
+  uStack_1c = *(undefined4 *)(lVar2 + -4);
+  if (*RegHandle != 0) {
+    pcVar5 = (code *)swi(0x29);
+    (*pcVar5)(5);
+    puVar7 = auStack_40;
+  }
+  *(undefined8 *)((longlong)param_1 + 0x28) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x30) = 0;
+  *(undefined8 *)(puVar7 + -8) = 0x180001623;
+  UVar6 = EventRegister((LPCGUID)(puVar7 + 0x20),_tlgEnableCallback,param_1,RegHandle);
+  if (UVar6 == 0) {
+    puVar3 = *(undefined2 **)((longlong)param_1 + 8);
+    UVar4 = *RegHandle;
+    uVar1 = *puVar3;
+    *(undefined8 *)(puVar7 + -8) = 0x180001652;
+    EventSetInformation(UVar4,2,puVar3,uVar1);
+  }
+  else if (0 < (int)UVar6) {
+    UVar6 = UVar6 & 0xffff | 0x80070000;
+  }
+  *(undefined8 *)(puVar7 + -8) = 0x180001666;
+  return UVar6;
+}
+
+
+
+//////// CALLER __scrt_fastfail @ 180002744 ////////
+
+/* WARNING: Type propagation algorithm not settling */
+
+void __scrt_fastfail(undefined4 param_1)
+
+{
+  code *pcVar1;
+  BOOL BVar2;
+  LONG LVar3;
+  PRUNTIME_FUNCTION FunctionEntry;
+  undefined1 *puVar4;
+  undefined8 unaff_retaddr;
+  ulonglong local_res10 [3];
+  undefined1 auStack_5c8 [8];
+  undefined1 auStack_5c0 [232];
+  undefined1 local_4d8 [152];
+  undefined1 *local_440;
+  DWORD64 local_3e0;
+  
+  puVar4 = auStack_5c8;
+  BVar2 = IsProcessorFeaturePresent(0x17);
+  if (BVar2 != 0) {
+    pcVar1 = (code *)swi(0x29);
+    (*pcVar1)(param_1);
+    puVar4 = auStack_5c0;
+  }
+  *(undefined8 *)(puVar4 + -8) = 0x180002778;
+  __crt_debugger_hook(3);
+  *(undefined8 *)(puVar4 + -8) = 0x180002789;
+  memset(local_4d8,0,0x4d0);
+  *(undefined8 *)(puVar4 + -8) = 0x180002793;
+  RtlCaptureContext(local_4d8);
+  local_res10[0] = 0;
+  *(undefined8 *)(puVar4 + -8) = 0x1800027b5;
+  FunctionEntry = RtlLookupFunctionEntry(local_3e0,local_res10,(PUNWIND_HISTORY_TABLE)0x0);
+  if (FunctionEntry != (PRUNTIME_FUNCTION)0x0) {
+    *(undefined8 *)(puVar4 + 0x38) = 0;
+    local_res10[1] = 0;
+    local_res10[2] = 0;
+    *(ulonglong **)(puVar4 + 0x30) = local_res10 + 1;
+    *(ulonglong **)(puVar4 + 0x28) = local_res10 + 2;
+    *(undefined1 **)(puVar4 + 0x20) = local_4d8;
+    *(undefined8 *)(puVar4 + -8) = 0x180002806;
+    RtlVirtualUnwind(0,local_res10[0],local_3e0,FunctionEntry,*(PCONTEXT *)(puVar4 + 0x20),
+                     *(PVOID **)(puVar4 + 0x28),*(PDWORD64 *)(puVar4 + 0x30),
+                     *(PKNONVOLATILE_CONTEXT_POINTERS *)(puVar4 + 0x38));
+  }
+  local_440 = &stack0x00000008;
+  *(undefined8 *)(puVar4 + -8) = 0x180002838;
+  memset(puVar4 + 0x50,0,0x98);
+  *(undefined8 *)(puVar4 + 0x60) = unaff_retaddr;
+  *(undefined4 *)(puVar4 + 0x50) = 0x40000015;
+  *(undefined4 *)(puVar4 + 0x54) = 1;
+  *(undefined8 *)(puVar4 + -8) = 0x18000285a;
+  BVar2 = IsDebuggerPresent();
+  *(undefined1 **)(puVar4 + 0x40) = puVar4 + 0x50;
+  *(undefined1 **)(puVar4 + 0x48) = local_4d8;
+  *(undefined8 *)(puVar4 + -8) = 0x180002877;
+  SetUnhandledExceptionFilter((LPTOP_LEVEL_EXCEPTION_FILTER)0x0);
+  *(undefined8 *)(puVar4 + -8) = 0x180002882;
+  LVar3 = UnhandledExceptionFilter((_EXCEPTION_POINTERS *)(puVar4 + 0x40));
+  if ((LVar3 == 0) && (BVar2 != 1)) {
+    *(undefined8 *)(puVar4 + -8) = 0x180002893;
+    __crt_debugger_hook(3);
+  }
+  return;
+}
+
+
+
+//////// CALLER __raise_securityfailure @ 180002938 ////////
+
+void __raise_securityfailure(_EXCEPTION_POINTERS *param_1)
+
+{
+  HANDLE pvVar1;
+  
+  SetUnhandledExceptionFilter((LPTOP_LEVEL_EXCEPTION_FILTER)0x0);
+  UnhandledExceptionFilter(param_1);
+  pvVar1 = GetCurrentProcess();
+                    /* WARNING: Could not recover jumptable at 0x000180002965. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  TerminateProcess(pvVar1,0xc0000409);
+  return;
+}
+
+
+
+//////// CALLER ~FeatureStateManager @ 1800040c4 ////////
+
+/* public: __cdecl wil::details::FeatureStateManager::~FeatureStateManager(void) __ptr64 */
+
+void __thiscall wil::details::FeatureStateManager::~FeatureStateManager(FeatureStateManager *this)
+
+{
+  LPVOID pvVar1;
+  PTP_TIMER p_Var2;
+  HANDLE pvVar3;
+  
+  *this = (FeatureStateManager)0x0;
+  unique_storage<wil::details::resource_policy<_TP_TIMER*___ptr64,void_(__cdecl*)(_TP_TIMER*___ptr64),&public:_static_void___cdecl_wil::details::DestroyThreadPoolTimer<struct_wil::details::SystemThreadPoolMethods,0>::Destroy(struct__TP_TIMER*___ptr64),wistd::integral_constant<unsigned___int64,0>,_TP_TIMER*___ptr64,_TP_TIMER*___ptr64,0,std::nullptr_t>_>
+  ::reset((unique_storage<wil::details::resource_policy<_TP_TIMER*___ptr64,void_(__cdecl*)(_TP_TIMER*___ptr64),&public:_static_void___cdecl_wil::details::DestroyThreadPoolTimer<struct_wil::details::SystemThreadPoolMethods,0>::Destroy(struct__TP_TIMER*___ptr64),wistd::integral_constant<unsigned___int64,0>,_TP_TIMER*___ptr64,_TP_TIMER*___ptr64,0,std::nullptr_t>_>
+           *)(this + 0x30),(_TP_TIMER *)0x0);
+  unique_storage<wil::details::resource_policy<_TP_TIMER*___ptr64,void_(__cdecl*)(_TP_TIMER*___ptr64),&public:_static_void___cdecl_wil::details::DestroyThreadPoolTimer<struct_wil::details::SystemThreadPoolMethods,0>::Destroy(struct__TP_TIMER*___ptr64),wistd::integral_constant<unsigned___int64,0>,_TP_TIMER*___ptr64,_TP_TIMER*___ptr64,0,std::nullptr_t>_>
+  ::reset((unique_storage<wil::details::resource_policy<_TP_TIMER*___ptr64,void_(__cdecl*)(_TP_TIMER*___ptr64),&public:_static_void___cdecl_wil::details::DestroyThreadPoolTimer<struct_wil::details::SystemThreadPoolMethods,0>::Destroy(struct__TP_TIMER*___ptr64),wistd::integral_constant<unsigned___int64,0>,_TP_TIMER*___ptr64,_TP_TIMER*___ptr64,0,std::nullptr_t>_>
+           *)(this + 0x38),(_TP_TIMER *)0x0);
+  pvVar1 = *(LPVOID *)(this + 0x100);
+  *(undefined8 *)(this + 0x100) = 0;
+  if (pvVar1 != (LPVOID)0x0) {
+    pvVar3 = GetProcessHeap();
+    HeapFree(pvVar3,0,pvVar1);
+  }
+  if ((*(FEATURE_STATE_CHANGE_SUBSCRIPTION__ **)(this + 0xe0) !=
+       (FEATURE_STATE_CHANGE_SUBSCRIPTION__ *)0x0) && (DAT_180031100 != (srwlock *)0x0)) {
+    details_abi::SubscriptionList::Unsubscribe
+              ((SubscriptionList *)(DAT_180031100 + 200),DAT_180031100,
+               *(FEATURE_STATE_CHANGE_SUBSCRIPTION__ **)(this + 0xe0));
+  }
+  pvVar1 = *(LPVOID *)(this + 0xd8);
+  *(undefined8 *)(this + 0xd8) = 0;
+  if (pvVar1 != (LPVOID)0x0) {
+    pvVar3 = GetProcessHeap();
+    HeapFree(pvVar3,0,pvVar1);
+  }
+  DeleteCriticalSection((LPCRITICAL_SECTION)(this + 0x98));
+  if (*(void **)(this + 0x90) != (void *)0x0) {
+    UnregisterWilFeatureConfigurationChange(*(void **)(this + 0x90));
+  }
+  pvVar1 = *(LPVOID *)(this + 0x88);
+  *(undefined8 *)(this + 0x88) = 0;
+  if (pvVar1 != (LPVOID)0x0) {
+    pvVar3 = GetProcessHeap();
+    HeapFree(pvVar3,0,pvVar1);
+  }
+  DeleteCriticalSection((LPCRITICAL_SECTION)(this + 0x48));
+  p_Var2 = *(PTP_TIMER *)(this + 0x38);
+  if (p_Var2 != (PTP_TIMER)0x0) {
+    SetThreadpoolTimer(p_Var2,(PFILETIME)0x0,0,0);
+    WaitForThreadpoolTimerCallbacks(p_Var2,1);
+    CloseThreadpoolTimer(p_Var2);
+  }
+  p_Var2 = *(PTP_TIMER *)(this + 0x30);
+  if (p_Var2 != (PTP_TIMER)0x0) {
+    SetThreadpoolTimer(p_Var2,(PFILETIME)0x0,0,0);
+    WaitForThreadpoolTimerCallbacks(p_Var2,1);
+    CloseThreadpoolTimer(p_Var2);
+  }
+  if (*(ProcessLocalStorageData<wil::details_abi::FeatureStateData> **)(this + 0x10) !=
+      (ProcessLocalStorageData<wil::details_abi::FeatureStateData> *)0x0) {
+    details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release
+              (*(ProcessLocalStorageData<wil::details_abi::FeatureStateData> **)(this + 0x10));
+  }
+  return;
+}
+
+
+
+//////// CALLER EnsureTimerUnderLock @ 180005204 ////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+/* private: void __cdecl wil::details::FeatureStateManager::EnsureTimerUnderLock(void) __ptr64 */
+
+void __thiscall wil::details::FeatureStateManager::EnsureTimerUnderLock(FeatureStateManager *this)
+
+{
+  unique_storage<wil::details::resource_policy<_TP_TIMER*___ptr64,void_(__cdecl*)(_TP_TIMER*___ptr64),&public:_static_void___cdecl_wil::details::DestroyThreadPoolTimer<struct_wil::details::SystemThreadPoolMethods,0>::Destroy(struct__TP_TIMER*___ptr64),wistd::integral_constant<unsigned___int64,0>,_TP_TIMER*___ptr64,_TP_TIMER*___ptr64,0,std::nullptr_t>_>
+  *this_00;
+  DWORD dwErrCode;
+  PTP_TIMER p_Var1;
+  undefined1 auStack_38 [32];
+  _FILETIME local_18;
+  ulonglong local_10;
+  
+  local_10 = __security_cookie ^ (ulonglong)auStack_38;
+  this_00 = (unique_storage<wil::details::resource_policy<_TP_TIMER*___ptr64,void_(__cdecl*)(_TP_TIMER*___ptr64),&public:_static_void___cdecl_wil::details::DestroyThreadPoolTimer<struct_wil::details::SystemThreadPoolMethods,0>::Destroy(struct__TP_TIMER*___ptr64),wistd::integral_constant<unsigned___int64,0>,_TP_TIMER*___ptr64,_TP_TIMER*___ptr64,0,std::nullptr_t>_>
+             *)(this + 0x30);
+  if (this[0x41] == (FeatureStateManager)0x0) {
+    if (*(longlong *)this_00 == 0) {
+      dwErrCode = GetLastError();
+      p_Var1 = CreateThreadpoolTimer
+                         (<lambda_d51448ba32f8ef42e59400edd4566183>::<lambda_invoker_cdecl>,this,
+                          (PTP_CALLBACK_ENVIRON)0x0);
+      unique_storage<wil::details::resource_policy<_TP_TIMER*___ptr64,void_(__cdecl*)(_TP_TIMER*___ptr64),&public:_static_void___cdecl_wil::details::DestroyThreadPoolTimer<struct_wil::details::SystemThreadPoolMethods,0>::Destroy(struct__TP_TIMER*___ptr64),wistd::integral_constant<unsigned___int64,0>,_TP_TIMER*___ptr64,_TP_TIMER*___ptr64,0,std::nullptr_t>_>
+      ::reset(this_00,p_Var1);
+      SetLastError(dwErrCode);
+    }
+    if (*(PTP_TIMER *)this_00 != (PTP_TIMER)0x0) {
+      local_18.dwLowDateTime = 0x4d2fa200;
+      local_18.dwHighDateTime = 0xffffffff;
+      SetThreadpoolTimer(*(PTP_TIMER *)this_00,&local_18,0,75000);
+      this[0x41] = (FeatureStateManager)0x1;
+    }
+  }
+  return;
+}
+
+
+
+//////// CALLER QueueBackgroundSRUMUsageReporting @ 180006ab4 ////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+/* public: void __cdecl
+   wil::details::FeatureStateManager::QueueBackgroundSRUMUsageReporting(unsigned int,unsigned
+   short,unsigned int) __ptr64 */
+
+void __thiscall
+wil::details::FeatureStateManager::QueueBackgroundSRUMUsageReporting
+          (FeatureStateManager *this,uint param_1,ushort param_2,uint param_3)
+
+{
+  FeatureStateManager *SRWLock;
+  unique_storage<wil::details::resource_policy<_TP_TIMER*___ptr64,void_(__cdecl*)(_TP_TIMER*___ptr64),&public:_static_void___cdecl_wil::details::DestroyThreadPoolTimer<struct_wil::details::SystemThreadPoolMethods,0>::Destroy(struct__TP_TIMER*___ptr64),wistd::integral_constant<unsigned___int64,0>,_TP_TIMER*___ptr64,_TP_TIMER*___ptr64,0,std::nullptr_t>_>
+  *this_00;
+  uchar uVar1;
+  DWORD dwErrCode;
+  PTP_TIMER p_Var2;
+  undefined1 auStack_78 [32];
+  _FILETIME local_58;
+  uint local_50;
+  ulonglong local_48;
+  
+  local_48 = __security_cookie ^ (ulonglong)auStack_78;
+  if ((*this != (FeatureStateManager)0x0) && (!g_processShutdownInProgress)) {
+    if ((g_pfnDllShutdownInProgress != (_func_uchar *)0x0) &&
+       (uVar1 = (*g_pfnDllShutdownInProgress)(), uVar1 != '\0')) {
+      return;
+    }
+    SRWLock = this + 0x28;
+    AcquireSRWLockExclusive((PSRWLOCK)SRWLock);
+    local_58.dwHighDateTime._0_2_ = param_2;
+    local_58.dwLowDateTime = param_1;
+    local_58.dwHighDateTime._2_2_ = 0;
+    local_50 = param_3;
+    details_abi::heap_buffer::push_back((heap_buffer *)(this + 0xe8),&local_58,0xc);
+    this_00 = (unique_storage<wil::details::resource_policy<_TP_TIMER*___ptr64,void_(__cdecl*)(_TP_TIMER*___ptr64),&public:_static_void___cdecl_wil::details::DestroyThreadPoolTimer<struct_wil::details::SystemThreadPoolMethods,0>::Destroy(struct__TP_TIMER*___ptr64),wistd::integral_constant<unsigned___int64,0>,_TP_TIMER*___ptr64,_TP_TIMER*___ptr64,0,std::nullptr_t>_>
+               *)(this + 0x38);
+    if (this[0x40] == (FeatureStateManager)0x0) {
+      if (*(longlong *)this_00 == 0) {
+        dwErrCode = GetLastError();
+        p_Var2 = CreateThreadpoolTimer
+                           (<lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>,this,
+                            (PTP_CALLBACK_ENVIRON)0x0);
+        unique_storage<wil::details::resource_policy<_TP_TIMER*___ptr64,void_(__cdecl*)(_TP_TIMER*___ptr64),&public:_static_void___cdecl_wil::details::DestroyThreadPoolTimer<struct_wil::details::SystemThreadPoolMethods,0>::Destroy(struct__TP_TIMER*___ptr64),wistd::integral_constant<unsigned___int64,0>,_TP_TIMER*___ptr64,_TP_TIMER*___ptr64,0,std::nullptr_t>_>
+        ::reset(this_00,p_Var2);
+        SetLastError(dwErrCode);
+      }
+      if (*(PTP_TIMER *)this_00 != (PTP_TIMER)0x0) {
+        local_58.dwLowDateTime = 0xfd050f80;
+        local_58.dwHighDateTime = 0xffffffff;
+        SetThreadpoolTimer(*(PTP_TIMER *)this_00,&local_58,0,0x4e2);
+        this[0x40] = (FeatureStateManager)0x1;
+      }
+    }
+    if (SRWLock != (FeatureStateManager *)0x0) {
+      ReleaseSRWLockExclusive((PSRWLOCK)SRWLock);
+    }
+  }
+  return;
+}
+
+
+
+//////// CALLER reset @ 180009e00 ////////
+
+/* public: void __cdecl wil::details::unique_storage<struct wil::details::resource_policy<struct
+   _TP_TIMER * __ptr64,void (__cdecl*)(struct _TP_TIMER * __ptr64),&public: static void __cdecl
+   wil::details::DestroyThreadPoolTimer<struct
+   wil::details::SystemThreadPoolMethods,0>::Destroy(struct _TP_TIMER * __ptr64),struct
+   wistd::integral_constant<unsigned __int64,0>,struct _TP_TIMER * __ptr64,struct _TP_TIMER *
+   __ptr64,0,std::nullptr_t> >::reset(struct _TP_TIMER * __ptr64) __ptr64 */
+
+void __thiscall
+wil::details::
+unique_storage<wil::details::resource_policy<_TP_TIMER*___ptr64,void_(__cdecl*)(_TP_TIMER*___ptr64),&public:_static_void___cdecl_wil::details::DestroyThreadPoolTimer<struct_wil::details::SystemThreadPoolMethods,0>::Destroy(struct__TP_TIMER*___ptr64),wistd::integral_constant<unsigned___int64,0>,_TP_TIMER*___ptr64,_TP_TIMER*___ptr64,0,std::nullptr_t>_>
+::reset(unique_storage<wil::details::resource_policy<_TP_TIMER*___ptr64,void_(__cdecl*)(_TP_TIMER*___ptr64),&public:_static_void___cdecl_wil::details::DestroyThreadPoolTimer<struct_wil::details::SystemThreadPoolMethods,0>::Destroy(struct__TP_TIMER*___ptr64),wistd::integral_constant<unsigned___int64,0>,_TP_TIMER*___ptr64,_TP_TIMER*___ptr64,0,std::nullptr_t>_>
+        *this,_TP_TIMER *param_1)
+
+{
+  PTP_TIMER pti;
+  DWORD dwErrCode;
+  
+  pti = *(PTP_TIMER *)this;
+  if (pti != (PTP_TIMER)0x0) {
+    dwErrCode = GetLastError();
+    SetThreadpoolTimer(pti,(PFILETIME)0x0,0,0);
+    WaitForThreadpoolTimerCallbacks(pti,1);
+    CloseThreadpoolTimer(pti);
+    SetLastError(dwErrCode);
+  }
+  *(_TP_TIMER **)this = param_1;
+  return;
+}
+
+
+
+//////// CALLER ~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_TP_WAIT*___ptr64,void_(__cdecl*)(_TP_WAIT*___ptr64),&public:_static_void___cdecl_wil::details::DestroyThreadPoolWait<0>::Destroy(struct__TP_WAIT*___ptr64),wistd::integral_constant<unsigned___int64,0>,_TP_WAIT*___ptr64,_TP_WAIT*___ptr64,0,std::nullptr_t>_>_> @ 18000e18c ////////
+
+/* public: __cdecl wil::unique_any_t<class wil::details::unique_storage<struct
+   wil::details::resource_policy<struct _TP_WAIT * __ptr64,void (__cdecl*)(struct _TP_WAIT *
+   __ptr64),&public: static void __cdecl wil::details::DestroyThreadPoolWait<0>::Destroy(struct
+   _TP_WAIT * __ptr64),struct wistd::integral_constant<unsigned __int64,0>,struct _TP_WAIT *
+   __ptr64,struct _TP_WAIT * __ptr64,0,std::nullptr_t> > >::~unique_any_t<class
+   wil::details::unique_storage<struct wil::details::resource_policy<struct _TP_WAIT * __ptr64,void
+   (__cdecl*)(struct _TP_WAIT * __ptr64),&public: static void __cdecl
+   wil::details::DestroyThreadPoolWait<0>::Destroy(struct _TP_WAIT * __ptr64),struct
+   wistd::integral_constant<unsigned __int64,0>,struct _TP_WAIT * __ptr64,struct _TP_WAIT *
+   __ptr64,0,std::nullptr_t> > >(void) __ptr64 */
+
+void __thiscall
+wil::
+unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_TP_WAIT*___ptr64,void_(__cdecl*)(_TP_WAIT*___ptr64),&public:_static_void___cdecl_wil::details::DestroyThreadPoolWait<0>::Destroy(struct__TP_WAIT*___ptr64),wistd::integral_constant<unsigned___int64,0>,_TP_WAIT*___ptr64,_TP_WAIT*___ptr64,0,std::nullptr_t>_>_>
+::
+~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_TP_WAIT*___ptr64,void_(__cdecl*)(_TP_WAIT*___ptr64),&public:_static_void___cdecl_wil::details::DestroyThreadPoolWait<0>::Destroy(struct__TP_WAIT*___ptr64),wistd::integral_constant<unsigned___int64,0>,_TP_WAIT*___ptr64,_TP_WAIT*___ptr64,0,std::nullptr_t>_>_>
+          (unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_TP_WAIT*___ptr64,void_(__cdecl*)(_TP_WAIT*___ptr64),&public:_static_void___cdecl_wil::details::DestroyThreadPoolWait<0>::Destroy(struct__TP_WAIT*___ptr64),wistd::integral_constant<unsigned___int64,0>,_TP_WAIT*___ptr64,_TP_WAIT*___ptr64,0,std::nullptr_t>_>_>
+           *this)
+
+{
+  PTP_WAIT pwa;
+  
+  pwa = *(PTP_WAIT *)this;
+  if (pwa != (PTP_WAIT)0x0) {
+    SetThreadpoolWait(pwa,(HANDLE)0x0,(PFILETIME)0x0);
+    WaitForThreadpoolWaitCallbacks(pwa,1);
+    CloseThreadpoolWait(pwa);
+  }
+  return;
+}
+
+
+
+//////// CALLER ~InterruptHandler @ 18000e404 ////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* public: __cdecl VMBus::InterruptHandler::~InterruptHandler(void) __ptr64 */
+
+void __thiscall VMBus::InterruptHandler::~InterruptHandler(InterruptHandler *this)
+
+{
+  longlong *plVar1;
+  int *piVar2;
+  int iVar3;
+  PTP_WAIT pwa;
+  longlong *plVar4;
+  longlong lVar5;
+  
+  pwa = *(PTP_WAIT *)(this + 0x18);
+  if (pwa != (PTP_WAIT)0x0) {
+    SetThreadpoolWait(pwa,(HANDLE)0x0,(PFILETIME)0x0);
+    WaitForThreadpoolWaitCallbacks(pwa,1);
+    CloseThreadpoolWait(pwa);
+  }
+  plVar4 = *(longlong **)(this + 0x10);
+  if (plVar4 != (longlong *)0x0) {
+    LOCK();
+    plVar1 = plVar4 + 1;
+    lVar5 = *plVar1;
+    *(int *)plVar1 = (int)*plVar1 + -1;
+    UNLOCK();
+    if ((int)lVar5 == 1) {
+      (**(code **)*plVar4)(plVar4);
+      LOCK();
+      piVar2 = (int *)((longlong)plVar4 + 0xc);
+      iVar3 = *piVar2;
+      *piVar2 = *piVar2 + -1;
+      UNLOCK();
+      if (iVar3 == 1) {
+        (**(code **)(*plVar4 + 8))(plVar4);
+      }
+    }
+  }
+  return;
+}
+
+
+
+//////// CALLER AssociateIoHandler @ 18000f630 ////////
+
+/* private: virtual int __cdecl Vml::VmNewThreadpool::AssociateIoHandler(class
+   Vml::VmCompletionHandlerIo * __ptr64) __ptr64 */
+
+int __thiscall
+Vml::VmNewThreadpool::AssociateIoHandler(VmNewThreadpool *this,VmCompletionHandlerIo *param_1)
+
+{
+  uchar uVar1;
+  DWORD DVar2;
+  int iVar3;
+  PTP_IO p_Var4;
+  undefined7 extraout_var;
+  PTP_CALLBACK_ENVIRON pcbe;
+  
+  pcbe = (PTP_CALLBACK_ENVIRON)(this + 0x18);
+  p_Var4 = CreateThreadpoolIo(*(HANDLE *)(param_1 + 0x60),IoCompletionCallback,param_1,pcbe);
+  *(PTP_IO *)(param_1 + 0x68) = p_Var4;
+  if (p_Var4 == (PTP_IO)0x0) {
+    uVar1 = VmlIsDebugTraceEnabled(0x4000);
+    if ((int)CONCAT71(extraout_var,uVar1) != 0) {
+      DVar2 = GetLastError();
+      VmlDebugTraceEx(0x4000,&`private:_virtual_int___cdecl_Vml::VmNewThreadpool::AssociateIoHandler(Vml::VmCompletionHandlerIo*___ptr64)___ptr64'
+                              ::__l10::traceParameters,(ulonglong)DVar2,pcbe);
+    }
+    iVar3 = 0;
+  }
+  else {
+    iVar3 = 1;
+  }
+  return iVar3;
+}
+
+
+
+//////// CALLER CreateFastDispatchContext @ 18000f890 ////////
+
+/* private: virtual void * __ptr64 __cdecl Vml::VmNewThreadpool::CreateFastDispatchContext(class
+   Vml::VmDelegate * __ptr64) __ptr64 */
+
+void * __thiscall
+Vml::VmNewThreadpool::CreateFastDispatchContext(VmNewThreadpool *this,VmDelegate *param_1)
+
+{
+  PTP_WORK pwk;
+  DWORD dwErrCode;
+  undefined8 *pv;
+  PTP_WORK p_Var1;
+  
+  pv = operator_new(0x10,&std::nothrow);
+  if (pv != (undefined8 *)0x0) {
+    *pv = 0;
+    pv[1] = 0;
+    p_Var1 = CreateThreadpoolWork(FastDispatchWorkCallback,pv,(PTP_CALLBACK_ENVIRON)(this + 0x18));
+    pwk = (PTP_WORK)pv[1];
+    if (pwk != (PTP_WORK)0x0) {
+      dwErrCode = GetLastError();
+      CloseThreadpoolWork(pwk);
+      SetLastError(dwErrCode);
+    }
+    pv[1] = p_Var1;
+    if (p_Var1 != (PTP_WORK)0x0) {
+      *pv = param_1;
+      return pv;
+    }
+    operator_delete__(pv);
+  }
+  return (void *)0x0;
+}
+
+
+
+//////// CALLER Dispatch @ 18000fd50 ////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+/* private: virtual void __cdecl Vml::VmNewThreadpool::Dispatch(class std::unique_ptr<class
+   Vml::VmDispatchContext,struct std::default_delete<class Vml::VmDispatchContext> >) __ptr64 */
+
+void __thiscall Vml::VmNewThreadpool::Dispatch(VmNewThreadpool *this,undefined8 *param_2)
+
+{
+  BOOL BVar1;
+  undefined1 auStack_58 [32];
+  bad_alloc local_38 [24];
+  undefined8 *local_20;
+  ulonglong local_18;
+  
+  local_18 = __security_cookie ^ (ulonglong)auStack_58;
+  local_20 = param_2;
+  BVar1 = TrySubmitThreadpoolCallback
+                    (DispatchSimpleCallback,(PVOID)*param_2,(PTP_CALLBACK_ENVIRON)(this + 0x18));
+  if (BVar1 != 0) {
+    *param_2 = 0;
+    return;
+  }
+  std::bad_alloc::bad_alloc(local_38);
+                    /* WARNING: Subroutine does not return */
+  _CxxThrowException(local_38,(ThrowInfo *)&_TI2_AVbad_alloc_std__);
+}
+
+
+
+//////// CALLER FastDispatch @ 180010050 ////////
+
+/* private: virtual void __cdecl Vml::VmNewThreadpool::FastDispatch(class Vml::VmDelegate *
+   __ptr64,void * __ptr64) __ptr64 */
+
+void __thiscall
+Vml::VmNewThreadpool::FastDispatch(VmNewThreadpool *this,VmDelegate *param_1,void *param_2)
+
+{
+  VmSharableObject::AddUserInternal((VmSharableObject *)param_1,(type_info *)param_1);
+                    /* WARNING: Could not recover jumptable at 0x00018001006a. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SubmitThreadpoolWork(*(PTP_WORK *)((longlong)param_2 + 8));
+  return;
+}
+
+
+
+//////// CALLER IoCancel @ 180013470 ////////
+
+/* public: virtual void __cdecl VMBusUserModeTransport::IoCancel(void) __ptr64 */
+
+void __thiscall VMBusUserModeTransport::IoCancel(VMBusUserModeTransport *this)
+
+{
+  PSRWLOCK SRWLock;
+  PTP_WORK pwk;
+  
+  SRWLock = *(PSRWLOCK *)(this + 0x18);
+  AcquireSRWLockExclusive(SRWLock);
+  if (SRWLock[9].Ptr != (PVOID)0x0) {
+    CancelIoEx(SRWLock[0x57].Ptr,(LPOVERLAPPED)(SRWLock + 0x45));
+  }
+  if ((*(char *)((longlong)&SRWLock[0x2c].Ptr + 1) == '\0') &&
+     ((SRWLock[3].Ptr != (PVOID)0x0 || (SRWLock[6].Ptr != (PVOID)0x0)))) {
+    pwk = SRWLock[0x59].Ptr;
+    *(undefined1 *)((longlong)&SRWLock[0x2c].Ptr + 1) = 1;
+    SubmitThreadpoolWork(pwk);
+  }
+                    /* WARNING: Could not recover jumptable at 0x0001800134e3. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  ReleaseSRWLockExclusive(SRWLock);
+  return;
+}
+
+
+
+//////// CALLER AttachToProcess @ 180019744 ////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+/* private: void __cdecl Vml::VmDllModule<class VmbusVdevModule>::AttachToProcess(struct HINSTANCE__
+   * __ptr64) __ptr64 */
+
+void __thiscall
+Vml::VmDllModule<VmbusVdevModule>::AttachToProcess
+          (VmDllModule<VmbusVdevModule> *this,HINSTANCE__ *param_1)
+
+{
+  ULONG UVar1;
+  longlong lVar2;
+  PVOID pvVar3;
+  longlong *plVar4;
+  undefined **ppuVar5;
+  _VML_ETW_TRACE *ProviderId;
+  undefined1 auStack_e8 [32];
+  undefined1 local_c8;
+  VmDllModule<VmbusVdevModule> *local_c0;
+  FailureInfo local_b8 [160];
+  ulonglong local_18;
+  
+  local_18 = __security_cookie ^ (ulonglong)auStack_e8;
+  local_c8 = 0;
+  VmModuleBase::gm_ModuleBase = (VmModuleBase *)this;
+  local_c0 = this;
+  VmlDebugSetDefaultTraceFilter();
+  LOCK();
+  g_TraceOutput = VmSharableObject::UnprepareSelf;
+  UNLOCK();
+  if ((wil::details::g_pfnLoggingCallback != (_func_void_FailureInfo_ptr *)0x0) &&
+     (wil::details::g_pfnLoggingCallback != VmlpTraceWilFailure)) {
+    memset(local_b8,0,0x98);
+                    /* WARNING: Subroutine does not return */
+    wil::details::WilFailFast(local_b8);
+  }
+  wil::details::g_pfnLoggingCallback = VmlpTraceWilFailure;
+  ProviderId = *(_VML_ETW_TRACE **)(this + 0x20);
+  if ((LPCGUID)ProviderId == (LPCGUID)0x0) {
+    ProviderId = &g_VmbusVdevEtwTrace;
+    *(_VML_ETW_TRACE **)(this + 0x20) = &g_VmbusVdevEtwTrace;
+  }
+  VmpModuleInfo::Initalize();
+  UVar1 = EventRegister((LPCGUID)ProviderId,VmlEtwTraceFilterCallback,(PVOID)0x0,
+                        (PREGHANDLE)((longlong)ProviderId + 0x10));
+  if (UVar1 == 0) {
+    LOCK();
+    g_TraceOutput = VmlpEtwUnifiedTraceOutput;
+    UNLOCK();
+    g_TraceEventEnabled = VmlIsEtwTraceEnabled;
+    g_VmlEtwTrace = ProviderId;
+  }
+  lVar2 = (**(code **)(*(longlong *)this + 0x30))(this);
+  if (lVar2 != 0) {
+    pvVar3 = (PVOID)(**(code **)(*(longlong *)this + 0x28))(this);
+    TraceLoggingRegisterEx_EventRegister_EventSetInformation(pvVar3);
+  }
+  local_c8 = 1;
+  for (ppuVar5 = &g_ObjectMap; *ppuVar5 != (undefined *)0x0; ppuVar5 = ppuVar5 + 6) {
+    if ((code *)ppuVar5[2] != (code *)0x0) {
+      plVar4 = (longlong *)(*(code *)ppuVar5[2])();
+      (**(code **)(*plVar4 + 0x10))(plVar4);
+    }
+  }
+  return;
+}
+
+
+
+//////// CALLER VMBusUserModeTransportImpl @ 18001c440 ////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* public: __cdecl VMBusUserModeTransportImpl::VMBusUserModeTransportImpl(struct
+   IVMBusTransport::Config const & __ptr64,struct IVMBusTransportClient & __ptr64) __ptr64 */
+
+VMBusUserModeTransportImpl * __thiscall
+VMBusUserModeTransportImpl::VMBusUserModeTransportImpl
+          (VMBusUserModeTransportImpl *this,Config *param_1,IVMBusTransportClient *param_2)
+
+{
+  VMBusUserModeTransportImpl *pVVar1;
+  undefined8 *pv;
+  longlong *plVar2;
+  int *piVar3;
+  int iVar4;
+  ushort uVar5;
+  undefined8 uVar6;
+  PTP_WAIT pwa;
+  PTP_WORK pwk;
+  HANDLE hObject;
+  longlong lVar7;
+  longlong *plVar8;
+  DWORD DVar9;
+  void *pvVar10;
+  undefined **ppuVar11;
+  undefined8 *puVar12;
+  PTP_WAIT p_Var13;
+  PTP_WORK p_Var14;
+  VMBusUserModeTransportImpl *pVVar15;
+  void *unaff_retaddr;
+  VMBusUserModeTransportImpl *local_1e8;
+  VMBusUserModeTransportImpl *local_1e0;
+  undefined8 local_1d8;
+  longlong *plStack_1d0;
+  undefined8 local_1c8;
+  undefined8 uStack_1c0;
+  undefined8 local_1b8;
+  undefined8 uStack_1b0;
+  undefined8 local_1a8;
+  ushort uStack_1a0;
+  undefined2 uStack_19e;
+  undefined4 uStack_19c;
+  undefined1 local_198;
+  undefined7 uStack_197;
+  undefined4 uStack_190;
+  undefined4 uStack_18c;
+  undefined4 uStack_188;
+  undefined4 uStack_184;
+  undefined4 uStack_180;
+  undefined4 uStack_17c;
+  undefined4 uStack_178;
+  undefined4 uStack_174;
+  undefined4 uStack_170;
+  undefined4 local_16c;
+  undefined4 uStack_168;
+  undefined4 uStack_164;
+  undefined4 uStack_160;
+  undefined4 local_15c;
+  undefined4 uStack_158;
+  undefined4 uStack_154;
+  undefined4 uStack_150;
+  undefined4 local_14c;
+  undefined4 uStack_148;
+  undefined4 uStack_144;
+  undefined4 uStack_140;
+  undefined4 local_13c;
+  undefined4 uStack_138;
+  undefined4 uStack_134;
+  undefined4 uStack_130;
+  undefined4 local_12c;
+  undefined4 uStack_128;
+  undefined4 uStack_124;
+  undefined4 uStack_120;
+  undefined4 uStack_11c;
+  VMBusUserModeTransportImpl *local_118;
+  undefined4 local_108;
+  undefined4 uStack_104;
+  undefined4 uStack_100;
+  undefined4 uStack_fc;
+  undefined8 local_f8;
+  undefined8 uStack_f0;
+  undefined8 local_e8;
+  undefined8 uStack_e0;
+  undefined8 local_d8;
+  undefined8 uStack_d0;
+  undefined8 local_c8;
+  undefined8 uStack_c0;
+  undefined8 local_b8;
+  undefined8 uStack_b0;
+  undefined8 local_a8;
+  undefined8 uStack_a0;
+  undefined8 local_98;
+  undefined8 uStack_90;
+  undefined8 local_88;
+  undefined8 uStack_80;
+  undefined8 local_78;
+  undefined8 uStack_70;
+  undefined8 local_68;
+  undefined8 uStack_60;
+  undefined8 local_58;
+  undefined8 uStack_50;
+  undefined4 local_48;
+  undefined4 uStack_44;
+  undefined4 uStack_40;
+  undefined4 uStack_3c;
+  
+  *(undefined8 *)this = 0;
+  *(undefined8 *)(this + 8) = 0;
+  *(undefined8 *)(this + 0x10) = 0;
+  *(undefined8 *)(this + 0x18) = 0;
+  *(undefined8 *)(this + 0x20) = 0;
+  *(undefined8 *)(this + 0x28) = 0;
+  *(undefined8 *)(this + 0x30) = 0;
+  *(undefined8 *)(this + 0x38) = 0;
+  *(undefined8 *)(this + 0x40) = 0;
+  *(undefined8 *)(this + 0x48) = 0;
+  *(IVMBusTransportClient **)(this + 0x50) = param_2;
+  local_118 = this;
+  memset(this + 0x80,0,0xc0);
+  *(undefined8 *)(this + 0x140) = 0;
+  *(undefined8 *)(this + 0x148) = 0;
+  *(undefined8 *)(this + 0x150) = 0;
+  *(undefined8 *)(this + 0x158) = 0;
+  *(undefined2 *)(this + 0x160) = 0;
+  this[0x162] = (VMBusUserModeTransportImpl)0x0;
+  this[0x163] = (VMBusUserModeTransportImpl)((byte)(*(uint *)(param_1 + 0xc0) >> 3) & 1);
+  this[0x164] = (VMBusUserModeTransportImpl)
+                ((byte)((ushort)*(undefined2 *)(param_1 + 0x42) >> 0xe) & 1);
+  local_1e8 = this + 0x168;
+  *(undefined8 *)local_1e8 = 0;
+  *(undefined8 *)(this + 0x170) = 0xffffffffffffffff;
+  pVVar1 = this + 0x178;
+  *(undefined8 *)pVVar1 = 0;
+  *(undefined8 *)(this + 0x180) = 0;
+  local_1e0 = pVVar1;
+  pvVar10 = operator_new(0x50);
+  *(void **)pvVar10 = pvVar10;
+  *(void **)((longlong)pvVar10 + 8) = pvVar10;
+  *(void **)((longlong)pvVar10 + 0x10) = pvVar10;
+  *(undefined2 *)((longlong)pvVar10 + 0x18) = 0x101;
+  *(void **)pVVar1 = pvVar10;
+  *(undefined4 *)(this + 0x188) = 1;
+  *(undefined4 *)(this + 0x18c) = 0x800000;
+  *(undefined8 *)(this + 400) = 0xffffffffffffffff;
+  uVar5 = *(ushort *)(param_1 + 0x42);
+  if ((uVar5 >> 0xd & 1) == 0) {
+                    /* WARNING: Subroutine does not return */
+    wil::details::in1diag3::_Throw_Hr
+              (unaff_retaddr,0x34,"onecore\\vm\\common\\vmbuspipeio\\vmbususermodetransport.cpp",
+               -0x7ff8ffce);
+  }
+  memset(&local_1c8,0,0xb0);
+  local_1c8 = *(undefined8 *)(param_1 + 0x1c);
+  uStack_1c0 = *(undefined8 *)(param_1 + 0x24);
+  local_1b8 = *(undefined8 *)(param_1 + 0x2c);
+  uStack_1b0 = *(undefined8 *)(param_1 + 0x34);
+  uStack_19e = *(undefined2 *)(param_1 + 0x40);
+  if ((uVar5 & 1) != 0) {
+    uStack_1a0 = uStack_1a0 | 1;
+  }
+  if (((uVar5 & 0x10) != 0) || (((byte)param_1[0xc0] & 8) == 0)) {
+    uStack_1a0 = uStack_1a0 | 0x10;
+  }
+  if ((short)uVar5 < 0) {
+    local_198 = 2;
+  }
+  if ((uVar5 & 0x1000) != 0) {
+    uStack_1a0 = uStack_1a0 | 0x1000;
+  }
+  if ((uVar5 & 0x100) != 0) {
+    uStack_1a0 = uStack_1a0 | 0x100;
+  }
+  if ((*(uint *)(param_1 + 0xc0) & 4) == 0) {
+    if ((*(uint *)(param_1 + 0xc0) & 8) == 0) {
+                    /* WARNING: Subroutine does not return */
+      wil::details::in1diag3::_Throw_Win32
+                (unaff_retaddr,0x5f,"onecore\\vm\\common\\vmbuspipeio\\vmbususermodetransport.cpp",
+                 0x32);
+    }
+    uStack_190 = (undefined4)*(undefined8 *)(param_1 + 0x44);
+    uStack_18c = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x44) >> 0x20);
+    uStack_188 = (undefined4)*(undefined8 *)(param_1 + 0x4c);
+    uStack_184 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x4c) >> 0x20);
+    uStack_180 = (undefined4)*(undefined8 *)(param_1 + 0x54);
+    uStack_17c = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x54) >> 0x20);
+    uStack_178 = (undefined4)*(undefined8 *)(param_1 + 0x5c);
+    uStack_174 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x5c) >> 0x20);
+    uStack_170 = (undefined4)*(undefined8 *)(param_1 + 100);
+    local_16c = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 100) >> 0x20);
+    uStack_168 = (undefined4)*(undefined8 *)(param_1 + 0x6c);
+    uStack_164 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x6c) >> 0x20);
+    uStack_160 = (undefined4)*(undefined8 *)(param_1 + 0x74);
+    local_15c = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x74) >> 0x20);
+    uStack_158 = (undefined4)*(undefined8 *)(param_1 + 0x7c);
+    uStack_154 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x7c) >> 0x20);
+    uStack_150 = (undefined4)*(undefined8 *)(param_1 + 0x84);
+    local_14c = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x84) >> 0x20);
+    uStack_148 = (undefined4)*(undefined8 *)(param_1 + 0x8c);
+    uStack_144 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x8c) >> 0x20);
+    uStack_140 = (undefined4)*(undefined8 *)(param_1 + 0x94);
+    local_13c = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x94) >> 0x20);
+    uStack_138 = (undefined4)*(undefined8 *)(param_1 + 0x9c);
+    uStack_134 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x9c) >> 0x20);
+    uStack_130 = (undefined4)*(undefined8 *)(param_1 + 0xa4);
+    local_12c = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0xa4) >> 0x20);
+    uStack_128 = (undefined4)*(undefined8 *)(param_1 + 0xac);
+    uStack_124 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0xac) >> 0x20);
+  }
+  else {
+    uStack_190 = 4;
+    uStack_18c = (undefined4)*(undefined8 *)(param_1 + 0x44);
+    uStack_188 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x44) >> 0x20);
+    uStack_184 = (undefined4)*(undefined8 *)(param_1 + 0x4c);
+    uStack_180 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x4c) >> 0x20);
+    uStack_17c = (undefined4)*(undefined8 *)(param_1 + 0x54);
+    uStack_178 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x54) >> 0x20);
+    uStack_174 = (undefined4)*(undefined8 *)(param_1 + 0x5c);
+    uStack_170 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x5c) >> 0x20);
+    local_16c = (undefined4)*(undefined8 *)(param_1 + 100);
+    uStack_168 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 100) >> 0x20);
+    uStack_164 = (undefined4)*(undefined8 *)(param_1 + 0x6c);
+    uStack_160 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x6c) >> 0x20);
+    local_15c = (undefined4)*(undefined8 *)(param_1 + 0x74);
+    uStack_158 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x74) >> 0x20);
+    uStack_154 = (undefined4)*(undefined8 *)(param_1 + 0x7c);
+    uStack_150 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x7c) >> 0x20);
+    local_14c = (undefined4)*(undefined8 *)(param_1 + 0x84);
+    uStack_148 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x84) >> 0x20);
+    uStack_144 = (undefined4)*(undefined8 *)(param_1 + 0x8c);
+    uStack_140 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x8c) >> 0x20);
+    local_13c = (undefined4)*(undefined8 *)(param_1 + 0x94);
+    uStack_138 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x94) >> 0x20);
+    uStack_134 = (undefined4)*(undefined8 *)(param_1 + 0x9c);
+    uStack_130 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x9c) >> 0x20);
+    local_12c = (undefined4)*(undefined8 *)(param_1 + 0xa4);
+    uStack_128 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0xa4) >> 0x20);
+    uStack_124 = (undefined4)*(undefined8 *)(param_1 + 0xac);
+    uStack_120 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0xac) >> 0x20);
+  }
+  uStack_c0 = CONCAT44(uStack_19c,CONCAT22(uStack_19e,uStack_1a0));
+  local_c8 = local_1a8;
+  local_b8 = CONCAT71(uStack_197,local_198);
+  uStack_b0 = CONCAT44(uStack_18c,uStack_190);
+  local_a8 = CONCAT44(uStack_184,uStack_188);
+  uStack_a0 = CONCAT44(uStack_17c,uStack_180);
+  local_98 = CONCAT44(uStack_174,uStack_178);
+  uStack_90 = CONCAT44(local_16c,uStack_170);
+  local_88 = CONCAT44(uStack_164,uStack_168);
+  uStack_80 = CONCAT44(local_15c,uStack_160);
+  local_78 = CONCAT44(uStack_154,uStack_158);
+  uStack_70 = CONCAT44(local_14c,uStack_150);
+  local_68 = CONCAT44(uStack_144,uStack_148);
+  uStack_60 = CONCAT44(local_13c,uStack_140);
+  local_58 = CONCAT44(uStack_134,uStack_138);
+  uStack_50 = CONCAT44(local_12c,uStack_130);
+  local_48 = uStack_128;
+  uStack_44 = uStack_124;
+  uStack_40 = uStack_120;
+  uStack_3c = uStack_11c;
+  ppuVar11 = &PTR_u_offer_180024918;
+  if (*(longlong *)(param_1 + 8) == 0) {
+    ppuVar11 = &PTR_u_____VMBus_offer_180024928;
+  }
+  local_108 = *(undefined4 *)ppuVar11;
+  uStack_104 = *(undefined4 *)((longlong)ppuVar11 + 4);
+  uStack_100 = *(undefined4 *)(ppuVar11 + 1);
+  uStack_fc = *(undefined4 *)((longlong)ppuVar11 + 0xc);
+  local_e8 = local_1c8;
+  uStack_e0 = uStack_1c0;
+  local_d8 = local_1b8;
+  uStack_d0 = uStack_1b0;
+  VMBus::Channel::Channel((Channel *)(this + 0x198),*(longlong *)(param_1 + 8),&local_108,&local_e8)
+  ;
+  *(undefined8 *)(this + 0x2c8) = 0;
+  uVar6 = *(undefined8 *)(this + 0x2a8);
+  local_1e0 = this + 0x2d0;
+  puVar12 = operator_new(0x18);
+  *puVar12 = 0;
+  puVar12[1] = 0;
+  *(undefined4 *)(puVar12 + 1) = 1;
+  *(undefined4 *)((longlong)puVar12 + 0xc) = 1;
+  *puVar12 = std::_Ref_count_obj2<<lambda_25b051592d3803a8f5dcce4dc7f54cbf>_>::vftable;
+  pv = puVar12 + 2;
+  *pv = this;
+  local_f8 = 0;
+  uStack_f0 = 0;
+  local_1e8 = (VMBusUserModeTransportImpl *)&local_1d8;
+  *(undefined8 *)(this + 0x2d0) = uVar6;
+  *(undefined8 **)(this + 0x2d8) = pv;
+  *(undefined8 **)(this + 0x2e0) = puVar12;
+  local_1d8 = 0;
+  plStack_1d0 = (longlong *)0x0;
+  *(undefined8 *)(this + 0x2e8) = 0;
+  p_Var13 = CreateThreadpoolWait
+                      (VMBus::InterruptHandler::
+                       WaitCallback<<lambda_25b051592d3803a8f5dcce4dc7f54cbf>_>,pv,
+                       (PTP_CALLBACK_ENVIRON)0x0);
+  pwa = *(PTP_WAIT *)(this + 0x2e8);
+  if (pwa != (PTP_WAIT)0x0) {
+    DVar9 = GetLastError();
+    SetThreadpoolWait(pwa,(HANDLE)0x0,(PFILETIME)0x0);
+    WaitForThreadpoolWaitCallbacks(pwa,1);
+    CloseThreadpoolWait(pwa);
+    SetLastError(DVar9);
+  }
+  plVar8 = plStack_1d0;
+  *(PTP_WAIT *)(this + 0x2e8) = p_Var13;
+  if (p_Var13 != (PTP_WAIT)0x0) {
+    if (plStack_1d0 != (longlong *)0x0) {
+      LOCK();
+      plVar2 = plStack_1d0 + 1;
+      lVar7 = *plVar2;
+      *(int *)plVar2 = (int)*plVar2 + -1;
+      UNLOCK();
+      if ((int)lVar7 == 1) {
+        (**(code **)*plStack_1d0)(plStack_1d0);
+        LOCK();
+        piVar3 = (int *)((longlong)plVar8 + 0xc);
+        iVar4 = *piVar3;
+        *piVar3 = *piVar3 + -1;
+        UNLOCK();
+        if (iVar4 == 1) {
+          (**(code **)(*plVar8 + 8))(plVar8);
+        }
+      }
+    }
+    p_Var14 = CreateThreadpoolWork(PollWorkCallback,this,(PTP_CALLBACK_ENVIRON)0x0);
+    pwk = *(PTP_WORK *)(this + 0x2c8);
+    if (pwk != (PTP_WORK)0x0) {
+      DVar9 = GetLastError();
+      WaitForThreadpoolWorkCallbacks(pwk,1);
+      CloseThreadpoolWork(pwk);
+      SetLastError(DVar9);
+    }
+    *(PTP_WORK *)(this + 0x2c8) = p_Var14;
+    if (p_Var14 != (PTP_WORK)0x0) {
+      if (this[0x164] != (VMBusUserModeTransportImpl)0x0) {
+        pVVar15 = (VMBusUserModeTransportImpl *)VMBus::OpenRdmaHandle(&local_1e8);
+        pVVar1 = this + 400;
+        if (pVVar1 != pVVar15) {
+          uVar6 = *(undefined8 *)pVVar15;
+          hObject = *(HANDLE *)pVVar1;
+          if ((longlong)hObject - 1U < 0xfffffffffffffffe) {
+            DVar9 = GetLastError();
+            CloseHandle(hObject);
+            SetLastError(DVar9);
+          }
+          *(undefined8 *)pVVar1 = uVar6;
+          *(undefined8 *)pVVar15 = 0xffffffffffffffff;
+        }
+        if (local_1e8 + -1 < (VMBusUserModeTransportImpl *)0xfffffffffffffffe) {
+          CloseHandle(local_1e8);
+        }
+      }
+      return this;
+    }
+                    /* WARNING: Subroutine does not return */
+    wil::details::in1diag3::Throw_GetLastError
+              (unaff_retaddr,0x27,"onecore\\vm\\common\\vmbuspipeio\\vmbususermodetransport.cpp");
+  }
+                    /* WARNING: Subroutine does not return */
+  wil::details::in1diag3::Throw_GetLastError
+            (unaff_retaddr,0x18,"onecore\\vm\\dv\\vmbus\\user\\interrupthandler.cpp");
+}
+
+
+
+//////// CALLER EnableInterrupts @ 18001cc4c ////////
+
+/* private: void __cdecl VMBusUserModeTransportImpl::EnableInterrupts(void) __ptr64 */
+
+void __thiscall VMBusUserModeTransportImpl::EnableInterrupts(VMBusUserModeTransportImpl *this)
+
+{
+  if (this[0x160] == (VMBusUserModeTransportImpl)0x0) {
+    SetThreadpoolWait(*(PTP_WAIT *)(this + 0x2e8),*(HANDLE *)(this + 0x2d0),(PFILETIME)0x0);
+    this[0x160] = (VMBusUserModeTransportImpl)0x1;
+  }
+  return;
+}
+
+
+
+//////// CALLER Channel @ 18001e260 ////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+/* private: __cdecl VMBus::Channel::Channel(void * __ptr64,class std::basic_string_view<unsigned
+   short,struct std::char_traits<unsigned short> >,struct _VMBUS_CHANNEL_OFFER const & __ptr64)
+   __ptr64 */
+
+Channel * __thiscall
+VMBus::Channel::Channel(Channel *this,undefined8 param_1,undefined8 *param_3,undefined8 *param_4)
+
+{
+  unique_storage<wil::details::resource_policy<void*___ptr64,void_(__cdecl*)(void*___ptr64)_noexcept,&void___cdecl_wil::details::CloseHandle(void*___ptr64),wistd::integral_constant<unsigned___int64,0>,void*___ptr64,void*___ptr64,0,std::nullptr_t>_>
+  *this_00;
+  unique_storage<wil::details::resource_policy<void*___ptr64,void_(__cdecl*)(void*___ptr64)_noexcept,&void___cdecl_wil::details::CloseHandle(void*___ptr64),wistd::integral_constant<unsigned___int64,0>,void*___ptr64,void*___ptr64,0,std::nullptr_t>_>
+  *this_01;
+  Channel *pCVar1;
+  PTP_IO pio;
+  short sVar2;
+  long lVar3;
+  DWORD dwErrCode;
+  BOOL BVar4;
+  HANDLE pvVar5;
+  PTP_IO p_Var6;
+  void *unaff_retaddr;
+  undefined1 auStackY_1d8 [32];
+  undefined8 local_198;
+  undefined8 local_178;
+  undefined8 local_170;
+  ulonglong *local_168;
+  undefined8 local_160;
+  undefined8 local_158;
+  undefined8 uStack_150;
+  undefined8 local_148;
+  undefined8 uStack_140;
+  undefined8 local_138;
+  undefined8 uStack_130;
+  undefined8 local_128;
+  undefined8 uStack_120;
+  undefined8 local_118;
+  undefined8 uStack_110;
+  undefined8 local_108;
+  undefined8 uStack_100;
+  undefined8 local_f8;
+  undefined8 uStack_f0;
+  undefined8 local_e8;
+  undefined8 uStack_e0;
+  undefined8 local_d8;
+  undefined8 uStack_d0;
+  undefined8 local_c8;
+  undefined8 uStack_c0;
+  undefined4 local_b8;
+  undefined4 uStack_b4;
+  undefined4 uStack_b0;
+  undefined4 uStack_ac;
+  undefined4 local_a8;
+  undefined4 uStack_a4;
+  undefined4 uStack_a0;
+  undefined4 uStack_9c;
+  undefined8 local_98;
+  undefined8 local_90;
+  DWORD local_88 [4];
+  ulonglong local_78;
+  undefined8 uStack_70;
+  undefined8 local_68;
+  undefined8 uStack_60;
+  ulonglong local_58;
+  
+  local_58 = __security_cookie ^ (ulonglong)auStackY_1d8;
+  *(undefined8 *)(this + 0x38) = 0;
+  *(undefined8 *)(this + 0x78) = 0;
+  *(undefined8 *)(this + 0x80) = 0;
+  *(undefined8 *)(this + 0x88) = 0;
+  *(undefined8 *)(this + 0x90) = 0;
+  *(undefined8 *)(this + 0x98) = 0;
+  *(undefined8 *)(this + 0xa0) = 0;
+  *(undefined8 *)(this + 0xa8) = 0;
+  *(undefined8 *)(this + 0xb0) = 0;
+  *(undefined8 *)(this + 0xb8) = 0;
+  *(undefined8 *)(this + 0xc0) = 0;
+  *(undefined8 *)(this + 200) = 0;
+  *(undefined8 *)(this + 0xd0) = 0;
+  *(undefined8 *)(this + 0xd8) = 0;
+  *(undefined8 *)(this + 0xe0) = 0;
+  *(undefined8 *)(this + 0xe8) = 0;
+  *(undefined8 *)(this + 0xf0) = 0;
+  *(undefined8 *)(this + 0xf8) = 0;
+  *(undefined8 *)(this + 0x100) = 0;
+  *(undefined8 *)(this + 0x108) = 0;
+  this_00 = (unique_storage<wil::details::resource_policy<void*___ptr64,void_(__cdecl*)(void*___ptr64)_noexcept,&void___cdecl_wil::details::CloseHandle(void*___ptr64),wistd::integral_constant<unsigned___int64,0>,void*___ptr64,void*___ptr64,0,std::nullptr_t>_>
+             *)(this + 0x110);
+  *(undefined8 *)this_00 = 0;
+  pvVar5 = CreateEventExW((LPSECURITY_ATTRIBUTES)0x0,(LPCWSTR)0x0,0,0x1f0003);
+  if (pvVar5 == (HANDLE)0x0) {
+                    /* WARNING: Subroutine does not return */
+    wil::details::in1diag3::Throw_GetLastError
+              (unaff_retaddr,0x1c6a,
+               "onecore\\internal\\sdk\\inc\\wil\\opensource\\wil\\result_macros.h");
+  }
+  GetLastError();
+  wil::details::
+  unique_storage<wil::details::resource_policy<void*___ptr64,void_(__cdecl*)(void*___ptr64)_noexcept,&void___cdecl_wil::details::CloseHandle(void*___ptr64),wistd::integral_constant<unsigned___int64,0>,void*___ptr64,void*___ptr64,0,std::nullptr_t>_>
+  ::reset(this_00,pvVar5);
+  this_01 = (unique_storage<wil::details::resource_policy<void*___ptr64,void_(__cdecl*)(void*___ptr64)_noexcept,&void___cdecl_wil::details::CloseHandle(void*___ptr64),wistd::integral_constant<unsigned___int64,0>,void*___ptr64,void*___ptr64,0,std::nullptr_t>_>
+             *)(this + 0x118);
+  *(undefined8 *)this_01 = 0;
+  pvVar5 = CreateEventExW((LPSECURITY_ATTRIBUTES)0x0,(LPCWSTR)0x0,0,0x1f0003);
+  if (pvVar5 != (HANDLE)0x0) {
+    GetLastError();
+    wil::details::
+    unique_storage<wil::details::resource_policy<void*___ptr64,void_(__cdecl*)(void*___ptr64)_noexcept,&void___cdecl_wil::details::CloseHandle(void*___ptr64),wistd::integral_constant<unsigned___int64,0>,void*___ptr64,void*___ptr64,0,std::nullptr_t>_>
+    ::reset(this_01,pvVar5);
+    pCVar1 = this + 0x120;
+    *(undefined8 *)(this + 0x128) = 0;
+    uStack_70 = *param_3;
+    sVar2 = (short)*(undefined4 *)(param_3 + 1) * 2;
+    local_198 = (ulonglong)CONCAT22(sVar2,sVar2);
+    local_78 = local_198;
+    local_178 = 0x30;
+    local_160 = 0x40;
+    local_168 = &local_78;
+    local_158 = 0;
+    uStack_150 = 0;
+    local_68 = 0;
+    uStack_60 = 0;
+    *(undefined8 *)pCVar1 = 0xffffffffffffffff;
+    local_170 = param_1;
+    lVar3 = NtOpenFile(pCVar1,0xc0000000,&local_178,&local_68);
+    wil::details::in1diag3::Throw_IfNtStatusFailedMsg
+              (unaff_retaddr,0x32,"onecore\\vm\\dv\\vmbus\\user\\channel.cpp",lVar3,"%.*ls");
+    p_Var6 = CreateThreadpoolIo(*(HANDLE *)pCVar1,IoCallback,this,(PTP_CALLBACK_ENVIRON)0x0);
+    pio = *(PTP_IO *)(this + 0x128);
+    if (pio != (PTP_IO)0x0) {
+      dwErrCode = GetLastError();
+      WaitForThreadpoolIoCallbacks(pio,0);
+      CloseThreadpoolIo(pio);
+      SetLastError(dwErrCode);
+    }
+    *(PTP_IO *)(this + 0x128) = p_Var6;
+    if (p_Var6 != (PTP_IO)0x0) {
+      memset(&local_148,0,0xb0);
+      local_148 = *param_4;
+      uStack_140 = param_4[1];
+      local_138 = param_4[2];
+      uStack_130 = param_4[3];
+      local_128 = param_4[4];
+      uStack_120 = param_4[5];
+      local_118 = param_4[6];
+      uStack_110 = param_4[7];
+      local_108 = param_4[8];
+      uStack_100 = param_4[9];
+      local_f8 = param_4[10];
+      uStack_f0 = param_4[0xb];
+      local_e8 = param_4[0xc];
+      uStack_e0 = param_4[0xd];
+      local_d8 = param_4[0xe];
+      uStack_d0 = param_4[0xf];
+      local_c8 = param_4[0x10];
+      uStack_c0 = param_4[0x11];
+      local_b8 = *(undefined4 *)(param_4 + 0x12);
+      uStack_b4 = *(undefined4 *)((longlong)param_4 + 0x94);
+      uStack_b0 = *(undefined4 *)(param_4 + 0x13);
+      uStack_ac = *(undefined4 *)((longlong)param_4 + 0x9c);
+      local_a8 = *(undefined4 *)(param_4 + 0x14);
+      uStack_a4 = *(undefined4 *)((longlong)param_4 + 0xa4);
+      uStack_a0 = *(undefined4 *)(param_4 + 0x15);
+      uStack_9c = *(undefined4 *)((longlong)param_4 + 0xac);
+      local_98 = *(undefined8 *)this_00;
+      local_90 = *(undefined8 *)this_01;
+      local_88[0] = 0;
+      BVar4 = DeviceIoControl(*(HANDLE *)(this + 0x120),0x3ec01c,&local_148,0xc0,(LPVOID)0x0,0,
+                              local_88,(LPOVERLAPPED)0x0);
+      if (BVar4 != 0) {
+        return this;
+      }
+                    /* WARNING: Subroutine does not return */
+      wil::details::in1diag3::Throw_GetLastError
+                (unaff_retaddr,0x3d,"onecore\\vm\\dv\\vmbus\\user\\channel.cpp");
+    }
+                    /* WARNING: Subroutine does not return */
+    wil::details::in1diag3::Throw_GetLastError
+              (unaff_retaddr,0x36,"onecore\\vm\\dv\\vmbus\\user\\channel.cpp");
+  }
+                    /* WARNING: Subroutine does not return */
+  wil::details::in1diag3::Throw_GetLastError
+            (unaff_retaddr,0x1c6a,
+             "onecore\\internal\\sdk\\inc\\wil\\opensource\\wil\\result_macros.h");
+}
+
+

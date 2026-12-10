@@ -1,0 +1,756 @@
+
+==== DISASM fffff800003a6900 - fffff800003a6f00 ====
+fffff800003a6900  MOV  RCX,qword ptr [0x0002e940] -> 0002e940
+fffff800003a6908  MOV  qword ptr [RCX + 0x40],RAX
+fffff800003a690c  MOV  qword ptr [RCX + 0x50],RDX
+fffff800003a6910  MOV  qword ptr [RCX + 0x58],R8
+fffff800003a6914  MOV  qword ptr [RCX + 0x60],R9
+fffff800003a6918  MOV  qword ptr [RCX + 0x68],R10
+fffff800003a691c  MOV  qword ptr [RCX + 0x70],R11
+fffff800003a6920  MOV  RDX,qword ptr [RSP + 0x20]
+fffff800003a6925  MOV  qword ptr [RCX + 0x48],RDX
+fffff800003a6929  CALL  0xfffff80000331e30 -> fffff80000331e30
+fffff800003a692e  CMP  RAX,0x79
+fffff800003a6932  JNZ  0xfffff800003a695e -> fffff800003a695e
+fffff800003a6934  MOV  RAX,qword ptr GS:[0x2e940]
+fffff800003a693d  MOV  RCX,qword ptr [RAX + 0x48]
+fffff800003a6941  MOV  RDX,qword ptr [RAX + 0x50]
+fffff800003a6945  MOV  R8,qword ptr [RAX + 0x58]
+fffff800003a6949  MOV  R9,qword ptr [RAX + 0x60]
+fffff800003a694d  MOV  R10,qword ptr [RAX + 0x68]
+fffff800003a6951  MOV  R11,qword ptr [RAX + 0x70]
+fffff800003a6955  MOV  RAX,qword ptr [RAX + 0x40]
+fffff800003a6959  JMP  0xfffff800003a68bd -> fffff800003a68bd
+fffff800003a695e  ADD  RSP,0x28
+fffff800003a6962  RET 
+fffff800003a6963  ??
+fffff800003a6964  ??
+fffff800003a6965  ??
+fffff800003a6966  ??
+fffff800003a6967  ??
+fffff800003a6968  ??
+fffff800003a6969  ??
+fffff800003a696a  ??
+fffff800003a696b  ??
+fffff800003a696c  ??
+fffff800003a696d  ??
+fffff800003a696e  ??
+fffff800003a696f  ??
+fffff800003a6970  ??
+fffff800003a6971  ??
+fffff800003a6972  ??
+fffff800003a6973  ??
+fffff800003a6974  ??
+fffff800003a6975  ??
+fffff800003a6976  ??
+fffff800003a6977  ??
+fffff800003a6978  ??
+fffff800003a6979  ??
+fffff800003a697a  ??
+fffff800003a697b  ??
+fffff800003a697c  ??
+fffff800003a697d  ??
+fffff800003a697e  ??
+fffff800003a697f  ??
+fffff800003a6980  SUB  RSP,0x28   [FUNC FUN_fffff800003a6980]
+fffff800003a6984  TEST  byte ptr [0xfffff800000af0d0],0x1 -> fffff800000af0d0
+fffff800003a698b  JNZ  0xfffff800003a69a5 -> fffff800003a69a5
+fffff800003a698d  TEST  byte ptr [RCX + 0xb1],0x1
+fffff800003a6994  JNZ  0xfffff800003a69a0 -> fffff800003a69a0
+fffff800003a6996  MOV  EAX,0x4404
+fffff800003a699b  ??
+fffff800003a699c  ??
+fffff800003a699d  ??
+fffff800003a699e  ??
+fffff800003a699f  ??
+fffff800003a69a0  MOV  ECX,dword ptr [RDX + 0x48]
+fffff800003a69a3  JMP  0xfffff800003a69b4 -> fffff800003a69b4
+fffff800003a69a5  MOV  RAX,qword ptr GS:[0x2c680] -> ff0002c680
+fffff800003a69ae  MOV  ECX,dword ptr [RAX + 0x2b8]
+fffff800003a69b4  CMP  CL,0xf0
+fffff800003a69b7  JNC  0xfffff800003a69e2 -> fffff800003a69e2
+fffff800003a69b9  CMP  CL,0xdf
+fffff800003a69bc  JZ  0xfffff800003a6a58 -> fffff800003a6a58
+fffff800003a69c2  MOVZX  EAX,byte ptr GS:[0x340] -> ff00000340
+fffff800003a69cb  MOVZX  ECX,CL
+fffff800003a69ce  MOV  dword ptr GS:[0x308 + RAX*0x4],ECX -> ff00000308
+fffff800003a69d6  INC  EAX
+fffff800003a69d8  MOV  dword ptr GS:[0x340],EAX -> ff00000340
+fffff800003a69e0  JMP  0xfffff800003a6a58 -> fffff800003a6a58
+fffff800003a69e2  CMP  CL,0xff
+fffff800003a69e5  JNZ  0xfffff800003a6a12 -> fffff800003a6a12
+fffff800003a69e7  CMP  byte ptr GS:[0x198],0x0 -> ff00000198
+fffff800003a69f0  JNZ  0xfffff800003a6a20 -> fffff800003a6a20
+fffff800003a69f2  MOV  RAX,qword ptr [0xfffff800000d6cb8] -> fffff800000d6cb8
+fffff800003a69f9  CALL  0xfffff800003a61f0 -> fffff800003a61f0
+fffff800003a69fe  MOV  RCX,qword ptr GS:[0x0] -> ff00000000
+fffff800003a6a07  XOR  EDX,EDX
+fffff800003a6a09  ADD  RSP,0x28
+fffff800003a6a0d  JMP  0xfffff80000233160 -> fffff80000233160
+fffff800003a6a12  MOV  RAX,qword ptr [0xfffff800000d6cb8] -> fffff800000d6cb8
+fffff800003a6a19  CALL  0xfffff800003a61f0 -> fffff800003a61f0
+fffff800003a6a1e  JMP  0xfffff800003a6a58 -> fffff800003a6a58
+fffff800003a6a20  ADD  RSP,0x10
+fffff800003a6a24  PUSHFQ 
+fffff800003a6a25  MOV  RAX,qword ptr [RSP] -> Stack[-0x20]
+fffff800003a6a29  MOV  qword ptr [RSP + 0x10],RAX -> Stack[-0x10]
+fffff800003a6a2e  MOV  RAX,qword ptr [RSP + 0x20] -> Stack[0x0]
+fffff800003a6a33  MOV  qword ptr [RSP],RAX -> Stack[-0x20]
+fffff800003a6a37  LEA  RAX,[RSP + 0x28] -> Stack[0x8]
+fffff800003a6a3c  MOV  qword ptr [RSP + 0x18],RAX -> Stack[-0x8]
+fffff800003a6a41  MOV  qword ptr [RSP + 0x8],0x10 -> Stack[-0x18]
+fffff800003a6a4a  MOV  qword ptr [RSP + 0x20],0x0 -> Stack[0x0]
+fffff800003a6a53  JMP  0xfffff800003ae940 -> fffff800003ae940
+fffff800003a6a58  ADD  RSP,0x28
+fffff800003a6a5c  RET 
+fffff800003a6a5d  ??
+fffff800003a6a5e  ??
+fffff800003a6a5f  ??
+fffff800003a6a60  ??
+fffff800003a6a61  ??
+fffff800003a6a62  ??
+fffff800003a6a63  ??
+fffff800003a6a64  ??
+fffff800003a6a65  ??
+fffff800003a6a66  ??
+fffff800003a6a67  ??
+fffff800003a6a68  ??
+fffff800003a6a69  ??
+fffff800003a6a6a  ??
+fffff800003a6a6b  ??
+fffff800003a6a6c  ??
+fffff800003a6a6d  ??
+fffff800003a6a6e  ??
+fffff800003a6a6f  ??
+fffff800003a6a70  MOVQ  XMM0,RDX   [FUNC FUN_fffff800003a6a70]
+fffff800003a6a75  ADD  RDX,0x1000
+fffff800003a6a7c  MOVQ  XMM1,RDX
+fffff800003a6a81  PUNPCKLQDQ  XMM0,XMM1
+fffff800003a6a85  MOV  EAX,0x2000
+fffff800003a6a8a  MOVQ  XMM1,RAX
+fffff800003a6a8f  PUNPCKLQDQ  XMM1,XMM1
+fffff800003a6a93  MOV  EAX,0x100
+fffff800003a6a98  MOVAPS  xmmword ptr [RCX],XMM0
+fffff800003a6a9b  PADDQ  XMM0,XMM1
+fffff800003a6a9f  LEA  RCX,[RCX + 0x10]
+fffff800003a6aa3  DEC  EAX
+fffff800003a6aa5  JNZ  0xfffff800003a6a98 -> fffff800003a6a98
+fffff800003a6aa7  RET 
+fffff800003a6aa8  ??
+fffff800003a6aa9  ??
+fffff800003a6aaa  ??
+fffff800003a6aab  ??
+fffff800003a6aac  ??
+fffff800003a6aad  ??
+fffff800003a6aae  ??
+fffff800003a6aaf  ??
+fffff800003a6ab0  ??
+fffff800003a6ab1  ??
+fffff800003a6ab2  ??
+fffff800003a6ab3  ??
+fffff800003a6ab4  ??
+fffff800003a6ab5  ??
+fffff800003a6ab6  ??
+fffff800003a6ab7  ??
+fffff800003a6ab8  ??
+fffff800003a6ab9  ??
+fffff800003a6aba  ??
+fffff800003a6abb  ??
+fffff800003a6abc  ??
+fffff800003a6abd  ??
+fffff800003a6abe  ??
+fffff800003a6abf  ??
+fffff800003a6ac0  PUSHFQ    [FUNC FUN_fffff800003a6ac0]
+fffff800003a6ac2  SUB  RSP,0x68
+fffff800003a6ac6  MOV  qword ptr [RSP + 0x28],RBX -> Stack[-0x48]
+fffff800003a6acb  MOV  qword ptr [RSP + 0x30],RSI -> Stack[-0x40]
+fffff800003a6ad0  MOV  qword ptr [RSP + 0x38],RDI -> Stack[-0x38]
+fffff800003a6ad5  MOV  qword ptr [RSP + 0x40],RBP -> Stack[-0x30]
+fffff800003a6ada  MOV  qword ptr [RSP + 0x48],R12 -> Stack[-0x28]
+fffff800003a6adf  MOV  qword ptr [RSP + 0x50],R13 -> Stack[-0x20]
+fffff800003a6ae4  MOV  qword ptr [RSP + 0x58],R14 -> Stack[-0x18]
+fffff800003a6ae9  MOV  qword ptr [RSP + 0x60],R15 -> Stack[-0x10]
+fffff800003a6aee  MOV  RAX,CR0
+fffff800003a6af1  MOV  qword ptr [RSP],RAX -> Stack[-0x70]
+fffff800003a6af5  OR  RAX,0x20
+fffff800003a6af9  MOV  CR0,RAX
+fffff800003a6afc  MOV  RAX,CR4
+fffff800003a6aff  MOV  qword ptr [RSP + 0x8],RAX -> Stack[-0x68]
+fffff800003a6b04  OR  RAX,0x4000
+fffff800003a6b0a  MOV  CR4,RAX
+fffff800003a6b0d  XOR  EAX,EAX
+fffff800003a6b0f  MOV  AX,CS
+fffff800003a6b12  MOV  qword ptr [RSP + 0x10],RAX -> Stack[-0x60]
+fffff800003a6b17  MOV  AX,DS
+fffff800003a6b1a  MOV  qword ptr [RSP + 0x18],RAX -> Stack[-0x58]
+fffff800003a6b1f  MOV  RAX,DR7
+fffff800003a6b22  MOV  qword ptr [RSP + 0x20],RAX -> Stack[-0x50]
+fffff800003a6b27  MOV  RBX,RCX
+fffff800003a6b2a  MOV  RCX,RDX
+fffff800003a6b2d  MOV  R12,qword ptr [RSP + 0x98] -> Stack[0x28]
+fffff800003a6b35  MOVQ  XMM0,RSP
+fffff800003a6b3a  XOR  EAX,EAX
+fffff800003a6b3c  MOV  AX,SS
+fffff800003a6b3f  MOVQ  XMM1,RAX
+fffff800003a6b44  MOV  R10,-0x7ffffc594a5
+fffff800003a6b4e  MOV  R11,CR3
+fffff800003a6b52  MOV  RAX,0x2
+fffff800003a6b59  GETSEC 
+fffff800003a6b5b  MOV  RAX,CR4
+fffff800003a6b5e  OR  RAX,0x200
+fffff800003a6b64  MOV  CR4,RAX
+fffff800003a6b67  MOVQ  RAX,XMM1
+fffff800003a6b6c  MOV  AX,SS
+fffff800003a6b6f  MOVQ  RSP,XMM0
+fffff800003a6b74  MOV  RAX,qword ptr [RSP + 0x10]
+fffff800003a6b79  PUSH  RAX
+fffff800003a6b7a  MOV  RAX,-0x7ffffc59479 -> fffff800003a6b87
+fffff800003a6b84  PUSH  RAX -> fffff800003a6b87
+fffff800003a6b85  RETF 
+fffff800003a6b87  MOV  RAX,qword ptr [RSP + 0x18]
+fffff800003a6b8c  MOV  AX,DS
+fffff800003a6b8f  MOV  RAX,qword ptr [RSP + 0x8]
+fffff800003a6b94  MOV  CR4,RAX
+fffff800003a6b97  MOV  RAX,qword ptr [RSP]
+fffff800003a6b9b  MOV  CR0,RAX
+fffff800003a6b9e  MOV  RAX,qword ptr [RSP + 0x20]
+fffff800003a6ba3  MOV  DR7,RAX
+fffff800003a6ba6  MOV  RAX,R9
+fffff800003a6ba9  MOV  RBX,qword ptr [RSP + 0x28]
+fffff800003a6bae  MOV  RSI,qword ptr [RSP + 0x30]
+fffff800003a6bb3  MOV  RDI,qword ptr [RSP + 0x38]
+fffff800003a6bb8  MOV  RBP,qword ptr [RSP + 0x40]
+fffff800003a6bbd  MOV  R12,qword ptr [RSP + 0x48]
+fffff800003a6bc2  MOV  R13,qword ptr [RSP + 0x50]
+fffff800003a6bc7  MOV  R14,qword ptr [RSP + 0x58]
+fffff800003a6bcc  MOV  R15,qword ptr [RSP + 0x60]
+fffff800003a6bd1  ADD  RSP,0x68
+fffff800003a6bd5  POPFQ 
+fffff800003a6bd6  RET 
+fffff800003a6bd7  ??
+fffff800003a6bd8  ??
+fffff800003a6bd9  ??
+fffff800003a6bda  ??
+fffff800003a6bdb  ??
+fffff800003a6bdc  ??
+fffff800003a6bdd  ??
+fffff800003a6bde  ??
+fffff800003a6bdf  ??
+fffff800003a6be0  MOV  qword ptr [RSP + 0x10],RDX -> Stack[0x10]   [FUNC FUN_fffff800003a6be0]
+fffff800003a6be5  MOV  RAX,RCX
+fffff800003a6be8  MOV  RCX,qword ptr [RDX]
+fffff800003a6beb  MOV  R8,qword ptr [RDX + 0x10]
+fffff800003a6bef  MOV  R9,qword ptr [RDX + 0x18]
+fffff800003a6bf3  MOV  RDX,qword ptr [RDX + 0x8]
+fffff800003a6bf7  ENCLS 
+fffff800003a6bfb  MOV  qword ptr [RSP + 0x18],RAX -> Stack[0x18]
+fffff800003a6c00  MOV  RAX,qword ptr [RSP + 0x10] -> Stack[0x10]
+fffff800003a6c05  MOV  qword ptr [RAX],RCX
+fffff800003a6c08  MOV  qword ptr [RAX + 0x8],RDX
+fffff800003a6c0c  MOV  qword ptr [RAX + 0x10],R8
+fffff800003a6c10  MOV  qword ptr [RAX + 0x18],R9
+fffff800003a6c14  MOV  RAX,qword ptr [RSP + 0x18] -> Stack[0x18]
+fffff800003a6c19  RET 
+fffff800003a6c1a  ??
+fffff800003a6c1b  ??
+fffff800003a6c1c  ??
+fffff800003a6c1d  ??
+fffff800003a6c1e  ??
+fffff800003a6c1f  ??
+fffff800003a6c20  PUSH  R15   [FUNC FUN_fffff800003a6c20]
+fffff800003a6c22  PUSH  R14
+fffff800003a6c24  PUSH  R13
+fffff800003a6c26  PUSH  R12
+fffff800003a6c28  SUB  RSP,0x28
+fffff800003a6c2c  MOV  qword ptr [RSP],RCX -> Stack[-0x48]
+fffff800003a6c30  MOV  qword ptr [RSP + 0x8],RDX -> Stack[-0x40]
+fffff800003a6c35  MOV  R8,qword ptr [RDX + 0x10]
+fffff800003a6c39  MOV  R9,qword ptr [RDX + 0x18]
+fffff800003a6c3d  MOV  R10,qword ptr [RDX + 0x20]
+fffff800003a6c41  MOV  R11,qword ptr [RDX + 0x28]
+fffff800003a6c45  MOV  R12,qword ptr [RDX + 0x30]
+fffff800003a6c49  MOV  R13,qword ptr [RDX + 0x38]
+fffff800003a6c4d  MOV  R14,qword ptr [RDX + 0x40]
+fffff800003a6c51  MOV  R15,qword ptr [RDX + 0x48]
+fffff800003a6c55  MOV  RCX,qword ptr [RDX]
+fffff800003a6c58  MOV  RDX,qword ptr [RDX + 0x8]
+fffff800003a6c5c  MOV  RAX,qword ptr [RSP] -> Stack[-0x48]
+fffff800003a6c60  ENCLS 
+fffff800003a6c64  MOV  qword ptr [RSP + 0x18],RAX -> Stack[-0x30]
+fffff800003a6c69  SHR  RAX,0x20
+fffff800003a6c6d  CMP  EAX,0x80000003
+fffff800003a6c72  JZ  0xfffff800003a6c5c -> fffff800003a6c5c
+fffff800003a6c74  MOV  qword ptr [RSP + 0x10],RDX -> Stack[-0x38]
+fffff800003a6c79  MOV  RDX,qword ptr [RSP + 0x8] -> Stack[-0x40]
+fffff800003a6c7e  MOV  qword ptr [RDX + 0x10],R8
+fffff800003a6c82  MOV  qword ptr [RDX + 0x18],R9
+fffff800003a6c86  MOV  qword ptr [RDX + 0x20],R10
+fffff800003a6c8a  MOV  qword ptr [RDX + 0x28],R11
+fffff800003a6c8e  MOV  qword ptr [RDX + 0x30],R12
+fffff800003a6c92  MOV  qword ptr [RDX + 0x38],R13
+fffff800003a6c96  MOV  qword ptr [RDX + 0x40],R14
+fffff800003a6c9a  MOV  qword ptr [RDX + 0x48],R15
+fffff800003a6c9e  MOV  qword ptr [RDX],RCX
+fffff800003a6ca1  MOV  RCX,qword ptr [RSP + 0x10] -> Stack[-0x38]
+fffff800003a6ca6  MOV  qword ptr [RDX + 0x8],RCX
+fffff800003a6caa  MOV  RAX,qword ptr [RSP + 0x18] -> Stack[-0x30]
+fffff800003a6caf  ADD  RSP,0x28
+fffff800003a6cb3  POP  R12
+fffff800003a6cb5  POP  R13
+fffff800003a6cb7  POP  R14
+fffff800003a6cb9  POP  R15
+fffff800003a6cbb  RET 
+fffff800003a6cbc  ??
+fffff800003a6cbd  ??
+fffff800003a6cbe  ??
+fffff800003a6cbf  ??
+fffff800003a6cc0  ??
+fffff800003a6cc1  ??
+fffff800003a6cc2  ??
+fffff800003a6cc3  ??
+fffff800003a6cc4  ??
+fffff800003a6cc5  ??
+fffff800003a6cc6  ??
+fffff800003a6cc7  ??
+fffff800003a6cc8  ??
+fffff800003a6cc9  ??
+fffff800003a6cca  ??
+fffff800003a6ccb  ??
+fffff800003a6ccc  ??
+fffff800003a6ccd  ??
+fffff800003a6cce  ??
+fffff800003a6ccf  ??
+fffff800003a6cd0  NOP    [FUNC FUN_fffff800003a6cd0]
+fffff800003a6cd4  NOP 
+fffff800003a6cd8  NOP 
+fffff800003a6cd9  XOR  EAX,EAX   [FUNC FUN_fffff800003a6cd9]
+fffff800003a6cdb  MOV  EDX,0x40
+fffff800003a6ce0  MOV  qword ptr [RCX],RAX
+fffff800003a6ce3  MOV  qword ptr [RCX + 0x8],RAX
+fffff800003a6ce7  MOV  qword ptr [RCX + 0x10],RAX
+fffff800003a6ceb  ADD  RCX,0x40
+fffff800003a6cef  MOV  qword ptr [RCX + -0x28],RAX
+fffff800003a6cf3  MOV  qword ptr [RCX + -0x20],RAX
+fffff800003a6cf7  DEC  EDX
+fffff800003a6cf9  MOV  qword ptr [RCX + -0x18],RAX
+fffff800003a6cfd  MOV  qword ptr [RCX + -0x10],RAX
+fffff800003a6d01  MOV  qword ptr [RCX + -0x8],RAX
+fffff800003a6d05  JNZ  0xfffff800003a6ce0 -> fffff800003a6ce0
+fffff800003a6d07  RET 
+fffff800003a6d08  ??
+fffff800003a6d09  ??
+fffff800003a6d0a  ??
+fffff800003a6d0b  ??
+fffff800003a6d0c  ??
+fffff800003a6d0d  ??
+fffff800003a6d0e  ??
+fffff800003a6d0f  ??
+fffff800003a6d10  NOP    [FUNC FUN_fffff800003a6d10]
+fffff800003a6d14  NOP 
+fffff800003a6d18  NOP 
+fffff800003a6d1a  XOR  EAX,EAX   [FUNC FUN_fffff800003a6d1a]
+fffff800003a6d1c  SHR  RDX,0x7
+fffff800003a6d20  MOVNTI  [RCX],RAX
+fffff800003a6d24  MOVNTI  [RCX + 0x8],RAX
+fffff800003a6d29  MOVNTI  [RCX + 0x10],RAX
+fffff800003a6d2e  MOVNTI  [RCX + 0x18],RAX
+fffff800003a6d33  MOVNTI  [RCX + 0x20],RAX
+fffff800003a6d38  MOVNTI  [RCX + 0x28],RAX
+fffff800003a6d3d  MOVNTI  [RCX + 0x30],RAX
+fffff800003a6d42  MOVNTI  [RCX + 0x38],RAX
+fffff800003a6d47  ADD  RCX,0x80
+fffff800003a6d4e  MOVNTI  [RCX + -0x40],RAX
+fffff800003a6d53  MOVNTI  [RCX + -0x38],RAX
+fffff800003a6d58  MOVNTI  [RCX + -0x30],RAX
+fffff800003a6d5d  MOVNTI  [RCX + -0x28],RAX
+fffff800003a6d62  MOVNTI  [RCX + -0x20],RAX
+fffff800003a6d67  MOVNTI  [RCX + -0x18],RAX
+fffff800003a6d6c  MOVNTI  [RCX + -0x10],RAX
+fffff800003a6d71  MOVNTI  [RCX + -0x8],RAX
+fffff800003a6d76  DEC  RDX
+fffff800003a6d79  JNZ  0xfffff800003a6d20 -> fffff800003a6d20
+fffff800003a6d7b  OR.LOCK  byte ptr [RSP],0x0 -> Stack[0x0]
+fffff800003a6d80  RET 
+fffff800003a6d81  ??
+fffff800003a6d82  ??
+fffff800003a6d83  ??
+fffff800003a6d84  ??
+fffff800003a6d85  ??
+fffff800003a6d86  ??
+fffff800003a6d87  ??
+fffff800003a6d88  ??
+fffff800003a6d89  ??
+fffff800003a6d8a  ??
+fffff800003a6d8b  ??
+fffff800003a6d8c  ??
+fffff800003a6d8d  ??
+fffff800003a6d8e  ??
+fffff800003a6d8f  ??
+fffff800003a6d90  ??
+fffff800003a6d91  ??
+fffff800003a6d92  ??
+fffff800003a6d93  ??
+fffff800003a6d94  ??
+fffff800003a6d95  ??
+fffff800003a6d96  ??
+fffff800003a6d97  ??
+fffff800003a6d98  ??
+fffff800003a6d99  ??
+fffff800003a6d9a  ??
+fffff800003a6d9b  ??
+fffff800003a6d9c  ??
+fffff800003a6d9d  ??
+fffff800003a6d9e  ??
+fffff800003a6d9f  ??
+fffff800003a6da0  RET    [FUNC FUN_fffff800003a6da0]
+fffff800003a6da1  ??
+fffff800003a6da2  ??
+fffff800003a6da3  ??
+fffff800003a6da4  ??
+fffff800003a6da5  ??
+fffff800003a6da6  ??
+fffff800003a6da7  ??
+fffff800003a6da8  ??
+fffff800003a6da9  ??
+fffff800003a6daa  ??
+fffff800003a6dab  ??
+fffff800003a6dac  ??
+fffff800003a6dad  ??
+fffff800003a6dae  ??
+fffff800003a6daf  ??
+fffff800003a6db0  ??
+fffff800003a6db1  ??
+fffff800003a6db2  ??
+fffff800003a6db3  ??
+fffff800003a6db4  ??
+fffff800003a6db5  ??
+fffff800003a6db6  ??
+fffff800003a6db7  ??
+fffff800003a6db8  ??
+fffff800003a6db9  ??
+fffff800003a6dba  ??
+fffff800003a6dbb  ??
+fffff800003a6dbc  ??
+fffff800003a6dbd  ??
+fffff800003a6dbe  ??
+fffff800003a6dbf  ??
+fffff800003a6dc0  ??
+fffff800003a6dc1  ??
+fffff800003a6dc2  ??
+fffff800003a6dc3  ??
+fffff800003a6dc4  ??
+fffff800003a6dc5  ??
+fffff800003a6dc6  ??
+fffff800003a6dc7  ??
+fffff800003a6dc8  ??
+fffff800003a6dc9  ??
+fffff800003a6dca  ??
+fffff800003a6dcb  ??
+fffff800003a6dcc  ??
+fffff800003a6dcd  ??
+fffff800003a6dce  ??
+fffff800003a6dcf  ??
+fffff800003a6dd0  ??
+fffff800003a6dd1  ??
+fffff800003a6dd2  ??
+fffff800003a6dd3  ??
+fffff800003a6dd4  ??
+fffff800003a6dd5  ??
+fffff800003a6dd6  ??
+fffff800003a6dd7  ??
+fffff800003a6dd8  ??
+fffff800003a6dd9  ??
+fffff800003a6dda  ??
+fffff800003a6ddb  ??
+fffff800003a6ddc  ??
+fffff800003a6ddd  ??
+fffff800003a6dde  ??
+fffff800003a6ddf  ??
+fffff800003a6de0  ??
+fffff800003a6de1  ??
+fffff800003a6de2  ??
+fffff800003a6de3  ??
+fffff800003a6de4  ??
+fffff800003a6de5  ??
+fffff800003a6de6  ??
+fffff800003a6de7  ??
+fffff800003a6de8  ??
+fffff800003a6de9  ??
+fffff800003a6dea  ??
+fffff800003a6deb  ??
+fffff800003a6dec  ??
+fffff800003a6ded  ??
+fffff800003a6dee  ??
+fffff800003a6def  ??
+fffff800003a6df0  ??
+fffff800003a6df1  ??
+fffff800003a6df2  ??
+fffff800003a6df3  ??
+fffff800003a6df4  ??
+fffff800003a6df5  ??
+fffff800003a6df6  ??
+fffff800003a6df7  ??
+fffff800003a6df8  ??
+fffff800003a6df9  ??
+fffff800003a6dfa  ??
+fffff800003a6dfb  ??
+fffff800003a6dfc  ??
+fffff800003a6dfd  ??
+fffff800003a6dfe  ??
+fffff800003a6dff  ??
+fffff800003a6e00  ??
+fffff800003a6e01  ??
+fffff800003a6e02  ??
+fffff800003a6e03  ??
+fffff800003a6e04  ??
+fffff800003a6e05  ??
+fffff800003a6e06  ??
+fffff800003a6e07  ??
+fffff800003a6e08  ??
+fffff800003a6e09  ??
+fffff800003a6e0a  ??
+fffff800003a6e0b  ??
+fffff800003a6e0c  ??
+fffff800003a6e0d  ??
+fffff800003a6e0e  ??
+fffff800003a6e0f  ??
+fffff800003a6e10  ??
+fffff800003a6e11  ??
+fffff800003a6e12  ??
+fffff800003a6e13  ??
+fffff800003a6e14  ??
+fffff800003a6e15  ??
+fffff800003a6e16  ??
+fffff800003a6e17  ??
+fffff800003a6e18  ??
+fffff800003a6e19  ??
+fffff800003a6e1a  ??
+fffff800003a6e1b  ??
+fffff800003a6e1c  ??
+fffff800003a6e1d  ??
+fffff800003a6e1e  ??
+fffff800003a6e1f  ??
+fffff800003a6e20  ??
+fffff800003a6e21  ??
+fffff800003a6e22  ??
+fffff800003a6e23  ??
+fffff800003a6e24  ??
+fffff800003a6e25  ??
+fffff800003a6e26  ??
+fffff800003a6e27  ??
+fffff800003a6e28  ??
+fffff800003a6e29  ??
+fffff800003a6e2a  ??
+fffff800003a6e2b  ??
+fffff800003a6e2c  ??
+fffff800003a6e2d  ??
+fffff800003a6e2e  ??
+fffff800003a6e2f  ??
+fffff800003a6e30  ??
+fffff800003a6e31  ??
+fffff800003a6e32  ??
+fffff800003a6e33  ??
+fffff800003a6e34  ??
+fffff800003a6e35  ??
+fffff800003a6e36  ??
+fffff800003a6e37  ??
+fffff800003a6e38  ??
+fffff800003a6e39  ??
+fffff800003a6e3a  ??
+fffff800003a6e3b  ??
+fffff800003a6e3c  ??
+fffff800003a6e3d  ??
+fffff800003a6e3e  ??
+fffff800003a6e3f  ??
+fffff800003a6e40  ??
+fffff800003a6e41  ??
+fffff800003a6e42  ??
+fffff800003a6e43  ??
+fffff800003a6e44  ??
+fffff800003a6e45  ??
+fffff800003a6e46  ??
+fffff800003a6e47  ??
+fffff800003a6e48  ??
+fffff800003a6e49  ??
+fffff800003a6e4a  ??
+fffff800003a6e4b  ??
+fffff800003a6e4c  ??
+fffff800003a6e4d  ??
+fffff800003a6e4e  ??
+fffff800003a6e4f  ??
+fffff800003a6e50  ??
+fffff800003a6e51  ??
+fffff800003a6e52  ??
+fffff800003a6e53  ??
+fffff800003a6e54  ??
+fffff800003a6e55  ??
+fffff800003a6e56  ??
+fffff800003a6e57  ??
+fffff800003a6e58  ??
+fffff800003a6e59  ??
+fffff800003a6e5a  ??
+fffff800003a6e5b  ??
+fffff800003a6e5c  ??
+fffff800003a6e5d  ??
+fffff800003a6e5e  ??
+fffff800003a6e5f  ??
+fffff800003a6e60  ??
+fffff800003a6e61  ??
+fffff800003a6e62  ??
+fffff800003a6e63  ??
+fffff800003a6e64  ??
+fffff800003a6e65  ??
+fffff800003a6e66  ??
+fffff800003a6e67  ??
+fffff800003a6e68  ??
+fffff800003a6e69  ??
+fffff800003a6e6a  ??
+fffff800003a6e6b  ??
+fffff800003a6e6c  ??
+fffff800003a6e6d  ??
+fffff800003a6e6e  ??
+fffff800003a6e6f  ??
+fffff800003a6e70  ??
+fffff800003a6e71  ??
+fffff800003a6e72  ??
+fffff800003a6e73  ??
+fffff800003a6e74  ??
+fffff800003a6e75  ??
+fffff800003a6e76  ??
+fffff800003a6e77  ??
+fffff800003a6e78  ??
+fffff800003a6e79  ??
+fffff800003a6e7a  ??
+fffff800003a6e7b  ??
+fffff800003a6e7c  ??
+fffff800003a6e7d  ??
+fffff800003a6e7e  ??
+fffff800003a6e7f  ??
+fffff800003a6e80  ??
+fffff800003a6e81  ??
+fffff800003a6e82  ??
+fffff800003a6e83  ??
+fffff800003a6e84  ??
+fffff800003a6e85  ??
+fffff800003a6e86  ??
+fffff800003a6e87  ??
+fffff800003a6e88  ??
+fffff800003a6e89  ??
+fffff800003a6e8a  ??
+fffff800003a6e8b  ??
+fffff800003a6e8c  ??
+fffff800003a6e8d  ??
+fffff800003a6e8e  ??
+fffff800003a6e8f  ??
+fffff800003a6e90  ??
+fffff800003a6e91  ??
+fffff800003a6e92  ??
+fffff800003a6e93  ??
+fffff800003a6e94  ??
+fffff800003a6e95  ??
+fffff800003a6e96  ??
+fffff800003a6e97  ??
+fffff800003a6e98  ??
+fffff800003a6e99  ??
+fffff800003a6e9a  ??
+fffff800003a6e9b  ??
+fffff800003a6e9c  ??
+fffff800003a6e9d  ??
+fffff800003a6e9e  ??
+fffff800003a6e9f  ??
+fffff800003a6ea0  ??
+fffff800003a6ea1  ??
+fffff800003a6ea2  ??
+fffff800003a6ea3  ??
+fffff800003a6ea4  ??
+fffff800003a6ea5  ??
+fffff800003a6ea6  ??
+fffff800003a6ea7  ??
+fffff800003a6ea8  ??
+fffff800003a6ea9  ??
+fffff800003a6eaa  ??
+fffff800003a6eab  ??
+fffff800003a6eac  ??
+fffff800003a6ead  ??
+fffff800003a6eae  ??
+fffff800003a6eaf  ??
+fffff800003a6eb0  ??
+fffff800003a6eb1  ??
+fffff800003a6eb2  ??
+fffff800003a6eb3  ??
+fffff800003a6eb4  ??
+fffff800003a6eb5  ??
+fffff800003a6eb6  ??
+fffff800003a6eb7  ??
+fffff800003a6eb8  ??
+fffff800003a6eb9  ??
+fffff800003a6eba  ??
+fffff800003a6ebb  ??
+fffff800003a6ebc  ??
+fffff800003a6ebd  ??
+fffff800003a6ebe  ??
+fffff800003a6ebf  ??
+fffff800003a6ec0  ??
+fffff800003a6ec1  ??
+fffff800003a6ec2  ??
+fffff800003a6ec3  ??
+fffff800003a6ec4  ??
+fffff800003a6ec5  ??
+fffff800003a6ec6  ??
+fffff800003a6ec7  ??
+fffff800003a6ec8  ??
+fffff800003a6ec9  ??
+fffff800003a6eca  ??
+fffff800003a6ecb  ??
+fffff800003a6ecc  ??
+fffff800003a6ecd  ??
+fffff800003a6ece  ??
+fffff800003a6ecf  ??
+fffff800003a6ed0  ??
+fffff800003a6ed1  ??
+fffff800003a6ed2  ??
+fffff800003a6ed3  ??
+fffff800003a6ed4  ??
+fffff800003a6ed5  ??
+fffff800003a6ed6  ??
+fffff800003a6ed7  ??
+fffff800003a6ed8  ??
+fffff800003a6ed9  ??
+fffff800003a6eda  ??
+fffff800003a6edb  ??
+fffff800003a6edc  ??
+fffff800003a6edd  ??
+fffff800003a6ede  ??
+fffff800003a6edf  ??
+fffff800003a6ee0  ??
+fffff800003a6ee1  ??
+fffff800003a6ee2  ??
+fffff800003a6ee3  ??
+fffff800003a6ee4  ??
+fffff800003a6ee5  ??
+fffff800003a6ee6  ??
+fffff800003a6ee7  ??
+fffff800003a6ee8  ??
+fffff800003a6ee9  ??
+fffff800003a6eea  ??
+fffff800003a6eeb  ??
+fffff800003a6eec  ??
+fffff800003a6eed  ??
+fffff800003a6eee  ??
+fffff800003a6eef  ??
+fffff800003a6ef0  ??
+fffff800003a6ef1  ??
+fffff800003a6ef2  ??
+fffff800003a6ef3  ??
+fffff800003a6ef4  ??
+fffff800003a6ef5  ??
+fffff800003a6ef6  ??
+fffff800003a6ef7  ??
+fffff800003a6ef8  ??
+fffff800003a6ef9  ??
+fffff800003a6efa  ??
+fffff800003a6efb  ??
+fffff800003a6efc  ??
+fffff800003a6efd  ??
+fffff800003a6efe  ??
+fffff800003a6eff  ??

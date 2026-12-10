@@ -1,0 +1,41 @@
+
+##### xrefs to VirtualMachine::SynthFcPnpEvent @ 1400ae4e8 #####
+  DATA 14036b2fc <- data:null @ 14036b2fc
+  UNCONDITIONAL_CALL 14007ea2b <- code:SynthFcPnpEvent @ 14007e9d0
+
+##### xrefs to ComVirtualMachine::SynthFcPnpEvent @ 14007e9d0 #####
+  DATA 140368134 <- data:null @ 140368134
+  DATA 140277dac <- data:GuardCFFunctionTable @ 140277184
+  DATA 14025ee80 <- data:vftable{for_IVmVirtualMachine} @ 14025ec70
+
+##### xrefs to GuestCrashManager::WriteMsrCallback @ 1400b3d90 #####
+  DATA 14036b788 <- data:null @ 14036b788
+  DATA 140278514 <- data:GuardCFFunctionTable @ 140277184
+  DATA 1400b2973 <- code:Initialize @ 1400b28a8
+  DATA 1400b29ce <- code:Initialize @ 1400b28a8
+
+##### xrefs to VmbComMsrHandlerAdapter::WriteCallback @ 14022bff0 #####
+  DATA 14037e760 <- data:null @ 14037e760
+  DATA 14027b124 <- data:GuardCFFunctionTable @ 140277184
+  DATA 14022bf11 <- code:RegisterMsrHandler @ 14022be60
+
+##### xrefs to VidNotificationDispatcher::RegisterMemoryBlockNotificationHandler @ 140017580 #####
+  DATA 140361b1c <- data:null @ 140361b1c
+  UNCONDITIONAL_CALL 140048b34 <- code:RegisterMemoryBlockNotificationHandler @ 140048b30
+
+##### xrefs to RegisterForEmulationOnMemoryWrite(c) @ 14022aba0 #####
+  DATA 14037e5b0 <- data:null @ 14037e5b0
+  DATA 14027b070 <- data:GuardCFFunctionTable @ 140277184
+  DATA 14026b598 <- data:vftable @ 14026b508
+
+##### xrefs to VidNotificationDispatcher::RegisterCpuidNotificationHandler @ 14020e6a0 #####
+  DATA 14037ce1c <- data:null @ 14037ce1c
+  UNCONDITIONAL_CALL 14020c0b4 <- code:RegisterCpuidNotificationHandler @ 14020c0b0
+
+##### xrefs to VidNotificationDispatcher::RegisterTripleFaultHandler @ 14020f5a4 #####
+  DATA 14037ce70 <- data:null @ 14037ce70
+  UNCONDITIONAL_CALL 14020c194 <- code:RegisterTripleFaultHandler @ 14020c190
+
+##### xrefs to VidNotificationDispatcher::RegisterHypervisorRestartHandler @ 14020ea4c #####
+  DATA 14037ce34 <- data:null @ 14037ce34
+  UNCONDITIONAL_CALL 14020c134 <- code:RegisterHypervisorRestartHandler @ 14020c130

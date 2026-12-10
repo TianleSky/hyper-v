@@ -1,0 +1,2741 @@
+=== FUNCTION FAMILIES: VmsIoctl / LibIoctl / VmsCdpNic / VmsVmPDPvt ===
+  LibIoctlAddArrayRecordElement@14004b1f0
+  LibIoctlAddArrayRecordEx@14004b2b8
+  LibIoctlAddRecordEx@14004ae40
+  LibIoctlDeinitializeOperation@14004a694
+  LibIoctlFinalizeAndDeinitializeOperationEx@14004a58c
+  LibIoctlGetArrayRecordElementEx@14004be6c
+  LibIoctlGetArrayRecordInfoEx@14004ad94
+  LibIoctlGetRecordEx@14004afe0
+  LibIoctlHelperAddArrayRecord@14004b370
+  LibIoctlHelperAddArrayRecordElement@14004b848
+  LibIoctlHelperCalculateSizeInLegacyBuffer@14004c1b0
+  LibIoctlHelperCopyRecordToLegacyBuffer@14004a918
+  LibIoctlHelperCopyRecordToVersionedBuffer@14004a7d4
+  LibIoctlHelperDeinitializeOperation@14004a730
+  LibIoctlHelperPrivConvertError@14004b9e4
+  LibIoctlHelperPrivGetRecordInfoFromLegacyBuffer@14004d258
+  LibIoctlHelperPrivGetRecordSize@14004bdf8
+  LibIoctlHelperPrivGetVersionedArrayRecordInfo@14004bc64
+  LibIoctlHelperPrivValidateLegacyBufferInfo@1401c0ff4
+  LibIoctlHelperStubLog@1400574c0
+  LibIoctlInitializeOperation@14004b48c
+  LibIoctlIsOutputRequested@140075640
+  LibIoctlPrivFinalizeOutputBuffer@14004a5d0
+  LibIoctlPrivReserveArrayElement@14004ba38
+  LibIoctlReserveSpaceForRecordEx@140081c50
+  LibIoctlSetOutputFixedSizeIfLegacy@1401c0ee0
+  LibIoctlValidateLegacyInfo@1401c1080
+  VmsCdpNicAddNicNameToArray@14005ced0
+  VmsCdpNicAllocateVF@14009bfa4
+  VmsCdpNicBeginSaveVmNic@14009c5a0
+  VmsCdpNicCollectInternalStats@14009c894
+  VmsCdpNicConnect@14009ccd8
+  VmsCdpNicContinueSaveVmNic@14009d4bc
+  VmsCdpNicDisableOptimizations@14009d940
+  VmsCdpNicDisconnect@14009ddc8
+  VmsCdpNicEnableOptimizations@14009e238
+  VmsCdpNicEndSaveVmNic@14009e6b8
+  VmsCdpNicFreeVF@14009e9bc
+  VmsCdpNicGetAddresses@14009ee34
+  VmsCdpNicGetDropReasonsStats@14009f314
+  VmsCdpNicGetDropReasonsStatsTrace@14009f880
+  VmsCdpNicGetInfo@140046da4
+  VmsCdpNicGetInternalStats@14009fac0
+  VmsCdpNicGetOperationalStatus@1400a01f0
+  VmsCdpNicGetStats@140046490
+  VmsCdpNicGetVlanInfo@1400a06ac
+  VmsCdpNicGetVmqInfo@1400a09f8
+  VmsCdpNicHwOptimizationChangeNotify@1400a1080
+  VmsCdpNicLinkChangeNotify@1400a15b8
+  VmsCdpNicListenIcmpEcho@1400a1a4c
+  VmsCdpNicMorphToDIoNic@1400a2218
+  VmsCdpNicMorphToVmNic@1400a26d4
+  VmsCdpNicPauseVmNic@1400a2f78
+  VmsCdpNicRelearnMac@1400a33c0
+  VmsCdpNicRelearnMacOnSwitch@1400a3a38
+  VmsCdpNicResizeArray@1400a3bc0
+  VmsCdpNicRestoreVmNic@1400a3ca0
+  VmsCdpNicResumeVmNic@1400a40c4
+  VmsCdpNicSendIcmpEchoRequest@1400a437c
+  VmsCdpNicSendStatus@1400a4be8
+  VmsCdpNicSetAddressesDirectIONic@1400a5174
+  VmsCdpNicSetInfo@1400a55d8
+  VmsCdpNicSetMacAddressDirectIONic@1400a5a44
+  VmsCdpNicSetPacketFilter@1400a5fb4
+  VmsCdpNicSetPhuZeroBegin@1400a645c
+  VmsCdpNicSetPhuZeroComplete@1400a6760
+  VmsCdpNicSuspendVmNic@1400a6a64
+  VmsCdpNicUplinkChangeNotify@1400a6d14
+  VmsIoctlGetLegacyInfo@14004e8d0
+  VmsIoctlInitialize@1401c16b8
+  VmsVmPDPvtAllocateChannel@1401a5db8
+  VmsVmPDPvtChannelDeleteAllChannels@1401a60cc
+  VmsVmPDPvtCommitAndUnbindPDBuffer@1401a62b0
+  VmsVmPDPvtKmclChannelClosed@1401a6610
+  VmsVmPDPvtKmclChannelOpened@1401a66a0
+  VmsVmPDPvtPrepareBucket@1401a6788
+  VmsVmPDPvtSendSwitchDatapathMessage@1401a6978
+  VmsVmPDPvtShutdownWorkItem@1401a6c30
+  VmsVmPDPvtTeardown@1401a6da0
+
+=== DECOMPILATIONS ===
+
+=== DECOMP: VmsIoctlInitialize @ 1401c16b8 ===
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void VmsIoctlInitialize(undefined8 param_1,longlong param_2)
+
+{
+  code *pcVar1;
+  char cVar2;
+  uint uVar3;
+  
+  if (param_2 != 0) {
+    for (uVar3 = 0; uVar3 < 0x54; uVar3 = uVar3 + 1) {
+      cVar2 = LibIoctlValidateLegacyInfo(&g_VmsIoctlLegacyInfo + (ulonglong)uVar3 * 0x19);
+      if (cVar2 == '\0') {
+        pcVar1 = (code *)swi(3);
+        (*pcVar1)();
+        return;
+      }
+    }
+    _g_VmsIoctlDispatchTable = 1;
+    _DAT_140201ad8 = VmsCdpAllocateMemory;
+    _DAT_140201af0 = VmsIoctlGetLegacyInfo;
+    PTR_DAT_1401fda60 = &g_VmsIoctlDispatchTable;
+    _DAT_140201ae8 = LibIoctlHelperStubLog;
+    VmsLibIoctlMajorVersion = 1;
+    VmsLibIoctlMinorVersion = 0;
+    g_LibIoctlLibraryContext = 1;
+    _DAT_140201ae0 = param_2;
+  }
+  return;
+}
+
+
+
+=== DECOMP: VmsCdpCreate @ 140056110 ===
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+int VmsCdpCreate(undefined8 param_1,longlong param_2)
+
+{
+  char cVar1;
+  longlong lVar2;
+  int iVar3;
+  int iVar4;
+  short *psVar5;
+  int iVar6;
+  longlong lVar7;
+  bool bVar8;
+  undefined1 auStack_328 [32];
+  undefined8 *local_308;
+  int local_300;
+  int local_2f8;
+  undefined2 local_2e8;
+  undefined1 local_2e6;
+  longlong local_2e0;
+  undefined8 local_2d8;
+  undefined8 local_2d0;
+  undefined1 *local_2c8;
+  undefined8 local_2c0;
+  undefined1 *local_2b8;
+  undefined8 local_2a8;
+  undefined8 uStack_2a0;
+  undefined8 local_298;
+  longlong lStack_290;
+  undefined8 local_288;
+  undefined8 uStack_280;
+  undefined8 local_278;
+  undefined8 uStack_270;
+  undefined4 local_268;
+  undefined4 uStack_264;
+  undefined4 uStack_260;
+  undefined4 uStack_25c;
+  undefined4 local_258;
+  undefined4 uStack_254;
+  undefined4 uStack_250;
+  undefined4 uStack_24c;
+  undefined4 local_248;
+  undefined4 uStack_244;
+  undefined4 uStack_240;
+  undefined4 uStack_23c;
+  undefined1 local_238 [256];
+  undefined1 local_138 [256];
+  ulonglong local_38;
+  
+  local_38 = __security_cookie ^ (ulonglong)auStack_328;
+  iVar3 = 0;
+  local_2d8 = 0;
+  local_2a8 = 0;
+  uStack_2a0 = 0;
+  memset(local_238,0,0xfe);
+  local_2b8 = local_238;
+  local_2c0 = 0xfe0000;
+  memset(local_138,0,0xfe);
+  lVar2 = *(longlong *)(param_2 + 0xb8);
+  local_2c8 = local_138;
+  local_2d0 = 0xfe0000;
+  *(undefined8 *)(param_2 + 0x38) = 0;
+  iVar4 = 0;
+  VmsCdpEnsureFileContextExists(lVar2,1);
+  psVar5 = (short *)(*(longlong *)(lVar2 + 0x30) + 0x58);
+  iVar6 = iVar3;
+  if (*psVar5 == 0) goto LAB_1400563e3;
+  cVar1 = *(char *)(lVar2 + 0x13);
+  local_298 = 0;
+  lStack_290 = 0;
+  iVar3 = VmsCdpParseFileName(psVar5,&local_298,&local_2a8);
+  if (iVar3 == 0) {
+    iVar6 = iVar4;
+    if (cVar1 == '\x01') {
+      iVar3 = VmsConvertStringToType(lStack_290);
+      if (iVar3 != 1) {
+LAB_14005631f:
+        iVar3 = -0x3ffffff3;
+        iVar6 = 0x15;
+        local_300 = 0xc000000d;
+        local_308 = (undefined8 *)&WPP_a7e1802a8f743517c3eb2b4042055a6c_Traceguids;
+        WPP_RECORDER_SF_L(VmsIfrLog,2,0x14,0x18);
+        goto LAB_1400563f2;
+      }
+      local_2e0 = 0;
+      local_278 = 0;
+      uStack_270 = 0;
+      local_268 = (undefined4)local_2a8;
+      uStack_264 = local_2a8._4_4_;
+      uStack_260 = (undefined4)uStack_2a0;
+      uStack_25c = uStack_2a0._4_4_;
+      local_288 = 0;
+      uStack_280 = 0;
+      iVar3 = VmsCdpParseObjectName(&local_268,&local_288,&local_278);
+      if (iVar3 == 0) {
+        local_258 = (undefined4)local_288;
+        uStack_254 = local_288._4_4_;
+        uStack_250 = (undefined4)uStack_280;
+        uStack_24c = uStack_280._4_4_;
+        local_248 = (undefined4)local_278;
+        uStack_244 = local_278._4_4_;
+        uStack_240 = (undefined4)uStack_270;
+        uStack_23c = uStack_270._4_4_;
+        iVar3 = VmsCdpFindPortBySwitchName(&local_248,&local_258,&local_2e0);
+        lVar7 = local_2e0;
+        if (iVar3 == 0) {
+          iVar3 = VmsOmPortCheckUserPermission(local_2e0);
+          if (iVar3 == 0) {
+            local_2e8 = 0;
+            local_2e6 = 0;
+            VmsOmObjectLockShared(lVar7,&local_2e8,0);
+            bVar8 = *(int *)(lVar7 + 0x44) != 2;
+            if (bVar8) {
+              LOCK();
+              *(int *)(lVar7 + 0x4c8) = *(int *)(lVar7 + 0x4c8) + 1;
+              UNLOCK();
+              lVar7 = local_2e0;
+            }
+            NdisReleaseRWLock(*(undefined8 *)(lVar7 + 0x38),&local_2e8);
+            if (bVar8) {
+              *(longlong *)(*(longlong *)(lVar2 + 0x30) + 0x18) = lVar7;
+              goto LAB_1400563e3;
+            }
+            iVar3 = -0x3fffffaa;
+            iVar6 = 0x16;
+          }
+          else {
+            iVar6 = 0x14;
+          }
+          VmsOmpObjectDereference(lVar7,6);
+        }
+        else {
+          iVar6 = 0xf;
+        }
+      }
+      else {
+        iVar6 = 10;
+      }
+      goto LAB_1400563c4;
+    }
+    if (cVar1 != '\x02') goto LAB_14005631f;
+    if ((lStack_290 == 0) || (iVar4 = VmsConvertStringToType(), iVar4 == 3)) {
+      iVar3 = VmsUtilUpcaseUnicodeString(&local_2c0,&local_2a8);
+      if (iVar3 == 0) {
+        RtlCopyUnicodeString(&local_2d0,&local_2a8);
+        local_308 = &local_2d8;
+        iVar3 = VmsOmNicCreate(&local_2c0,&local_2d0,0,2);
+        if (iVar3 == 0) {
+          lVar2 = *(longlong *)(lVar2 + 0x30);
+          *(undefined8 *)(lVar2 + 0x18) = local_2d8;
+          VmsOmpObjectDereference(local_2d8,CONCAT71((int7)((ulonglong)lVar2 >> 8),7));
+          goto LAB_1400563e3;
+        }
+        iVar6 = 0x1e;
+      }
+      else {
+        iVar6 = 0x19;
+      }
+      goto LAB_1400563c4;
+    }
+  }
+  else {
+    iVar6 = 5;
+LAB_1400563c4:
+    if (iVar3 < 0) goto LAB_1400563f2;
+  }
+LAB_1400563e3:
+  VmsCdpIrpAuditAdd(param_2);
+LAB_1400563f2:
+  *(int *)(param_2 + 0x30) = iVar3;
+  IofCompleteRequest(param_2,0);
+  if (iVar3 < 0) {
+    local_308 = (undefined8 *)&WPP_a7e1802a8f743517c3eb2b4042055a6c_Traceguids;
+    local_300 = iVar6;
+    local_2f8 = iVar3;
+    WPP_RECORDER_SF_ld(VmsIfrLog,2,0x14);
+  }
+  return iVar3;
+}
+
+
+
+=== DECOMP: VmsCdpDeviceControl @ 140039040 ===
+
+int VmsCdpDeviceControl(undefined8 param_1,longlong param_2)
+
+{
+  uint uVar1;
+  char cVar2;
+  uint uVar3;
+  int iVar4;
+  longlong lVar5;
+  undefined8 uVar6;
+  longlong lVar7;
+  uint uVar8;
+  undefined8 local_res10;
+  undefined8 local_res18 [2];
+  undefined8 in_stack_ffffffffffffffa0;
+  uint uVar11;
+  longlong lVar9;
+  ulonglong uVar10;
+  uint in_stack_ffffffffffffffa8;
+  
+  uVar11 = (uint)((ulonglong)in_stack_ffffffffffffffa0 >> 0x20);
+  local_res18[0] = 0;
+  local_res10 = 0;
+  lVar5 = KeQueryInterruptTimePrecise(local_res18);
+  lVar7 = *(longlong *)(param_2 + 0xb8);
+  uVar1 = *(uint *)(lVar7 + 0x18);
+  uVar8 = uVar1 | 0x2000;
+  if (VmsIsUnloadForServicing == '\0') {
+    uVar3 = VmsTraceCategorizeEntryPoint(2,uVar8,1);
+    LOCK();
+    UNLOCK();
+    local_res10._0_4_ =
+         (uVar3 & 3) << 9 | (uint)local_res10 & 0x1001 | 0x1000 | (DAT_140200f24 + 1) * 0x10000 | 2;
+    DAT_140200f24 = DAT_140200f24 + 1;
+    local_res10._4_4_ = uVar8;
+    uVar3 = VmsTraceIsCategoryEnabled(uVar3 & 3);
+    lVar9 = (ulonglong)uVar11 << 0x20;
+    local_res10 = CONCAT44(local_res10._4_4_,(uint)local_res10 & 0xfffffffe | uVar3 & 1);
+    VmsWppTraceApi(&local_res10,"VmsCdpDeviceControl",
+                   "onecore\\vm\\dv\\net\\nvsp\\driver\\ctl\\vmsctl.c",0x18d,5,lVar9,
+                   in_stack_ffffffffffffffa8 & 0xffffff00,1,0);
+    uVar11 = (uint)((ulonglong)lVar9 >> 0x20);
+    *(undefined8 *)(param_2 + 0x38) = 0;
+    if (DAT_1401fd8a0 != 0) {
+      VmsTraceLogIoctlOperationBegin(uVar8);
+    }
+    if ((4 < (byte)WPP_GLOBAL_Control[0x29]) || (*(short *)(WPP_GLOBAL_Control + 0x48) != 0)) {
+      uVar6 = param_1;
+      WPP_RECORDER_SF_id(*(undefined8 *)(WPP_GLOBAL_Control + 0x40),0,4,0xc,
+                         &WPP_a7e1802a8f743517c3eb2b4042055a6c_Traceguids,param_1,
+                         (uVar1 & 0xfffc | 0x2000) >> 2);
+      uVar11 = (uint)((ulonglong)uVar6 >> 0x20);
+    }
+    iVar4 = VmsCdpIsIoControlCodeValid(uVar8,*(short *)(*(longlong *)(lVar7 + 0x30) + 0x58) != 0);
+    if (iVar4 == 0) {
+      uVar6 = VmsCdpEnsureFileContextExists(lVar7,0);
+      cVar2 = VmsCdpCheckVswitchGeneration(lVar7,uVar6);
+      if (cVar2 == '\0') {
+        iVar4 = -0x3fe6ffa0;
+        goto LAB_14003a105;
+      }
+      ExecMonitorOperationStarted(param_2,1,uVar8,lVar5);
+      if (uVar8 < 0x22342d) {
+        if (uVar8 == 0x22342c) {
+LAB_14003960b:
+          iVar4 = VmsCdpPortPropertyDelete(local_res10,param_1,param_2);
+        }
+        else if (uVar8 < 0x222419) {
+          if (uVar8 == 0x222418) {
+LAB_140039e39:
+            iVar4 = VmsCdpNicLinkChangeNotify(local_res10);
+          }
+          else if (uVar8 < 0x222075) {
+            if (uVar8 == 0x222074) {
+              iVar4 = VmsCdpMigrationComplete(local_res10);
+            }
+            else if (uVar8 < 0x222039) {
+              if (uVar8 == 0x222038) {
+LAB_140039ba7:
+                iVar4 = VmsCdpPortEnumLearnedMacCount(local_res10);
+              }
+              else if (uVar8 < 0x22201d) {
+                if (uVar8 == 0x22201c) {
+LAB_1400398c5:
+                  iVar4 = VmsCdpEnumPortsCount(local_res10);
+                }
+                else if (uVar8 == 0x222004) {
+LAB_140039770:
+                  iVar4 = VmsCdpSwitchCreate(local_res10);
+                }
+                else {
+                  if (uVar8 == 0x222008) goto LAB_140039781;
+                  if (uVar8 != 0x22200c) {
+                    if (uVar8 == 0x222010) goto LAB_14003975f;
+                    if (uVar8 == 0x222014) goto LAB_14003994f;
+                    if (uVar8 == 0x222018) goto LAB_140039283;
+                    goto LAB_14003a0c0;
+                  }
+LAB_14003974e:
+                  iVar4 = VmsCdpPortDelete(local_res10);
+                }
+              }
+              else {
+                if (uVar8 == 0x222020) goto LAB_140039e7f;
+                if (uVar8 == 0x222028) goto LAB_140039960;
+                if (uVar8 != 0x22202c) {
+                  if (uVar8 == 0x222030) goto LAB_140039d4f;
+                  if (uVar8 == 0x222034) goto LAB_1400392c5;
+                  goto LAB_14003a0c0;
+                }
+LAB_14003993e:
+                iVar4 = VmsCdpEnumNics(local_res10);
+              }
+            }
+            else if (uVar8 < 0x222055) {
+              if (uVar8 == 0x222054) {
+LAB_140039b17:
+                iVar4 = VmsCdpPortSetVlan(local_res10);
+              }
+              else if (uVar8 == 0x22203c) {
+LAB_140039b96:
+                iVar4 = VmsCdpPortEnumLearnedMac(local_res10);
+              }
+              else {
+                if (uVar8 == 0x222040) goto LAB_140039a01;
+                if (uVar8 != 0x222044) {
+                  if (uVar8 == 0x222048) goto LAB_1400399dc;
+                  if (uVar8 == 0x22204c) goto LAB_1400398ea;
+                  if (uVar8 == 0x222050) goto LAB_14003931f;
+                  goto LAB_14003a0c0;
+                }
+LAB_14003992d:
+                iVar4 = VmsCdpPortGetStats(local_res10);
+              }
+            }
+            else if (uVar8 == 0x222058) {
+LAB_140039b06:
+              iVar4 = VmsCdpPortGetVlan(local_res10);
+            }
+            else {
+              if (uVar8 != 0x22205c) {
+                if (uVar8 == 0x222060) goto LAB_1400398fb;
+                if (uVar8 == 0x22206c) goto LAB_140039c1c;
+                if (uVar8 == 0x222070) goto LAB_140039c8a;
+                goto LAB_14003a0c0;
+              }
+LAB_1400399f0:
+              iVar4 = VmsCdpSwitchSetInfo(local_res10);
+            }
+          }
+          else if (uVar8 < 0x222149) {
+            if (uVar8 == 0x222148) {
+LAB_140039820:
+              iVar4 = VmsCdpNicDisconnect(local_res10);
+            }
+            else if (uVar8 < 0x222091) {
+              if (uVar8 != 0x222090) {
+                if (uVar8 == 0x222078) goto LAB_140039deb;
+                if (uVar8 == 0x22207c) goto LAB_140039a89;
+                if (uVar8 == 0x222080) goto LAB_140039a7c;
+                if (uVar8 == 0x222084) goto LAB_140039a6f;
+                if (uVar8 == 0x222088) goto LAB_140039b46;
+                if (uVar8 == 0x22208c) goto LAB_1400393d3;
+LAB_14003a0c0:
+                iVar4 = -0x3ffffff0;
+                goto LAB_14003a105;
+              }
+LAB_140039b78:
+              iVar4 = VmsCdpPortSetEncapInfo();
+            }
+            else {
+              if (uVar8 == 0x222094) goto LAB_140039bb8;
+              if (uVar8 == 0x222098) {
+LAB_140039c0f:
+                iVar4 = VmsCdpNicGetVlanInfo();
+              }
+              else {
+                if (uVar8 == 0x22209c) goto LAB_140039d4f;
+                if (uVar8 != 0x2220a0) {
+                  if (uVar8 == 0x222144) goto LAB_140039413;
+                  goto LAB_14003a0c0;
+                }
+LAB_1400392c5:
+                iVar4 = VmsCdpDeleteMiniportNic(local_res10);
+              }
+            }
+          }
+          else if (uVar8 < 0x222165) {
+            if (uVar8 == 0x222164) {
+LAB_140039e4d:
+              iVar4 = VmsCdpNicListenIcmpEcho(local_res10,param_1,param_2);
+            }
+            else {
+              if (uVar8 != 0x22214c) {
+                if (uVar8 == 0x222150) goto LAB_140039cdf;
+                if (uVar8 == 0x222154) goto LAB_140039d93;
+                if (uVar8 == 0x222158) goto LAB_140039cac;
+                if (uVar8 == 0x22215c) goto LAB_140039c9b;
+                if (uVar8 == 0x222160) goto LAB_140039470;
+                goto LAB_14003a0c0;
+              }
+LAB_140039a15:
+              iVar4 = VmsCdpNicGetStats(local_res10,param_1,param_2);
+            }
+          }
+          else if (uVar8 == 0x222180) {
+LAB_140039e6e:
+            iVar4 = VmsCdpNicGetDropReasonsStats(local_res10);
+          }
+          else if (uVar8 == 0x222404) {
+LAB_140039971:
+            iVar4 = VmsCdpNicMorphToVmNic(local_res10);
+          }
+          else {
+            if (uVar8 == 0x222408) goto LAB_140039cce;
+            if (uVar8 == 0x222410) {
+LAB_140039d60:
+              iVar4 = VmsCdpNicSetPacketFilter(local_res10);
+            }
+            else {
+              if (uVar8 != 0x222414) goto LAB_14003a0c0;
+LAB_1400394b3:
+              iVar4 = VmsCdpNicSendStatus(local_res10);
+            }
+          }
+        }
+        else if (uVar8 < 0x22302d) {
+          if (uVar8 == 0x22302c) {
+LAB_1400399cf:
+            iVar4 = VmsCdpSwitchPropertyDelete();
+          }
+          else if (uVar8 < 0x222831) {
+            if (uVar8 == 0x222830) {
+              iVar4 = VmsCdpNicSuspendVmNic(local_res10);
+            }
+            else if (uVar8 < 0x22280d) {
+              if (uVar8 == 0x22280c) {
+LAB_140039bfe:
+                iVar4 = VmsCdpNicRestoreVmNic(local_res10);
+              }
+              else if (uVar8 == 0x22241c) {
+LAB_140039dcd:
+                iVar4 = VmsCdpNicCollectInternalStats(local_res10);
+              }
+              else {
+                if (uVar8 == 0x222420) goto LAB_140039cbd;
+                if (uVar8 == 0x222424) {
+LAB_1400398b4:
+                  iVar4 = VmsCdpNicSetInfo(local_res10);
+                }
+                else if (uVar8 == 0x222800) {
+                  iVar4 = VmsCdpNicBeginSaveVmNic(local_res10);
+                }
+                else if (uVar8 == 0x222806) {
+                  iVar4 = VmsCdpNicContinueSaveVmNic(local_res10);
+                }
+                else {
+                  if (uVar8 != 0x222808) goto LAB_14003a0c0;
+                  iVar4 = VmsCdpNicEndSaveVmNic(local_res10);
+                }
+              }
+            }
+            else {
+              if (uVar8 == 0x222818) goto LAB_140039c58;
+              if (uVar8 == 0x22281c) {
+                iVar4 = VmsCdpNicResumeVmNic(local_res10);
+              }
+              else {
+                if (uVar8 != 0x222820) {
+                  if (uVar8 == 0x222824) goto LAB_140039b85;
+                  if (uVar8 == 0x22282c) goto LAB_14003958d;
+                  goto LAB_14003a0c0;
+                }
+LAB_140039a5e:
+                iVar4 = VmsCdpNicAllocateVF(local_res10);
+              }
+            }
+          }
+          else if (uVar8 == 0x223014) {
+LAB_1400398a3:
+            iVar4 = VmsCdpPortPropertyEnum(local_res10);
+          }
+          else if (uVar8 < 0x223015) {
+            if (uVar8 == 0x222c00) {
+LAB_140039d82:
+              iVar4 = VmsCdpNicSetAddressesDirectIONic(local_res10);
+            }
+            else {
+              if (uVar8 != 0x222c04) {
+                if (uVar8 == 0x223004) goto LAB_14003980c;
+                if (uVar8 == 0x223008) goto LAB_1400397e7;
+                if (uVar8 == 0x22300c) goto LAB_1400397d3;
+                if (uVar8 == 0x223010) goto LAB_14003960b;
+                goto LAB_14003a0c0;
+              }
+LAB_140039d71:
+              iVar4 = VmsCdpNicSetMacAddressDirectIONic(local_res10);
+            }
+          }
+          else if (uVar8 == 0x223018) {
+LAB_140039792:
+            iVar4 = VmsCdpSwitchFeatureStatusGet(local_res10,param_1,param_2);
+          }
+          else if (uVar8 == 0x22301c) {
+LAB_140039e61:
+            iVar4 = VmsCdpSwitchPropertySet();
+          }
+          else {
+            if (uVar8 == 0x223020) goto LAB_140039a29;
+            if (uVar8 == 0x223024) {
+LAB_1400398d6:
+              iVar4 = VmsCdpPortFeatureStatusGet(local_res10,param_1,param_2);
+            }
+            else {
+              if (uVar8 != 0x223028) goto LAB_14003a0c0;
+LAB_140039650:
+              iVar4 = VmsCdpSwitchPropertyAdd(param_1,param_2);
+            }
+          }
+        }
+        else if (uVar8 < 0x22306d) {
+          if (uVar8 == 0x22306c) {
+LAB_140039c2d:
+            iVar4 = VmsCdpGetInitState(local_res10);
+          }
+          else if (uVar8 < 0x223049) {
+            if (uVar8 == 0x223048) {
+LAB_140039dde:
+              iVar4 = VmsCdpSetNicConnectionInfo();
+            }
+            else {
+              if (uVar8 == 0x223030) goto LAB_140039982;
+              if (uVar8 != 0x223034) {
+                if (uVar8 == 0x223038) goto LAB_140039c4b;
+                if (uVar8 == 0x22303c) goto LAB_140039c3e;
+                if (uVar8 == 0x223040) goto LAB_140039b28;
+                if (uVar8 == 0x223044) goto LAB_1400396bc;
+                goto LAB_14003a0c0;
+              }
+LAB_140039af6:
+              iVar4 = VmsCdpSwitchGetExtensionEnum(param_1,param_2);
+            }
+          }
+          else {
+            if (uVar8 == 0x22304c) goto LAB_140039a96;
+            if (uVar8 == 0x223050) {
+LAB_1400397fb:
+              iVar4 = VmsCdpGetVersionCapabilities(local_res10);
+            }
+            else {
+              if (uVar8 == 0x223054) goto LAB_140039b35;
+              if (uVar8 != 0x22305c) {
+                if (uVar8 == 0x223068) goto LAB_1400396f6;
+                goto LAB_14003a0c0;
+              }
+              iVar4 = VmsCdpSwitchDeregisterProtocolDriver(local_res10);
+            }
+          }
+        }
+        else if (uVar8 < 0x223415) {
+          if (uVar8 == 0x223414) {
+LAB_140039413:
+            iVar4 = VmsCdpNicConnect(local_res10,param_1,param_2);
+          }
+          else {
+            if (uVar8 == 0x2233fc) {
+              iVar4 = 0;
+              VmsUninitializeDriver();
+              goto LAB_14003a105;
+            }
+            if (uVar8 == 0x223400) goto LAB_140039792;
+            if (uVar8 == 0x223404) {
+LAB_140039781:
+              iVar4 = VmsCdpPortCreate(local_res10);
+            }
+            else {
+              if (uVar8 == 0x223408) goto LAB_140039770;
+              if (uVar8 != 0x22340c) {
+                if (uVar8 == 0x223410) goto LAB_14003974e;
+                goto LAB_14003a0c0;
+              }
+LAB_14003975f:
+              iVar4 = VmsCdpSwitchDelete(local_res10);
+            }
+          }
+        }
+        else {
+          if (uVar8 == 0x223418) goto LAB_140039820;
+          if (uVar8 == 0x22341c) {
+LAB_14003980c:
+            iVar4 = VmsCdpPortPropertyAdd(local_res10,param_1,param_2);
+          }
+          else {
+            if (uVar8 == 0x223420) goto LAB_1400397fb;
+            if (uVar8 == 0x223424) {
+LAB_1400397e7:
+              iVar4 = VmsCdpPortPropertySet(local_res10,param_1,param_2);
+            }
+            else {
+              if (uVar8 != 0x223428) goto LAB_14003a0c0;
+LAB_1400397d3:
+              iVar4 = VmsCdpPortPropertyGet(local_res10,param_1,param_2);
+            }
+          }
+        }
+      }
+      else if (uVar8 < 0x223501) {
+        if (uVar8 == 0x223500) {
+LAB_140039cdf:
+          iVar4 = VmsCdpNicGetAddresses(local_res10);
+        }
+        else if (uVar8 < 0x223495) {
+          if (uVar8 == 0x223494) {
+LAB_140039a96:
+            iVar4 = VmsCdpSetGlobalVariable(local_res10,param_1,param_2);
+          }
+          else if (uVar8 < 0x223461) {
+            if (uVar8 == 0x223460) {
+LAB_140039982:
+              iVar4 = VmsCdpSwitchPropertyEnum(param_1,param_2);
+            }
+            else if (uVar8 < 0x223449) {
+              if (uVar8 == 0x223448) {
+LAB_14003931f:
+                iVar4 = VmsCdpNicGetInfo(local_res10,param_1,param_2);
+              }
+              else if (uVar8 == 0x223430) {
+LAB_1400398fb:
+                iVar4 = VmsCdpPortSetInfo(local_res10);
+              }
+              else {
+                if (uVar8 != 0x223434) {
+                  if (uVar8 == 0x223438) goto LAB_1400398d6;
+                  if (uVar8 == 0x22343c) goto LAB_1400398c5;
+                  if (uVar8 == 0x223440) goto LAB_1400398b4;
+                  if (uVar8 == 0x223444) goto LAB_1400398a3;
+                  goto LAB_14003a0c0;
+                }
+LAB_1400398ea:
+                iVar4 = VmsCdpPortGetInfo(local_res10);
+              }
+            }
+            else {
+              if (uVar8 == 0x22344c) goto LAB_140039971;
+              if (uVar8 == 0x223450) {
+LAB_140039960:
+                iVar4 = VmsCdpEnumNicsCount(local_res10);
+              }
+              else {
+                if (uVar8 != 0x223454) {
+                  if (uVar8 == 0x223458) goto LAB_14003993e;
+                  if (uVar8 == 0x22345c) goto LAB_14003992d;
+                  goto LAB_14003a0c0;
+                }
+LAB_14003994f:
+                iVar4 = VmsCdpEnumSwitchesCount(local_res10);
+              }
+            }
+          }
+          else if (uVar8 < 0x22347d) {
+            if (uVar8 == 0x22347c) {
+LAB_140039a29:
+              iVar4 = VmsCdpSwitchPropertyGet(param_1,param_2);
+            }
+            else {
+              if (uVar8 == 0x223464) goto LAB_140039a15;
+              if (uVar8 == 0x223468) {
+LAB_140039a01:
+                iVar4 = VmsCdpSwitchGetStats(local_res10,param_1,param_2);
+              }
+              else {
+                if (uVar8 == 0x22346c) goto LAB_1400399f0;
+                if (uVar8 != 0x223470) {
+                  if (uVar8 == 0x223474) goto LAB_140039650;
+                  if (uVar8 == 0x223478) goto LAB_1400399cf;
+                  goto LAB_14003a0c0;
+                }
+LAB_1400399dc:
+                iVar4 = VmsCdpSwitchGetInfo(local_res10,param_1,param_2);
+              }
+            }
+          }
+          else if (uVar8 == 0x223480) {
+LAB_140039a89:
+            iVar4 = VmsCdpEnumProcsCount();
+          }
+          else if (uVar8 == 0x223484) {
+LAB_140039a7c:
+            iVar4 = VmsCdpEnumProcs();
+          }
+          else if (uVar8 == 0x223488) {
+LAB_1400396bc:
+            iVar4 = VmsCdpGetVRSSInfo();
+          }
+          else {
+            if (uVar8 != 0x22348c) {
+              if (uVar8 == 0x223490) goto LAB_140039a5e;
+              goto LAB_14003a0c0;
+            }
+LAB_140039a6f:
+            iVar4 = VmsCdpProcGetStats();
+          }
+        }
+        else if (uVar8 < 0x2234c9) {
+          if (uVar8 == 0x2234c8) {
+LAB_140039bb8:
+            iVar4 = VmsCdpPortGetEncapInfo();
+          }
+          else if (uVar8 < 0x2234b1) {
+            if (uVar8 == 0x2234b0) {
+LAB_140039b46:
+              iVar4 = VmsCdpEnumVmqGroupCount();
+            }
+            else if (uVar8 == 0x223498) {
+LAB_140039b35:
+              iVar4 = VmsCdpGetGlobalVariable(local_res10);
+            }
+            else if (uVar8 == 0x22349c) {
+LAB_1400396f6:
+              iVar4 = VmsCdpGetInternalStats(local_res10);
+            }
+            else {
+              if (uVar8 != 0x2234a0) {
+                if (uVar8 == 0x2234a4) goto LAB_140039b17;
+                if (uVar8 == 0x2234a8) goto LAB_140039b06;
+                if (uVar8 == 0x2234ac) goto LAB_140039af6;
+                goto LAB_14003a0c0;
+              }
+LAB_140039b28:
+              iVar4 = VmsCdpGetVRSSIndirectionEntries();
+            }
+          }
+          else if (uVar8 == 0x2234b4) {
+LAB_1400393d3:
+            iVar4 = VmsCdpEnumVmqGroups();
+          }
+          else {
+            if (uVar8 == 0x2234b8) goto LAB_140039ba7;
+            if (uVar8 == 0x2234bc) goto LAB_140039b96;
+            if (uVar8 != 0x2234c0) {
+              if (uVar8 == 0x2234c4) goto LAB_140039b78;
+              goto LAB_14003a0c0;
+            }
+LAB_140039b85:
+            iVar4 = VmsCdpNicFreeVF(local_res10);
+          }
+        }
+        else if (uVar8 < 0x2234e5) {
+          if (uVar8 == 0x2234e4) {
+LAB_140039c58:
+            iVar4 = VmsCdpNicPauseVmNic(local_res10);
+          }
+          else if (uVar8 == 0x2234cc) {
+LAB_140039c4b:
+            iVar4 = VmsCdpPortSetRequiredExtensions();
+          }
+          else if (uVar8 == 0x2234d0) {
+LAB_140039c3e:
+            iVar4 = VmsCdpPortGetRequiredExtensions();
+          }
+          else {
+            if (uVar8 == 0x2234d4) goto LAB_140039c2d;
+            if (uVar8 != 0x2234d8) {
+              if (uVar8 == 0x2234dc) goto LAB_140039c0f;
+              if (uVar8 == 0x2234e0) goto LAB_140039bfe;
+              goto LAB_14003a0c0;
+            }
+LAB_140039c1c:
+            iVar4 = VmsCdpPortLookupFromMac(local_res10);
+          }
+        }
+        else if (uVar8 == 0x2234e8) {
+LAB_140039cce:
+          iVar4 = VmsCdpNicMorphToDIoNic(local_res10);
+        }
+        else if (uVar8 == 0x2234ec) {
+LAB_140039cbd:
+          iVar4 = VmsCdpNicGetInternalStats(local_res10);
+        }
+        else if (uVar8 == 0x2234f0) {
+LAB_140039cac:
+          iVar4 = VmsCdpNicEnableOptimizations(local_res10);
+        }
+        else if (uVar8 == 0x2234f4) {
+LAB_140039c9b:
+          iVar4 = VmsCdpNicDisableOptimizations(local_res10);
+        }
+        else {
+          if (uVar8 != 0x2234fc) goto LAB_14003a0c0;
+LAB_140039c8a:
+          iVar4 = VmsCdpNicGetVmqInfo(local_res10);
+        }
+      }
+      else if (uVar8 < 0x223569) {
+        if (uVar8 == 0x223568) {
+          iVar4 = VmsCdpSwitchEnableOptimization(local_res10);
+        }
+        else if (uVar8 < 0x223535) {
+          if (uVar8 == 0x223534) {
+LAB_140039283:
+            iVar4 = VmsCdpEnumSwitches(local_res10);
+          }
+          else if (uVar8 < 0x22351d) {
+            if (uVar8 != 0x22351c) {
+              if (uVar8 == 0x223504) {
+LAB_140039d93:
+                iVar4 = VmsCdpNicRelearnMac(local_res10);
+                goto LAB_14003a0fd;
+              }
+              if (uVar8 == 0x223508) goto LAB_140039d82;
+              if (uVar8 == 0x22350c) goto LAB_140039d71;
+              if (uVar8 == 0x223510) goto LAB_140039d60;
+              if (uVar8 == 0x223514) goto LAB_1400394b3;
+              if (uVar8 != 0x223518) goto LAB_14003a0c0;
+            }
+LAB_140039d4f:
+            iVar4 = VmsCdpInitMiniportNic(local_res10);
+          }
+          else {
+            if ((uVar8 == 0x223520) || (uVar8 == 0x223524)) goto LAB_1400392c5;
+            if (uVar8 != 0x223528) {
+              if (uVar8 == 0x22352c) goto LAB_140039dde;
+              if (uVar8 == 0x223530) goto LAB_140039dcd;
+              goto LAB_14003a0c0;
+            }
+LAB_140039deb:
+            iVar4 = VmsCdpNicGetOperationalStatus(local_res10);
+          }
+        }
+        else if (uVar8 < 0x223551) {
+          if (uVar8 == 0x223550) {
+LAB_14003958d:
+            iVar4 = VmsCdpNicUplinkChangeNotify(local_res10);
+          }
+          else if (uVar8 == 0x223538) {
+LAB_140039e7f:
+            iVar4 = VmsCdpEnumPorts(local_res10);
+          }
+          else {
+            if (uVar8 == 0x22353c) goto LAB_140039e6e;
+            if (uVar8 == 0x223540) goto LAB_140039e61;
+            if (uVar8 != 0x223544) {
+              if (uVar8 == 0x223548) goto LAB_140039e4d;
+              if (uVar8 == 0x22354c) goto LAB_140039e39;
+              goto LAB_14003a0c0;
+            }
+LAB_140039470:
+            iVar4 = VmsCdpNicSendIcmpEchoRequest(param_1,param_2);
+          }
+        }
+        else if (uVar8 == 0x223554) {
+          iVar4 = VmsCdpPortGetHandleCount(local_res10);
+        }
+        else if (uVar8 == 0x223558) {
+          iVar4 = VmsCdpNicSetPhuZeroBegin(local_res10);
+        }
+        else if (uVar8 == 0x22355c) {
+          iVar4 = VmsCdpNicSetPhuZeroComplete(local_res10);
+        }
+        else if (uVar8 == 0x223560) {
+          iVar4 = VmsCdpSwitchDisableOptimization(local_res10);
+        }
+        else {
+          if (uVar8 != 0x223564) goto LAB_14003a0c0;
+          iVar4 = VmsCdpConfigureProcessors(local_res10);
+        }
+      }
+      else if (uVar8 < 0x2235a5) {
+        if (uVar8 == 0x2235a4) {
+          iVar4 = VmsCdpProcGetProfilerStats();
+        }
+        else if (uVar8 < 0x223589) {
+          if (uVar8 == 0x223588) {
+            iVar4 = ExecMonitorGetConfig();
+          }
+          else if (uVar8 == 0x22356c) {
+            iVar4 = VmsCdpNicHwOptimizationChangeNotify(local_res10);
+          }
+          else if (uVar8 == 0x223570) {
+            iVar4 = VmsCdpSwitchSetServicingStart(local_res10);
+          }
+          else if (uVar8 == 0x223574) {
+            iVar4 = VmsCdpSwitchSetServicingEnd(local_res10);
+          }
+          else if (uVar8 == 0x223578) {
+            iVar4 = VmsCdpEnableLWMiniportNic(local_res10);
+          }
+          else if (uVar8 == 0x22357c) {
+            iVar4 = VmsCdpDisableLWMiniportNic(local_res10);
+          }
+          else {
+            if (uVar8 != 0x223584) goto LAB_14003a0c0;
+            iVar4 = ExecMonitorSetConfig();
+          }
+        }
+        else if (uVar8 == 0x22358c) {
+          iVar4 = ExecMonitorGetOps();
+        }
+        else if (uVar8 == 0x223590) {
+          iVar4 = ExecMonitorGetOperationCount();
+        }
+        else if (uVar8 == 0x223594) {
+          iVar4 = ExecMonitorReset();
+        }
+        else if (uVar8 == 0x223598) {
+          iVar4 = ExecMonitorGetPending();
+        }
+        else {
+          if (uVar8 != 0x22359c) goto LAB_14003a0c0;
+          iVar4 = ExecMonitorGetPendingCount();
+        }
+      }
+      else if (uVar8 < 0x2235bd) {
+        if (uVar8 == 0x2235bc) {
+          iVar4 = ExecMonitorGetHistoryCount();
+        }
+        else if (uVar8 == 0x2235a8) {
+          iVar4 = VmsCdpPortGetHwTimestampOverVmbus();
+        }
+        else if (uVar8 == 0x2235ac) {
+          iVar4 = VmsCdpPortSetHwTimestampOverVmbus();
+        }
+        else if (uVar8 == 0x2235b0) {
+          iVar4 = VmsCdpGetVswitchCallerAudit(local_res10);
+        }
+        else if (uVar8 == 0x2235b4) {
+          iVar4 = VmsCdpGetVswitchCallerAuditCount();
+        }
+        else {
+          if (uVar8 != 0x2235b8) goto LAB_14003a0c0;
+          iVar4 = ExecMonitorGetHistory();
+        }
+      }
+      else if (uVar8 == 0x2235c0) {
+        iVar4 = ExecMonitorGetCurrentInterval();
+      }
+      else if (uVar8 == 0x2235c4) {
+        iVar4 = ExecMonitorGetCurrentIntervalCount();
+      }
+      else if (uVar8 == 0x2235c8) {
+        iVar4 = ExecMonitorGetRangeBasedHistory();
+      }
+      else if (uVar8 == 0x2235cc) {
+        iVar4 = ExecMonitorGetRangeBasedHistoryCount();
+      }
+      else {
+        if (uVar8 != 0x2235d0) goto LAB_14003a0c0;
+        iVar4 = VmsCdpDiagnostics(local_res10);
+      }
+    }
+LAB_14003a0fd:
+    if (iVar4 != 0x103) goto LAB_14003a105;
+  }
+  else {
+    iVar4 = -0x3fffff5d;
+LAB_14003a105:
+    *(int *)(param_2 + 0x30) = iVar4;
+    IofCompleteRequest(param_2,0);
+  }
+  if (VmsIsUnloadForServicing != '\0') {
+    return iVar4;
+  }
+  if ((((iVar4 != -0x7ffffffb) && (iVar4 != -0x3fffffcc)) && (iVar4 != -0x3ffffddb)) &&
+     ((iVar4 != 0 && (iVar4 != 0x103)))) {
+    uVar6 = CONCAT44(uVar11,(uVar1 & 0xfffc | 0x2000) >> 2);
+    WPP_RECORDER_SF_ld(VmsIfrLog,2,0x14,0xe,&WPP_a7e1802a8f743517c3eb2b4042055a6c_Traceguids,uVar6,
+                       iVar4);
+    uVar11 = (uint)((ulonglong)uVar6 >> 0x20);
+  }
+  lVar7 = KeQueryInterruptTimePrecise(local_res18);
+  if ((iVar4 != 0) && (iVar4 != -0x3fffffea)) {
+    if (iVar4 != 0x103) {
+      ExecMonitorOperationFailed(param_2,1);
+      goto LAB_14003a244;
+    }
+    if ((((uVar8 == 0x22200c) || (uVar8 == 0x222010)) || (uVar8 == 0x222034)) ||
+       (((uVar8 == 0x2220a0 || (uVar8 == 0x22340c)) ||
+        ((uVar8 == 0x223410 || ((uVar8 == 0x223520 || (uVar8 == 0x223524)))))))) {
+      ExecMonitorOperationQueued(param_2,lVar7,1);
+      goto LAB_14003a244;
+    }
+    uVar10 = CONCAT44(uVar11,uVar1) | 0x2000;
+    WPP_RECORDER_SF_L(VmsIfrLog,4,0x12,0xf,&WPP_a7e1802a8f743517c3eb2b4042055a6c_Traceguids,uVar10);
+    uVar11 = (uint)(uVar10 >> 0x20);
+  }
+  ExecMonitorOperationCompleted(param_2,0,1);
+LAB_14003a244:
+  VmsTraceLoggingIoctlOperation(uVar8,(ulonglong)(lVar7 - lVar5) / 10,iVar4);
+  if (DAT_1401fd8a0 != 0) {
+    VmsTraceLogIoctlOperationEnd(uVar8,lVar7 - lVar5,iVar4);
+  }
+  if (VmsIsInServicingBlackout != '\0') {
+    VmsEtwTraceIoctlOperation();
+  }
+  VmsWppTraceApi(&local_res10,"VmsCdpDeviceControl",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\ctl\\vmsctl.c",0x454,5,CONCAT44(uVar11,iVar4),
+                 1,0,0);
+  return iVar4;
+}
+
+
+
+=== DECOMP: VmsCdpIsIoControlCodeValid @ 14003a30c ===
+
+undefined4 VmsCdpIsIoControlCodeValid(uint param_1,char param_2)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  bool bVar3;
+  
+  if (param_2 != '\0') {
+    if (param_1 < 0x223049) {
+      if (param_1 == 0x223048) {
+        return 0;
+      }
+      if (param_1 < 0x222409) {
+        if (param_1 == 0x222408) {
+          return 0;
+        }
+        if (param_1 < 0x222149) {
+          if (param_1 == 0x222148) {
+            return 0;
+          }
+          if (param_1 == 0x222008) {
+            return 0;
+          }
+          if (param_1 == 0x22200c) {
+            return 0;
+          }
+          if (param_1 == 0x222038) {
+            return 0;
+          }
+          if (param_1 == 0x22203c) {
+            return 0;
+          }
+          if (param_1 == 0x22204c) {
+            return 0;
+          }
+          if (param_1 == 0x222050) {
+            return 0;
+          }
+          if (param_1 == 0x222070) {
+            return 0;
+          }
+          if (param_1 == 0x222078) {
+            return 0;
+          }
+          bVar3 = param_1 == 0x222144;
+        }
+        else {
+          if (param_1 == 0x22214c) {
+            return 0;
+          }
+          if (param_1 == 0x222150) {
+            return 0;
+          }
+          if (param_1 == 0x222154) {
+            return 0;
+          }
+          if (param_1 == 0x222158) {
+            return 0;
+          }
+          if (param_1 == 0x22215c) {
+            return 0;
+          }
+          if (param_1 == 0x222160) {
+            return 0;
+          }
+          if (param_1 == 0x222164) {
+            return 0;
+          }
+          if (param_1 == 0x222180) {
+            return 0;
+          }
+          bVar3 = param_1 == 0x222404;
+        }
+      }
+      else if (param_1 < 0x22281d) {
+        if (param_1 == 0x22281c) {
+          return 0;
+        }
+        if (param_1 == 0x222410) {
+          return 0;
+        }
+        if (param_1 == 0x222414) {
+          return 0;
+        }
+        if (param_1 == 0x222418) {
+          return 0;
+        }
+        if (param_1 == 0x222424) {
+          return 0;
+        }
+        if (param_1 == 0x222800) {
+          return 0;
+        }
+        if (param_1 == 0x222806) {
+          return 0;
+        }
+        if (param_1 == 0x222808) {
+          return 0;
+        }
+        if (param_1 == 0x22280c) {
+          return 0;
+        }
+        bVar3 = param_1 == 0x222818;
+      }
+      else {
+        if (param_1 == 0x222820) {
+          return 0;
+        }
+        if (param_1 == 0x222824) {
+          return 0;
+        }
+        if (param_1 == 0x22282c) {
+          return 0;
+        }
+        if (param_1 == 0x222830) {
+          return 0;
+        }
+        if (param_1 == 0x222c00) {
+          return 0;
+        }
+        if (param_1 == 0x222c04) {
+          return 0;
+        }
+        iVar1 = param_1 - 0x223040;
+LAB_14003a4a3:
+        if (iVar1 == 0) {
+          return 0;
+        }
+        bVar3 = iVar1 == 4;
+      }
+    }
+    else if (param_1 < 0x2234f1) {
+      if (param_1 == 0x2234f0) {
+        return 0;
+      }
+      if (0x223488 < param_1) {
+        if (param_1 == 0x223490) {
+          return 0;
+        }
+        if (param_1 == 0x2234a0) {
+          return 0;
+        }
+        if (param_1 == 0x2234b8) {
+          return 0;
+        }
+        if (param_1 == 0x2234bc) {
+          return 0;
+        }
+        if (param_1 == 0x2234c0) {
+          return 0;
+        }
+        if (param_1 == 0x2234e0) {
+          return 0;
+        }
+        iVar1 = param_1 - 0x2234e4;
+        goto LAB_14003a4a3;
+      }
+      if (param_1 == 0x223488) {
+        return 0;
+      }
+      if (param_1 == 0x223404) {
+        return 0;
+      }
+      if (param_1 == 0x223410) {
+        return 0;
+      }
+      if (param_1 == 0x223414) {
+        return 0;
+      }
+      if (param_1 == 0x223418) {
+        return 0;
+      }
+      if (param_1 == 0x223434) {
+        return 0;
+      }
+      if (param_1 == 0x223440) {
+        return 0;
+      }
+      if (param_1 == 0x223448) {
+        return 0;
+      }
+      if (param_1 == 0x22344c) {
+        return 0;
+      }
+      bVar3 = param_1 == 0x223464;
+    }
+    else if (param_1 < 0x22352d) {
+      if (param_1 == 0x22352c) {
+        return 0;
+      }
+      if (param_1 == 0x2234f4) {
+        return 0;
+      }
+      if (param_1 == 0x2234fc) {
+        return 0;
+      }
+      if (param_1 == 0x223500) {
+        return 0;
+      }
+      if (param_1 == 0x223504) {
+        return 0;
+      }
+      if (param_1 == 0x223508) {
+        return 0;
+      }
+      if (param_1 == 0x22350c) {
+        return 0;
+      }
+      if (param_1 == 0x223510) {
+        return 0;
+      }
+      if (param_1 == 0x223514) {
+        return 0;
+      }
+      bVar3 = param_1 == 0x223528;
+    }
+    else {
+      if (param_1 == 0x22353c) {
+        return 0;
+      }
+      if (param_1 == 0x223544) {
+        return 0;
+      }
+      if (param_1 == 0x223548) {
+        return 0;
+      }
+      if (param_1 == 0x22354c) {
+        return 0;
+      }
+      if (param_1 == 0x223550) {
+        return 0;
+      }
+      if (param_1 == 0x223558) {
+        return 0;
+      }
+      if (param_1 == 0x22355c) {
+        return 0;
+      }
+      bVar3 = param_1 == 0x22356c;
+    }
+    if (bVar3) {
+      return 0;
+    }
+    uVar2 = 10;
+    goto LAB_14003a6c4;
+  }
+  if (param_1 < 0x222831) {
+    if (param_1 != 0x222830) {
+      if (param_1 < 0x222807) {
+        if (((param_1 != 0x222806) && (param_1 != 0x222404)) &&
+           ((param_1 != 0x222408 && ((param_1 != 0x222410 && (param_1 != 0x222418)))))) {
+          bVar3 = param_1 == 0x222800;
+LAB_14003a6a2:
+          if (!bVar3) {
+            return 0;
+          }
+        }
+      }
+      else if ((((param_1 != 0x222808) && (param_1 != 0x22280c)) && (param_1 != 0x222818)) &&
+              (param_1 != 0x22281c)) {
+        bVar3 = param_1 == 0x22282c;
+        goto LAB_14003a6a2;
+      }
+    }
+  }
+  else if (param_1 < 0x22354d) {
+    if (((param_1 != 0x22354c) && (param_1 != 0x22344c)) &&
+       ((param_1 != 0x2234e0 && ((param_1 != 0x2234e4 && (param_1 != 0x2234e8)))))) {
+      bVar3 = param_1 == 0x223510;
+      goto LAB_14003a6a2;
+    }
+  }
+  else if ((((param_1 != 0x223550) && (param_1 != 0x223558)) && (param_1 != 0x22355c)) &&
+          (param_1 != 0x22356c)) {
+    return 0;
+  }
+  uVar2 = 0xb;
+LAB_14003a6c4:
+  WPP_RECORDER_SF_ld(VmsIfrLog,2,0x14,uVar2,&WPP_a7e1802a8f743517c3eb2b4042055a6c_Traceguids,
+                     param_1 >> 2 & 0x3fff,0xc0000010);
+  return 0xc0000010;
+}
+
+
+
+=== DECOMP: VmsVmNicPvtHandleInitMessage @ 14019a2c8 ===
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VmsVmNicPvtHandleInitMessage
+               (ulonglong param_1,longlong param_2,longlong param_3,undefined8 param_4)
+
+{
+  int iVar1;
+  char cVar2;
+  ulonglong uVar3;
+  undefined4 uVar4;
+  undefined1 auStack_d8 [32];
+  undefined *local_b8;
+  char *local_b0;
+  uint local_a8;
+  uint local_a0;
+  char *local_98;
+  undefined4 local_90;
+  undefined4 local_88;
+  undefined4 local_80;
+  undefined4 local_78;
+  ulonglong local_68;
+  undefined8 local_60;
+  undefined8 uStack_58;
+  undefined8 local_50;
+  undefined8 uStack_48;
+  undefined8 local_40;
+  ulonglong local_38;
+  
+  local_38 = __security_cookie ^ (ulonglong)auStack_d8;
+  local_98 = (char *)CONCAT71(local_98._1_7_,1);
+  local_a0 = CONCAT31(local_a0._1_3_,1);
+  local_a8 = local_a8 & 0xffffff00;
+  local_b0 = (char *)((ulonglong)local_b0 & 0xffffffff00000000);
+  local_b8 = (undefined *)CONCAT71(local_b8._1_7_,4);
+  local_40 = 0;
+  local_60 = 0;
+  uStack_58 = 0;
+  local_50 = 0;
+  uStack_48 = 0;
+  local_68 = param_1;
+  VmsWppTraceApi(&local_68,"VmsVmNicPvtHandleInitMessage",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c",0x1aac);
+  if ((local_68 & 1) != 0) {
+    local_90 = *(undefined4 *)(param_3 + 4);
+    local_98 = "VmsVmNicPvtHandleInitMessage";
+    local_a0 = (uint)(local_68 >> 2) & 0x7f;
+    local_a8 = 0x1aaf;
+    local_b0 = "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c";
+    local_b8 = &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+    WPP_RECORDER_SF_sddsD();
+  }
+  if (*(uint *)(param_2 + 0x244) == 1) {
+    iVar1 = *(int *)(param_2 + 0x35c);
+    local_60 = 0xffffffff00000002;
+    uStack_58 = CONCAT44(uStack_58._4_4_,0x22);
+    *(undefined4 *)(param_2 + 0x100) = *(undefined4 *)(param_3 + 4);
+    for (uVar3 = 0; (uint)uVar3 < 3; uVar3 = (ulonglong)((uint)uVar3 + 1)) {
+      if (iVar1 == (&SavedStateToProtocolMapping)[uVar3 * 3]) {
+        uVar4 = *(undefined4 *)(&DAT_1401fdff0 + uVar3 * 0xc);
+        goto LAB_14019a411;
+      }
+    }
+    if (iVar1 != 0x300) {
+      MicrosoftTelemetryAssertTriggeredArgsMsgKM(uVar3,iVar1,0x300,"Invalid SavedStateVersion");
+    }
+    uVar4 = 0;
+LAB_14019a411:
+    cVar2 = VmsVmpGetProtocolVersionIndex(*(undefined4 *)(param_3 + 4),uVar4,0);
+    if (cVar2 == '\x01') {
+      if (*(int *)(param_3 + 4) == 0x60001) {
+        *(undefined4 *)(param_2 + 0x20c) = 0;
+        *(undefined4 *)(param_2 + 0x208) = 0x60001;
+        VmsEtwTraceProtocolNegotiationSuccess
+                  (0x60001,*(longlong *)(param_2 + 0x2a8) + 0x840,
+                   *(longlong *)(param_2 + 0x2a8) + 0xa50);
+      }
+      else {
+        *(int *)(param_2 + 0x208) = *(int *)(param_3 + 4);
+        *(undefined4 *)(param_2 + 0x20c) = 1;
+      }
+      if (*(int *)(param_3 + 4) == 2) {
+        local_60 = CONCAT44(2,(undefined4)local_60);
+        *(undefined1 *)(*(longlong *)(param_2 + 0x2a8) + 0xf68) = 1;
+      }
+      *(undefined4 *)(param_2 + 0x254) = *(undefined4 *)(param_3 + 4);
+      VmsVmNicPvtSetMessageHandlerTables(param_2);
+      iVar1 = *(int *)(param_2 + 0x254);
+      uStack_58 = CONCAT44(1,(undefined4)uStack_58);
+      if ((((iVar1 != 0x50000) && (iVar1 != 0x40000)) && (iVar1 != 0x30002)) &&
+         ((iVar1 != 2 && (1 < iVar1 - 0x60000U)))) {
+        local_b0 = "NVSP_PROTOCOL_VERSION_IS_VALID(VmNicExt->Persistent.ProtocolVersion)";
+        local_b8 = &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+        WPP_RECORDER_SF_s(VmsIfrNicLog);
+        iVar1 = *(int *)(param_2 + 0x254);
+        if (((iVar1 != 0x50000) && ((iVar1 != 0x40000 && (iVar1 != 0x30002)))) &&
+           ((iVar1 != 2 && (1 < iVar1 - 0x60000U)))) {
+          MicrosoftTelemetryAssertTriggeredNoArgsKM();
+        }
+      }
+      iVar1 = *(int *)(param_2 + 0x254);
+      if ((((iVar1 == 0x50000) || (iVar1 == 0x40000)) || (iVar1 == 0x30002)) ||
+         ((iVar1 == 2 || (iVar1 - 0x60000U < 2)))) {
+        *(undefined4 *)(param_2 + 0x244) = 2;
+      }
+    }
+    else {
+      *(undefined4 *)(param_2 + 0x208) = 0xffffffff;
+    }
+  }
+  else {
+    local_b0 = *(char **)(param_2 + 0x2a8);
+    local_a0 = *(uint *)(param_2 + 0x244);
+    WPP_RECORDER_SF_qLL();
+  }
+  VmbChannelPacketComplete(param_4,&local_60,*(undefined4 *)(param_2 + 0x2c0));
+  if ((local_68 & 1) != 0) {
+    local_78 = uStack_58._4_4_;
+    local_80 = (undefined4)uStack_58;
+    local_88 = local_60._4_4_;
+    local_a0 = (uint)(local_68 >> 2) & 0x7f;
+    local_90 = (undefined4)local_60;
+    WPP_RECORDER_SF_sddsLDdL();
+  }
+  local_98 = (char *)((ulonglong)local_98 & 0xffffffffffffff00);
+  local_a0 = local_a0 & 0xffffff00;
+  local_a8 = local_a8 & 0xffffff00;
+  local_b0 = (char *)((ulonglong)local_b0 & 0xffffffff00000000);
+  local_b8 = (undefined *)CONCAT71(local_b8._1_7_,4);
+  VmsWppTraceApi(&local_68,"VmsVmNicPvtHandleInitMessage",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c",0x1b27);
+  return;
+}
+
+
+
+=== DECOMP: VmsVmNicPvtVersion1HandleRndisSendMessage @ 140032a74 ===
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VmsVmNicPvtVersion1HandleRndisSendMessage
+               (undefined8 *param_1,longlong param_2,longlong param_3,undefined8 param_4)
+
+{
+  longlong *plVar1;
+  uint uVar2;
+  longlong lVar3;
+  longlong *plVar4;
+  undefined1 uVar5;
+  undefined4 uVar6;
+  undefined8 *puVar7;
+  void *pvVar8;
+  void *_Dst;
+  undefined8 uVar9;
+  bool bVar10;
+  bool bVar11;
+  undefined1 auStack_e8 [32];
+  undefined *local_c8;
+  char *local_c0;
+  longlong local_b8;
+  longlong local_b0;
+  undefined8 local_a8;
+  char local_98;
+  undefined2 local_94;
+  undefined1 local_92;
+  void *local_90;
+  undefined8 local_88;
+  undefined4 local_80;
+  undefined4 local_7c;
+  undefined8 local_78;
+  undefined8 uStack_70;
+  undefined8 local_68;
+  undefined8 uStack_60;
+  ulonglong local_58;
+  
+  local_58 = __security_cookie ^ (ulonglong)auStack_e8;
+  local_88 = param_4;
+  puVar7 = (undefined8 *)VmbChannelPacketGetClientContext(param_4);
+  lVar3 = param_1[1];
+  local_94 = 0;
+  local_92 = 0;
+  local_98 = *(char *)(*(longlong *)(lVar3 + 0x2a8) + 0x755);
+  bVar10 = local_98 == '\0';
+  if (*(int *)(param_2 + 8) == -1) {
+    if (param_3 != 0) {
+      *(undefined1 *)(puVar7 + 1) = 0;
+      VmsVmNicShadowMessageIfNecessary(lVar3,puVar7,param_3,bVar10);
+      *(longlong *)(lVar3 + 0x110) = *(longlong *)(lVar3 + 0x110) + 1;
+LAB_140032bb2:
+      LOCK();
+      *(int *)(lVar3 + 0xf4) = *(int *)(lVar3 + 0xf4) + 1;
+      UNLOCK();
+      *puVar7 = local_88;
+      puVar7[3] = puVar7[2];
+      *(undefined4 *)((longlong)puVar7 + 0x24) = *(undefined4 *)(param_2 + 4);
+      puVar7[6] = puVar7 + 9;
+      *(undefined4 *)(puVar7 + 5) = *(undefined4 *)(lVar3 + 0xfc);
+      if ((*(char *)((longlong)puVar7 + 9) == '\0') || (*(char *)((longlong)puVar7 + 10) != '\0')) {
+        uVar5 = 0;
+      }
+      else {
+        uVar5 = 1;
+      }
+      *(undefined1 *)(puVar7 + 4) = uVar5;
+      puVar7[7] = 0;
+      *(undefined8 **)param_1[6] = puVar7 + 3;
+      *(int *)(param_1 + 4) = *(int *)(param_1 + 4) + 1;
+      param_1[6] = puVar7 + 7;
+      if (*(uint *)(param_1 + 4) < 0x10) {
+        return;
+      }
+      VmsVmNicPvtKmclProcessingCompleteInternal(*param_1);
+      return;
+    }
+    local_c0 = "ExternalDataMdl != NULL";
+    local_c8 = &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+    WPP_RECORDER_SF_s(VmsIfrNicLog);
+    MicrosoftTelemetryAssertTriggeredNoArgsKM();
+    local_c8 = &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+    WPP_RECORDER_SF_(VmsIfrNicLog,2,0x14,0xa2);
+    goto LAB_140032cac;
+  }
+  NdisAcquireRWLockRead(*(undefined8 *)(*(longlong *)(lVar3 + 0x2a8) + 0x38),&local_94,0);
+  if (*(int *)(lVar3 + 0x224) == 0) {
+    local_c8 = &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+    WPP_RECORDER_SF_(VmsIfrNicLog,2,0x14,0xa4);
+  }
+  else if (*(longlong *)(lVar3 + 0x128) == 0) {
+    local_c0 = "vmNicExt->SendBufferSectionMdlArray != NULL";
+    local_c8 = &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+    WPP_RECORDER_SF_s(VmsIfrNicLog);
+    if (*(longlong *)(lVar3 + 0x128) == 0) {
+      MicrosoftTelemetryAssertTriggeredNoArgsKM();
+    }
+    local_c8 = &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+    WPP_RECORDER_SF_(VmsIfrNicLog,2,0x14,0xa6);
+  }
+  else {
+    uVar2 = *(uint *)(param_2 + 8);
+    if (uVar2 < *(uint *)(lVar3 + 0x130)) {
+      if (*(uint *)(param_2 + 0xc) <= *(uint *)(lVar3 + 0x240)) {
+        plVar1 = (longlong *)(*(longlong *)(lVar3 + 0x4a8) + (ulonglong)uVar2 * 8);
+        LOCK();
+        bVar11 = *plVar1 == 0;
+        if (bVar11) {
+          *plVar1 = 1;
+        }
+        UNLOCK();
+        if (bVar11) {
+          plVar1 = *(longlong **)
+                    (*(longlong *)(lVar3 + 0x128) + (ulonglong)*(uint *)(param_2 + 8) * 8);
+          *(undefined4 *)(plVar1 + 5) = *(undefined4 *)(param_2 + 0xc);
+          *plVar1 = param_3;
+          *(undefined4 *)(puVar7 + 8) = *(undefined4 *)(param_2 + 8);
+          *(undefined1 *)(puVar7 + 1) = 1;
+          VmsVmNicShadowMessageIfNecessary(lVar3,puVar7,plVar1,bVar10);
+          if ((local_98 == '\0') && (*(char *)((longlong)puVar7 + 9) == '\0')) {
+            plVar4 = *(longlong **)
+                      (*(longlong *)(lVar3 + 0x148) + (ulonglong)*(uint *)(param_2 + 8) * 8);
+            uVar6 = *(undefined4 *)(param_2 + 0xc);
+            *plVar4 = param_3;
+            *(undefined4 *)(plVar4 + 5) = uVar6;
+            if ((*(byte *)((longlong)plVar1 + 10) & 5) == 0) {
+              local_c0 = (char *)CONCAT44(local_c0._4_4_,0x40000000);
+              local_c8 = (undefined *)((ulonglong)local_c8 & 0xffffffff00000000);
+              pvVar8 = (void *)MmMapLockedPagesSpecifyCache(plVar1,0,1,0);
+            }
+            else {
+              pvVar8 = (void *)plVar1[3];
+            }
+            local_90 = pvVar8;
+            if ((*(byte *)((longlong)plVar4 + 10) & 5) == 0) {
+              local_c0 = (char *)CONCAT44(local_c0._4_4_,0x40000000);
+              local_c8 = (undefined *)((ulonglong)local_c8 & 0xffffffff00000000);
+              _Dst = (void *)MmMapLockedPagesSpecifyCache(plVar4,0,1,0);
+            }
+            else {
+              _Dst = (void *)plVar4[3];
+            }
+            if ((pvVar8 != (void *)0x0) && (_Dst != (void *)0x0)) {
+              uVar2 = *(uint *)(param_2 + 0xc);
+              HviEnterKernelAperture();
+              memmove(_Dst,local_90,(ulonglong)uVar2);
+              HviLeaveKernelAperture();
+              puVar7[2] = plVar4;
+            }
+          }
+          NdisReleaseRWLock(*(undefined8 *)(*(longlong *)(lVar3 + 0x2a8) + 0x38),&local_94);
+          goto LAB_140032bb2;
+        }
+        local_c0 = (char *)CONCAT44(local_c0._4_4_,*(undefined4 *)(param_2 + 8));
+        local_c8 = &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+        WPP_RECORDER_SF_L(VmsIfrNicLog,CONCAT71((uint7)(uint3)(uVar2 >> 8),2),0x14,0xab);
+        param_4 = local_88;
+        goto LAB_140032c90;
+      }
+      local_c0 = 
+      "srpMessage->SendBufferSectionSize <= vmNicExt->Persistent.SendBufferSubAllocationSize";
+      local_c8 = &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+      WPP_RECORDER_SF_s(VmsIfrNicLog);
+      if (*(uint *)(lVar3 + 0x240) < *(uint *)(param_2 + 0xc)) {
+        MicrosoftTelemetryAssertTriggeredNoArgsKM();
+      }
+      uVar9 = 0xaa;
+      local_b8 = CONCAT44(local_b8._4_4_,*(undefined4 *)(lVar3 + 0x240));
+      uVar6 = *(undefined4 *)(param_2 + 0xc);
+    }
+    else {
+      local_c0 = "srpMessage->SendBufferSectionIndex < vmNicExt->SendBufferSectionMdlArrayLength";
+      local_c8 = &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+      WPP_RECORDER_SF_s(VmsIfrNicLog);
+      if (*(uint *)(lVar3 + 0x130) <= *(uint *)(param_2 + 8)) {
+        MicrosoftTelemetryAssertTriggeredNoArgsKM();
+      }
+      uVar9 = 0xa8;
+      local_b8 = CONCAT44(local_b8._4_4_,*(undefined4 *)(lVar3 + 0x130));
+      uVar6 = *(undefined4 *)(param_2 + 8);
+    }
+    local_c0 = (char *)CONCAT44(local_c0._4_4_,uVar6);
+    local_c8 = &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+    WPP_RECORDER_SF_ld(VmsIfrNicLog,2,0x14,uVar9);
+  }
+LAB_140032c90:
+  NdisReleaseRWLock(*(undefined8 *)(*(longlong *)(lVar3 + 0x2a8) + 0x38),&local_94);
+LAB_140032cac:
+  local_c0 = (char *)param_1;
+  local_b8 = param_2;
+  local_b0 = param_3;
+  local_a8 = param_4;
+  WPP_RECORDER_SF_qqqq();
+  local_80 = 0x6c;
+  local_7c = 5;
+  local_78 = 0;
+  uStack_70 = 0;
+  local_68 = 0;
+  uStack_60 = 0;
+  VmbChannelPacketComplete(param_4,&local_80,*(undefined4 *)(lVar3 + 0x2c0));
+  return;
+}
+
+
+
+=== DECOMP: VmsVmNicPvtVersion5HandleOidQueryEx @ 14019df80 ===
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VmsVmNicPvtVersion5HandleOidQueryEx
+               (ulonglong param_1,char *param_2,ulonglong param_3,ulonglong param_4,char *param_5)
+
+{
+  uint uVar1;
+  int iVar2;
+  longlong lVar3;
+  undefined4 uVar4;
+  undefined1 auStack_108 [32];
+  uint *local_e8;
+  char *local_e0;
+  ulonglong local_d8;
+  undefined8 local_d0;
+  char *local_c8;
+  int local_c0;
+  uint local_b8;
+  uint local_b0;
+  uint local_a8;
+  uint local_98;
+  undefined4 local_94;
+  ulonglong local_90 [2];
+  undefined8 local_80;
+  char *local_78;
+  undefined4 local_70;
+  int local_6c;
+  undefined8 local_68;
+  undefined8 uStack_60;
+  undefined8 local_58;
+  undefined8 uStack_50;
+  ulonglong local_48;
+  
+  local_48 = __security_cookie ^ (ulonglong)auStack_108;
+  local_98 = 0;
+  local_94 = 0;
+  local_c8 = (char *)CONCAT71(local_c8._1_7_,1);
+  local_d0 = CONCAT71(local_d0._1_7_,1);
+  local_d8 = local_d8 & 0xffffffffffffff00;
+  local_e0 = (char *)((ulonglong)local_e0 & 0xffffffff00000000);
+  local_e8 = (uint *)CONCAT71(local_e8._1_7_,4);
+  iVar2 = -0x3fffffff;
+  local_68 = 0;
+  uStack_60 = 0;
+  local_58 = 0;
+  uStack_50 = 0;
+  local_90[0] = param_1;
+  VmsWppTraceApi(local_90,"VmsVmNicPvtVersion5HandleOidQueryEx",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c",0x347f);
+  if ((local_90[0] & 1) != 0) {
+    local_a8 = (uint)*(ushort *)(param_3 + 6);
+    local_c0 = *(int *)(param_3 + 8);
+    local_b0 = (uint)*(byte *)(param_3 + 5);
+    local_b8 = (uint)*(byte *)(param_3 + 4);
+    local_d0 = CONCAT44(local_d0._4_4_,(int)(local_90[0] >> 2)) & 0xffffffff0000007f;
+    WPP_RECORDER_SF_sddsDDDd();
+  }
+  lVar3 = 0;
+  local_70 = 0x84;
+  uVar4 = 0;
+  if ((*(int *)(param_2 + 0x244) == 3) && (0x4ffff < *(uint *)(param_2 + 0x254))) {
+    if (param_4 != 0) {
+      if ((*(byte *)(param_4 + 10) & 5) == 0) {
+        local_e0 = (char *)CONCAT44(local_e0._4_4_,0x40000000);
+        local_e8 = (uint *)((ulonglong)local_e8 & 0xffffffff00000000);
+        lVar3 = MmMapLockedPagesSpecifyCache(param_4,0,1,0);
+      }
+      else {
+        lVar3 = *(longlong *)(param_4 + 0x18);
+      }
+      if (lVar3 == 0) {
+        iVar2 = -0x3fffff66;
+        local_d0 = CONCAT44(local_d0._4_4_,0xc000009a);
+        local_d8 = CONCAT44(local_d8._4_4_,0x40000000);
+        local_e8 = (uint *)&WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+        local_e0 = (char *)param_4;
+        WPP_RECORDER_SF_qDd(VmsIfrNicLog,2,0x14,0x11c);
+        goto LAB_14019e178;
+      }
+      uVar4 = *(undefined4 *)(param_4 + 0x28);
+    }
+    local_80 = *(undefined8 *)(param_2 + 0x2a8);
+    local_78 = param_2 + 0x248;
+    local_e0 = (char *)&local_94;
+    local_e8 = &local_98;
+    iVar2 = VmsMpCommonQueryRequest(&local_80,*(undefined4 *)(param_3 + 8),lVar3,uVar4);
+    local_68 = CONCAT44(local_68._4_4_,local_98);
+    if (iVar2 == -0x3ffeffea) {
+      local_68 = CONCAT44(local_68._4_4_,local_94);
+    }
+    else {
+      uVar1 = local_98;
+      if (-1 < iVar2) goto LAB_14019e1aa;
+    }
+  }
+  else {
+    local_c8 = (char *)CONCAT44(local_c8._4_4_,0xc0000001);
+    local_d0 = CONCAT44(local_d0._4_4_,*(undefined4 *)(param_2 + 0x254));
+    local_d8 = CONCAT44(local_d8._4_4_,*(int *)(param_2 + 0x244));
+    local_e8 = (uint *)&WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+    local_e0 = param_2;
+    WPP_RECORDER_SF_qddd(VmsIfrNicLog,2,0x14,0x11b);
+  }
+LAB_14019e178:
+  local_c8 = param_5;
+  local_e8 = (uint *)&WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+  local_e0 = param_2;
+  local_d8 = param_3;
+  local_d0 = param_4;
+  local_c0 = iVar2;
+  WPP_RECORDER_SF_qqqqd(VmsIfrNicLog);
+  uVar1 = (uint)local_68;
+LAB_14019e1aa:
+  local_6c = iVar2;
+  if ((local_90[0] & 1) != 0) {
+    local_c8 = "VmsVmNicPvtVersion5HandleOidQueryEx";
+    local_d0 = CONCAT44(local_d0._4_4_,(int)(local_90[0] >> 2)) & 0xffffffff0000007f;
+    local_d8 = CONCAT44(local_d8._4_4_,0x34dc);
+    local_e0 = "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c";
+    local_e8 = (uint *)&WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+    local_c0 = iVar2;
+    local_b8 = uVar1;
+    WPP_RECORDER_SF_sddsdd();
+  }
+  VmbChannelPacketComplete(param_5,&local_70,*(undefined4 *)(param_2 + 0x2c0));
+  local_c8 = (char *)((ulonglong)local_c8 & 0xffffffffffffff00);
+  local_d0 = local_d0 & 0xffffffffffffff00;
+  local_d8 = CONCAT71(local_d8._1_7_,1);
+  local_e0 = (char *)CONCAT44(local_e0._4_4_,iVar2);
+  local_e8 = (uint *)CONCAT71(local_e8._1_7_,4);
+  VmsWppTraceApi(local_90,"VmsVmNicPvtVersion5HandleOidQueryEx",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c",0x34e4);
+  return;
+}
+
+
+
+=== DECOMP: VmsVmNicPvtVersion5HandleSubChannelMessage @ 14019e280 ===
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VmsVmNicPvtVersion5HandleSubChannelMessage
+               (ulonglong param_1,char *param_2,ulonglong param_3,ulonglong param_4,char *param_5)
+
+{
+  int *piVar1;
+  int iVar2;
+  undefined1 auStack_e8 [32];
+  undefined *local_c8;
+  char *local_c0;
+  ulonglong local_b8;
+  undefined8 local_b0;
+  char *local_a8;
+  int local_a0;
+  int local_98;
+  undefined4 local_90;
+  ulonglong local_88;
+  int local_80;
+  int local_7c;
+  undefined8 local_78;
+  undefined8 uStack_70;
+  undefined8 local_68;
+  undefined8 uStack_60;
+  ulonglong local_58;
+  
+  local_58 = __security_cookie ^ (ulonglong)auStack_e8;
+  iVar2 = 0;
+  local_a8 = (char *)CONCAT71(local_a8._1_7_,1);
+  local_b0 = CONCAT71(local_b0._1_7_,1);
+  local_b8 = local_b8 & 0xffffffffffffff00;
+  local_c0 = (char *)((ulonglong)local_c0 & 0xffffffff00000000);
+  local_c8 = (undefined *)CONCAT71(local_c8._1_7_,4);
+  local_78 = 0;
+  uStack_70 = 0;
+  local_68 = 0;
+  uStack_60 = 0;
+  local_88 = param_1;
+  VmsWppTraceApi(&local_88,"VmsVmNicPvtVersion5HandleSubChannelMessage",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c",0x37ab);
+  piVar1 = (int *)(param_3 + 8);
+  if ((local_88 & 1) != 0) {
+    local_98 = *piVar1;
+    local_a0 = *(int *)(param_3 + 4);
+    local_a8 = "VmsVmNicPvtVersion5HandleSubChannelMessage";
+    local_b0 = CONCAT44(local_b0._4_4_,(int)(local_88 >> 2)) & 0xffffffff0000007f;
+    local_b8 = CONCAT44(local_b8._4_4_,0x37af);
+    WPP_RECORDER_SF_sddsLd();
+  }
+  local_80 = 0x85;
+  local_7c = 2;
+  if (*(int *)(param_3 + 4) == 1) {
+    if (*(int *)(param_2 + 0x244) == 3) {
+      if (*piVar1 == 0) {
+        local_c0 = "NvspMessage->Messages.Version5Messages.SubChannelRequest.NumSubChannels > 0";
+        local_c8 = &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+        WPP_RECORDER_SF_s(VmsIfrNicLog);
+        if (*piVar1 == 0) {
+          MicrosoftTelemetryAssertTriggeredNoArgsKM();
+        }
+      }
+      iVar2 = VmsVmNicChannelAllocateSubChannels(param_2,*(undefined4 *)(param_3 + 8));
+      if (iVar2 < 0) {
+        local_a8 = param_5;
+        local_c8 = &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+        local_c0 = param_2;
+        local_b8 = param_3;
+        local_b0 = param_4;
+        local_a0 = iVar2;
+        WPP_RECORDER_SF_qqqqd(VmsIfrNicLog);
+      }
+      else {
+        if (*(int *)(param_2 + 0x90) != *(int *)(param_3 + 8)) {
+          local_c0 = 
+          "VmNicExt->NumSubChannels == (LONG)NvspMessage->Messages.Version5Messages.SubChannelRequest.NumSubChannels"
+          ;
+          local_c8 = &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+          WPP_RECORDER_SF_s(VmsIfrNicLog);
+          if (*(int *)(param_2 + 0x90) != *(int *)(param_3 + 8)) {
+            MicrosoftTelemetryAssertTriggeredNoArgsKM();
+          }
+        }
+        local_78 = CONCAT44(local_78._4_4_,*(undefined4 *)(param_2 + 0x90));
+        local_7c = 1;
+      }
+    }
+    else {
+      local_c0 = "!\"VscState not Operational.\"";
+      local_c8 = &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+      WPP_RECORDER_SF_s(VmsIfrNicLog);
+      MicrosoftTelemetryAssertTriggeredNoArgsKM();
+      iVar2 = 0;
+    }
+  }
+  else {
+    local_c0 = "!\"Invalid operation.\"";
+    local_c8 = &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+    WPP_RECORDER_SF_s(VmsIfrNicLog);
+    MicrosoftTelemetryAssertTriggeredNoArgsKM();
+  }
+  if ((local_88 & 1) != 0) {
+    local_90 = (undefined4)local_78;
+    local_98 = local_7c;
+    local_a0 = local_80;
+    local_b0 = CONCAT44(local_b0._4_4_,(int)(local_88 >> 2)) & 0xffffffff0000007f;
+    WPP_RECORDER_SF_sddsLLd();
+  }
+  VmbChannelPacketComplete(param_5,&local_80,*(undefined4 *)(param_2 + 0x2c0));
+  local_a8 = (char *)((ulonglong)local_a8 & 0xffffffffffffff00);
+  local_b0 = local_b0 & 0xffffffffffffff00;
+  local_b8 = CONCAT71(local_b8._1_7_,1);
+  local_c0 = (char *)CONCAT44(local_c0._4_4_,iVar2);
+  local_c8 = (undefined *)CONCAT71(local_c8._1_7_,4);
+  VmsWppTraceApi(&local_88,"VmsVmNicPvtVersion5HandleSubChannelMessage",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c",0x37f8);
+  return;
+}
+
+
+
+=== DECOMP: VmsVmNicPvtVersion2HandleSendNdisConfigMessage @ 14019d9b0 ===
+
+void VmsVmNicPvtVersion2HandleSendNdisConfigMessage
+               (ulonglong param_1,longlong param_2,longlong param_3,ulonglong param_4,
+               ulonglong param_5)
+
+{
+  int iVar1;
+  longlong lVar2;
+  char cVar3;
+  uint uVar4;
+  undefined4 uVar5;
+  ulonglong local_res8;
+  undefined2 local_res10;
+  undefined1 local_res12;
+  ulonglong in_stack_ffffffffffffffa0;
+  ulonglong uVar6;
+  undefined4 uVar7;
+  ulonglong in_stack_ffffffffffffffa8;
+  undefined8 in_stack_ffffffffffffffb0;
+  ulonglong uVar8;
+  undefined8 in_stack_ffffffffffffffb8;
+  ulonglong uVar9;
+  
+  uVar9 = CONCAT71((int7)((ulonglong)in_stack_ffffffffffffffb8 >> 8),1);
+  uVar8 = CONCAT71((int7)((ulonglong)in_stack_ffffffffffffffb0 >> 8),1);
+  uVar6 = in_stack_ffffffffffffffa0 & 0xffffffff00000000;
+  local_res10 = 0;
+  local_res12 = 0;
+  uVar5 = 0;
+  local_res8 = param_1;
+  VmsWppTraceApi(&local_res8,"VmsVmNicPvtVersion2HandleSendNdisConfigMessage",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c",0x2009,4,uVar6,
+                 in_stack_ffffffffffffffa8 & 0xffffffffffffff00,uVar8,uVar9);
+  uVar7 = (undefined4)(uVar6 >> 0x20);
+  if ((local_res8 & 1) != 0) {
+    uVar8 = uVar8 & 0xffffffff00000000;
+    WPP_RECORDER_SF_sddsdi();
+  }
+  cVar3 = KeGetCurrentIrql();
+  if (*(int *)(param_2 + 0x244) == 2) {
+    *(undefined4 *)(*(longlong *)(param_2 + 0x2a8) + 0xd0e) =
+         *(undefined4 *)(*(longlong *)(param_2 + 0x2a8) + 0x838);
+    *(undefined2 *)(*(longlong *)(param_2 + 0x2a8) + 0xd12) =
+         *(undefined2 *)(*(longlong *)(param_2 + 0x2a8) + 0x83c);
+    lVar2 = *(longlong *)(param_2 + 0x2a8);
+    *(undefined4 *)(lVar2 + 0xd08) = *(undefined4 *)(lVar2 + 0x838);
+    *(undefined2 *)(lVar2 + 0xd0c) = *(undefined2 *)(lVar2 + 0x83c);
+    *(undefined4 *)(lVar2 + 0x72e) = *(undefined4 *)(lVar2 + 0x838);
+    *(undefined2 *)(lVar2 + 0x732) = *(undefined2 *)(lVar2 + 0x83c);
+    VmsOmObjectLockExclusive(*(undefined8 *)(param_2 + 0x2a8),&local_res10,cVar3 == '\x02');
+    lVar2 = *(longlong *)(param_2 + 0x2a8);
+    uVar4 = *(uint *)(param_3 + 4);
+    iVar1 = *(int *)(lVar2 + 0xd1c);
+    if ((uVar4 < 0x5ea) || (VmsVmMaximumMTU < uVar4)) {
+      uVar4 = 0x5ea;
+    }
+    *(uint *)(lVar2 + 0xd1c) = uVar4 - *(int *)(lVar2 + 0xfe0);
+    param_4 = uVar8;
+    if (iVar1 != *(int *)(*(longlong *)(param_2 + 0x2a8) + 0xd1c)) {
+      VmsVmNicTriggerExtensionsUpdate(param_2,local_res8);
+      param_4 = uVar8;
+    }
+    NdisReleaseRWLock(*(undefined8 *)(*(longlong *)(param_2 + 0x2a8) + 0x38),&local_res10);
+    uVar8 = *(ulonglong *)(param_3 + 0xc);
+    lVar2 = *(longlong *)(param_2 + 0x2a8);
+    *(ulonglong *)(param_2 + 0x234) = uVar8;
+    if ((uVar8 & 8) == 0) {
+      *(undefined1 *)(lVar2 + 0xde4) = 0;
+      if ((*(int *)(*(longlong *)(param_2 + 0x2a8) + 0x758) == 1) &&
+         (*(int *)(*(longlong *)(lVar2 + 0x7c0) + 0x880) == 2)) {
+        uVar7 = (undefined4)
+                ((ulonglong)(*(longlong *)(*(longlong *)(lVar2 + 0x7c0) + 0x4d8) + 0x48) >> 0x20);
+        VmsEtwTraceVlanTrunkNotSupported();
+      }
+    }
+    else {
+      *(undefined1 *)(lVar2 + 0xde4) = 1;
+    }
+    *(undefined1 *)(*(longlong *)(param_2 + 0x2a8) + 0xf68) = 1;
+  }
+  else {
+    uVar7 = 1;
+    WPP_RECORDER_SF_s(VmsIfrNicLog);
+    if (*(int *)(param_2 + 0x244) != 2) {
+      MicrosoftTelemetryAssertTriggeredNoArgsKM();
+    }
+    WPP_RECORDER_SF_L(VmsIfrNicLog,2,0x14,0xb3,&WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids,
+                      CONCAT44(uVar7,*(undefined4 *)(param_2 + 0x244)));
+    uVar5 = 0xc0000001;
+    uVar9 = param_5;
+    WPP_RECORDER_SF_qqqq();
+    uVar7 = (undefined4)((ulonglong)param_2 >> 0x20);
+  }
+  VmbChannelPacketComplete(param_5,0,0);
+  VmsWppTraceApi(&local_res8,"VmsVmNicPvtVersion2HandleSendNdisConfigMessage",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c",0x2093,4,CONCAT44(uVar7,uVar5),1,
+                 param_4 & 0xffffffffffffff00,uVar9 & 0xffffffffffffff00);
+  return;
+}
+
+
+
+=== DECOMP: VmsVmNicPvtVersion4HandleSwitchDataPathMessage @ 14019dcd0 ===
+
+void VmsVmNicPvtVersion4HandleSwitchDataPathMessage
+               (ulonglong param_1,longlong param_2,ulonglong param_3,ulonglong param_4,char *param_5
+               )
+
+{
+  longlong lVar1;
+  char cVar2;
+  undefined *puVar3;
+  bool bVar4;
+  ulonglong local_res8;
+  int local_res10 [2];
+  undefined4 local_res18 [4];
+  int *piVar5;
+  ulonglong in_stack_ffffffffffffffa0;
+  char *pcVar6;
+  longlong lVar7;
+  undefined4 *puVar8;
+  undefined4 uVar9;
+  ulonglong in_stack_ffffffffffffffa8;
+  ulonglong uVar10;
+  undefined8 in_stack_ffffffffffffffb0;
+  ulonglong uVar11;
+  undefined8 in_stack_ffffffffffffffb8;
+  char *pcVar12;
+  
+  local_res18[0] = 0;
+  pcVar12 = (char *)CONCAT71((int7)((ulonglong)in_stack_ffffffffffffffb8 >> 8),1);
+  uVar11 = CONCAT71((int7)((ulonglong)in_stack_ffffffffffffffb0 >> 8),1);
+  uVar10 = in_stack_ffffffffffffffa8 & 0xffffffffffffff00;
+  pcVar6 = (char *)(in_stack_ffffffffffffffa0 & 0xffffffff00000000);
+  local_res8 = param_1;
+  VmsWppTraceApi(&local_res8,"VmsVmNicPvtVersion4HandleSwitchDataPathMessage",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c",0x33f5,4,pcVar6,uVar10,uVar11,
+                 pcVar12);
+  if ((local_res8 & 1) != 0) {
+    pcVar12 = "VmsVmNicPvtVersion4HandleSwitchDataPathMessage";
+    uVar11 = CONCAT44((int)(uVar11 >> 0x20),(int)(local_res8 >> 2)) & 0xffffffff0000007f;
+    uVar10 = 0x33f8;
+    pcVar6 = "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c";
+    WPP_RECORDER_SF_sddsL();
+  }
+  bVar4 = *(int *)(param_3 + 4) == 1;
+  lVar1 = *(longlong *)(param_2 + 0x2a8);
+  if (((*(int *)(param_2 + 0x244) == 3) && (0x3ffff < *(uint *)(param_2 + 0x254))) &&
+     ((*(byte *)(param_2 + 0x234) & 4) != 0)) {
+    KeWaitForSingleObject(&VmsOmIoctlMutex,0,0,0,0,pcVar6);
+    uVar9 = (undefined4)((ulonglong)pcVar6 >> 0x20);
+    local_res10[0] = VmsIovHandleDataPathSwitch(lVar1,bVar4);
+    KeReleaseMutex(&VmsOmIoctlMutex,0);
+    if (local_res10[0] < 0) {
+      local_res18[0] = 0x14;
+      goto LAB_14019de76;
+    }
+LAB_14019dede:
+    param_4 = uVar11;
+    param_3 = uVar10;
+    if (lVar1 == 0) goto LAB_14019df17;
+    cVar2 = VmsLogRateLimit(lVar1,0);
+    if (cVar2 != '\x01') goto LAB_14019df17;
+    puVar8 = (undefined4 *)0x0;
+    puVar3 = &VM_NIC_SWITCH_DATA_PATH_SUCCESS;
+    piVar5 = (int *)0x0;
+  }
+  else {
+    WPP_RECORDER_SF_s(VmsIfrNicLog,&WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids,0x13,0x117,
+                      &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids,
+                      "!\"Invalid VscState or protocol version.\"",uVar10,uVar11,pcVar12);
+    MicrosoftTelemetryAssertTriggeredNoArgsKM();
+    local_res18[0] = 10;
+    local_res10[0] = -0x3fffffff;
+    lVar7 = param_2;
+    uVar10 = param_3;
+    uVar11 = param_4;
+    pcVar12 = param_5;
+    WPP_RECORDER_SF_qqqqd(VmsIfrNicLog);
+    uVar9 = (undefined4)((ulonglong)lVar7 >> 0x20);
+LAB_14019de76:
+    if (-1 < local_res10[0]) goto LAB_14019dede;
+    pcVar12 = param_5;
+    WPP_RECORDER_SF_qqqqd(VmsIfrNicLog);
+    uVar9 = (undefined4)((ulonglong)param_2 >> 0x20);
+    if (lVar1 == 0) goto LAB_14019df17;
+    cVar2 = VmsLogRateLimit(lVar1,0);
+    if (cVar2 != '\x01') goto LAB_14019df17;
+    puVar8 = local_res18;
+    puVar3 = &VM_NIC_SWITCH_DATA_PATH_FAILED;
+    piVar5 = local_res10;
+  }
+  VmsEtwTraceVFDataPathSwitch
+            (puVar3,lVar1 + 0x48,lVar1 + 0x268,bVar4,piVar5,puVar8,param_3,param_4,pcVar12);
+  uVar9 = (undefined4)((ulonglong)puVar8 >> 0x20);
+LAB_14019df17:
+  VmbChannelPacketComplete(param_5,0,0);
+  VmsWppTraceApi(&local_res8,"VmsVmNicPvtVersion4HandleSwitchDataPathMessage",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c",0x344d,4,
+                 CONCAT44(uVar9,local_res10[0]),1,param_4 & 0xffffffffffffff00,
+                 (ulonglong)pcVar12 & 0xffffffffffffff00);
+  return;
+}
+
+
+
+=== DECOMP: VmsVmNicPvtVersion1HandleSendReceiveBufferMessage @ 14019d500 ===
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VmsVmNicPvtVersion1HandleSendReceiveBufferMessage
+               (ulonglong param_1,char *param_2,ulonglong param_3,ulonglong param_4,
+               ulonglong param_5)
+
+{
+  int iVar1;
+  undefined1 auStack_108 [32];
+  undefined *local_e8;
+  char *local_e0;
+  ulonglong local_d8;
+  undefined8 local_d0;
+  ulonglong local_c8;
+  int local_c0;
+  uint local_b8;
+  int local_b0;
+  int local_a8;
+  undefined4 local_a0;
+  undefined4 local_98;
+  ulonglong local_88;
+  undefined4 local_80;
+  undefined4 uStack_7c;
+  int iStack_78;
+  uint uStack_74;
+  int local_70;
+  int iStack_6c;
+  undefined8 uStack_68;
+  undefined8 local_60;
+  ulonglong local_58;
+  
+  local_58 = __security_cookie ^ (ulonglong)auStack_108;
+  local_c8 = CONCAT71(local_c8._1_7_,1);
+  local_d0 = CONCAT71(local_d0._1_7_,1);
+  local_d8 = local_d8 & 0xffffffffffffff00;
+  local_e0 = (char *)((ulonglong)local_e0 & 0xffffffff00000000);
+  local_e8 = (undefined *)CONCAT71(local_e8._1_7_,4);
+  local_60 = 0;
+  iVar1 = 0;
+  local_80 = 0;
+  uStack_7c = 0;
+  iStack_78 = 0;
+  uStack_74 = 0;
+  local_70 = 0;
+  iStack_6c = 0;
+  uStack_68 = 0;
+  local_88 = param_1;
+  VmsWppTraceApi(&local_88,"VmsVmNicPvtVersion1HandleSendReceiveBufferMessage",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c",0x20be);
+  if ((local_88 & 1) != 0) {
+    local_b8 = (uint)*(ushort *)(param_3 + 8);
+    local_c0 = *(int *)(param_3 + 4);
+    local_d0 = CONCAT44(local_d0._4_4_,(int)(local_88 >> 2)) & 0xffffffff0000007f;
+    WPP_RECORDER_SF_sddsDd();
+  }
+  if (*(int *)(param_2 + 0x244) == 2) {
+    iStack_78 = 0;
+    local_80 = 0x66;
+    uStack_7c = 2;
+    iVar1 = VmsVmNicPvtSetReceiveBuffers
+                      (param_2,*(undefined4 *)(param_3 + 4),*(undefined2 *)(param_3 + 8),0);
+    if (iVar1 < 0) {
+      local_c8 = param_5;
+      local_e8 = &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+      local_e0 = param_2;
+      local_d8 = param_3;
+      local_d0 = param_4;
+      local_c0 = iVar1;
+      WPP_RECORDER_SF_qqqqd(VmsIfrNicLog);
+    }
+    else {
+      iStack_6c = *(int *)(param_2 + 0x230);
+      local_70 = *(int *)(param_2 + 0x22c);
+      uStack_74 = *(uint *)(param_2 + 0x228);
+      iStack_78 = 1;
+      uStack_7c = 1;
+      uStack_68 = CONCAT44(uStack_68._4_4_,iStack_6c * local_70 + uStack_74);
+    }
+  }
+  else {
+    local_e0 = "!\"VscState not equal Initializing.\"";
+    local_e8 = &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+    WPP_RECORDER_SF_s(VmsIfrNicLog);
+    MicrosoftTelemetryAssertTriggeredNoArgsKM();
+  }
+  VmbChannelPacketComplete(param_5,&local_80,*(undefined4 *)(param_2 + 0x2c0));
+  if ((local_88 & 1) != 0) {
+    local_98 = uStack_7c;
+    local_a0 = (undefined4)uStack_68;
+    local_a8 = iStack_6c;
+    local_b0 = local_70;
+    local_b8 = uStack_74;
+    local_c0 = iStack_78;
+    local_d0 = CONCAT44(local_d0._4_4_,(int)(local_88 >> 2)) & 0xffffffff0000007f;
+    WPP_RECORDER_SF_sddsdddddL();
+  }
+  local_c8 = local_c8 & 0xffffffffffffff00;
+  local_d0 = local_d0 & 0xffffffffffffff00;
+  local_d8 = CONCAT71(local_d8._1_7_,1);
+  local_e0 = (char *)CONCAT44(local_e0._4_4_,iVar1);
+  local_e8 = (undefined *)CONCAT71(local_e8._1_7_,4);
+  VmsWppTraceApi(&local_88,"VmsVmNicPvtVersion1HandleSendReceiveBufferMessage",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c",0x20fe);
+  return;
+}
+
+
+
+=== DECOMP: VmsVmNicPvtVersion1HandleSendSendBufferMessage @ 14019d740 ===
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VmsVmNicPvtVersion1HandleSendSendBufferMessage
+               (ulonglong param_1,char *param_2,ulonglong param_3,ulonglong param_4,char *param_5)
+
+{
+  int iVar1;
+  undefined1 auStack_d8 [32];
+  undefined *local_b8;
+  char *local_b0;
+  ulonglong local_a8;
+  undefined8 local_a0;
+  char *local_98;
+  int local_90;
+  undefined4 local_88;
+  ulonglong local_78;
+  undefined4 local_70;
+  int local_6c;
+  undefined4 local_68;
+  undefined8 local_64;
+  undefined8 uStack_5c;
+  undefined8 local_54;
+  undefined4 local_4c;
+  ulonglong local_48;
+  
+  local_48 = __security_cookie ^ (ulonglong)auStack_d8;
+  local_54 = 0;
+  iVar1 = 0;
+  local_4c = 0;
+  local_98 = (char *)CONCAT71(local_98._1_7_,1);
+  local_a0 = CONCAT71(local_a0._1_7_,1);
+  local_a8 = local_a8 & 0xffffffffffffff00;
+  local_b0 = (char *)((ulonglong)local_b0 & 0xffffffff00000000);
+  local_b8 = (undefined *)CONCAT71(local_b8._1_7_,4);
+  local_64 = 0;
+  uStack_5c = 0;
+  local_78 = param_1;
+  VmsWppTraceApi(&local_78,"VmsVmNicPvtVersion1HandleSendSendBufferMessage",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c",0x2184);
+  if ((local_78 & 1) != 0) {
+    local_90 = *(int *)(param_3 + 4);
+    local_98 = "VmsVmNicPvtVersion1HandleSendSendBufferMessage";
+    local_a0 = CONCAT44(local_a0._4_4_,(int)(local_78 >> 2)) & 0xffffffff0000007f;
+    local_a8 = CONCAT44(local_a8._4_4_,0x2186);
+    local_b0 = "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c";
+    local_b8 = &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+    WPP_RECORDER_SF_sddsD();
+  }
+  local_68 = 0;
+  local_70 = 0x69;
+  local_6c = 2;
+  if (*(int *)(param_2 + 0x244) == 2) {
+    if (*(int *)(param_2 + 0x224) == 0) {
+      iVar1 = VmsVmNicPvtSetSendBuffers(param_2,*(undefined4 *)(param_3 + 4),0);
+      if (iVar1 < 0) {
+        local_98 = param_5;
+        local_b8 = &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+        local_b0 = param_2;
+        local_a8 = param_3;
+        local_a0 = param_4;
+        local_90 = iVar1;
+        WPP_RECORDER_SF_qqqqd(VmsIfrNicLog);
+      }
+      else {
+        local_68 = *(undefined4 *)(param_2 + 0x240);
+        local_6c = 1;
+      }
+    }
+    else {
+      local_b0 = "!\"SendBufferGpadlHandle not NULL.\"";
+      local_b8 = &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+      WPP_RECORDER_SF_s(VmsIfrNicLog,&WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids,0x13,0xbc);
+      MicrosoftTelemetryAssertTriggeredNoArgsKM();
+    }
+  }
+  else {
+    local_b0 = "!\"VscState not equal VscStateInitializing\"";
+    local_b8 = &WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids;
+    WPP_RECORDER_SF_s(VmsIfrNicLog,&WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids,0x13,0xbb);
+    MicrosoftTelemetryAssertTriggeredNoArgsKM();
+  }
+  VmbChannelPacketComplete(param_5,&local_70,*(undefined4 *)(param_2 + 0x2c0));
+  if ((local_78 & 1) != 0) {
+    local_88 = local_68;
+    local_90 = local_6c;
+    local_98 = "VmsVmNicPvtVersion1HandleSendSendBufferMessage";
+    local_a0 = CONCAT44(local_a0._4_4_,(int)(local_78 >> 2)) & 0xffffffff0000007f;
+    local_a8 = CONCAT44(local_a8._4_4_,0x21c3);
+    WPP_RECORDER_SF_sddsLd();
+  }
+  local_98 = (char *)((ulonglong)local_98 & 0xffffffffffffff00);
+  local_a0 = local_a0 & 0xffffffffffffff00;
+  local_a8 = CONCAT71(local_a8._1_7_,1);
+  local_b0 = (char *)CONCAT44(local_b0._4_4_,iVar1);
+  local_b8 = (undefined *)CONCAT71(local_b8._1_7_,4);
+  VmsWppTraceApi(&local_78,"VmsVmNicPvtVersion1HandleSendSendBufferMessage",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c",0x21c5);
+  return;
+}
+
+
+
+=== DECOMP: VmsVmNicPvtVersion1HandleRevokeReceiveBufferMessage @ 14019d090 ===
+
+void VmsVmNicPvtVersion1HandleRevokeReceiveBufferMessage
+               (ulonglong param_1,longlong param_2,longlong param_3,undefined8 param_4,
+               undefined8 param_5)
+
+{
+  short sVar1;
+  longlong lVar2;
+  bool bVar3;
+  uint uVar4;
+  ulonglong local_res8;
+  undefined2 local_res10;
+  undefined1 local_res12;
+  ulonglong in_stack_ffffffffffffffb0;
+  char *pcVar5;
+  uint in_stack_ffffffffffffffb8;
+  uint uVar6;
+  undefined4 in_stack_ffffffffffffffc0;
+  undefined8 in_stack_ffffffffffffffc8;
+  char *pcVar7;
+  
+  local_res10 = 0;
+  pcVar7 = (char *)CONCAT71((int7)((ulonglong)in_stack_ffffffffffffffc8 >> 8),1);
+  uVar4 = CONCAT31((int3)((uint)in_stack_ffffffffffffffc0 >> 8),1);
+  local_res12 = 0;
+  bVar3 = false;
+  uVar6 = in_stack_ffffffffffffffb8 & 0xffffff00;
+  pcVar5 = (char *)(in_stack_ffffffffffffffb0 & 0xffffffff00000000);
+  local_res8 = param_1;
+  VmsWppTraceApi(&local_res8,"VmsVmNicPvtVersion1HandleRevokeReceiveBufferMessage",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c",0x212b,4,pcVar5,uVar6,uVar4,
+                 pcVar7);
+  if ((local_res8 & 1) != 0) {
+    pcVar7 = "VmsVmNicPvtVersion1HandleRevokeReceiveBufferMessage";
+    uVar4 = 0;
+    uVar6 = 0x212d;
+    pcVar5 = "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c";
+    WPP_RECORDER_SF_sddsD();
+  }
+  lVar2 = *(longlong *)(param_2 + 0x2a8);
+  sVar1 = *(short *)(param_3 + 4);
+  VmbChannelPacketComplete(param_5,0,0);
+  VmsOmObjectLockExclusive(lVar2,&local_res10,0);
+  if (((*(char *)(param_2 + 0x1e0) != '\0') && (*(short *)(param_2 + 0x220) != 0)) &&
+     (*(short *)(param_2 + 0x220) == sVar1)) {
+    *(undefined1 *)(param_2 + 0x1e0) = 0;
+    bVar3 = true;
+  }
+  NdisReleaseRWLock(*(undefined8 *)(lVar2 + 0x38),&local_res10);
+  if (bVar3) {
+    VmsWppTraceInitializeContextFromContext(param_2 + 0x1f0,local_res8);
+    NvIoQueueWorkItem(param_2 + 0x1e8,0);
+  }
+  VmsWppTraceApi(&local_res8,"VmsVmNicPvtVersion1HandleRevokeReceiveBufferMessage",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c",0x2159,4,
+                 (ulonglong)pcVar5 & 0xffffffff00000000,uVar6 & 0xffffff00,uVar4 & 0xffffff00,
+                 (ulonglong)pcVar7 & 0xffffffffffffff00);
+  return;
+}
+
+
+
+=== DECOMP: VmsVmNicPvtVersion1HandleSendNdisVersionMessage @ 14019d2f0 ===
+
+void VmsVmNicPvtVersion1HandleSendNdisVersionMessage
+               (ulonglong param_1,longlong param_2,longlong param_3,ulonglong param_4,char *param_5)
+
+{
+  longlong lVar1;
+  undefined4 uVar2;
+  ulonglong local_res8;
+  ulonglong in_stack_ffffffffffffffa0;
+  ulonglong uVar3;
+  undefined4 uVar4;
+  ulonglong in_stack_ffffffffffffffa8;
+  undefined8 in_stack_ffffffffffffffb0;
+  ulonglong uVar5;
+  undefined8 in_stack_ffffffffffffffb8;
+  char *pcVar6;
+  
+  pcVar6 = (char *)CONCAT71((int7)((ulonglong)in_stack_ffffffffffffffb8 >> 8),1);
+  uVar5 = CONCAT71((int7)((ulonglong)in_stack_ffffffffffffffb0 >> 8),1);
+  uVar3 = in_stack_ffffffffffffffa0 & 0xffffffff00000000;
+  local_res8 = param_1;
+  VmsWppTraceApi(&local_res8,"VmsVmNicPvtVersion1HandleSendNdisVersionMessage",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c",0x1fa2,4,uVar3,
+                 in_stack_ffffffffffffffa8 & 0xffffffffffffff00,uVar5,pcVar6);
+  uVar4 = (undefined4)(uVar3 >> 0x20);
+  if (*(int *)(param_2 + 0x244) == 2) {
+    param_4 = uVar5;
+    if ((local_res8 & 1) != 0) {
+      pcVar6 = "VmsVmNicPvtVersion1HandleSendNdisVersionMessage";
+      param_4 = uVar5 & 0xffffffff00000000;
+      uVar4 = 1;
+      WPP_RECORDER_SF_sddsDD();
+    }
+    *(undefined4 *)(param_2 + 0x210) = *(undefined4 *)(param_3 + 4);
+    *(undefined4 *)(param_2 + 0x214) = *(undefined4 *)(param_3 + 8);
+    VmsMpCommonInitialize(*(undefined8 *)(param_2 + 0x2a8));
+    uVar2 = 0;
+    if (*(char *)(param_2 + 0x234) < '\0') {
+      lVar1 = 0;
+      do {
+        *(undefined1 *)(*(longlong *)(param_2 + 0x2a8) + 0xf70 + lVar1) = 1;
+        lVar1 = lVar1 + 1;
+        uVar2 = 0;
+      } while (lVar1 < 2);
+    }
+  }
+  else {
+    uVar4 = 1;
+    WPP_RECORDER_SF_s(VmsIfrNicLog);
+    if (*(int *)(param_2 + 0x244) != 2) {
+      MicrosoftTelemetryAssertTriggeredNoArgsKM();
+    }
+    WPP_RECORDER_SF_L(VmsIfrNicLog,2,0x14,0xae,&WPP_6c8d716b53f43d64ae06d6df423582ed_Traceguids,
+                      CONCAT44(uVar4,*(undefined4 *)(param_2 + 0x244)));
+    pcVar6 = param_5;
+    WPP_RECORDER_SF_qqqq();
+    uVar4 = (undefined4)((ulonglong)param_2 >> 0x20);
+    uVar2 = 0xc0000001;
+  }
+  VmbChannelPacketComplete(param_5,0,0);
+  VmsWppTraceApi(&local_res8,"VmsVmNicPvtVersion1HandleSendNdisVersionMessage",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvm.c",0x1fdb,4,CONCAT44(uVar4,uVar2),1,
+                 param_4 & 0xffffffffffffff00,(ulonglong)pcVar6 & 0xffffffffffffff00);
+  return;
+}
+
+
+
+=== DECOMP: VmsNdkRequestRdmaForVmNic @ 140138c44 ===
+
+/* WARNING: Removing unreachable block (ram,0x000140138f1a) */
+/* WARNING: Removing unreachable block (ram,0x000140138cf9) */
+/* WARNING: Removing unreachable block (ram,0x000140138d36) */
+/* WARNING: Removing unreachable block (ram,0x000140138d71) */
+/* WARNING: Removing unreachable block (ram,0x000140138db5) */
+/* WARNING: Removing unreachable block (ram,0x000140138ded) */
+/* WARNING: Removing unreachable block (ram,0x000140138e26) */
+/* WARNING: Removing unreachable block (ram,0x000140138e5e) */
+/* WARNING: Removing unreachable block (ram,0x000140138e9d) */
+/* WARNING: Removing unreachable block (ram,0x000140138ec7) */
+/* WARNING: Removing unreachable block (ram,0x000140138ecc) */
+/* WARNING: Removing unreachable block (ram,0x000140138f1c) */
+/* WARNING: Removing unreachable block (ram,0x000140138e2e) */
+/* WARNING: Removing unreachable block (ram,0x000140138df6) */
+/* WARNING: Removing unreachable block (ram,0x000140138dbd) */
+/* WARNING: Removing unreachable block (ram,0x000140138d87) */
+/* WARNING: Removing unreachable block (ram,0x000140138d46) */
+/* WARNING: Removing unreachable block (ram,0x000140138d08) */
+
+undefined4 VmsNdkRequestRdmaForVmNic(longlong param_1)
+
+{
+  undefined4 uVar1;
+  
+  if (param_1 == 0) {
+    WPP_RECORDER_SF_L(VmsIfrLog,2,0x14,0x1a,&WPP_88abc93045f037d81f612a0177f0d10e_Traceguids,
+                      0xc000000d);
+  }
+  else {
+    VmsOmNicGetPtNic();
+    uVar1 = 1;
+    WPP_RECORDER_SF_s(VmsIfrLog);
+    MicrosoftTelemetryAssertTriggeredNoArgsKM();
+    WPP_RECORDER_SF_L(VmsIfrLog,2,0x14,0x1c,&WPP_88abc93045f037d81f612a0177f0d10e_Traceguids,
+                      CONCAT44(uVar1,0xc000000d));
+  }
+  VmsEtwTraceNicNdkRequestNdkFailure(&VMNIC_NDK_REQUEST_RDMA_FAILURE);
+  WPP_RECORDER_SF_qLd(VmsIfrNicLog);
+  return 0xc000000d;
+}
+
+
+
+=== DECOMP: VmsExtMpNdisSwitchSetNblSource @ 1400d4790 ===
+
+int VmsExtMpNdisSwitchSetNblSource
+              (longlong param_1,longlong param_2,undefined4 param_3,undefined2 param_4)
+
+{
+  int iVar1;
+  longlong lVar2;
+  undefined8 unaff_retaddr;
+  undefined *puVar3;
+  char *pcVar4;
+  
+  iVar1 = -0x3ffffff3;
+  if (((((VmsDiagnosticFlags & 1) != 0) && (param_2 != 0)) && (*(longlong *)(param_2 + 0x120) != 0))
+     && (lVar2 = *(longlong *)(*(longlong *)(param_2 + 0x120) + 0x10), lVar2 != 0)) {
+    *(undefined4 *)(lVar2 + 0xb8) = 0x1a62;
+    *(char **)(lVar2 + 0xb0) = "VmsExtMpNdisSwitchSetNblSource";
+    *(undefined8 *)(lVar2 + 0xa8) = unaff_retaddr;
+  }
+  lVar2 = VmsPortMapGetPortById(param_1 + 0x1960,param_3);
+  if (lVar2 == 0) {
+    pcVar4 = "!\"Caller specified port has already been deleted.\"";
+    puVar3 = &WPP_07a1cefe9f9731a55f71b114dd045b93_Traceguids;
+    WPP_RECORDER_SF_s(VmsIfrLog);
+    MicrosoftTelemetryAssertTriggeredNoArgsKM();
+    if (VmsVerifierEnabled != '\0') {
+      VmsTrcVerifierFailure(0xa004,param_3,param_4,param_1,puVar3,pcVar4);
+    }
+    WPP_RECORDER_SF_lld(*(undefined8 *)(WPP_GLOBAL_Control + 0x40));
+  }
+  else {
+    iVar1 = VmsExtMpPvtSetNblSource(param_2,lVar2,param_4);
+    if (iVar1 == 0) {
+      return 0;
+    }
+  }
+  WPP_RECORDER_SF_qqDDd(*(undefined8 *)(WPP_GLOBAL_Control + 0x40));
+  return iVar1;
+}
+
+
+
+=== DECOMP: VmsCdpRead @ 14008bfd0 ===
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+int VmsCdpRead(undefined8 param_1,longlong param_2)
+
+{
+  longlong lVar1;
+  int iVar2;
+  undefined8 in_stack_fffffffffffffff0;
+  undefined8 uVar3;
+  undefined4 uVar4;
+  
+  uVar4 = (undefined4)((ulonglong)in_stack_fffffffffffffff0 >> 0x20);
+  *(undefined8 *)(param_2 + 0x38) = 0;
+  lVar1 = *(longlong *)(*(longlong *)(param_2 + 0xb8) + 0x30);
+  if (*(short *)(lVar1 + 0x58) == 0) {
+    iVar2 = -0x3fffff45;
+    uVar3 = CONCAT44(uVar4,0xc00000bb);
+    WPP_RECORDER_SF_L(VmsIfrLog,2,0x14,0x10,&WPP_a7e1802a8f743517c3eb2b4042055a6c_Traceguids,uVar3);
+    uVar4 = (undefined4)((ulonglong)uVar3 >> 0x20);
+  }
+  else {
+    lVar1 = *(longlong *)(lVar1 + 0x18);
+    if (lVar1 == 0) {
+      uVar4 = 1;
+      WPP_RECORDER_SF_s(VmsIfrLog,param_2,0x13,0x11,&WPP_a7e1802a8f743517c3eb2b4042055a6c_Traceguids
+                        ,"objNic != NULL");
+      MicrosoftTelemetryAssertTriggeredNoArgsKM();
+    }
+    if (*(code **)(lVar1 + 0xc70) == (code *)0x0) {
+      iVar2 = -0x3fffff45;
+      uVar3 = CONCAT44(uVar4,0xc00000bb);
+      WPP_RECORDER_SF_L(VmsIfrLog,2,0x14,0x12,&WPP_a7e1802a8f743517c3eb2b4042055a6c_Traceguids,uVar3
+                       );
+      uVar4 = (undefined4)((ulonglong)uVar3 >> 0x20);
+    }
+    else {
+      iVar2 = (**(code **)(lVar1 + 0xc70))(lVar1,param_2);
+      if (iVar2 == 0x103) {
+        return 0x103;
+      }
+    }
+  }
+  *(int *)(param_2 + 0x30) = iVar2;
+  IofCompleteRequest(param_2,0);
+  if (iVar2 < 0) {
+    WPP_RECORDER_SF_L(VmsIfrLog,2,0x14,0x13,&WPP_a7e1802a8f743517c3eb2b4042055a6c_Traceguids,
+                      CONCAT44(uVar4,iVar2));
+  }
+  return iVar2;
+}
+
+
+
+=== DECOMP: VmsCdpWrite @ 14008c110 ===
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+int VmsCdpWrite(undefined8 param_1,longlong param_2)
+
+{
+  longlong lVar1;
+  int iVar2;
+  undefined8 in_stack_fffffffffffffff0;
+  undefined8 uVar3;
+  undefined4 uVar4;
+  
+  uVar4 = (undefined4)((ulonglong)in_stack_fffffffffffffff0 >> 0x20);
+  *(undefined8 *)(param_2 + 0x38) = 0;
+  lVar1 = *(longlong *)(*(longlong *)(param_2 + 0xb8) + 0x30);
+  if (*(short *)(lVar1 + 0x58) == 0) {
+    iVar2 = -0x3fffff45;
+    uVar3 = CONCAT44(uVar4,0xc00000bb);
+    WPP_RECORDER_SF_L(VmsIfrLog,2,0x14,0x14,&WPP_a7e1802a8f743517c3eb2b4042055a6c_Traceguids,uVar3);
+    uVar4 = (undefined4)((ulonglong)uVar3 >> 0x20);
+  }
+  else {
+    lVar1 = *(longlong *)(lVar1 + 0x18);
+    if (lVar1 == 0) {
+      uVar4 = 1;
+      WPP_RECORDER_SF_s(VmsIfrLog,param_2,0x13,0x15,&WPP_a7e1802a8f743517c3eb2b4042055a6c_Traceguids
+                        ,"objNic != NULL");
+      MicrosoftTelemetryAssertTriggeredNoArgsKM();
+    }
+    if (*(code **)(lVar1 + 0xc78) == (code *)0x0) {
+      iVar2 = -0x3fffff45;
+    }
+    else {
+      iVar2 = (**(code **)(lVar1 + 0xc78))(lVar1,param_2);
+      if (iVar2 == 0x103) {
+        return 0x103;
+      }
+    }
+  }
+  *(int *)(param_2 + 0x30) = iVar2;
+  IofCompleteRequest(param_2,0);
+  if (iVar2 < 0) {
+    WPP_RECORDER_SF_L(VmsIfrLog,2,0x14,0x16,&WPP_a7e1802a8f743517c3eb2b4042055a6c_Traceguids,
+                      CONCAT44(uVar4,iVar2));
+  }
+  return iVar2;
+}
+
+

@@ -1,0 +1,16 @@
+BLOCK tdb 0xff00000000 - 0xff0000184f exec=false init=true size=0x1850
+BLOCK Headers 0xfffff80000000000 - 0xfffff80000000fff exec=false init=true size=0x1000
+BLOCK .rdata 0xfffff80000001000 - 0xfffff80000020fff exec=false init=true size=0x20000
+BLOCK .idata 0xfffff80000021000 - 0xfffff80000021fff exec=false init=true size=0x1000
+BLOCK .data 0xfffff80000022000 - 0xfffff8000012293f exec=false init=true size=0x100940
+BLOCK Pad1 0xfffff80000123000 - 0xfffff800001fffff exec=false init=false size=0xdd000
+BLOCK .text 0xfffff80000200000 - 0xfffff800003a0fff exec=true init=true size=0x1a1000
+BLOCK Pad2 0xfffff800003a1000 - 0xfffff800003fffff exec=true init=false size=0x5f000
+BLOCK .pdata 0xfffff80000400000 - 0xfffff80000410fff exec=false init=true size=0x11000
+BLOCK .edata 0xfffff80000411000 - 0xfffff80000411fff exec=false init=true size=0x1000
+BLOCK GFIDS 0xfffff80000412000 - 0xfffff80000412fff exec=false init=true size=0x1000
+BLOCK .rsrc 0xfffff80000413000 - 0xfffff80000413fff exec=false init=true size=0x1000
+BLOCK .reloc 0xfffff80000414000 - 0xfffff80000414fff exec=false init=true size=0x1000
+
+===== pointer runs (len>=4, stride 8) =====
+TOTAL TABLES: 0

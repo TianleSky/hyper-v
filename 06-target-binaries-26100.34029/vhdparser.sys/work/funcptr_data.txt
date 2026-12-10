@@ -1,0 +1,5 @@
+1c0009220 [Global] -> _guard_check_icall@1c0002b50  datarefs: 1c0005070(?,DATA)
+1c0009228 [Global] -> _guard_dispatch_icall@1c0002d40  datarefs: 1c0005078(?,DATA) 1c0002d10(_guard_dispatch_icall,INDIRECTION) 1c0002d70(_guard_xfg_dispatch_icall_nop,INDIRECTION)
+1c0009230 [Global] -> _guard_check_icall@1c0002b50  datarefs: 1c0005118(?,DATA)
+1c0009238 [Global] -> _guard_xfg_dispatch_icall_nop@1c0002d70  datarefs: 1c0005120(?,DATA)
+1c0009240 [Global] -> _guard_xfg_dispatch_icall_nop@1c0002d70  datarefs: 1c0005128(?,DATA)

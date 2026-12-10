@@ -1,0 +1,91 @@
+=== MvmAcceptChannel @ 14000ded0 ===
+  <- 140021a44  (at 140021a44, DATA)
+  <- 140031154  (at 140031154, DATA)
+  <- CrashChannelArrivalRoutine@14000ad60  (at 14000addf, UNCONDITIONAL_CALL)
+  <- MvmInitialize@14000e350  (at 14000e477, DATA)
+=== MvmOpenChannel @ 14000e570 ===
+  <- 140021a80  (at 140021a80, DATA)
+  <- 140031164  (at 140031164, DATA)
+  <- CrashOpenChannel@14000b1a0  (at 14000b23c, UNCONDITIONAL_CALL)
+  <- MvmInitialize@14000e350  (at 14000e4b5, DATA)
+=== MvmSignalChannel @ 14000e830 ===
+  <- 140021a98  (at 140021a98, DATA)
+  <- 14003116c  (at 14003116c, DATA)
+  <- MvmInitialize@14000e350  (at 14000e4d1, DATA)
+=== MvmCreateGpadl @ 14000e070 ===
+  <- 140021a5c  (at 140021a5c, DATA)
+  <- 14003115c  (at 14003115c, DATA)
+  <- CrashOpenChannel@14000b1a0  (at 14000b227, UNCONDITIONAL_CALL)
+  <- MvmInitialize@14000e350  (at 14000e493, DATA)
+=== MvmInitialize @ 14000e350 ===
+  <- 140021a74  (at 140021a74, DATA)
+  <- CrashOpenChannel@14000b1a0  (at 14000b1bc, UNCONDITIONAL_CALL)
+=== MvmCloseChannel @ 14000df60 ===
+  <- 140021a50  (at 140021a50, DATA)
+  <- 140031158  (at 140031158, DATA)
+  <- MvmInitialize@14000e350  (at 14000e4df, DATA)
+=== MvmpNegotiateProtocol @ 14000e84c ===
+  <- 140021aa4  (at 140021aa4, DATA)
+  <- MvmInitialize@14000e350  (at 14000e40e, UNCONDITIONAL_CALL)
+=== MvmpReceiveChannelOffers @ 14000e920 ===
+  <- 140021ab0  (at 140021ab0, DATA)
+  <- MvmInitialize@14000e350  (at 14000e51b, UNCONDITIONAL_CALL)
+=== MvmpReceiveMessageSynchronous @ 14000f4f0 ===
+  <- 140021b4c  (at 140021b4c, DATA)
+  <- MvmpReceiveChannelOffers@14000e920  (at 14000e968, UNCONDITIONAL_CALL)
+  <- MvmpReceiveChannelOffers@14000e920  (at 14000e9d9, UNCONDITIONAL_CALL)
+  <- MvmpReceiveMessageIgnoreUnsupported@14000ea18  (at 14000ea39, UNCONDITIONAL_CALL)
+  <- MvmpSendInitiateContact@14000ea68  (at 14000eb4f, UNCONDITIONAL_CALL)
+  <- MvmpSendUnload@14000ebe8  (at 14000ec3b, UNCONDITIONAL_CALL)
+=== MvmpSendInitiateContact @ 14000ea68 ===
+  <- 140021ac8  (at 140021ac8, DATA)
+  <- MvmpNegotiateProtocol@14000e84c  (at 14000e8b9, UNCONDITIONAL_CALL)
+  <- MvmpNegotiateProtocol@14000e84c  (at 14000e8f3, UNCONDITIONAL_CALL)
+=== MvmpReceiveMessageIgnoreUnsupported @ 14000ea18 ===
+  <- 140021abc  (at 140021abc, DATA)
+  <- MvmCreateGpadl@14000e070  (at 14000e203, UNCONDITIONAL_CALL)
+  <- MvmDeleteGpadl@14000e280  (at 14000e2fc, UNCONDITIONAL_CALL)
+  <- MvmOpenChannel@14000e570  (at 14000e64e, UNCONDITIONAL_CALL)
+  <- MvmCloseChannel@14000df60  (at 14000e010, UNCONDITIONAL_CALL)
+  <- MvmOpenChannelReserved@14000e6c0  (at 14000e7c0, UNCONDITIONAL_CALL)
+=== ChmTlConnectRequestResult @ 14002e264 ===
+  <- 1400228d8  (at 1400228d8, DATA)
+  <- ChReceiveChannelMessage@140011d08  (at 140011e3b, UNCONDITIONAL_CALL)
+=== VMBusDirectOfferStartInterface @ 140009f18 ===
+  <- 1400216fc  (at 1400216fc, DATA)
+  <- RootStartDeviceInterfaceByContext@1400068fc  (at 1400069c9, UNCONDITIONAL_CALL)
+=== VMBusDirectFindListenerLocked @ 140009eb0 ===
+  <- 1400216f0  (at 1400216f0, DATA)
+  <- VMBusDirectOfferStartInterface@140009f18  (at 140009f8f, UNCONDITIONAL_CALL)
+  <- VMBusRegisterOfferArrival@14000a480  (at 14000a670, UNCONDITIONAL_CALL)
+  <- VMBusUnregisterOfferArrival@14000a960  (at 14000a9ce, UNCONDITIONAL_CALL)
+=== DirectOfferAllocateAndInitialize @ 14000c440 ===
+  <- 1400218a0  (at 1400218a0, DATA)
+  <- VMBusRegisterOfferArrival@14000a480  (at 14000a5ed, UNCONDITIONAL_CALL)
+=== DirectInterfaceOpenChannel @ 14000c010 ===
+  <- 140021870  (at 140021870, DATA)
+  <- 140031138  (at 140031138, DATA)
+  <- DirectOfferAllocateAndInitialize@14000c440  (at 14000c608, DATA)
+  <- DirectOfferAllocateAndInitialize@14000c440  (at 14000c60f, DATA)
+=== DirectInterfaceCreateRingBuffer @ 14000bd00 ===
+  <- 140021858  (at 140021858, DATA)
+  <- 140031130  (at 140031130, DATA)
+  <- DirectOfferAllocateAndInitialize@14000c440  (at 14000c5fa, DATA)
+  <- DirectOfferAllocateAndInitialize@14000c440  (at 14000c601, DATA)
+=== BusQueryFdoInterfaceIrpPreprocess @ 140007cc0 ===
+  <- 1400216c0  (at 1400216c0, DATA)
+  <- 1400310f4  (at 1400310f4, DATA)
+  <- AddFdoSupportedInterfaces@140007680  (at 140007695, DATA)
+=== RootDeviceSelfManagedIoInit @ 14002ba90 ===
+  <- 140022704  (at 140022704, DATA)
+  <- 140031254  (at 140031254, DATA)
+  <- RootDeviceAdd@14002aa00  (at 14002abd1, DATA)
+  <- RootDeviceAdd@14002aa00  (at 14002abd8, DATA)
+=== PowerDeviceSelfManagedIoInit @ 14002a3f0 ===
+  <- 140022638  (at 140022638, DATA)
+  <- 140031218  (at 140031218, DATA)
+  <- PowerDeviceInstanceCreatePdo@140029de0  (at 14002a1c2, DATA)
+  <- PowerDeviceInstanceCreatePdo@140029de0  (at 14002a1d4, DATA)
+=== XPartInit @ 14002e94c ===
+  <- 1400228fc  (at 1400228fc, DATA)
+  <- RootDeviceAdd@14002aa00  (at 14002b1c1, UNCONDITIONAL_CALL)

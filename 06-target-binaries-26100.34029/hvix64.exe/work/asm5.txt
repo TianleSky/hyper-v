@@ -1,0 +1,90 @@
+
+==== DISASM fffff800002c714c - fffff800002c72b8 ====
+fffff800002c714c  MOV  qword ptr [RSP + 0x10],RBX -> Stack[0x10]   [FUNC FUN_fffff800002c714c]
+fffff800002c7151  MOV  qword ptr [RSP + 0x18],RDI -> Stack[0x18]
+fffff800002c7156  PUSH  RBP
+fffff800002c7157  MOV  RBP,RSP
+fffff800002c715a  SUB  RSP,0x70
+fffff800002c715e  MOV  RAX,qword ptr [0xfffff800000235e0] -> fffff800000235e0
+fffff800002c7165  XOR  RAX,RSP
+fffff800002c7168  MOV  qword ptr [RBP + -0x8],RAX -> Stack[-0x10]
+fffff800002c716c  MOV  RAX,qword ptr [RCX + 0x140]
+fffff800002c7173  MOV  RBX,RCX
+fffff800002c7176  MOV  byte ptr [RBP + -0x40],0x0 -> Stack[-0x48]
+fffff800002c717a  MOV  dword ptr [RAX + 0x278],0xf
+fffff800002c7184  CMP  byte ptr [0xfffff800000785e0],0x0 -> fffff800000785e0
+fffff800002c718b  JZ  0xfffff800002c71cd -> fffff800002c71cd
+fffff800002c718d  MOV  EAX,dword ptr [0xfffff800000785c4] -> fffff800000785c4
+fffff800002c7193  TEST  AL,0x20
+fffff800002c7195  JZ  0xfffff800002c71cd -> fffff800002c71cd
+fffff800002c7197  MOV  RAX,qword ptr [RCX + 0x140]
+fffff800002c719e  AND  qword ptr [RBP + -0x38],0x0 -> Stack[-0x40]
+fffff800002c71a3  MOVSXD  RCX,dword ptr [RAX + 0x278]
+fffff800002c71aa  MOV  RAX,qword ptr [RAX + 0x2538]
+fffff800002c71b1  MOV  R8,qword ptr [RAX + RCX*0x8 + 0x8]
+fffff800002c71b6  LEA  RCX,[RBP + -0x38] -> Stack[-0x40]
+fffff800002c71ba  CALL  0xfffff800002255cc -> fffff800002255cc
+fffff800002c71bf  MOV  RDX,qword ptr [RBP + -0x38] -> Stack[-0x40]
+fffff800002c71c3  MOV  ECX,0x1d25
+fffff800002c71c8  CALL  0xfffff800002249e4 -> fffff800002249e4
+fffff800002c71cd  MOV  RAX,qword ptr [RBX + 0x408]
+fffff800002c71d4  MOV  ECX,dword ptr [RAX + 0x1a8]
+fffff800002c71da  AND  ECX,0xf
+fffff800002c71dd  SUB  RCX,0x2
+fffff800002c71e1  CMP  RCX,0x1
+fffff800002c71e5  JA  0xfffff800002c71ef -> fffff800002c71ef
+fffff800002c71e7  MOV  dword ptr [RBX],0x21
+fffff800002c71ed  JMP  0xfffff800002c7230 -> fffff800002c7230
+fffff800002c71ef  AND  qword ptr [RBP + -0x38],0x0 -> Stack[-0x40]
+fffff800002c71f4  LEA  RCX,[RBP + -0x38] -> Stack[-0x40]
+fffff800002c71f8  CALL  0xfffff800002255cc -> fffff800002255cc
+fffff800002c71fd  MOVZX  EDI,byte ptr [RBX + 0x8]
+fffff800002c7201  MOV  RCX,RBX
+fffff800002c7204  ADD  RDI,qword ptr [RBP + -0x38] -> Stack[-0x40]
+fffff800002c7208  CALL  0xfffff800002b6720 -> fffff800002b6720
+fffff800002c720d  TEST  AL,AL
+fffff800002c720f  JNZ  0xfffff800002c7213 -> fffff800002c7213
+fffff800002c7211  MOV  EDI,EDI
+fffff800002c7213  LEA  RCX,[RBP + -0x38] -> Stack[-0x40]
+fffff800002c7217  MOV  qword ptr [RBP + -0x38],RDI -> Stack[-0x40]
+fffff800002c721b  CALL  0xfffff800002293a0 -> fffff800002293a0
+fffff800002c7220  XOR  EDX,EDX
+fffff800002c7222  MOV  dword ptr [RBX],0x21
+fffff800002c7228  MOV  RCX,RBX
+fffff800002c722b  CALL  0xfffff8000032e978 -> fffff8000032e978
+fffff800002c7230  XOR  EDX,EDX
+fffff800002c7232  MOV  RCX,RBX
+fffff800002c7235  CALL  0xfffff8000032e978 -> fffff8000032e978
+fffff800002c723a  MOV  R11,qword ptr [RBX + 0x408]
+fffff800002c7241  MOV  EAX,dword ptr [R11 + 0x1a0]
+fffff800002c7248  BT  RAX,0xf
+fffff800002c724d  JC  0xfffff800002c7265 -> fffff800002c7265
+fffff800002c724f  LEA  RDX,[RBP + -0x40] -> Stack[-0x48]
+fffff800002c7253  MOV  RCX,RBX
+fffff800002c7256  CALL  0xfffff800002faaf0 -> fffff800002faaf0
+fffff800002c725b  TEST  AL,AL
+fffff800002c725d  JNZ  0xfffff800002c72ac -> fffff800002c72ac
+fffff800002c725f  MOV  DIL,byte ptr [RBP + -0x40] -> Stack[-0x48]
+fffff800002c7263  JMP  0xfffff800002c7268 -> fffff800002c7268
+fffff800002c7265  XOR  DIL,DIL
+fffff800002c7268  XORPS  XMM0,XMM0
+fffff800002c726b  LEA  R9,[RBP + -0x30] -> Stack[-0x38]
+fffff800002c726f  XOR  EAX,EAX
+fffff800002c7271  XOR  R8D,R8D
+fffff800002c7274  MOV  DL,0x2
+fffff800002c7276  MOV  qword ptr [RBP + -0x10],RAX -> Stack[-0x18]
+fffff800002c727a  MOV  RCX,RBX
+fffff800002c727d  MOVUPS  xmmword ptr [RBP + -0x30],XMM0 -> Stack[-0x38]
+fffff800002c7281  MOVUPS  xmmword ptr [RBP + -0x20],XMM0 -> Stack[-0x28]
+fffff800002c7285  CALL  0xfffff800002c9bb8 -> fffff800002c9bb8
+fffff800002c728a  LEA  RAX,[RBP + -0x30] -> Stack[-0x38]
+fffff800002c728e  MOV  byte ptr [RSP + 0x28],0x0 -> Stack[-0x50]
+fffff800002c7293  MOV  R9B,0x28
+fffff800002c7296  MOV  qword ptr [RSP + 0x20],RAX -> Stack[-0x58]
+fffff800002c729b  MOV  R8D,0x80010007
+fffff800002c72a1  MOV  DL,DIL
+fffff800002c72a4  MOV  RCX,RBX
+fffff800002c72a7  CALL  0xfffff800002c5558 -> fffff800002c5558
+fffff800002c72ac  MOV  RCX,qword ptr [RBP + -0x8] -> Stack[-0x10]
+fffff800002c72b0  XOR  RCX,RSP
+fffff800002c72b3  CALL  0xfffff800003a48d0 -> fffff800003a48d0

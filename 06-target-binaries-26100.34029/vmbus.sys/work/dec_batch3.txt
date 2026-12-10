@@ -1,0 +1,592 @@
+
+
+////////// ChmOfferChannel @ 140012380 (asked 0x140012380) //////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void ChmOfferChannel(longlong param_1,longlong param_2,undefined8 param_3,undefined8 param_4)
+
+{
+  ushort uVar1;
+  uint uVar2;
+  undefined4 uVar3;
+  code *pcVar4;
+  undefined1 uVar5;
+  ushort uVar6;
+  undefined8 uVar7;
+  undefined1 *puVar8;
+  undefined1 auStack_118 [8];
+  undefined1 auStack_110 [24];
+  undefined1 local_f8 [16];
+  undefined4 local_e8;
+  undefined4 uStack_e4;
+  undefined4 uStack_e0;
+  undefined4 uStack_dc;
+  undefined4 local_d8;
+  undefined4 uStack_d4;
+  undefined4 uStack_d0;
+  undefined4 uStack_cc;
+  ushort local_c0;
+  undefined2 local_be;
+  undefined2 local_bc;
+  undefined2 local_ba;
+  undefined8 local_b0;
+  undefined8 uStack_a8;
+  undefined8 local_a0;
+  undefined8 uStack_98;
+  undefined8 local_90;
+  undefined8 uStack_88;
+  undefined8 local_80;
+  undefined8 uStack_78;
+  undefined8 local_70;
+  undefined8 uStack_68;
+  undefined8 local_60;
+  undefined8 uStack_58;
+  undefined8 local_50;
+  undefined8 uStack_48;
+  undefined8 local_40;
+  undefined2 local_38;
+  ulonglong local_28;
+  
+  local_28 = __security_cookie ^ (ulonglong)auStack_118;
+  memset(local_f8,0,200);
+  memset(&local_e8,0,0xb0);
+  local_e8 = *(undefined4 *)(param_2 + 8);
+  uStack_e4 = *(undefined4 *)(param_2 + 0xc);
+  uStack_e0 = *(undefined4 *)(param_2 + 0x10);
+  uStack_dc = *(undefined4 *)(param_2 + 0x14);
+  uVar1 = *(ushort *)(param_2 + 0x38);
+  local_d8 = *(undefined4 *)(param_2 + 0x18);
+  uStack_d4 = *(undefined4 *)(param_2 + 0x1c);
+  uStack_d0 = *(undefined4 *)(param_2 + 0x20);
+  uStack_cc = *(undefined4 *)(param_2 + 0x24);
+  puVar8 = auStack_118;
+  if (((0x3ffff < *(uint *)(param_1 + 0xa8)) &&
+      (puVar8 = auStack_118, 0x50001 < *(uint *)(param_1 + 0xa8))) &&
+     (puVar8 = auStack_118,
+     ((-(ushort)((*(uint *)(param_1 + 0xac) & 0x10) != 0) & 0xfffa) + 0xdfee & uVar1) != 0)) {
+    pcVar4 = (code *)swi(0x29);
+    (*pcVar4)(0x3a);
+    puVar8 = auStack_110;
+  }
+  *(undefined8 *)(puVar8 + -8) = 0x14001242a;
+  uVar7 = ChmIsOfferAllowed(param_1,(longlong *)(puVar8 + 0x30),(ulonglong)uVar1);
+  if ((char)uVar7 != '\0') {
+    uVar6 = uVar1 & 1;
+    local_c0 = (ushort)(uVar6 != 0);
+    if ((uVar1 & 0x10) != 0) {
+      uVar6 = uVar6 | 0x10;
+      local_c0 = uVar6;
+    }
+    if ((uVar1 & 0x2000) != 0) {
+      local_c0 = uVar6 | 0x2000;
+    }
+    uVar2 = *(uint *)(param_1 + 0xa8);
+    uVar5 = puVar8[0x2e];
+    if ((uVar1 & 2) != 0) {
+      uVar5 = 1;
+    }
+    puVar8[0x2e] = uVar5;
+    uVar5 = puVar8[0x2f];
+    if ((uVar1 & 4) != 0) {
+      uVar5 = 1;
+    }
+    puVar8[0x2f] = uVar5;
+    local_be = *(undefined2 *)(param_2 + 0x3a);
+    if (0x3ffff < uVar2) {
+      local_bc = *(undefined2 *)(param_2 + 0xb6);
+    }
+    local_b0 = *(undefined8 *)(param_2 + 0x3c);
+    uStack_a8 = *(undefined8 *)(param_2 + 0x44);
+    uVar3 = *(undefined4 *)(param_2 + 0xb8);
+    local_a0 = *(undefined8 *)(param_2 + 0x4c);
+    uStack_98 = *(undefined8 *)(param_2 + 0x54);
+    *(undefined4 *)(puVar8 + 0x28) = uVar3;
+    local_38 = (undefined2)uVar3;
+    local_90 = *(undefined8 *)(param_2 + 0x5c);
+    uStack_88 = *(undefined8 *)(param_2 + 100);
+    local_80 = *(undefined8 *)(param_2 + 0x6c);
+    uStack_78 = *(undefined8 *)(param_2 + 0x74);
+    local_70 = *(undefined8 *)(param_2 + 0x7c);
+    uStack_68 = *(undefined8 *)(param_2 + 0x84);
+    local_60 = *(undefined8 *)(param_2 + 0x8c);
+    uStack_58 = *(undefined8 *)(param_2 + 0x94);
+    local_50 = *(undefined8 *)(param_2 + 0x9c);
+    uStack_48 = *(undefined8 *)(param_2 + 0xa4);
+    local_40 = *(undefined8 *)(param_2 + 0xac);
+    if ((*(byte *)(param_2 + 0xbd) & 1) == 0) {
+      puVar8[0x20] = 0xff;
+    }
+    else {
+      puVar8[0x20] = *(undefined1 *)(param_2 + 0xbc);
+    }
+    if (uVar2 < 0x10001) {
+      puVar8[0x2c] = 0;
+      *(undefined4 *)(puVar8 + 0x24) = 2;
+    }
+    else {
+      puVar8[0x2c] = *(byte *)(param_2 + 0xbe) & 1;
+      *(undefined4 *)(puVar8 + 0x24) = *(undefined4 *)(param_2 + 0xc0);
+      if (0x20003 < uVar2) {
+        local_ba = *(undefined2 *)(param_2 + 0xb4);
+      }
+    }
+    *(undefined8 *)(puVar8 + -8) = 0x140012569;
+    ChClientOfferChannel(param_1,(longlong *)(puVar8 + 0x20),(longlong *)0x0,param_4);
+  }
+  *(undefined8 *)(puVar8 + -8) = 0x140012575;
+  return;
+}
+
+
+
+////////// ChmOpenResult @ 1400125c4 (asked 0x1400125c4) //////////
+
+void ChmOpenResult(longlong param_1,longlong param_2,undefined8 param_3)
+
+{
+  undefined8 *puVar1;
+  ulonglong uVar2;
+  
+  uVar2 = (ulonglong)*(uint *)(param_2 + 8);
+  puVar1 = ChReferenceClientChannel(param_1,uVar2);
+  if (puVar1 == (undefined8 *)0x0) {
+    if ((((undefined **)WPP_GLOBAL_Control != &WPP_GLOBAL_Control) &&
+        ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 0x80000) != 0)) &&
+       (1 < (byte)WPP_GLOBAL_Control[0x29])) {
+      WPP_SF__guid_iD(*(undefined8 *)(WPP_GLOBAL_Control + 0x18),0xe,
+                      &WPP_e12efaab37743ff87bf1c0f9467cf887_Traceguids,param_1 + 0x80);
+    }
+  }
+  else {
+    if ((((undefined **)WPP_GLOBAL_Control != &WPP_GLOBAL_Control) &&
+        ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 0x80000) != 0)) &&
+       (3 < (byte)WPP_GLOBAL_Control[0x29])) {
+      uVar2 = 0xf;
+      WPP_SF__guid_iDDD(*(undefined8 *)(WPP_GLOBAL_Control + 0x18),0xf,param_3,param_1 + 0x80);
+    }
+    ChClientOpenResult((longlong)puVar1,uVar2,*(int *)(param_2 + 0x10));
+    ChDereferenceChannelInternal((longlong)puVar1,1,0x598);
+  }
+  return;
+}
+
+
+
+////////// ChmVersionResponse @ 1400128ec (asked 0x1400128ec) //////////
+
+void ChmVersionResponse(longlong param_1,void *param_2,uint param_3)
+
+{
+  code *pcVar1;
+  longlong lVar2;
+  
+  ExAcquireFastMutex(param_1 + 0x1b0);
+  lVar2 = ChpParentResponse;
+  if (ChpParentResponse != 0) {
+    if (0x13 < param_3) {
+      param_3 = 0x14;
+    }
+    memmove((void *)(ChpParentResponse + 0x18),param_2,(ulonglong)param_3);
+    *(uint *)(lVar2 + 0x2c) = param_3;
+    KeSetEvent(lVar2,0,0);
+    ExReleaseFastMutex(param_1 + 0x1b0);
+    return;
+  }
+  pcVar1 = (code *)swi(0x29);
+  (*pcVar1)(0x3a);
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+
+
+////////// XPartCreatePartition @ 14002e2f4 (asked 0x14002e2f4) //////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+uint XPartCreatePartition(ushort *param_1,undefined4 *param_2,longlong *param_3)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  bool bVar4;
+  int iVar5;
+  uint uVar6;
+  longlong lVar7;
+  longlong lVar8;
+  void *pvVar9;
+  ulonglong uVar10;
+  undefined2 uVar11;
+  undefined8 uVar12;
+  undefined1 auStack_a8 [32];
+  ulonglong *local_88;
+  code *local_80;
+  longlong local_78;
+  ulonglong local_68;
+  undefined8 local_60;
+  ulonglong local_58 [4];
+  
+  local_58[2] = __security_cookie ^ (ulonglong)auStack_a8;
+  bVar4 = false;
+  local_68 = local_68 & 0xffffffff00000000;
+  local_60 = 0;
+  if (*param_1 == 0) {
+    return 0xc000000d;
+  }
+  lVar7 = ExAllocatePool2(0x40,0x4a8,0x73756256);
+  if (lVar7 == 0) {
+    if ((((undefined **)WPP_GLOBAL_Control != &WPP_GLOBAL_Control) &&
+        ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 0x1000000) != 0)) &&
+       (1 < (byte)WPP_GLOBAL_Control[0x29])) {
+      WPP_SF_(*(undefined8 *)(WPP_GLOBAL_Control + 0x18),0x12,
+              &WPP_2cb82d97168b3a4a46bf77edd79c544a_Traceguids);
+    }
+    return 0xc000009a;
+  }
+  *(undefined8 *)(lVar7 + 0xa0) = 1;
+  *(undefined1 *)(lVar7 + 0x140) = 0;
+  *(undefined4 *)(lVar7 + 0x1a8) = 0x500000;
+  *(undefined4 *)(lVar7 + 0x1ac) = 0;
+  lVar8 = lVar7 + 0x18;
+  *(undefined4 *)(lVar7 + 0xf0) = 1;
+  *(undefined8 *)(lVar7 + 0xf8) = 0;
+  *(undefined4 *)(lVar7 + 0x100) = 0;
+  *(longlong *)(lVar7 + 0x20) = lVar8;
+  *(longlong *)lVar8 = lVar8;
+  lVar8 = lVar7 + 0x28;
+  *(longlong *)(lVar7 + 0x30) = lVar8;
+  *(longlong *)lVar8 = lVar8;
+  KeInitializeEvent(lVar7 + 0x108,1);
+  lVar8 = lVar7 + 0x130;
+  *(undefined8 *)(lVar7 + 0x128) = 0;
+  *(longlong *)(lVar7 + 0x138) = lVar8;
+  *(longlong *)lVar8 = lVar8;
+  pvVar9 = XPartAllocateSendMessage(lVar7,0xf0,LowResourcesMessageSent,lVar7);
+  *(void **)(lVar7 + 0x380) = pvVar9;
+  if (pvVar9 == (void *)0x0) {
+    if ((((undefined **)WPP_GLOBAL_Control != &WPP_GLOBAL_Control) &&
+        ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 0x1000000) != 0)) &&
+       (1 < (byte)WPP_GLOBAL_Control[0x29])) {
+      WPP_SF_(*(undefined8 *)(WPP_GLOBAL_Control + 0x18),0x13,
+              &WPP_2cb82d97168b3a4a46bf77edd79c544a_Traceguids);
+    }
+  }
+  else {
+    uVar1 = param_2[1];
+    uVar2 = param_2[2];
+    uVar3 = param_2[3];
+    *(undefined4 *)(lVar7 + 0x80) = *param_2;
+    *(undefined4 *)(lVar7 + 0x84) = uVar1;
+    *(undefined4 *)(lVar7 + 0x88) = uVar2;
+    *(undefined4 *)(lVar7 + 0x8c) = uVar3;
+    pvVar9 = (void *)ExAllocatePool2(0x40,*param_1,0x73756256);
+    *(void **)(lVar7 + 0x98) = pvVar9;
+    if (pvVar9 != (void *)0x0) {
+      memmove(pvVar9,*(void **)(param_1 + 4),(ulonglong)*param_1);
+      *(ushort *)(lVar7 + 0x90) = *param_1;
+      *(ushort *)(lVar7 + 0x92) = param_1[1];
+      local_58[0] = 0;
+      local_58[1] = 0;
+      HviGetHypervisorFeatures(local_58);
+      if ((local_58[0] & 0x40000000000000) != 0) {
+        *(undefined1 *)(lVar7 + 0x142) = 1;
+        iVar5 = XPartGetAllowedDevicesWhenIsolatedValue(&DAT_14001c208,(undefined4 *)&local_68);
+        if (-1 < iVar5) {
+          *(bool *)(lVar7 + 0x143) = (int)local_68 == 1;
+        }
+        uVar10 = Feature_CvmDmaBouncing__private_IsEnabledDeviceUsageNoInline();
+        if (((int)uVar10 != 0) &&
+           (iVar5 = XPartGetAllowedDevicesWhenIsolatedValue(&DAT_14001c1e8,(undefined4 *)&local_68),
+           -1 < iVar5)) {
+          *(bool *)(lVar7 + 0x144) = (int)local_68 == 1;
+        }
+      }
+      *(undefined1 *)(lVar7 + 0x70) = 0;
+      KeInitializeEvent(lVar7 + 0x58,1);
+      local_80 = XPartReceiveMessageThread;
+      local_88 = (ulonglong *)0x0;
+      local_78 = lVar7;
+      uVar6 = PsCreateSystemThread(&local_60,0x1fffff,0,0);
+      if ((int)uVar6 < 0) {
+        if ((((undefined **)WPP_GLOBAL_Control == &WPP_GLOBAL_Control) ||
+            ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 0x1000000) == 0)) ||
+           ((byte)WPP_GLOBAL_Control[0x29] < 2)) goto LAB_14002e486;
+        uVar11 = 0x15;
+        bVar4 = false;
+      }
+      else {
+        local_80 = (code *)0x0;
+        bVar4 = true;
+        local_68 = 0;
+        local_88 = &local_68;
+        uVar6 = ObReferenceObjectByHandle(local_60,0,*(undefined8 *)PsThreadType_exref,0);
+        *(ulonglong *)(lVar7 + 0x50) = local_68;
+        ZwClose(local_60);
+        if (-1 < (int)uVar6) {
+          uVar12 = 0;
+          KeInitializeEvent(lVar7 + 0x38,0);
+          uVar6 = ChInitializePartition(lVar7);
+          if (-1 < (int)uVar6) {
+            if ((((undefined **)WPP_GLOBAL_Control != &WPP_GLOBAL_Control) &&
+                ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 0x10000) != 0)) &&
+               (3 < (byte)WPP_GLOBAL_Control[0x29])) {
+              local_88 = (ulonglong *)DAT_1400207e0;
+              WPP_SF__guid_q(*(undefined8 *)(WPP_GLOBAL_Control + 0x18),0x17,uVar12,
+                             (undefined4 *)(lVar7 + 0x80));
+            }
+            local_88 = (ulonglong *)0x14001a020;
+            (**(code **)(WdfFunctions_01033 + 0x668))(WdfDriverGlobals,DAT_1400207e0,0,0x28b);
+            *param_3 = lVar7;
+            return 0;
+          }
+          goto LAB_14002e486;
+        }
+        if ((((undefined **)WPP_GLOBAL_Control == &WPP_GLOBAL_Control) ||
+            ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 0x1000000) == 0)) ||
+           ((byte)WPP_GLOBAL_Control[0x29] < 2)) goto LAB_14002e486;
+        uVar11 = 0x16;
+      }
+      WPP_SF_d(*(undefined8 *)(WPP_GLOBAL_Control + 0x18),uVar11,
+               &WPP_2cb82d97168b3a4a46bf77edd79c544a_Traceguids,uVar6);
+      goto LAB_14002e486;
+    }
+  }
+  uVar6 = 0xc000009a;
+LAB_14002e486:
+  if (*(longlong *)(lVar7 + 0x98) != 0) {
+    ExFreePoolWithTag(*(longlong *)(lVar7 + 0x98),0x73756256);
+  }
+  if (*(longlong *)(lVar7 + 0x50) == 0) {
+    if (bVar4) {
+      *(undefined1 *)(lVar7 + 0x70) = 1;
+      KeSetEvent(lVar7 + 0x58,0,0);
+    }
+  }
+  else {
+    *(undefined1 *)(lVar7 + 0x70) = 1;
+    KeSetEvent(lVar7 + 0x58,0,0);
+    local_88 = (ulonglong *)0x0;
+    KeWaitForSingleObject(*(undefined8 *)(lVar7 + 0x50),0,0,0);
+    ObfDereferenceObject(*(undefined8 *)(lVar7 + 0x50));
+    *(undefined8 *)(lVar7 + 0x50) = 0;
+  }
+  if (*(longlong *)(lVar7 + 0x380) != 0) {
+    XPartFreeSendMessage(*(longlong *)(lVar7 + 0x380));
+  }
+  ExFreePoolWithTag(lVar7,0x73756256);
+  return uVar6;
+}
+
+
+
+////////// XPartInit @ 14002e94c (asked 0x14002e94c) //////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+ulonglong XPartInit(longlong param_1)
+
+{
+  ulonglong uVar1;
+  undefined8 uVar2;
+  undefined *puVar3;
+  longlong lVar4;
+  ulonglong uVar5;
+  undefined1 auStack_48 [32];
+  undefined8 local_28;
+  undefined8 uStack_20;
+  ulonglong local_18;
+  
+  local_18 = __security_cookie ^ (ulonglong)auStack_48;
+  if ((((undefined **)WPP_GLOBAL_Control != &WPP_GLOBAL_Control) &&
+      ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 0x1000000) != 0)) &&
+     (3 < (byte)WPP_GLOBAL_Control[0x29])) {
+    WPP_SF_(*(undefined8 *)(WPP_GLOBAL_Control + 0x18),10,
+            &WPP_2cb82d97168b3a4a46bf77edd79c544a_Traceguids);
+  }
+  memset(&XPartLibContextStatic,0,0x1b8);
+  DAT_140020848 = KeQueryMaximumProcessorCountEx(0xffff);
+  puVar3 = (undefined *)0x48;
+  lVar4 = (ulonglong)DAT_140020848 << 7;
+  DAT_140020840 = ExAllocatePool2(0x48,lVar4,0x73756256);
+  if (DAT_140020840 != 0) {
+    local_28 = 0;
+    uStack_20 = 0;
+    HviGetHypervisorFeatures(&local_28);
+    DAT_1400208b0 = (uint)((ulonglong)local_28 >> 0x36) & 1;
+    DAT_1400208a8 = HviGetSharedGpaBoundary();
+    _XPartLibContextStatic = 0;
+    _DAT_140020748 = 0;
+    _DAT_140020870 = 0;
+    _DAT_140020878 = 0;
+    _DAT_140020710 = &DAT_140020708;
+    DAT_140020708 = &DAT_140020708;
+    _DAT_140020720 = &DAT_140020718;
+    DAT_140020718 = &DAT_140020718;
+    DAT_140020740 = &DAT_140020738;
+    DAT_140020738 = &DAT_140020738;
+    _DAT_140020868 = 1;
+    DAT_1400207e0 = param_1;
+    KeInitializeEvent(&DAT_140020880,1,0);
+    KeInitializeTimer(&DAT_140020750);
+    KeInitializeDpc(&DAT_140020790,XPartSendMessageDpc,0);
+    DvInitializeWorkQueue(&DAT_140020728);
+    _DAT_1400207f0 = 0;
+    _DAT_1400207f8 = 0;
+    lVar4 = 1;
+    _DAT_1400207e8 = 1;
+    KeInitializeEvent(&DAT_140020800,1,0);
+    DAT_1400208a0 = 1;
+    uVar1 = PncInit();
+    uVar5 = uVar1 & 0xffffffff;
+    if ((int)uVar1 < 0) {
+      puVar3 = WPP_GLOBAL_Control;
+      if ((((undefined **)WPP_GLOBAL_Control != &WPP_GLOBAL_Control) &&
+          ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 0x1000000) != 0)) &&
+         (1 < (byte)WPP_GLOBAL_Control[0x29])) {
+        puVar3 = *(undefined **)(WPP_GLOBAL_Control + 0x18);
+        lVar4 = 0xb;
+        WPP_SF_d(puVar3,0xb,&WPP_2cb82d97168b3a4a46bf77edd79c544a_Traceguids,(int)uVar1);
+      }
+      goto LAB_14002ebdc;
+    }
+    uVar2 = (**(code **)(WdfFunctions_01033 + 0xf8))(WdfDriverGlobals);
+    DAT_140020730 = IoAllocateWorkItem(uVar2);
+    if (DAT_140020730 != 0) {
+      return 0;
+    }
+    puVar3 = WPP_GLOBAL_Control;
+    lVar4 = param_1;
+    if ((((undefined **)WPP_GLOBAL_Control != &WPP_GLOBAL_Control) &&
+        ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 0x1000000) != 0)) &&
+       (1 < (byte)WPP_GLOBAL_Control[0x29])) {
+      puVar3 = *(undefined **)(WPP_GLOBAL_Control + 0x18);
+      lVar4 = 0xc;
+      WPP_SF_(puVar3,0xc,&WPP_2cb82d97168b3a4a46bf77edd79c544a_Traceguids);
+    }
+  }
+  uVar5 = 0xc000009a;
+LAB_14002ebdc:
+  XPartFlush(puVar3,lVar4);
+  return uVar5;
+}
+
+
+
+////////// PncCreatePartition @ 140015104 (asked 0x140015104) //////////
+
+uint PncCreatePartition(ushort *param_1,undefined4 *param_2,longlong *param_3)
+
+{
+  code *pcVar1;
+  longlong *plVar2;
+  undefined1 uVar3;
+  uint uVar4;
+  longlong *plVar5;
+  longlong *plVar6;
+  undefined1 *puVar7;
+  longlong **pplVar8;
+  undefined *puVar9;
+  longlong *local_res20;
+  undefined1 auStack_28 [8];
+  undefined1 auStack_20 [24];
+  
+  puVar7 = auStack_28;
+  if ((((undefined **)WPP_GLOBAL_Control != &WPP_GLOBAL_Control) &&
+      ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 0x1000000) != 0)) &&
+     (3 < (byte)WPP_GLOBAL_Control[0x29])) {
+    WPP_SF_(*(undefined8 *)(WPP_GLOBAL_Control + 0x18),0xc,
+            &WPP_3da71b48536d34e91f38a3a78f7d88d7_Traceguids);
+  }
+  local_res20 = (longlong *)0x0;
+  pplVar8 = &local_res20;
+  uVar4 = XPartCreatePartition(param_1,param_2,(longlong *)pplVar8);
+  plVar2 = local_res20;
+  if ((int)uVar4 < 0) {
+    if ((((undefined **)WPP_GLOBAL_Control != &WPP_GLOBAL_Control) &&
+        ((*(uint *)(WPP_GLOBAL_Control + 0x2c) & 0x1000000) != 0)) &&
+       (1 < (byte)WPP_GLOBAL_Control[0x29])) {
+      pplVar8 = (longlong **)&WPP_3da71b48536d34e91f38a3a78f7d88d7_Traceguids;
+      param_2 = (undefined4 *)0xd;
+      WPP_SF_d(*(undefined8 *)(WPP_GLOBAL_Control + 0x18),0xd,
+               &WPP_3da71b48536d34e91f38a3a78f7d88d7_Traceguids,uVar4);
+    }
+    if (local_res20 != (longlong *)0x0) {
+      XPartRemovePartition(local_res20,param_2,pplVar8);
+    }
+  }
+  else {
+    local_res20[0x74] = (longlong)PncSendMessage;
+    local_res20[0x75] = (longlong)PncPullMessage;
+    local_res20[0x79] = (longlong)_guard_check_icall;
+    local_res20[0x7a] = (longlong)ChildResumeMessages;
+    local_res20[0x7f] = (longlong)ChildEnableInterrupt;
+    local_res20[0x80] = (longlong)PncDisableInterrupt;
+    *(undefined4 *)(local_res20 + 0x16) = 0xffffffff;
+    local_res20[0x81] = (longlong)PncUpdateInterruptTargetVp;
+    local_res20[0x83] = (longlong)PncProcessorIndexToVpIndex;
+    uVar3 = KeAcquireSpinLockRaiseToDpc(&XPartLibContextStatic);
+    puVar9 = &DAT_140020828;
+    plVar5 = plVar2 + 99;
+    plVar6 = DAT_140020830;
+    if ((undefined *)*DAT_140020830 != &DAT_140020828) {
+      plVar6 = (longlong *)0x3;
+      pcVar1 = (code *)swi(0x29);
+      plVar5 = (longlong *)(*pcVar1)(3,uVar3);
+      puVar7 = auStack_20;
+    }
+    plVar5[1] = (longlong)plVar6;
+    *plVar5 = (longlong)puVar9;
+    *plVar6 = (longlong)plVar5;
+    *(undefined8 *)(puVar7 + -8) = 0x140015291;
+    DAT_140020830 = plVar5;
+    KeReleaseSpinLock(&XPartLibContextStatic);
+    *param_3 = (longlong)plVar2;
+    uVar4 = 0;
+  }
+  return uVar4;
+}
+
+
+
+////////// ChInitializePartition @ 14002dbb8 (asked 0x14002dbb8) //////////
+
+uint ChInitializePartition(longlong param_1)
+
+{
+  undefined8 uVar1;
+  longlong lVar2;
+  code *pcVar3;
+  code *pcVar4;
+  
+  *(undefined8 *)(param_1 + 0x1b8) = 0;
+  *(undefined4 *)(param_1 + 0x1c0) = 0;
+  *(undefined4 *)(param_1 + 0x1b0) = 1;
+  KeInitializeEvent(param_1 + 0x1c8,1,0);
+  *(undefined8 *)(param_1 + 0x468) = 0;
+  *(undefined4 *)(param_1 + 0x470) = 0;
+  *(undefined4 *)(param_1 + 0x460) = 1;
+  KeInitializeEvent(param_1 + 0x478,1,0);
+  KeInitializeEvent(param_1 + 0x1f0,1,0);
+  lVar2 = param_1 + 0x248;
+  *(longlong *)(param_1 + 0x250) = lVar2;
+  *(longlong *)lVar2 = lVar2;
+  lVar2 = param_1 + 600;
+  pcVar4 = GpadlTableAllocateRoutine;
+  *(longlong *)(param_1 + 0x260) = lVar2;
+  pcVar3 = GpadlTableCompareRoutine;
+  *(longlong *)lVar2 = lVar2;
+  RtlInitializeGenericTableAvl();
+  DvInitializeHandleTable(0xffffffff,pcVar3,pcVar4,(longlong *)(param_1 + 0x2d0));
+  uVar1 = ChRootDeviceObject;
+  *(undefined8 *)(param_1 + 0x300) = 0;
+  lVar2 = IoAllocateWorkItem(uVar1);
+  *(longlong *)(param_1 + 0x210) = lVar2;
+  return ~-(uint)(lVar2 != 0) & 0xc000009a;
+}
+

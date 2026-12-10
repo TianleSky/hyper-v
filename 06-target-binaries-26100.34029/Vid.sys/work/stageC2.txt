@@ -1,0 +1,119 @@
+
+===== MEM @ 140037070 (66 ptrs) =====
+  [00] 140037070 = 0000000140069da0  VidSaveRestorepSetHypervisorSummary
+  [08] 140037078 = 0000000048765374  
+  [10] 140037080 = 00000001400bebe0  VidSaveRestorepGetHypervisorState
+  [18] 140037088 = 0000000140069b30  VidSaveRestorepSetHypervisorState
+  [20] 140037090 = 00000001400aa060  VidExtHypercallHandlerModifyVtlProtectionMask
+  [28] 140037098 = 000800100001000c  
+  [30] 1400370a0 = 0000000000000000  
+  [38] 1400370a8 = 0000000140065300  VidExtHypercallHandlerSetVpRegisters
+  [40] 1400370b0 = 0020001000010051  
+  [48] 1400370b8 = 0000000000000000  
+  [50] 1400370c0 = 0000000140065170  VidExtHypercallHandlerQueryNumaDistance
+  [58] 1400370c8 = 0000000800000078  
+  [60] 1400370d0 = 0000000000000008  
+  [68] 1400370d8 = 000000014000fdf0  VidExtHypercallHandlerPinGpaPageRanges
+  [70] 1400370e0 = 0008000800010112  
+  [78] 1400370e8 = 0000000000000000  
+  [80] 1400370f0 = 000000014000fdf0  VidExtHypercallHandlerPinGpaPageRanges
+  [88] 1400370f8 = 0008000800010113  
+  [90] 140037100 = 0000000000000000  
+  [98] 140037108 = 0000000000000000  
+  [a0] 140037110 = 00000001400653b0  VidExtHypercallHandlerUnimplemented
+  [a8] 140037118 = 0000000000008000  
+  [b0] 140037120 = 0000000000000000  
+  [b8] 140037128 = 0000000140065090  VidExtHypercallHandlerQueryCapabilities
+  [c0] 140037130 = 0000000000008001  
+  [c8] 140037138 = 0000000000000008  
+  [d0] 140037140 = 0000000140065040  VidExtHypercallHandlerGetBootZeroedMemory
+  [d8] 140037148 = 0000000000008002  
+  [e0] 140037150 = 0000000000000ff8  
+  [e8] 140037158 = 00000001400aa6f0  VidExtHypercallHandlerMemoryHeatHintSync
+  [f0] 140037160 = 0008000800018003  
+  [f8] 140037168 = 0000000000000000  
+  [100] 140037170 = 00000001400c3e50  VidExtHypercallHandlerEpfSetup
+  [108] 140037178 = 0000001800008004  
+  [110] 140037180 = 0000000000000008  
+  [118] 140037188 = 00000001400652b0  VidExtHypercallHandlerSchedulerAssistSetup
+  [120] 140037190 = 0000001000008005  
+  [128] 140037198 = 0000000000000000  
+  [130] 1400371a0 = 00000001400aa260  VidExtHypercallHandlerMemoryHeatHintAsync
+  [138] 1400371a8 = 0008000800018006  
+  [140] 1400371b0 = 0000000000080000  
+  [148] 1400371b8 = 0000000000000000  
+  [150] 1400371c0 = 0000000140078620  VsmmCryptpAlgorithmSetupAesCbc
+  [158] 1400371c8 = 0000000140078700  VsmmCryptpInitVectorGenerateAesCbc
+  [160] 1400371d0 = 0000000140078800  VsmmCryptpInitVectorReleaseAesCbc
+  [168] 1400371d8 = 00000001400786e0  VsmmCryptpDataAlignmentGetAesCbc
+  [170] 1400371e0 = 0000000140078660  VsmmCryptpAlgorithmSetupAesXts
+  [178] 1400371e8 = 00000001400787d0  VsmmCryptpInitVectorGenerateAesXts
+  [180] 1400371f0 = 0000000140063c60  VidExopFileObjectDestroy
+  [188] 1400371f8 = 00000001400786f0  VsmmCryptpDataAlignmentGetAesXts
+  [190] 140037200 = 00000001400bb620  VsmmNtSlatpSpeculativeFault
+  [198] 140037208 = 0000000140095170  VsmmNtSlatpAddressSpaceCleanNotify
+  [1a0] 140037210 = 0000000140050ed0  Feature_UxPerfImp__private_descriptor
+  [1a8] 140037218 = 0000000000000000  
+  [1b0] 140037220 = 0000000140050e98  Feature_GatePerf__private_descriptor
+  [1b8] 140037228 = 0000000140050fb0  Feature_Standalone_25_07_NonSec__private_descriptor
+  [1c0] 140037230 = 0000000000000000  
+  [1c8] 140037238 = 0000000140051020  Feature_ImplVal__private_descriptor
+  [1d0] 140037240 = 0000000140050f08  Feature_Standalone_25_06_NonSec__private_descriptor
+  [1d8] 140037248 = 0000000000000000  
+  [1e0] 140037250 = 0000000140050e60  Feature_TestLabVal__private_descriptor
+  [1e8] 140037258 = 0000000000000000  
+  [1f0] 140037260 = 0000000140050f78  Feature_TestConfNum__private_descriptor
+  [1f8] 140037268 = 0000000000000000  
+  [200] 140037270 = 00000000004a0048  
+  [208] 140037278 = 000000014003b990  u_\KernelObjects\
+
+////////// VidXSchedulerpSchedulerNotificationRoutine @ 14002f9f0 //////////
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+void VidXSchedulerpSchedulerNotificationRoutine(int param_1,longlong *param_2)
+
+{
+  if (param_1 == 0) {
+    VidXSchedulerpHandleGuestRequestedNotification(param_2);
+  }
+  else if (param_1 == 1) {
+    (**(code **)(DAT_140052688 + 0x50))(*(undefined8 *)(*param_2 + 0x150),0,4);
+  }
+  return;
+}
+
+
+////////// VidExoVpInterceptIsrCallback @ 14000f2e0 //////////
+
+void VidExoVpInterceptIsrCallback(longlong param_1,longlong param_2)
+
+{
+  uint uVar1;
+  char cVar2;
+  longlong lVar3;
+  
+  uVar1 = *(uint *)(param_2 + 0x10);
+  lVar3 = VidExoVppReference(param_1,uVar1);
+  if (lVar3 != 0) {
+    cVar2 = KeInsertQueueDpc(lVar3 + 8,0,0);
+    if (cVar2 == '\0') {
+      VidExoVppDereference(param_1,uVar1);
+    }
+  }
+  return;
+}
+
+
+////////// VidSynicPortpIsr @ 140008840 //////////
+
+void VidSynicPortpIsr(longlong param_1,int param_2)
+
+{
+  if ((param_1 != 0) && (*(int *)(param_1 + 0x10) == param_2)) {
+    KeInsertQueueDpc((ulonglong)SystemReserved1[0x12]._4_4_ * 0x40 + *(longlong *)(param_1 + 8),0,0)
+    ;
+  }
+  return;
+}
+

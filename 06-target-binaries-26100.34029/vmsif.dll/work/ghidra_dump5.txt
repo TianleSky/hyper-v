@@ -1,0 +1,1152 @@
+===== IOCTL DESCRIPTOR NAMES (utf16) =====
+[00] v1=0x00223404 v2=0x00222008 name="IOCTL_PORT_CREATE"
+[01] v1=0x00223410 v2=0x0022200C name="IOCTL_PORT_DELETE"
+[02] v1=0x00223408 v2=0x00222004 name="IOCTL_SWITCH_CREATE"
+[03] v1=0x0022340C v2=0x00222010 name="IOCTL_SWITCH_DELETE"
+[04] v1=0x00223470 v2=0x00222048 name="IOCTL_SWITCH_GET_INFO"
+[05] v1=0x0022346C v2=0x0022205C name="IOCTL_SWITCH_SET_INFO"
+[06] v1=0x00223440 v2=0x00222424 name="IOCTL_NIC_SET_INFO"
+[07] v1=0x00223448 v2=0x00222050 name="IOCTL_NIC_GET_INFO"
+[08] v1=0x002234A8 v2=0x00222058 name="IOCTL_PORT_GET_VLAN"
+[09] v1=0x002234A4 v2=0x00222054 name="IOCTL_PORT_SET_VLAN"
+[10] v1=0x00223434 v2=0x0022204C name="IOCTL_PORT_GET_INFO"
+[11] v1=0x00223430 v2=0x00222060 name="IOCTL_PORT_SET_INFO"
+[12] v1=0x002234D8 v2=0x0022206C name="IOCTL_PORT_LOOKUP_FROM_MAC"
+[13] v1=0x00223438 v2=0x00223024 name="IOCTL_PORT_FEATURE_STATUS_GET"
+[14] v1=0x00223428 v2=0x0022300C name="IOCTL_PORT_PROPERTY_GET"
+[15] v1=0x00223424 v2=0x00223008 name="IOCTL_PORT_PROPERTY_SET"
+[16] v1=0x0022341C v2=0x00223004 name="IOCTL_PORT_PROPERTY_ADD"
+[17] v1=0x0022342C v2=0x00223010 name="IOCTL_PORT_PROPERTY_DELETE"
+[18] v1=0x00223450 v2=0x00222028 name="IOCTL_ENUM_NIC_COUNT"
+[19] v1=0x00223458 v2=0x0022202C name="IOCTL_ENUM_NICS"
+[20] v1=0x0022343C v2=0x0022201C name="IOCTL_ENUM_PORT_COUNT"
+[21] v1=0x00223538 v2=0x00222020 name="IOCTL_ENUM_PORTS"
+[22] v1=0x00223454 v2=0x00222014 name="IOCTL_ENUM_SWITCH_COUNT"
+[23] v1=0x00223534 v2=0x00222018 name="IOCTL_ENUM_SWITCHES"
+[24] v1=0x002234B0 v2=0x00222088 name="IOCTL_ENUM_VMQ_GROUP_COUNT"
+[25] v1=0x002234B4 v2=0x0022208C name="IOCTL_ENUM_VMQ_GROUPS"
+[26] v1=0x00223480 v2=0x0022207C name="IOCTL_ENUM_PROC_COUNT"
+[27] v1=0x00223484 v2=0x00222080 name="IOCTL_ENUM_PROCS"
+[28] v1=0x002234B8 v2=0x00222038 name="IOCTL_PORT_ENUM_LEARNED_MAC_COUNT"
+[29] v1=0x002234BC v2=0x0022203C name="IOCTL_PORT_ENUM_LEARNED_MAC"
+[30] v1=0x00223494 v2=0x0022304C name="IOCTL_VMSWITCH_SET_GLOBAL_VARIABLE"
+[31] v1=0x00223498 v2=0x00223054 name="IOCTL_VMSWITCH_GET_GLOBAL_VARIABLE"
+[32] v1=0x0022349C v2=0x00223068 name="IOCTL_VMSWITCH_GET_INTERNAL_STATS"
+[33] v1=0x00223468 v2=0x00222040 name="IOCTL_SWITCH_GET_STATS"
+[34] v1=0x0022345C v2=0x00222044 name="IOCTL_PORT_GET_STATS"
+[35] v1=0x002234C4 v2=0x00222090 name="IOCTL_PORT_SET_ENCAP_INFO"
+[36] v1=0x002234C8 v2=0x00222094 name="IOCTL_PORT_GET_ENCAP_INFO"
+[37] v1=0x00223464 v2=0x0022214C name="IOCTL_NIC_GET_STATS"
+[38] v1=0x00223414 v2=0x00222144 name="IOCTL_NIC_CONNECT"
+[39] v1=0x00223418 v2=0x00222148 name="IOCTL_NIC_DISCONNECT"
+[40] v1=0x00223400 v2=0x00223018 name="IOCTL_SWITCH_FEATURE_STATUS_GET"
+[41] v1=0x0022347C v2=0x00223020 name="IOCTL_SWITCH_PROPERTY_GET"
+[42] v1=0x00223540 v2=0x0022301C name="IOCTL_SWITCH_PROPERTY_SET"
+[43] v1=0x00223474 v2=0x00223028 name="IOCTL_SWITCH_PROPERTY_ADD"
+[44] v1=0x00223478 v2=0x0022302C name="IOCTL_SWITCH_PROPERTY_DELETE"
+[45] v1=0x0022348C v2=0x00222084 name="IOCTL_PROC_GET_STATS"
+[46] v1=0x002234D4 v2=0x0022306C name="IOCTL_VMSWITCH_GET_INIT_STATE"
+[47] v1=0x00223570 v2=0x00223570 name="IOCTL_VMSWITCH_SERVICING_START"
+[48] v1=0x00223574 v2=0x00223574 name="IOCTL_VMSWITCH_SERVICING_END"
+[49] v1=0x00223560 v2=0x00223560 name="IOCTL_VMSWITCH_DISABLE_OPTIMIZATIONS"
+[50] v1=0x00223568 v2=0x00223568 name="IOCTL_VMSWITCH_ENABLE_OPTIMIZATIONS"
+[51] v1=0x0022305C v2=0x0022305C name="IOCTL_VMSWITCH_DEREGISTER_PROTOCOL"
+[52] v1=0x002233FC v2=0x002233FC name="IOCTL_VMSWITCH_SHUTDOWN"
+[53] v1=0x00223554 v2=0x00223554 name="IOCTL_VMSWITCH_GET_PORT_HANDLE_COUNT"
+[54] v1=0x00223564 v2=0x00223564 name="IOCTL_VMSWITCH_CONFIGURE_PROCESSORS"
+[55] v1=0x00223460 v2=0x00223030 name="IOCTL_SWITCH_PROPERTY_ENUM"
+[56] v1=0x00223444 v2=0x00223014 name="IOCTL_PORT_PROPERTY_ENUM"
+[57] v1=0x002234AC v2=0x00223034 name="IOCTL_SWITCH_EXTENSION_ENUM"
+[58] v1=0x002234D0 v2=0x0022303C name="IOCTL_PORT_GET_REQUIRED_EXTENSIONS"
+[59] v1=0x002234CC v2=0x00223038 name="IOCTL_PORT_SET_REQUIRED_EXTENSIONS"
+[60] v1=0x0022352C v2=0x00223048 name="IOCTL_NIC_SET_CONNECTION_INFO"
+[61] v1=0x0022351C v2=0x0022209C name="IOCTL_INIT_LW_MINIPORT_NIC"
+[62] v1=0x00223524 v2=0x002220A0 name="IOCTL_DELETE_LW_MINIPORT_NIC"
+[63] v1=0x0022357C v2=0x0022357C name="IOCTL_DISABLE_MINIPORT_NIC"
+[64] v1=0x00223578 v2=0x00223578 name="IOCTL_ENABLE_MINIPORT_NIC"
+[65] v1=0x00223518 v2=0x00222030 name="IOCTL_INIT_MINIPORT_NIC"
+[66] v1=0x00223520 v2=0x00222034 name="IOCTL_DELETE_MINIPORT_NIC"
+[67] v1=0x0022344C v2=0x00222404 name="IOCTL_NIC_MORPH_TO_VMNIC"
+[68] v1=0x00223514 v2=0x00222414 name="IOCTL_NIC_SEND_STATUS"
+[69] v1=0x002234EC v2=0x00222420 name="IOCTL_NIC_GET_INT_STATS"
+[70] v1=0x00223530 v2=0x0022241C name="IOCTL_NIC_COLLECT_INT_STATS"
+[71] v1=0x002234DC v2=0x00222098 name="IOCTL_NIC_GET_VLAN_INFO"
+[72] v1=0x0022353C v2=0x00222180 name="IOCTL_NIC_GET_DROP_REASONS_STATS"
+[73] v1=0x002234FC v2=0x00222070 name="IOCTL_NIC_GET_VMQ_INFO"
+[74] v1=0x00222830 v2=0x00222830 name="IOCTL_VM_NIC_SUSPEND"
+[75] v1=0x00223558 v2=0x00223558 name="IOCTL_VM_NIC_VMPHU_ZERO_BEGIN"
+[76] v1=0x0022355C v2=0x0022355C name="IOCTL_VM_NIC_VMPHU_ZERO_COMPLETE"
+[77] v1=0x00223500 v2=0x00222150 name="IOCTL_NIC_GET_ADDRESSES"
+[78] v1=0x00223508 v2=0x00222C00 name="IOCTL_DIO_NIC_SET_ADDDRESSES"
+[79] v1=0x0022350C v2=0x00222C04 name="IOCTL_DIO_NIC_SET_MAC_ADDRESS"
+[80] v1=0x00223528 v2=0x00222078 name="IOCTL_NIC_GET_OPERATIONAL_STATUS"
+[81] v1=0x002234A0 v2=0x00223040 name="IOCTL_NIC_GET_VRSS_INDIRECTION_ENTRIES_COUNT"
+[82] v1=0x00223488 v2=0x00223044 name="IOCTL_NIC_GET_VRSS_INFO"
+[83] v1=0x00223588 v2=0x00223588 name="IOCTL_EXEC_MON_CONFIG_GET"
+[84] v1=0x00223584 v2=0x00223584 name="IOCTL_EXEC_MON_CONFIG_SET"
+[85] v1=0x0022358C v2=0x0022358C name="IOCTL_EXEC_MON_OPS_GET"
+[86] v1=0x00223590 v2=0x00223590 name="IOCTL_EXEC_MON_OPS_COUNT"
+[87] v1=0x00223594 v2=0x00223594 name="IOCTL_EXEC_MON_RESET"
+[88] v1=0x00223598 v2=0x00223598 name="IOCTL_EXEC_MON_PENDING_GET"
+[89] v1=0x0022359C v2=0x0022359C name="IOCTL_EXEC_MON_PENDING_COUNT"
+[90] v1=0x002235A0 v2=0x002235A0 name="IOCTL_PROFILER_CLEAR_PROCESSOR_STATS"
+[91] v1=0x002235A4 v2=0x002235A4 name="IOCTL_PROFILER_GET_PROCESSOR_STATS"
+[92] v1=0x00223510 v2=0x00222410 name="IOCTL_NIC_SET_PACKET_FILTER"
+[93] v1=0x00223490 v2=0x00222820 name="IOCTL_VM_NIC_ALLOCATE_VF"
+[94] v1=0x002234C0 v2=0x00222824 name="IOCTL_VM_NIC_FREE_VF"
+[95] v1=0x002234E8 v2=0x00222408 name="IOCTL_NIC_MORPH_TO_DIONIC"
+[96] v1=0x002234F0 v2=0x00222158 name="IOCTL_NIC_ENABLE_OPTIMIZATIONS"
+[97] v1=0x002234F4 v2=0x0022215C name="IOCTL_NIC_DISABLE_OPTIMIZATIONS"
+[98] v1=0x002234E4 v2=0x00222818 name="IOCTL_VM_NIC_PAUSE"
+[99] v1=0x0022281C v2=0x0022281C name="IOCTL_VM_NIC_RESUME"
+[100] v1=0x002234E0 v2=0x0022280C name="IOCTL_VM_NIC_RESTORE"
+[101] v1=0x00223504 v2=0x00222154 name="IOCTL_NIC_RELEARN_MAC"
+[102] v1=0x002235A8 v2=0x002235A8 name="IOCTL_PORT_HW_TIMESTAMP_OVER_VMBUS_GET"
+[103] v1=0x002235AC v2=0x002235AC name="IOCTL_PORT_HW_TIMESTAMP_OVER_VMBUS_SET"
+[104] v1=0x002235B0 v2=0x002235B0 name="IOCTL_VSWITCH_CALLER_AUDIT_GET"
+[105] v1=0x002235B4 v2=0x002235B4 name="IOCTL_VSWITCH_CALLER_AUDIT_COUNT"
+[106] v1=0x002235B8 v2=0x002235B8 name="IOCTL_EXEC_MON_HISTORY_GET"
+[107] v1=0x002235BC v2=0x002235BC name="IOCTL_EXEC_MON_HISTORY_COUNT"
+[108] v1=0x002235C0 v2=0x002235C0 name="IOCTL_EXEC_MON_HISTORY_CURRENT_GET"
+[109] v1=0x002235C4 v2=0x002235C4 name="IOCTL_EXEC_MON_HISTORY_CURRENT_COUNT"
+[110] v1=0x002235C8 v2=0x002235C8 name="IOCTL_EXEC_MON_HISTORY_RANGE_GET"
+[111] v1=0x002235CC v2=0x002235CC name="IOCTL_EXEC_MON_HISTORY_RANGE_COUNT"
+[112] v1=0x002235D0 v2=0x002235D0 name="IOCTL_VMS_DIAGNOSTICS_GET"
+
+////////// DECOMP VmsIfNicEnumerateEx @ 18000de30 //////////
+
+void VmsIfNicEnumerateEx(_VMSIF_HANDLE *param_1,longlong *param_2,uint *param_3,uint *param_4)
+
+{
+  uint uVar1;
+  DWORD DVar2;
+  uint uVar3;
+  uint uVar4;
+  _LIB_IOCTL_CONTEXT *p_Var5;
+  _LIB_IOCTL_CONTEXT *local_res10;
+  
+                    /* 0xde30  52  VmsIfNicEnumerateEx */
+  uVar4 = 0;
+  local_res10 = (_LIB_IOCTL_CONTEXT *)0x0;
+  p_Var5 = (_LIB_IOCTL_CONTEXT *)0x0;
+  if (((param_2 == (longlong *)0x0) || (param_3 == (uint *)0x0)) || (param_4 == (uint *)0x0)) {
+    DVar2 = 0x57;
+  }
+  else {
+    uVar1 = param_3[1];
+    DVar2 = VmsIfIoEnumeratorPrepareEx
+                      (param_1,(_VMSIFP_ENUMERATOR_PROFILE *)0x2,&local_res10,(ulong)param_4,0,0,0,
+                       (void **)0x0);
+    p_Var5 = local_res10;
+    if (((DVar2 == 0) &&
+        (DVar2 = VmsIfIoEnumeratorExecuteEx
+                           ((undefined8 *)local_res10,param_4,param_2,uVar1,(undefined8 *)param_3),
+        DVar2 == 0)) && ((*param_3 < 2 && ((0xa33 < uVar1 && (*param_4 != 0)))))) {
+      do {
+        uVar3 = uVar4 * uVar1;
+        uVar4 = uVar4 + 1;
+        *(undefined1 *)((ulonglong)uVar3 + 0xa30 + *param_2) = 1;
+      } while (uVar4 < *param_4);
+    }
+  }
+  VmsIfIoFinalize((longlong)p_Var5,DVar2);
+  return;
+}
+
+
+
+////////// DECOMP VmsIfPortEnumerateLearnedMacAddresses @ 18000ede0 //////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VmsIfPortEnumerateLearnedMacAddresses
+               (_VMSIF_HANDLE *param_1,ushort *param_2,ushort *param_3,undefined8 *param_4,
+               undefined4 *param_5,uint *param_6)
+
+{
+  DWORD DVar1;
+  long lVar2;
+  ushort *puVar3;
+  undefined1 auStackY_88 [32];
+  _LIB_IOCTL_CONTEXT *local_48;
+  ushort *local_40;
+  undefined8 local_38;
+  ulonglong local_28;
+  
+                    /* 0xede0  94  VmsIfPortEnumerateLearnedMacAddresses */
+  local_28 = __security_cookie ^ (ulonglong)auStackY_88;
+  local_40 = (ushort *)0x0;
+  local_48 = (_LIB_IOCTL_CONTEXT *)0x0;
+  local_38 = 0;
+  DVar1 = VmsIfIoEnumeratorPrepareEx
+                    (param_1,(_VMSIFP_ENUMERATOR_PROFILE *)0x4,&local_48,(ulong)param_4,0x11,1,0x200
+                     ,&local_40);
+  if (DVar1 == 0) {
+    puVar3 = local_40;
+    lVar2 = StringCchCopyW(local_40,0x80,param_2);
+    if (-1 < lVar2) {
+      lVar2 = StringCchCopyW(puVar3 + 0x80,0x80,param_3);
+      if (-1 < lVar2) {
+        DVar1 = VmsIfIoEnumeratorExecuteEx((undefined8 *)local_48,param_6,param_4,10,&local_38);
+        if ((DVar1 == 0) && (param_5 != (undefined4 *)0x0)) {
+          *param_5 = local_38._4_4_;
+        }
+        goto LAB_18000eec6;
+      }
+    }
+    DVar1 = 0x57;
+  }
+LAB_18000eec6:
+  VmsIfIoFinalize((longlong)local_48,DVar1);
+  return;
+}
+
+
+
+////////// DECOMP VmsIfExecMonitorOpsGet @ 18000e2b0 //////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VmsIfExecMonitorOpsGet
+               (_VMSIF_HANDLE *param_1,undefined8 *param_2,undefined4 *param_3,uint *param_4)
+
+{
+  DWORD DVar1;
+  undefined1 auStackY_78 [32];
+  _LIB_IOCTL_CONTEXT *local_38;
+  undefined8 local_30;
+  ulonglong local_20;
+  
+                    /* 0xe2b0  16  VmsIfExecMonitorOpsGet */
+  local_20 = __security_cookie ^ (ulonglong)auStackY_78;
+  local_38 = (_LIB_IOCTL_CONTEXT *)0x0;
+  local_30 = 0;
+  DVar1 = VmsIfIoEnumeratorPrepareEx
+                    (param_1,(_VMSIFP_ENUMERATOR_PROFILE *)0x7,&local_38,(ulong)param_4,0,0,0,
+                     (void **)0x0);
+  if (DVar1 == 0) {
+    DVar1 = VmsIfIoEnumeratorExecuteEx((undefined8 *)local_38,param_4,param_2,0x50,&local_30);
+    if ((DVar1 == 0) && (param_3 != (undefined4 *)0x0)) {
+      *param_3 = local_30._4_4_;
+    }
+  }
+  VmsIfIoFinalize((longlong)local_38,DVar1);
+  return;
+}
+
+
+
+////////// DECOMP VmsIfNicSendStatus @ 18000d7b0 //////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VmsIfNicSendStatus(_VMSIF_HANDLE *param_1,ushort *param_2,undefined4 param_3)
+
+{
+  long lVar1;
+  int iVar2;
+  undefined1 auStack_158 [32];
+  undefined4 local_138;
+  undefined4 local_134;
+  undefined4 local_130;
+  undefined4 local_128;
+  ushort local_124 [128];
+  undefined4 local_24;
+  ulonglong local_18;
+  
+                    /* 0xd7b0  78  VmsIfNicSendStatus */
+  local_18 = __security_cookie ^ (ulonglong)auStack_158;
+  if (param_2 != (ushort *)0x0) {
+    memset(local_124,0,0x100);
+    local_24 = 0;
+    local_128 = param_3;
+    lVar1 = StringCchCopyW(local_124,0x80,param_2);
+    if (-1 < lVar1) {
+      local_130 = 0;
+      local_138 = 3;
+      local_134 = 0x108;
+      iVar2 = VmsIfNicSendStatusEx(param_1,&local_128,(_VMSIF_IOCTL_INFO *)&local_138);
+      goto LAB_18000d844;
+    }
+  }
+  iVar2 = 0x57;
+LAB_18000d844:
+  VmsIfIoFinalize(0,iVar2);
+  return;
+}
+
+
+
+////////// DECOMP VmsIfNicConnectEx @ 18001f5d0 //////////
+
+void VmsIfNicConnectEx(_VMSIF_HANDLE *param_1,wchar_t *param_2,_GUID *param_3,_GUID *param_4)
+
+{
+  int iVar1;
+  int local_res10 [4];
+  wchar_t *local_res20;
+  wchar_t *local_18;
+  wchar_t *local_10;
+  
+                    /* 0x1f5d0  37  VmsIfNicConnectEx */
+  if ((param_2 == (wchar_t *)0x0) || (param_3 == (_GUID *)0x0)) {
+    iVar1 = 0x57;
+  }
+  else {
+    iVar1 = VmsIfNicConnectLiteEx(param_1,param_2,param_3,param_4);
+    if (iVar1 == 0) {
+      param_3 = (_GUID *)(param_2 + 0x80);
+      VmsIfNotifyNicConnected((ushort *)(param_2 + 0x100),(ushort *)param_2,(ushort *)param_3);
+    }
+  }
+  if (5 < DAT_180043b68) {
+    if (param_2 == (wchar_t *)0x0) {
+      local_res20 = L"";
+      local_18 = L"";
+      param_2 = L"";
+    }
+    else {
+      local_res20 = param_2 + 0x100;
+      local_18 = param_2 + 0x80;
+    }
+    local_res10[0] = iVar1;
+    local_10 = param_2;
+    _tlgWriteTemplate<long___cdecl(_tlgProvider_t_const*___ptr64,void_const*___ptr64,_GUID_const*___ptr64,_GUID_const*___ptr64,unsigned_int,_EVENT_DATA_DESCRIPTOR*___ptr64),&long___cdecl__tlgWriteTransfer_EventWriteTransfer(struct__tlgProvider_t_const*___ptr64,void_const*___ptr64,struct__GUID_const*___ptr64,struct__GUID_const*___ptr64,unsigned_int,struct__EVENT_DATA_DESCRIPTOR*___ptr64),_GUID_const*___ptr64,_GUID_const*___ptr64>
+    ::
+    Write<_tlgWrapSz<unsigned_short>,_tlgWrapSz<unsigned_short>,_tlgWrapSz<unsigned_short>,_tlgWrapperByVal<4>_>
+              ((_tlgProvider_t *)L"",&DAT_18003bec3,param_3,param_4,
+               (_tlgWrapSz<unsigned_short> *)&local_10,(_tlgWrapSz<unsigned_short> *)&local_18,
+               (_tlgWrapSz<unsigned_short> *)&local_res20,(_tlgWrapperByVal<4> *)local_res10);
+  }
+  VmsIfIoFinalize(0,iVar1);
+  return;
+}
+
+
+
+////////// DECOMP VmsIfSwitchSendIcmpEcho @ 180012bd0 //////////
+
+DWORD VmsIfSwitchSendIcmpEcho(HANDLE param_1,undefined8 *param_2)
+
+{
+  uint uVar1;
+  DWORD DVar2;
+  BOOL BVar3;
+  HANDLE pvVar4;
+  DWORD DVar5;
+  _LIB_IOCTL_CONTEXT *p_Var6;
+  DWORD local_res10 [2];
+  uint local_res18 [2];
+  _LIB_IOCTL_CONTEXT *local_res20;
+  void *local_58;
+  _OVERLAPPED local_50;
+  
+                    /* 0x12bd0  154  VmsIfSwitchSendIcmpEcho */
+  local_res10[0] = 0;
+  p_Var6 = (_LIB_IOCTL_CONTEXT *)0x0;
+  local_res18[0] = 0;
+  local_58 = (void *)0x0;
+  local_res20 = (_LIB_IOCTL_CONTEXT *)0x0;
+  local_50.Internal = 0;
+  local_50.InternalHigh = 0;
+  local_50.u.Pointer = (PVOID)0x0;
+  local_50.hEvent = (HANDLE)0x0;
+  if (((param_2 == (undefined8 *)0x0) || (0xfffffffffffffffd < (longlong)param_1 - 1U)) ||
+     (*(uint *)(param_2 + 2) < 0x13c)) {
+    DVar5 = 0x57;
+  }
+  else {
+    p_Var6 = (_LIB_IOCTL_CONTEXT *)0x0;
+    if (*(uint *)param_2[3] < 4) {
+      *(uint *)param_2[3] = 4;
+      DVar5 = 0xea;
+    }
+    else {
+      pvVar4 = CreateEventW((LPSECURITY_ATTRIBUTES)0x0,1,0,(LPCWSTR)0x0);
+      if (pvVar4 == (HANDLE)0x0) {
+        DVar5 = GetLastError();
+      }
+      else {
+        local_50.hEvent = (HANDLE)((ulonglong)pvVar4 | 1);
+        local_50.InternalHigh = 0;
+        local_50.u.Pointer = (PVOID)0x0;
+        DVar5 = LibIoctlPrivInitializeOperation
+                          (param_1,&local_res20,0x223544,0,1,&local_50,0,(longlong *)0x0);
+        p_Var6 = local_res20;
+        if (DVar5 == 0) {
+          DVar5 = VmsIfIoctlAddToInputBuffer
+                            ((longlong)local_res20,(void *)*param_2,0x57,1,0x13c,
+                             *(int *)(param_2 + 2) + -0x13c);
+          if (DVar5 == 0) {
+            uVar1 = 0;
+LAB_180012cef:
+            uVar1 = uVar1 + 1;
+            DVar5 = LibIoctlDeviceIoControl((undefined8 *)p_Var6);
+LAB_180012cf9:
+            do {
+              if ((DVar5 != 0x3e5) || (2 < uVar1)) break;
+              DVar2 = WaitForSingleObject(local_50.hEvent,5000);
+              if (DVar2 != 0) {
+                if (DVar2 != 0x80) {
+                  if (DVar2 == 0x102) {
+                    CancelIoEx(param_1,&local_50);
+                    GetOverlappedResult(param_1,&local_50,local_res10,1);
+                    DVar5 = 0x102;
+                    goto LAB_180012cf9;
+                  }
+                  if (DVar2 != 0xffffffff) goto LAB_180012cf9;
+                }
+                DVar5 = 0x2df;
+                goto LAB_180012cf9;
+              }
+              BVar3 = GetOverlappedResult(param_1,&local_50,local_res10,1);
+              if (BVar3 == 0) goto code_r0x000180012d9a;
+              DVar5 = LibIoctlGetRecordEx((longlong)p_Var6,local_res10[0],0x58,(undefined4 *)0x0,
+                                          local_res18,(int *)0x0,(longlong *)&local_58);
+              if (DVar5 != 0) break;
+              if (3 < local_res18[0]) {
+                local_res18[0] = 4;
+              }
+              memcpy((void *)param_2[1],local_58,(ulonglong)local_res18[0]);
+            } while( true );
+          }
+        }
+      }
+    }
+  }
+LAB_180012e34:
+  LibIoctlDeinitializeOperation((longlong)p_Var6);
+  return DVar5;
+code_r0x000180012d9a:
+  DVar5 = GetLastError();
+  if (DVar5 != 0xea) goto LAB_180012e34;
+  DVar5 = VmsIfSwitchIoctlHandleErrorMoreData(p_Var6,local_res10[0]);
+  if (DVar5 != 0) goto LAB_180012e34;
+  ResetEvent(local_50.hEvent);
+  goto LAB_180012cef;
+}
+
+
+
+////////// DECOMP VmsIfIoEnumeratorPrepareEx @ 18002a6a8 //////////
+
+void VmsIfIoEnumeratorPrepareEx
+               (_VMSIF_HANDLE *param_1,_VMSIFP_ENUMERATOR_PROFILE *param_2,
+               _LIB_IOCTL_CONTEXT **param_3,ulong param_4,_VMS_IOCTL_RECORD_TYPE param_5,
+               undefined4 param_6,undefined4 param_7,void **param_8)
+
+{
+  undefined4 local_18;
+  undefined4 local_14;
+  undefined4 local_10;
+  
+  local_10 = 0;
+  local_18 = param_6;
+  local_14 = param_7;
+  VmsIfpIoEnumeratorPrepareEx2
+            (param_1,param_2,param_3,param_4,param_5,(_VMSIF_IOCTL_INFO *)&local_18,(void *)0x0,
+             param_8);
+  return;
+}
+
+
+
+////////// DECOMP VmsIfIoEnumeratorExecuteEx @ 18002a3bc //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+DWORD VmsIfIoEnumeratorExecuteEx
+                (undefined8 *param_1,uint *param_2,undefined8 *param_3,uint param_4,
+                undefined8 *param_5)
+
+{
+  uint *puVar1;
+  undefined *puVar2;
+  DWORD DVar3;
+  DWORD DVar4;
+  undefined8 uVar5;
+  undefined8 *puVar6;
+  undefined8 *puVar8;
+  undefined8 *puVar9;
+  uint uVar10;
+  uint local_res8 [2];
+  uint local_res10 [2];
+  undefined8 *local_res18;
+  undefined4 local_68 [2];
+  uint *local_60;
+  uint *local_58;
+  undefined8 *local_50;
+  undefined4 local_48;
+  uint uStack_44;
+  undefined8 *puVar7;
+  
+  local_res10[0] = 0;
+  puVar7 = (undefined8 *)0x0;
+  puVar6 = (undefined8 *)0x0;
+  uStack_44 = 0;
+  local_48 = 0;
+  local_58 = (uint *)0x0;
+  local_60 = (uint *)0x0;
+  local_res8[0] = 0;
+  local_68[0] = 0;
+  local_50 = (undefined8 *)0x0;
+  if (param_2 != (uint *)0x0) {
+    *param_2 = 0;
+  }
+  if (param_3 != (undefined8 *)0x0) {
+    *param_3 = 0;
+  }
+  puVar8 = puVar7;
+  puVar9 = param_5;
+  local_res18 = param_3;
+  if ((param_1 == (undefined8 *)0x0) || (param_2 == (uint *)0x0)) {
+    DVar3 = 0x57;
+LAB_18002a65e:
+    param_5 = puVar9;
+    puVar7 = puVar8;
+    if (param_5 == (undefined8 *)0x0) goto LAB_18002a670;
+  }
+  else {
+    uVar5 = LibIoctlGetContextInformation((longlong)param_1,(longlong *)0x0,(longlong *)&local_58);
+    if ((char)uVar5 == '\0') {
+      DVar3 = 0x54f;
+      goto LAB_18002a65e;
+    }
+    puVar1 = *(uint **)(local_58 + 6);
+    if (param_3 == (undefined8 *)0x0) {
+      puVar9 = (undefined8 *)0x0;
+      param_4 = 0;
+LAB_18002a479:
+      param_5._0_4_ = local_58[2] & 4;
+      local_58 = puVar1;
+      DVar3 = LibIoctlDeviceIoControl(param_1);
+      if ((DVar3 == 0) &&
+         (DVar3 = LibIoctlGetRecordEx((longlong)param_1,0xffffffff,local_58[2],local_68,local_res8,
+                                      (int *)0x0,(longlong *)&local_60), puVar1 = local_58,
+         DVar3 == 0)) {
+        puVar8 = puVar6;
+        if (local_res8[0] == 4) {
+          local_res10[0] = *local_60;
+          if ((param_3 == (undefined8 *)0x0) || (local_res10[0] == 0)) {
+LAB_18002a658:
+            *param_2 = local_res10[0];
+LAB_18002a65c:
+            puVar8 = puVar7;
+            DVar3 = 0;
+          }
+          else {
+            DVar3 = LibIoctlPrivReInitializeOperation(param_1,local_58[3],(uint)param_5 != 0);
+            if (DVar3 == 0) {
+              do {
+                puVar2 = PTR_DAT_180044548;
+                if (param_1[3] != 0) {
+                  *(uint *)((longlong)param_1 + 0x4c) = local_res10[0] * param_4;
+                  (**(code **)(puVar2 + 0x18))
+                            (3,L"LibIoctlSetOutputBufferSizeIfLegacy: OutputBufferSize=%d",
+                             local_res10[0] * param_4);
+                }
+                DVar3 = LibIoctlDeviceIoControl(param_1);
+                local_res10[0] = local_res10[0] * 2;
+              } while ((DVar3 == 0x7a) || (DVar3 == 0xea));
+              if (DVar3 == 0) {
+                DVar4 = LibIoctlGetArrayRecordInfoEx
+                                  ((longlong)param_1,0xffffffff,puVar1[4],local_68,local_res8,
+                                   (int *)local_res10);
+                if (DVar4 == 0) {
+                  if (local_res8[0] < *puVar1) goto LAB_18002a4d2;
+                  if (local_res10[0] == 0) goto LAB_18002a65c;
+                  DVar3 = VmsIfpMemAlloc((ulonglong)(local_res10[0] * param_4),&local_50);
+                  puVar7 = local_50;
+                  puVar8 = puVar7;
+                  if (DVar3 == 0) {
+                    if (param_4 <= local_res8[0]) {
+                      local_res8[0] = param_4;
+                    }
+                    param_5 = local_50;
+                    for (uVar10 = 0; uVar10 < local_res10[0]; uVar10 = uVar10 + 1) {
+                      DVar3 = LibIoctlGetArrayRecordElementEx
+                                        ((longlong)param_1,0xffffffff,local_58[4],uVar10,(int *)0x0,
+                                         (longlong *)&local_60);
+                      if (DVar3 != 0) goto LAB_18002a65e;
+                      memcpy(param_5,local_60,(ulonglong)local_res8[0]);
+                      param_5 = (undefined8 *)((longlong)param_5 + (ulonglong)param_4);
+                    }
+                    local_48 = local_68[0];
+                    *local_res18 = puVar7;
+                    uStack_44 = local_res8[0];
+                    goto LAB_18002a658;
+                  }
+                }
+                else if (DVar4 != 2) {
+                  DVar3 = DVar4;
+                }
+              }
+            }
+          }
+        }
+        else {
+LAB_18002a4d2:
+          DVar3 = 0xd;
+        }
+      }
+      goto LAB_18002a65e;
+    }
+    if (param_5 == (undefined8 *)0x0) {
+      return 0x57;
+    }
+    if (*puVar1 <= param_4) goto LAB_18002a479;
+    DVar3 = 0x5b6;
+    local_58 = puVar1;
+  }
+  *param_5 = CONCAT44(uStack_44,local_48);
+  *(undefined4 *)(param_5 + 1) = 0;
+LAB_18002a670:
+  if ((DVar3 != 0) && (puVar7 != (undefined8 *)0x0)) {
+    wil::details::FreeProcessHeap(puVar7);
+  }
+  return DVar3;
+}
+
+
+
+////////// DECOMP VmsIfNicEnumerate @ 18000c860 //////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VmsIfNicEnumerate(_VMSIF_HANDLE *param_1,longlong *param_2,undefined4 *param_3,uint *param_4)
+
+{
+  int iVar1;
+  undefined1 auStack_48 [32];
+  uint local_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  ulonglong local_18;
+  
+                    /* 0xc860  51  VmsIfNicEnumerate */
+  local_18 = __security_cookie ^ (ulonglong)auStack_48;
+  local_28 = 0;
+  uStack_24 = 0xa34;
+  uStack_20 = 0;
+  iVar1 = VmsIfNicEnumerateEx(param_1,param_2,&local_28,param_4);
+  if ((iVar1 == 0) && (param_3 != (undefined4 *)0x0)) {
+    *param_3 = uStack_24;
+  }
+  VmsIfIoFinalize(0,iVar1);
+  return;
+}
+
+
+
+////////// DECOMP VmsIfPortEnumerate @ 18000ece0 //////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VmsIfPortEnumerate(_VMSIF_HANDLE *param_1,ushort *param_2,undefined8 *param_3,
+                       undefined4 *param_4,uint *param_5)
+
+{
+  long lVar1;
+  int iVar2;
+  undefined1 auStackY_188 [32];
+  undefined4 local_158;
+  undefined4 local_154;
+  undefined4 local_150;
+  undefined4 local_148;
+  undefined4 uStack_144;
+  undefined4 uStack_140;
+  ushort local_138 [128];
+  ulonglong local_38;
+  
+                    /* 0xece0  92  VmsIfPortEnumerate */
+  local_38 = __security_cookie ^ (ulonglong)auStackY_188;
+  memset(local_138,0,0x100);
+  lVar1 = StringCchCopyW(local_138,0x80,param_2);
+  if (lVar1 < 0) {
+    iVar2 = 0x57;
+  }
+  else {
+    local_150 = 0;
+    local_148 = 0;
+    local_158 = 1;
+    local_154 = 0x100;
+    uStack_144 = 0x254c;
+    uStack_140 = 0;
+    iVar2 = VmsIfPortEnumerateEx
+                      (param_1,local_138,(_VMSIF_IOCTL_INFO *)&local_158,param_3,
+                       (undefined8 *)&local_148,param_5);
+    if ((iVar2 == 0) && (param_4 != (undefined4 *)0x0)) {
+      *param_4 = uStack_144;
+    }
+  }
+  VmsIfIoFinalize(0,iVar2);
+  return;
+}
+
+
+
+////////// DECOMP VmsIfSwitchEnumerate @ 1800117e0 //////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VmsIfSwitchEnumerate
+               (_VMSIF_HANDLE *param_1,undefined8 *param_2,undefined4 *param_3,uint *param_4)
+
+{
+  int iVar1;
+  undefined1 auStack_48 [32];
+  undefined4 local_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  ulonglong local_18;
+  
+                    /* 0x117e0  131  VmsIfSwitchEnumerate */
+  local_18 = __security_cookie ^ (ulonglong)auStack_48;
+  local_28 = 0;
+  uStack_24 = 0xe38;
+  uStack_20 = 0;
+  iVar1 = VmsIfSwitchEnumerateEx(param_1,param_2,(undefined8 *)&local_28,param_4);
+  if ((iVar1 == 0) && (param_3 != (undefined4 *)0x0)) {
+    *param_3 = uStack_24;
+  }
+  VmsIfIoFinalize(0,iVar1);
+  return;
+}
+
+
+
+////////// DECOMP VmsIfProcsEnumerate @ 180011350 //////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VmsIfProcsEnumerate(_VMSIF_HANDLE *param_1,longlong *param_2,undefined4 *param_3,uint *param_4)
+
+{
+  int iVar1;
+  undefined1 auStack_48 [32];
+  uint local_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  ulonglong local_18;
+  
+                    /* 0x11350  121  VmsIfProcsEnumerate */
+  local_18 = __security_cookie ^ (ulonglong)auStack_48;
+  local_28 = 0;
+  uStack_24 = 8;
+  uStack_20 = 0;
+  iVar1 = VmsIfProcsEnumerateEx(param_1,param_2,&local_28,param_4);
+  if ((iVar1 == 0) && (param_3 != (undefined4 *)0x0)) {
+    *param_3 = uStack_24;
+  }
+  VmsIfIoFinalize(0,iVar1);
+  return;
+}
+
+
+
+////////// DECOMP VmsIfNicConnect @ 18001f450 //////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VmsIfNicConnect(_tlgProvider_t *param_1,wchar_t *param_2,wchar_t *param_3,wchar_t *param_4)
+
+{
+  long lVar1;
+  int iVar2;
+  _tlgProvider_t *_Dst;
+  _GUID *p_Var3;
+  _GUID *p_Var4;
+  ulonglong uVar5;
+  undefined1 auStackY_398 [32];
+  int local_358 [2];
+  wchar_t *local_350;
+  uchar local_348 [8];
+  wchar_t *local_340;
+  wchar_t *local_338 [2];
+  _tlgProvider_t local_328 [256];
+  _tlgProvider_t local_228 [256];
+  _tlgProvider_t local_128 [256];
+  ulonglong local_28;
+  
+                    /* 0x1f450  36  VmsIfNicConnect */
+  local_28 = __security_cookie ^ (ulonglong)auStackY_398;
+  p_Var3 = (_GUID *)0x300;
+  _Dst = local_328;
+  p_Var4 = (_GUID *)param_4;
+  memset(_Dst,0,0x300);
+  if (((param_2 != (wchar_t *)0x0) && (param_3 != (wchar_t *)0x0)) && (param_4 != (wchar_t *)0x0)) {
+    uVar5 = 0x80;
+    _Dst = local_328;
+    p_Var3 = (_GUID *)param_2;
+    lVar1 = StringCchCopyW((ushort *)_Dst,0x80,(ushort *)param_2);
+    if (-1 < lVar1) {
+      _Dst = local_228;
+      p_Var3 = (_GUID *)param_3;
+      lVar1 = StringCchCopyW((ushort *)_Dst,uVar5 & 0xffffffff,(ushort *)param_3);
+      if (-1 < lVar1) {
+        _Dst = local_128;
+        p_Var3 = (_GUID *)param_4;
+        lVar1 = StringCchCopyW((ushort *)_Dst,uVar5 & 0xffffffff,(ushort *)param_4);
+        if (-1 < lVar1) {
+          local_348[0] = '\0';
+          local_348[1] = '\0';
+          local_348[2] = '\0';
+          local_348[3] = '\0';
+          p_Var3 = (_GUID *)&local_350;
+          local_350 = (wchar_t *)0x30000000001;
+          iVar2 = VmsIfNicConnectEx((_VMSIF_HANDLE *)param_1,(wchar_t *)local_328,p_Var3,p_Var4);
+          goto LAB_18001f51e;
+        }
+      }
+    }
+  }
+  param_1 = _Dst;
+  iVar2 = 0x57;
+LAB_18001f51e:
+  if (5 < DAT_180043b68) {
+    if (param_4 == (wchar_t *)0x0) {
+      param_4 = L"";
+    }
+    if (param_3 == (wchar_t *)0x0) {
+      param_3 = L"";
+    }
+    if (param_2 == (wchar_t *)0x0) {
+      param_2 = L"";
+    }
+    local_358[0] = iVar2;
+    local_350 = param_2;
+    local_340 = param_4;
+    local_338[0] = param_3;
+    _tlgWriteTemplate<long___cdecl(_tlgProvider_t_const*___ptr64,void_const*___ptr64,_GUID_const*___ptr64,_GUID_const*___ptr64,unsigned_int,_EVENT_DATA_DESCRIPTOR*___ptr64),&long___cdecl__tlgWriteTransfer_EventWriteTransfer(struct__tlgProvider_t_const*___ptr64,void_const*___ptr64,struct__GUID_const*___ptr64,struct__GUID_const*___ptr64,unsigned_int,struct__EVENT_DATA_DESCRIPTOR*___ptr64),_GUID_const*___ptr64,_GUID_const*___ptr64>
+    ::
+    Write<_tlgWrapSz<unsigned_short>,_tlgWrapSz<unsigned_short>,_tlgWrapSz<unsigned_short>,_tlgWrapperByVal<4>_>
+              (param_1,&DAT_18003be7d,p_Var3,p_Var4,(_tlgWrapSz<unsigned_short> *)&local_350,
+               (_tlgWrapSz<unsigned_short> *)local_338,(_tlgWrapSz<unsigned_short> *)&local_340,
+               (_tlgWrapperByVal<4> *)local_358);
+  }
+  VmsIfIoFinalize(0,iVar2);
+  return;
+}
+
+
+
+////////// DECOMP VmsIfPortCreate @ 180020c90 //////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+void VmsIfPortCreate(_tlgProvider_t *param_1,wchar_t *param_2,wchar_t *param_3,_GUID *param_4,
+                    uint param_5,int param_6,undefined4 param_7)
+
+{
+  long lVar1;
+  int iVar2;
+  _tlgProvider_t *_Dst;
+  _GUID *p_Var3;
+  _GUID *p_Var4;
+  ulonglong uVar5;
+  undefined1 auStackY_4a8 [32];
+  int local_468;
+  uint local_464;
+  wchar_t *local_460;
+  uchar local_458 [8];
+  wchar_t *local_450;
+  _tlgProvider_t local_448 [256];
+  _tlgProvider_t local_348 [256];
+  _tlgProvider_t local_248 [512];
+  uint local_48;
+  undefined4 local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  undefined1 local_38;
+  undefined4 local_30;
+  undefined2 local_2c;
+  ulonglong local_28;
+  
+                    /* 0x20c90  87  VmsIfPortCreate */
+  local_28 = __security_cookie ^ (ulonglong)auStackY_4a8;
+  p_Var3 = (_GUID *)0x420;
+  _Dst = local_448;
+  p_Var4 = param_4;
+  memset(_Dst,0,0x420);
+  if ((param_2 != (wchar_t *)0x0) && (param_3 != (wchar_t *)0x0)) {
+    uVar5 = 0x80;
+    _Dst = local_448;
+    p_Var3 = (_GUID *)param_2;
+    lVar1 = StringCchCopyW((ushort *)_Dst,0x80,(ushort *)param_2);
+    if (-1 < lVar1) {
+      _Dst = local_348;
+      p_Var3 = (_GUID *)param_3;
+      lVar1 = StringCchCopyW((ushort *)_Dst,uVar5 & 0xffffffff,(ushort *)param_3);
+      if (-1 < lVar1) {
+        if (param_4 != (_GUID *)0x0) {
+          _Dst = local_248;
+          lVar1 = StringCchCopyW((ushort *)_Dst,0x100,(ushort *)param_4);
+          p_Var3 = param_4;
+          if (lVar1 < 0) goto LAB_180020db7;
+        }
+        local_44 = 0;
+        p_Var3 = (_GUID *)&local_460;
+        local_3c = 0;
+        local_38 = param_6 != 0;
+        local_48 = param_5;
+        local_458[0] = '\0';
+        local_458[1] = '\0';
+        local_458[2] = '\0';
+        local_458[3] = '\0';
+        local_40 = 100;
+        local_30 = param_7;
+        local_2c = 0x100;
+        local_460 = (wchar_t *)0x42000000003;
+        iVar2 = VmsIfPortCreateEx((_VMSIF_HANDLE *)param_1,(wchar_t *)local_448,p_Var3,p_Var4);
+        goto LAB_180020dbc;
+      }
+    }
+  }
+LAB_180020db7:
+  param_1 = _Dst;
+  iVar2 = 0x57;
+LAB_180020dbc:
+  if (5 < DAT_180043b68) {
+    local_464 = param_5 >> 0x10;
+    if (param_3 == (wchar_t *)0x0) {
+      param_3 = L"";
+    }
+    if (param_2 == (wchar_t *)0x0) {
+      param_2 = L"";
+    }
+    local_468 = iVar2;
+    local_460 = param_2;
+    local_450 = param_3;
+    _tlgWriteTemplate<long___cdecl(_tlgProvider_t_const*___ptr64,void_const*___ptr64,_GUID_const*___ptr64,_GUID_const*___ptr64,unsigned_int,_EVENT_DATA_DESCRIPTOR*___ptr64),&long___cdecl__tlgWriteTransfer_EventWriteTransfer(struct__tlgProvider_t_const*___ptr64,void_const*___ptr64,struct__GUID_const*___ptr64,struct__GUID_const*___ptr64,unsigned_int,struct__EVENT_DATA_DESCRIPTOR*___ptr64),_GUID_const*___ptr64,_GUID_const*___ptr64>
+    ::
+    Write<_tlgWrapSz<unsigned_short>,_tlgWrapSz<unsigned_short>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>_>
+              (param_1,&DAT_18003c1f7,p_Var3,p_Var4,(_tlgWrapSz<unsigned_short> *)&local_460,
+               (_tlgWrapSz<unsigned_short> *)&local_450,(_tlgWrapperByVal<4> *)&local_464,
+               (_tlgWrapperByVal<4> *)&local_468);
+  }
+  VmsIfIoFinalize(0,iVar2);
+  return;
+}
+
+
+
+////////// DECOMP VmsIfSwitchCreate @ 180024010 //////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+ulong VmsIfSwitchCreate(_GUID *param_1,_GUID *param_2,_GUID *param_3,_GUID *param_4,
+                       undefined4 param_5,undefined4 param_6,_GUID *param_7,undefined4 param_8,
+                       ulonglong param_9)
+
+{
+  char cVar1;
+  long lVar2;
+  ulong uVar3;
+  _GUID *_Dst;
+  _GUID *p_Var4;
+  undefined4 uVar5;
+  undefined1 auStackY_4d8 [32];
+  char *local_488;
+  _GUID *local_480;
+  _GUID *local_478;
+  _GUID *local_470;
+  _GUID local_468;
+  _GUID local_458 [16];
+  _GUID local_358 [32];
+  undefined4 local_158;
+  undefined4 local_154;
+  _GUID local_150 [16];
+  undefined4 local_50;
+  undefined4 local_4c;
+  undefined4 local_48;
+  undefined4 local_44;
+  ulonglong local_38;
+  
+                    /* 0x24010  125  VmsIfSwitchCreate */
+  uVar5 = SUB84(param_4,0);
+  local_38 = __security_cookie ^ (ulonglong)auStackY_4d8;
+  p_Var4 = (_GUID *)0x418;
+  _Dst = local_458;
+  memset(_Dst,0,0x418);
+  if (4 < DAT_180043b68) {
+    local_480 = (_GUID *)param_9;
+    local_488 = "VmsIfSwitchCreate call started";
+    local_478 = param_3;
+    local_470 = param_2;
+    _tlgWriteTemplate<long___cdecl(_tlgProvider_t_const*___ptr64,void_const*___ptr64,_GUID_const*___ptr64,_GUID_const*___ptr64,unsigned_int,_EVENT_DATA_DESCRIPTOR*___ptr64),&long___cdecl__tlgWriteTransfer_EventWriteTransfer(struct__tlgProvider_t_const*___ptr64,void_const*___ptr64,struct__GUID_const*___ptr64,struct__GUID_const*___ptr64,unsigned_int,struct__EVENT_DATA_DESCRIPTOR*___ptr64),_GUID_const*___ptr64,_GUID_const*___ptr64>
+    ::
+    Write<_tlgWrapSz<unsigned_short>,_tlgWrapSz<unsigned_short>,_tlgWrapperByVal<8>,_tlgWrapSz<char>_>
+              ((_tlgProvider_t *)_Dst,&DAT_18003ca58,p_Var4,param_4,
+               (_tlgWrapSz<unsigned_short> *)&local_470,(_tlgWrapSz<unsigned_short> *)&local_478,
+               (_tlgWrapperByVal<8> *)&local_480,(_tlgWrapSz<char> *)&local_488);
+  }
+  if ((param_2 != (_GUID *)0x0) && (param_7 != (_GUID *)0x0)) {
+    _Dst = local_458;
+    local_154 = param_5;
+    local_50 = (undefined4)((param_9 & 0xff) >> 7);
+    local_48 = (undefined4)param_9;
+    local_4c = param_6;
+    local_44 = param_8;
+    p_Var4 = param_2;
+    local_158 = uVar5;
+    lVar2 = StringCchCopyW((ushort *)_Dst,0x80,(ushort *)param_2);
+    if (-1 < lVar2) {
+      _Dst = local_150;
+      lVar2 = StringCchCopyW((ushort *)_Dst,0x80,(ushort *)param_7);
+      p_Var4 = param_7;
+      if (-1 < lVar2) {
+        if (param_3 != (_GUID *)0x0) {
+          _Dst = local_358;
+          p_Var4 = param_3;
+          lVar2 = StringCchCopyW((ushort *)_Dst,0x100,(ushort *)param_3);
+          if (lVar2 < 0) goto LAB_180024190;
+        }
+        local_468.Data4[0] = '\0';
+        local_468.Data4[1] = '\0';
+        local_468.Data4[2] = '\0';
+        local_468.Data4[3] = '\0';
+        p_Var4 = &local_468;
+        local_468.Data1 = 1;
+        local_468.Data2 = 0x418;
+        local_468.Data3 = 0;
+        uVar3 = VmsIfSwitchCreateLiteEx
+                          ((_VMSIF_HANDLE *)param_1,(_VMS_SWITCH_CREATE_INFO_IN *)local_458,
+                           (_VMSIF_IOCTL_INFO *)p_Var4);
+        if (uVar3 == 0) {
+          param_1 = param_2;
+          VmsIfNotifySwitchCreated((ushort *)param_2,(ushort *)param_3);
+        }
+        goto LAB_180024195;
+      }
+    }
+  }
+LAB_180024190:
+  param_1 = _Dst;
+  uVar3 = 0x57;
+LAB_180024195:
+  if (5 < DAT_180043b68) {
+    cVar1 = _tlgKeywordOn(param_1,0x400000000000);
+    if (cVar1 != '\0') {
+      local_488 = (char *)CONCAT44(local_488._4_4_,uVar3);
+      local_470 = (_GUID *)0x180031238;
+      local_468.Data1 = 0x800;
+      local_468.Data2 = 0;
+      local_468.Data3 = 0;
+      local_480 = param_2;
+      local_478 = param_3;
+      _tlgWriteTemplate<long___cdecl(_tlgProvider_t_const*___ptr64,void_const*___ptr64,_GUID_const*___ptr64,_GUID_const*___ptr64,unsigned_int,_EVENT_DATA_DESCRIPTOR*___ptr64),&long___cdecl__tlgWriteTransfer_EventWriteTransfer(struct__tlgProvider_t_const*___ptr64,void_const*___ptr64,struct__GUID_const*___ptr64,struct__GUID_const*___ptr64,unsigned_int,struct__EVENT_DATA_DESCRIPTOR*___ptr64),_GUID_const*___ptr64,_GUID_const*___ptr64>
+      ::
+      Write<_tlgWrapperByVal<8>,_tlgWrapSz<unsigned_short>,_tlgWrapSz<unsigned_short>,_tlgWrapperByVal<4>,_tlgWrapSz<char>_>
+                ((_tlgProvider_t *)param_1,&DAT_18003c953,p_Var4,param_4,
+                 (_tlgWrapperByVal<8> *)&local_468,(_tlgWrapSz<unsigned_short> *)&local_480,
+                 (_tlgWrapSz<unsigned_short> *)&local_478,(_tlgWrapperByVal<4> *)&local_488,
+                 (_tlgWrapSz<char> *)&local_470);
+    }
+  }
+  return uVar3;
+}
+
+
+
+////////// DECOMP VmsIfSwitchDelete @ 180024400 //////////
+
+int VmsIfSwitchDelete(_VMSIF_HANDLE *param_1,ushort *param_2,int param_3)
+
+{
+  int iVar1;
+  
+                    /* 0x24400  127  VmsIfSwitchDelete */
+  if (param_2 == (ushort *)0x0) {
+    iVar1 = 0x57;
+  }
+  else {
+    iVar1 = VmsIfSwitchDeleteLite(param_1,param_2,param_3);
+    if (iVar1 == 0) {
+      VmsIfNotifySwitchDeleted(param_2);
+    }
+  }
+  return iVar1;
+}
+
+
+
+////////// DECOMP Connect @ 180015964 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* public: long __cdecl VmsManagementEventsServer::Connect(void) __ptr64 */
+
+long __thiscall VmsManagementEventsServer::Connect(VmsManagementEventsServer *this)
+
+{
+  ulonglong uVar1;
+  VmsManagementEventsServer *pVVar2;
+  HRESULT HVar3;
+  _tlgProvider_t *p_Var4;
+  _GUID *p_Var5;
+  _GUID *p_Var6;
+  undefined8 local_res8;
+  _GUID local_18;
+  
+  pVVar2 = g_VmsManagementEventsServer;
+  p_Var6 = (_GUID *)&IID_IContextCallback;
+  local_18.Data1 = 0;
+  local_18.Data2 = 0;
+  local_18.Data3 = 0;
+  p_Var4 = (_tlgProvider_t *)&CLSID_ContextSwitcher;
+  local_18.Data4 = (uchar  [8])g_VmsManagementEventsServer;
+  p_Var5 = (_GUID *)0x1;
+  local_res8 = this;
+  HVar3 = CoCreateInstance((IID *)&CLSID_ContextSwitcher,(LPUNKNOWN)0x0,1,
+                           (IID *)&IID_IContextCallback,(LPVOID *)g_VmsManagementEventsServer);
+  if (-1 < HVar3) {
+    p_Var4 = *(_tlgProvider_t **)pVVar2;
+    p_Var6 = (_GUID *)&IID_IContextCallback;
+    p_Var5 = &local_18;
+    HVar3 = (**(code **)(*(longlong *)p_Var4 + 0x18))
+                      (p_Var4,ConnectCallback,p_Var5,&IID_IContextCallback,5,0);
+    if (-1 < HVar3) {
+      pVVar2[8] = (VmsManagementEventsServer)0x1;
+      return HVar3;
+    }
+  }
+  if (2 < DAT_180043b68) {
+    uVar1 = (ulonglong)local_res8 >> 0x20;
+    local_res8 = (VmsManagementEventsServer *)CONCAT44((int)uVar1,HVar3);
+    _tlgWriteTemplate<long___cdecl(_tlgProvider_t_const*___ptr64,void_const*___ptr64,_GUID_const*___ptr64,_GUID_const*___ptr64,unsigned_int,_EVENT_DATA_DESCRIPTOR*___ptr64),&long___cdecl__tlgWriteTransfer_EventWriteTransfer(struct__tlgProvider_t_const*___ptr64,void_const*___ptr64,struct__GUID_const*___ptr64,struct__GUID_const*___ptr64,unsigned_int,struct__EVENT_DATA_DESCRIPTOR*___ptr64),_GUID_const*___ptr64,_GUID_const*___ptr64>
+    ::Write<_tlgWrapperByVal<4>_>
+              (p_Var4,&DAT_180039042,p_Var5,p_Var6,(_tlgWrapperByVal<4> *)&local_res8);
+  }
+  return HVar3;
+}
+
+
+
+////////// DECOMP ConnectCallback @ 180015a34 //////////
+
+/* private: long __cdecl VmsManagementEventsServer::ConnectCallback(void) __ptr64 */
+
+long __thiscall VmsManagementEventsServer::ConnectCallback(VmsManagementEventsServer *this)
+
+{
+  long lVar1;
+  ulong in_EDX;
+  ulong in_R8D;
+  undefined4 in_register_00000084;
+  _GUID *in_R9;
+  VmsManagementEventsServer *local_res8 [4];
+  
+  local_res8[0] = this;
+  lVar1 = ATL::AtlComModuleRegisterClassObjects((_ATL_COM_MODULE70 *)this,in_EDX,in_R8D);
+  if ((lVar1 < 0) && (2 < DAT_180043b68)) {
+    local_res8[0] = (VmsManagementEventsServer *)CONCAT44(local_res8[0]._4_4_,lVar1);
+    _tlgWriteTemplate<long___cdecl(_tlgProvider_t_const*___ptr64,void_const*___ptr64,_GUID_const*___ptr64,_GUID_const*___ptr64,unsigned_int,_EVENT_DATA_DESCRIPTOR*___ptr64),&long___cdecl__tlgWriteTransfer_EventWriteTransfer(struct__tlgProvider_t_const*___ptr64,void_const*___ptr64,struct__GUID_const*___ptr64,struct__GUID_const*___ptr64,unsigned_int,struct__EVENT_DATA_DESCRIPTOR*___ptr64),_GUID_const*___ptr64,_GUID_const*___ptr64>
+    ::Write<_tlgWrapperByVal<4>_>
+              ((_tlgProvider_t *)this,&DAT_18003a006,(_GUID *)CONCAT44(in_register_00000084,in_R8D),
+               in_R9,(_tlgWrapperByVal<4> *)local_res8);
+  }
+  return lVar1;
+}
+
+

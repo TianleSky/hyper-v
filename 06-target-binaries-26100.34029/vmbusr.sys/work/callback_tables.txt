@@ -1,0 +1,17 @@
+[TABLE] @ 0x1400280e0  (16 slots)
+    slot 1400280e0 (.data, PipeInterface) -> PipeCreate @ 0x140048c20
+    slot 1400280e8 (.data) -> PipeDestroy @ 0x1400109d0
+    slot 1400280f0 (.data) -> PipeSetContext @ 0x140038ad0
+    slot 1400280f8 (.data) -> PipeSetIndicateMode @ 0x140038ae0
+    slot 140028100 (.data) -> PipeSetStateChangeCallbacks @ 0x140048ea0
+    slot 140028108 (.data) -> PipePollForIndications @ 0x140006ba0
+    slot 140028110 (.data) -> PipeRead @ 0x140001db0
+    slot 140028118 (.data) -> PipeWrite @ 0x140003520
+    slot 140028120 (.data) -> PipeCompleteIndication @ 0x140004a90
+    slot 140028128 (.data) -> PipeAccept @ 0x140038740
+    slot 140028130 (.data) -> PipeClose @ 0x140007440
+    slot 140028138 (.data) -> PipeOffer @ 0x140046d50
+    slot 140028140 (.data) -> PipeConnect @ 0x140007630
+    slot 140028148 (.data) -> PipePause @ 0x140038a70
+    slot 140028150 (.data) -> PipeResume @ 0x140038aa0
+    slot 140028158 (.data, handler) -> gsl::details::default_terminate_handler @ 0x14001ae40

@@ -1,0 +1,117 @@
+
+////////// entry @ 1800013c0 //////////
+
+void entry(HMODULE param_1,int param_2,longlong param_3)
+
+{
+  if (param_2 == 1) {
+    __security_init_cookie();
+  }
+  dllmain_dispatch(param_1,param_2,param_3);
+  return;
+}
+
+
+////////// DllCanUnloadNow @ 180001f20 //////////
+
+HRESULT __stdcall DllCanUnloadNow(void)
+
+{
+  HRESULT HVar1;
+  
+                    /* 0x1f20  1  DllCanUnloadNow */
+                    /* WARNING: Could not recover jumptable at 0x000180001f27. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  HVar1 = NdrDllCanUnloadNow(&gPFactory);
+  return HVar1;
+}
+
+
+////////// DllGetClassObject @ 180001f40 //////////
+
+HRESULT __stdcall DllGetClassObject(IID *rclsid,IID *riid,LPVOID *ppv)
+
+{
+  HRESULT HVar1;
+  CLSID *pclsid;
+  
+                    /* 0x1f40  2  DllGetClassObject */
+  pclsid = (CLSID *)0x0;
+  if ((undefined8 *)**(longlong **)(aProxyFileList + 8) != (undefined8 *)0x0) {
+    pclsid = *(CLSID **)**(longlong **)(aProxyFileList + 8);
+  }
+  HVar1 = NdrDllGetClassObject
+                    (rclsid,riid,ppv,(ProxyFileInfo **)&aProxyFileList,pclsid,
+                     (CStdPSFactoryBuffer *)&gPFactory);
+  return HVar1;
+}
+
+
+////////// DllMain @ 180001f8c //////////
+
+undefined8 DllMain(HMODULE param_1,int param_2)
+
+{
+  if (param_2 == 1) {
+    hProxyDll = param_1;
+    DisableThreadLibraryCalls(param_1);
+  }
+  return 1;
+}
+
+
+////////// DllRegisterServer @ 180001fc0 //////////
+
+void DllRegisterServer(void)
+
+{
+  undefined8 uVar1;
+  
+                    /* 0x1fc0  3  DllRegisterServer */
+  uVar1 = 0;
+  if ((undefined8 *)**(longlong **)(aProxyFileList + 8) != (undefined8 *)0x0) {
+    uVar1 = *(undefined8 *)**(longlong **)(aProxyFileList + 8);
+  }
+                    /* WARNING: Could not recover jumptable at 0x000180001fe7. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  NdrDllRegisterProxy(hProxyDll,&aProxyFileList,uVar1);
+  return;
+}
+
+
+////////// DllUnregisterServer @ 180002000 //////////
+
+void DllUnregisterServer(void)
+
+{
+  undefined8 uVar1;
+  
+                    /* 0x2000  4  DllUnregisterServer */
+  uVar1 = 0;
+  if ((undefined8 *)**(longlong **)(aProxyFileList + 8) != (undefined8 *)0x0) {
+    uVar1 = *(undefined8 *)**(longlong **)(aProxyFileList + 8);
+  }
+                    /* WARNING: Could not recover jumptable at 0x000180002027. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  NdrDllUnregisterProxy(hProxyDll,&aProxyFileList,uVar1);
+  return;
+}
+
+
+////////// GetProxyDllInfo @ 180002040 //////////
+
+void GetProxyDllInfo(undefined8 *param_1,undefined8 *param_2)
+
+{
+  undefined8 uVar1;
+  
+                    /* 0x2040  5  GetProxyDllInfo */
+  *param_1 = &aProxyFileList;
+  uVar1 = 0;
+  if ((undefined8 *)**(longlong **)(aProxyFileList + 8) != (undefined8 *)0x0) {
+    uVar1 = *(undefined8 *)**(longlong **)(aProxyFileList + 8);
+  }
+  *param_2 = uVar1;
+  return;
+}
+

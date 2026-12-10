@@ -1,0 +1,308 @@
+INFO  Using log config file: jar:file:/D:/Tools/AI/Msrc/lab/tools/re-suite/ghidra-home/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (771 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (2064 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\vmdynmem.dll\work
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\vmdynmem.dll\ghidra-proj\HVEntry (HeadlessAnalyzer)  
+INFO  Opening project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\vmdynmem.dll\ghidra-proj\HVEntry (HeadlessProject)  
+INFO  REPORT: Processing project file: /vmdynmem.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: FinalRun.java 'D:/Tools/AI/Msrc/hyper-v/06-target-binaries-26100.34029/vmdynmem.dll/work'  (HeadlessAnalyzer)  
+INFO  SCRIPT: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\vmdynmem.dll\work\FinalRun.java (HeadlessAnalyzer)  
+INFO  FinalRun.java> dec3 OnClientConnected ok (GhidraScript)  
+INFO  FinalRun.java> dec3 OnClientDisconnected ok (GhidraScript)  
+INFO  FinalRun.java> dec3 PH_SendNextMessage ok (GhidraScript)  
+INFO  FinalRun.java> dec3 PH_Disconnect ok (GhidraScript)  
+INFO  FinalRun.java> === VTABLE VirtualDevice_full @ 18003a628 ===
+  [0] 18003a628 -> QueryInterface @ 180020300
+  [1] 18003a630 -> AddRef @ 180014b20
+  [2] 18003a638 -> Release @ 180021f80
+  [3] 18003a640 -> GetDependencies @ 180017da0
+  [4] 18003a648 -> Initialize @ 180019a90
+  [5] 18003a650 -> Teardown @ 180025a40
+  [6] 18003a658 -> StartReservingResources @ 180025630
+  [7] 18003a660 -> FinishReservingResources @ 180017220
+  [8] 18003a668 -> FreeReservedResources @ 180017340
+  [9] 18003a670 -> SaveReservedResources @ 1800240b0
+  [10] 18003a678 -> PowerOnCold @ 18001f380
+  [11] 18003a680 -> PowerOnRestore @ 18001fb70
+  [12] 18003a688 -> PowerOff @ 18001f2a0
+  [13] 18003a690 -> Save @ 180023b00
+  [14] 18003a698 -> Resume @ 180023810
+  [15] 18003a6a0 -> Pause @ 18001d3b0
+  [16] 18003a6a8 -> EnableOptimizations @ 180016aa0
+  [17] 18003a6b0 -> StartDisableOptimizations @ 180025590
+  [18] 18003a6b8 -> FinishDisableOptimizations @ 1800171b0
+  [19] 18003a6c0 -> Reset @ 180022eb0
+  [20] 18003a6c8 -> PostReset @ 18001f110
+  [21] 18003a6d0 -> `vector_deleting_destructor'`adjustor{24}' @ 1800145b0
+  [22] 18003a6d8 -> 180043bc0 (data)
+  [23] 18003a6e0 -> QueryInterface`adjustor{336}' @ 180020350
+  [24] 18003a6e8 -> AddRef`adjustor{336}' @ 180014b80
+  [25] 18003a6f0 -> Release`adjustor{336}' @ 180021ff0
+  [26] 18003a6f8 -> GetMemoryInfo @ 180018290
+  [27] 18003a700 -> GetTelemetryProviderHandle @ 18001b250
+  [28] 18003a708 -> 180043c00 (data)
+  [29] 18003a710 -> `vector_deleting_destructor'`adjustor{1896}' @ 1800145c0
+ (GhidraScript)  
+INFO  FinalRun.java> === VTABLE IVirtualDeviceMemoryInfo @ 18003a6e0 ===
+  [0] 18003a6e0 -> QueryInterface`adjustor{336}' @ 180020350
+  [1] 18003a6e8 -> AddRef`adjustor{336}' @ 180014b80
+  [2] 18003a6f0 -> Release`adjustor{336}' @ 180021ff0
+  [3] 18003a6f8 -> GetMemoryInfo @ 180018290
+  [4] 18003a700 -> GetTelemetryProviderHandle @ 18001b250
+  [5] 18003a708 -> 180043c00 (data)
+  [6] 18003a710 -> `vector_deleting_destructor'`adjustor{1896}' @ 1800145c0
+  [7] 18003a718 -> ReleaseInstance @ 18000d400
+ (GhidraScript)  
+INFO  FinalRun.java> === VTABLE IQueryableResourceDevice @ 18003a848 ===
+  [0] 18003a848 -> QueryInterface`adjustor{352}' @ 180020390
+  [1] 18003a850 -> AddRef`adjustor{352}' @ 180014bc0
+  [2] 18003a858 -> Release`adjustor{352}' @ 180022030
+  [3] 18003a860 -> QueryResource @ 180020420
+  [4] 18003a868 -> 180043800 (data)
+  [5] 18003a870 -> _o__purecall @ 1800038c0
+  [6] 18003a878 -> _o__purecall @ 1800038c0
+  [7] 18003a880 -> _o__purecall @ 1800038c0
+ (GhidraScript)  
+INFO  FinalRun.java> === VTABLE VmSharableObject_vt @ 18003a4c8 ===
+  [0] 18003a4c8 -> `vector_deleting_destructor'`vtordisp{4294967292,0}' @ 1800145e0
+  [1] 18003a4d0 -> ReleaseInstance @ 18000d400
+  [2] 18003a4d8 -> UnprepareSelf`vtordisp{4294967292,0}' @ 180026130
+  [3] 18003a4e0 -> QuiesceSelf @ 1800215a0
+  [4] 18003a4e8 -> ReleaseInstance @ 18000d400
+  [5] 18003a4f0 -> ReleaseInstance @ 18000d400
+ (GhidraScript)  
+INFO  FinalRun.java> === VTABLE VmModuleBase_area @ 18003a0d8 ===
+  [0] 18003a0d8 -> `scalar_deleting_destructor' @ 180006050
+  [1] 18003a0e0 -> what @ 18000d740
+  [2] 18003a0e8 -> 1800428e0 (data)
+  [3] 18003a0f0 -> QueryInterface @ 180020280
+  [4] 18003a0f8 -> AddRef @ 180014af0
+  [5] 18003a100 -> Release @ 180021f10
+  [6] 18003a108 -> _o__purecall @ 1800038c0
+  [7] 18003a110 -> _o__purecall @ 1800038c0
+ (GhidraScript)  
+INFO  FinalRun.java> === VTABLE IVMBusTransportClient_full @ 18003ac80 ===
+  [0] 18003ac80 -> OnCompletion @ 180031c10
+  [1] 18003ac88 -> 180044d08 (data)
+  [2] 18003ac90 -> `vector_deleting_destructor'`vtordisp{4294967292,40}' @ 180030b90
+  [3] 18003ac98 -> PrepareSelf`vtordisp{4294967292,0}' @ 180032560
+  [4] 18003aca0 -> UnprepareSelf`vtordisp{4294967292,0}' @ 1800335b0
+  [5] 18003aca8 -> QuiesceSelf @ 1800215a0
+  [6] 18003acb0 -> ReleaseInstance @ 18000d400
+  [7] 18003acb8 -> ReleaseInstance @ 18000d400
+  [8] 18003acc0 -> 180044b48 (data)
+  [9] 18003acc8 -> `vector_deleting_destructor' @ 180014680
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS TryProcess_VersionRequest 18002ac78 ===
+  [DATA] 18005bf20 in (no func)
+  [UNCONDITIONAL_CALL] 18002c7d5 in OnMessageReceived @ 18002c5a4
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS TryProcess_CapabilitiesReport 18002a674 ===
+  [DATA] 18005bee4 in (no func)
+  [UNCONDITIONAL_CALL] 18002c7c8 in OnMessageReceived @ 18002c5a4
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS TryProcess_StatusReport 18002aa10 ===
+  [DATA] 18005bf08 in (no func)
+  [UNCONDITIONAL_CALL] 18002c732 in OnMessageReceived @ 18002c5a4
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS TryProcess_BalloonResponse 18002a540 ===
+  [DATA] 18005bed8 in (no func)
+  [UNCONDITIONAL_CALL] 18002c7b4 in OnMessageReceived @ 18002c5a4
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS TryProcess_UnballoonResponse 18002ab44 ===
+  [DATA] 18005bf14 in (no func)
+  [UNCONDITIONAL_CALL] 18002c7a1 in OnMessageReceived @ 18002c5a4
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS TryProcess_HotAddResponse 18002a7a8 ===
+  [DATA] 18005bef0 in (no func)
+  [UNCONDITIONAL_CALL] 18002c794 in OnMessageReceived @ 18002c5a4
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS TryProcess_RemoveResponse 18002a8dc ===
+  [DATA] 18005befc in (no func)
+  [UNCONDITIONAL_CALL] 18002c7bb in OnMessageReceived @ 18002c5a4
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS EvtReceivedVersionRequest 18002bec8 ===
+  [DATA] 18005bfe0 in (no func)
+  [UNCONDITIONAL_CALL] 18002ad9e in TryProcessMessage<_DYNMEM_VERSION_REQUEST_MESSAGE> @ 18002ac78
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS EvtReceivedCapabilitiesReport 18002b980 ===
+  [DATA] 18005bfa4 in (no func)
+  [UNCONDITIONAL_CALL] 18002a79a in TryProcessMessage<_DYNMEM_CAPABILITIES_REPORT_MESSAGE> @ 18002a674
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS EvtReceivedStatusReport 18002be04 ===
+  [DATA] 18005bfc8 in (no func)
+  [UNCONDITIONAL_CALL] 18002ab36 in TryProcessMessage<_DYNMEM_STATUS_REPORT_MESSAGE> @ 18002aa10
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS EvtReceivedBalloonResponse 18002b7b4 ===
+  [DATA] 18005bf98 in (no func)
+  [UNCONDITIONAL_CALL] 18002a666 in TryProcessMessage<_DYNMEM_BALLOON_RESPONSE_MESSAGE> @ 18002a540
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS EvtReceivedUnballoonResponse 18002be90 ===
+  [DATA] 18005bfd4 in (no func)
+  [UNCONDITIONAL_CALL] 18002ac6a in TryProcessMessage<_DYNMEM_UNBALLOON_RESPONSE_MESSAGE> @ 18002ab44
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS EvtReceivedHotAddResponse 18002ba58 ===
+  [DATA] 18005bfb0 in (no func)
+  [UNCONDITIONAL_CALL] 18002a8ce in TryProcessMessage<_DYNMEM_HOT_ADD_RESPONSE_MESSAGE> @ 18002a7a8
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS EvtReceivedRemoveResponse 18002bc38 ===
+  [DATA] 18005bfbc in (no func)
+  [UNCONDITIONAL_CALL] 18002aa02 in TryProcessMessage<_DYNMEM_REMOVE_RESPONSE_MESSAGE> @ 18002a8dc
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS ProtocolVerifyMessage 18002ca9c ===
+  [DATA] 18005c028 in (no func)
+  [UNCONDITIONAL_CALL] 18002c5e2 in OnMessageReceived @ 18002c5a4
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS Disconnect 18002b744 ===
+  [DATA] 18005bf8c in (no func)
+  [UNCONDITIONAL_CALL] 18002c713 in OnMessageReceived @ 18002c5a4
+  [UNCONDITIONAL_CALL] 18001ba62 in OnClientDisconnected @ 18001ba40
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS OnCompletion 180031c10 ===
+  [DATA] 18005c3c4 in (no func)
+  [DATA] 18003c704 in (no func)
+  [DATA] 18003ac80 in (no func)
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS ProcessCompletionList 180032634 ===
+  [DATA] 18005c424 in (no func)
+  [UNCONDITIONAL_CALL] 180031231 in HandleCompletions @ 180031214
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS OnClientConnected 18001b9c0 ===
+  [DATA] 18005b68c in (no func)
+  [DATA] 18003c4a2 in (no func)
+  [DATA] 18003a990 in (no func)
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS OnClientDisconnected 18001ba40 ===
+  [DATA] 18003c4a7 in (no func)
+  [DATA] 18003a998 in (no func)
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS SendNextMessage 180024100 ===
+  [DATA] 18005ba1c in (no func)
+  [DATA] 18003c592 in (no func)
+  [DATA] 18003a9a0 in (no func)
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS PH_SendNextMessage 18002df44 ===
+  [UNCONDITIONAL_CALL] 18002e5fe in UnballoonMemory @ 18002e428
+  [UNCONDITIONAL_CALL] 18002b9b7 in EvtReceivedCapabilitiesReport @ 18002b980
+  [UNCONDITIONAL_CALL] 18002bf09 in EvtReceivedVersionRequest @ 18002bec8
+  [UNCONDITIONAL_CALL] 18002410e in SendNextMessage @ 180024100
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS IncreaseMemory 180019290 ===
+  [DATA] 18005b578 in (no func)
+  [DATA] 18003c470 in (no func)
+  [DATA] 18003a4a0 in (no func)
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS DecreaseMemory 180015d20 ===
+  [DATA] 18005b2b4 in (no func)
+  [DATA] 18003c38a in (no func)
+  [DATA] 18003a4a8 in (no func)
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS OnServiceReset 18001beb0 ===
+  [DATA] 18003c4c5 in (no func)
+  [DATA] 18003a4b0 in (no func)
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS OnMemoryParametersUpdated 18001bd60 ===
+  [DATA] 18003c4b1 in (no func)
+  [DATA] 18003a4b8 in (no func)
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS Pause 18001d3b0 ===
+  [DATA] 18005b764 in (no func)
+  [DATA] 18003c4d9 in (no func)
+  [DATA] 18003a6a0 in (no func)
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS Resume 180023810 ===
+  [DATA] 18005b9ec in (no func)
+  [DATA] 18003c57e in (no func)
+  [DATA] 18003a698 in (no func)
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS PowerOnCold 18001f380 ===
+  [DATA] 18005b7f4 in (no func)
+  [DATA] 18003c4f2 in (no func)
+  [DATA] 18003a678 in (no func)
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS PowerOnRestore 18001fb70 ===
+  [DATA] 18005b80c in (no func)
+  [DATA] 18003c4f7 in (no func)
+  [DATA] 18003a680 in (no func)
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS PowerOff 18001f2a0 ===
+  [DATA] 18005b7e8 in (no func)
+  [DATA] 18003c4ed in (no func)
+  [UNCONDITIONAL_CALL] 18001f46d in PowerOnCold @ 18001f380
+  [UNCONDITIONAL_CALL] 18001fc62 in PowerOnRestore @ 18001fb70
+  [DATA] 18003a688 in (no func)
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS Save 180023b00 ===
+  [DATA] 18005ba04 in (no func)
+  [DATA] 18003c588 in (no func)
+  [DATA] 18003a690 in (no func)
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS Teardown 180025a40 ===
+  [DATA] 18005bb60 in (no func)
+  [DATA] 18003c605 in (no func)
+  [UNCONDITIONAL_CALL] 180019f3d in Initialize @ 180019a90
+  [DATA] 18003a650 in (no func)
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS Initialize 180019a90 ===
+  [DATA] 18005b5b4 in (no func)
+  [DATA] 18003c475 in (no func)
+  [DATA] 18003a648 in (no func)
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS SaveReservedResources 1800240b0 ===
+  [DATA] 18005ba10 in (no func)
+  [DATA] 18003c58d in (no func)
+  [DATA] 18003a670 in (no func)
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS FastDispatchWorkCallback 180016ee0 ===
+  [DATA] 18005b380 in (no func)
+  [DATA] 18003c3cb in (no func)
+  [DATA] 180015a0e in CreateFastDispatchContext @ 1800159d0
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS PipeConnectionTimerCallback 18001ea30 ===
+  [DATA] 18005b7b8 in (no func)
+  [DATA] 18003c4e3 in (no func)
+  [DATA] 180019dec in Initialize @ 180019a90
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS PipeConnectionTimedOut 18001e978 ===
+  [DATA] 18005b7ac in (no func)
+  [UNCONDITIONAL_CALL] 18001ea3c in PipeConnectionTimerCallback @ 18001ea30
+ (GhidraScript)  
+INFO  FinalRun.java> === XREFS OnCompletion2 180031c10 ===
+  [DATA] 18005c3c4 in (no func)
+  [DATA] 18003c704 in (no func)
+  [DATA] 18003ac80 in (no func)
+ (GhidraScript)  
+INFO  FinalRun.java> [DONE] FinalRun (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /vmdynmem.dll (HeadlessAnalyzer)  

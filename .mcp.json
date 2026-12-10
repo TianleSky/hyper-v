@@ -1,0 +1,29 @@
+{
+  "mcpServers": {
+    "ghidra": {
+      "command": "python",
+      "args": [
+        "-m",
+        "ghidra_mcp",
+        "--headless",
+        "--binary",
+        "C:\\Windows\\System32\\drivers\\storvsp.sys",
+        "--project",
+        "D:\\Tools\\AI\\Msrc\\hyper-v\\05入口清单\\ghidra-proj",
+        "--project-name",
+        "HVEntry",
+        "--ghidra-install-dir",
+        "D:\\Tools\\AI\\Msrc\\lab\\tools\\re-suite\\ghidra-home\\ghidra_12.1.4_PUBLIC",
+        "--extension-jar",
+        "D:\\Tools\\AI\\Msrc\\lab\\tools\\re-suite\\ghidra-home\\ghidra_12.1.4_PUBLIC\\Ghidra\\Extensions\\GhidraMCP\\lib\\GhidraMCP.jar",
+        "--ready-timeout",
+        "180"
+      ],
+      "env": {
+        "JAVA_HOME": "D:\\Tools\\AI\\Msrc\\lab\\tools\\re-suite\\jdk21-home\\jdk-21.0.12.1+1",
+        "GHIDRA_INSTALL_DIR": "D:\\Tools\\AI\\Msrc\\lab\\tools\\re-suite\\ghidra-home\\ghidra_12.1.4_PUBLIC"
+      },
+      "description": "Ghidra headless: decompile, xrefs, functions, data types"
+    }
+  }
+}

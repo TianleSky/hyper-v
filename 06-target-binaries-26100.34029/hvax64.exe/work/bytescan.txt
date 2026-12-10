@@ -1,0 +1,79 @@
+=== VMRUN ===
+  total(shown)=0
+=== VMLOAD ===
+  off=0x167904 rva=0x33c904 sec=.text ctx=c00f01db0f01da0f01d80f01db0f3148
+  off=0x167921 rva=0x33c921 sec=.text ctx=d0498bc00f01da0f01d80f01db4883e9
+  off=0x1a67d5 rva=0x37b7d5 sec=.text ctx=0074573d0f01da0074483d0f01db0075
+  off=0x1bf668 rva=0x394668 sec=.text ctx=488b49080f01da0f01d80f01db488bc1
+  off=0x1bf87c rva=0x39487c sec=.text ctx=000f01dd0f01da0f01d80f01db488b44
+  off=0x1c02f9 rva=0x3952f9 sec=.text ctx=8b4424280f01da0f01d8488b44242048
+  total(shown)=6
+=== VMSAVE ===
+  off=0x167901 rva=0x33c901 sec=.text ctx=00498bc00f01db0f01da0f01d80f01db
+  off=0x16790a rva=0x33c90a sec=.text ctx=da0f01d80f01db0f3148c1e220b91000
+  off=0x167927 rva=0x33c927 sec=.text ctx=da0f01d80f01db4883e90175ee0f3148
+  off=0x1a67dc rva=0x37b7dc sec=.text ctx=0074483d0f01db0075de41b883000000
+  off=0x1bf66e rva=0x39466e sec=.text ctx=da0f01d80f01db488bc1488b4c242848
+  off=0x1bf882 rva=0x394882 sec=.text ctx=da0f01d80f01db488b442420488b8040
+  off=0x1c032f rva=0x39532f sec=.text ctx=8b4424280f01db66b830000f00d866b8
+  total(shown)=7
+=== STGI ===
+  off=0x03b415 rva=0x210415 sec=.text ctx=040000000f01dcf390eb9480bb000e00
+  off=0x03b607 rva=0x210607 sec=.text ctx=050400000f01dc833d7738e1ff03750f
+  off=0x03b8d8 rva=0x2108d8 sec=.text ctx=040000000f01dc833da635e1ff03750f
+  off=0x058bc7 rva=0x22dbc7 sec=.text ctx=040000000f01dcf390eb924180be000e
+  off=0x058f31 rva=0x22df31 sec=.text ctx=050400000f01dc833d4d5fdfff03750f
+  off=0x0590a3 rva=0x22e0a3 sec=.text ctx=040000000f01dc833ddb5ddfff03750f
+  off=0x16201c rva=0x33701c sec=.text ctx=04d505000f01dc4c8b767041b8000000
+  off=0x162988 rva=0x337988 sec=.text ctx=a2f5ffff0f01dc488b8da00000004833
+  off=0x167943 rva=0x33c943 sec=.text ctx=48c1e9040f01dc498b412848f7e1498b
+  off=0x1bf8d6 rva=0x3948d6 sec=.text ctx=c6405c000f01dc488b40704883f86074
+  off=0x1c0412 rva=0x395412 sec=.text ctx=f5ffff000f01dce8f697e7ff48890424
+  total(shown)=11
+=== CLGI ===
+  off=0x03b3bc rva=0x2103bc sec=.text ctx=830c24000f01dd83be40030000000f8f
+  off=0x058b6c rva=0x22db6c sec=.text ctx=830c24000f01dd83bf40030000000f8f
+  off=0x161f74 rva=0x336f74 sec=.text ctx=895424580f01dd8a05cf15d7ff84c074
+  off=0x1bf879 rva=0x394879 sec=.text ctx=180100000f01dd0f01da0f01d80f01db
+  total(shown)=4
+=== INVLPGA ===
+  off=0x053ebd rva=0x228ebd sec=.text ctx=ca4985c00f01df75f3c3cccccccccccc
+  off=0x058d1f rva=0x22dd1f sec=.text ctx=c949ffc80f01df48a9ff070000741766
+  off=0x058d36 rva=0x22dd36 sec=.text ctx=c0418bc90f01df48a9ff07000075ef41
+  total(shown)=3
+=== VMMCALL ===
+  off=0x02a8c0 rva=0x02a8c0 sec=.data ctx=000000000f01d9c38bc8b8110000000f
+  off=0x02a8cb rva=0x02a8cb sec=.data ctx=110000000f01d9c3488bc148c7c11100
+  off=0x02a8d9 rva=0x02a8d9 sec=.data ctx=110000000f01d9c38bc8b8120000000f
+  off=0x02a8e4 rva=0x02a8e4 sec=.data ctx=120000000f01d9c3488bc148c7c11200
+  off=0x02a8f2 rva=0x02a8f2 sec=.data ctx=120000000f01d9c30000000000000000
+  off=0x1bf500 rva=0x394500 sec=.text ctx=000000000f01d9c3cccccccccccccccc
+  off=0x1bf7d0 rva=0x3947d0 sec=.text ctx=000000000f01d9c3cccccccccccccccc
+  off=0x1bf81f rva=0x39481f sec=.text ctx=008000000f01d9e8c9ecffffe8946aec
+  total(shown)=8
+=== VMCALL ===
+  total(shown)=0
+=== RDMSR ===
+  off=0x00b141 rva=0x00b141 sec=.rdata ctx=800000c00f320fbae00a720f0f20e083
+  off=0x00b168 rva=0x00b168 sec=.rdata ctx=800000c00f320fbaf0080f30ff6f54cc
+  off=0x00b242 rva=0x00b242 sec=.rdata ctx=1b0000000f32a900040000750cb80100
+  off=0x00b2a3 rva=0x00b2a3 sec=.rdata ctx=a00100000f320fbaf20273020f3066b8
+  off=0x00b39f rva=0x00b39f sec=.rdata ctx=a00100000f32660fbaf20273020f30b8
+  ... (limit)
+  total(shown)=5
+=== WRMSR ===
+  off=0x00b16e rva=0x00b16e sec=.rdata ctx=0fbaf0080f30ff6f54ccf39033c03b47
+  off=0x00b2ab rva=0x00b2ab sec=.rdata ctx=f20273020f3066b82000668ed8ff6f74
+  off=0x00b3a8 rva=0x00b3a8 sec=.rdata ctx=f20273020f30b820008ed86667ff6f74
+  off=0x00b3f9 rva=0x00b3f9 sec=.rdata ctx=000033d20f30b8010000800f22c0ff6f
+  off=0x00b42e rva=0x00b42e sec=.rdata ctx=800000c00f308bd333c00f22e0ffe2cc
+  ... (limit)
+  total(shown)=5
+=== scaled CALL/JMP [idx*8...] ===
+  off=0x0846ae rva=0x2596ae sec=.text bytes=ff1dc605f211ddff
+  off=0x09403d rva=0x26903d sec=.text bytes=ff1fe0ff743c488b
+  off=0x147f99 rva=0x31cf99 sec=.text bytes=ff15f2ff448d04db
+  off=0x168408 rva=0x33d408 sec=.text bytes=ff17f645fc407408
+  off=0x1864b6 rva=0x35b4b6 sec=.text bytes=ff1ff88b4314488b
+  off=0x1bf0e5 rva=0x3940e5 sec=.text bytes=ff15cd5fd1ff4883
+  total(shown)=6

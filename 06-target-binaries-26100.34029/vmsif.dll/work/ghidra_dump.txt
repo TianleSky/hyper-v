@@ -1,0 +1,911 @@
+PROGRAM: vmsif.dll imageBase=180000000
+FUNC_COUNT_TOTAL=1131
+FUNC_COUNT_UNNAMED=0
+FUNC_COUNT_INTERNAL_NAMED_NONEXPORT=79
+INTERNAL_FN 180004dbc VmsIfDeinitializeCapsLib
+INTERNAL_FN 18000a31c VmsIfDriverOpenRaw
+INTERNAL_FN 18000a4e0 VmsIfpCoreNotifyCapabilityChangeFn
+INTERNAL_FN 18000a4ec VmsIfpCoreQueryVmswitchCapabilities
+INTERNAL_FN 18000a584 VmsIfpEncodeHandle
+INTERNAL_FN 18000a5b4 VmsIfpIsValidHandle
+INTERNAL_FN 18000b950 VmsIfIoctlMemAlloc
+INTERNAL_FN 18000b984 VmsIfpMemAlloc
+INTERNAL_FN 18000bb60 VmsIfpCoreLogFn
+INTERNAL_FN 18000bb74 VmsIfpIoPrepareEx2
+INTERNAL_FN 18000bd1c VmsIfIoExecuteEx
+INTERNAL_FN 18000be64 VmsIfIoFinalize
+INTERNAL_FN 18000bebc VmsIfIoPrepareEx
+INTERNAL_FN 18000bf28 VmsIfpCoreIsIoctlValid
+INTERNAL_FN 18000dc40 VmsIfNicConnectLiteEx
+INTERNAL_FN 18000dd50 VmsIfNicDisconnectLiteEx
+INTERNAL_FN 18000e0b0 VmsIfLiteCapabilitiesChangeNotify
+INTERNAL_FN 18000e7d8 VmsIfLiteInitialize
+INTERNAL_FN 18000f854 VmsIfPortPropertyAddLite
+INTERNAL_FN 18000ff34 VmsIfPortPropertyUpdateLite
+INTERNAL_FN 180010aa0 VmsIfPortCreateLiteEx
+INTERNAL_FN 180010bac VmsIfPortDeleteLiteEx
+INTERNAL_FN 180011548 VmsIfSwitchIoctlHandleErrorMoreData
+INTERNAL_FN 1800115c8 VmsIfpSwitchGetExtensionMiniportGuid
+INTERNAL_FN 180011694 VmsIfSwitchDeleteLite
+INTERNAL_FN 180013274 VmsIfSwitchCreateLiteEx
+INTERNAL_FN 1800136e0 VmsIfIoctlLog
+INTERNAL_FN 1800138f4 _Allocate_at_least_helper<std::allocator<VmsManagementEventClient*___ptr64>_>
+INTERNAL_FN 180013914 _Emplace_reallocate<VmsManagementEventClient*___ptr64_const&___ptr64>
+INTERNAL_FN 180013dd4 ~CComObject<ComVmsManagementEvents>
+INTERNAL_FN 180013e18 ~CComObject<ComVmsManagementEventsServer>
+INTERNAL_FN 180013e94 ~CComPtr<IVmsManagementEvents>
+INTERNAL_FN 180013ee8 ~IConnectionPointImpl<ComVmsManagementEventsServer,&struct__GUID_const_IID_IVmsManagementEvents,ATL::CComDynamicUnkArray>
+INTERNAL_FN 1800140c0 ~ComVmsManagementEventsServer
+INTERNAL_FN 1800141f8 ~VmsManagementEventsServer
+INTERNAL_FN 18001cd8c VmsIfNotifyExtensionDisabled
+INTERNAL_FN 18001cf3c VmsIfNotifyExtensionEnabled
+INTERNAL_FN 18001d0ec VmsIfNotifyNicConnected
+INTERNAL_FN 18001d260 VmsIfNotifyNicDeletedEmulated
+INTERNAL_FN 18001d354 VmsIfNotifyNicDeletedMiniport
+INTERNAL_FN 18001d448 VmsIfNotifyNicDeletedSynthetic
+INTERNAL_FN 18001d53c VmsIfNotifyNicDisconnected
+INTERNAL_FN 18001d630 VmsIfNotifyNicInitializedEmulated
+INTERNAL_FN 18001d7fc VmsIfNotifyNicInitializedExternal
+INTERNAL_FN 18001d9a8 VmsIfNotifyNicInitializedInternal
+INTERNAL_FN 18001db40 VmsIfNotifyNicInitializedSynthetic
+INTERNAL_FN 18001dd08 VmsIfNotifyNicPausedEmulatedDuringLM
+INTERNAL_FN 18001ddfc VmsIfNotifyNicPausedSyntheticDuringLM
+INTERNAL_FN 18001def0 VmsIfNotifyNicRestored
+INTERNAL_FN 18001dfe4 VmsIfNotifyNicResumeFailedEmulatedDuringLM
+INTERNAL_FN 18001e0d8 VmsIfNotifyNicResumeFailedSyntheticDuringLM
+INTERNAL_FN 18001e1cc VmsIfNotifyPhysicalNicAddedToSwitchTeam
+INTERNAL_FN 18001e2d0 VmsIfNotifyPhysicalNicRemovedFromSwitch
+INTERNAL_FN 18001e3d4 VmsIfNotifyPortCreated
+INTERNAL_FN 18001e59c VmsIfNotifyPortDeleted
+INTERNAL_FN 18001e6f4 VmsIfNotifyPortPropertyAdded
+INTERNAL_FN 18001e988 VmsIfNotifyPortPropertyRemoved
+INTERNAL_FN 18001ebec VmsIfNotifyPortPropertyUpdated
+INTERNAL_FN 18001ee80 VmsIfNotifySwitchCreated
+INTERNAL_FN 18001efd8 VmsIfNotifySwitchDeleted
+INTERNAL_FN 180022028 VmsIfNetSetupSwitchExtension
+INTERNAL_FN 180022280 VmsIfpGetSwitchExtensionType
+INTERNAL_FN 180022320 VmsIfpGetWfpChildrenSwitchExtensions
+INTERNAL_FN 180022894 VmsIfpSwitchExtensionEnumerate
+INTERNAL_FN 1800229f4 VmsIfpSwitchExtensionGenerateFullList
+INTERNAL_FN 180022bf4 VmsIfpSwitchExtensionPopulateDetails
+INTERNAL_FN 180022f18 VmsIfpSwitchSetExtensionBindingInfo
+INTERNAL_FN 1800261d8 VmsIfpDisableEnableAdapter
+INTERNAL_FN 180026248 VmsIfpDoesDeviceMatchNetCfgInstanceId
+INTERNAL_FN 1800263a8 VmsIfpFindDeviceByNetCfgInstanceId
+INTERNAL_FN 180026510 VmsIfpResetMiniportUsingDevObj
+INTERNAL_FN 1800265f0 VmsIfCapabilitiesChangeNotify
+INTERNAL_FN 18002a254 VmsIfpIoEnumeratorPrepareEx2
+INTERNAL_FN 18002a3bc VmsIfIoEnumeratorExecuteEx
+INTERNAL_FN 18002a6a8 VmsIfIoEnumeratorPrepareEx
+INTERNAL_FN 18002b0e5 VmsIfSwitchExtensionReorder$dtor$0
+INTERNAL_FN 18002b0f7 VmsIfSwitchExtensionReorder$dtor$1
+INTERNAL_FN 18002b109 VmsIfSwitchExtensionReorder$dtor$2
+INTERNAL_FN 18002b11b VmsIfSwitchExtensionReorder$catch$3
+
+===== EXPORTS =====
+EXPORT 180003850 entry
+EXPORT 180004df0 VmsIfCapsFindCapability
+EXPORT 180004e70 VmsIfCapsGetCapability
+EXPORT 180004ed0 VmsIfCapsInitializeLibrary
+EXPORT 180004f70 VmsIfCapsIsFeaturePresent
+EXPORT 180004fb0 VmsIfCapsIsFixPresent
+EXPORT 180004ff0 VmsIfCapsQueryCapabilities
+EXPORT 180007040 FreeProcessHeap
+EXPORT 18000b3f0 VmsIfDriverClose
+EXPORT 18000b4a0 VmsIfDriverOpen
+EXPORT 18000b4e0 VmsIfDriverOpenWithFileName
+EXPORT 18000b610 VmsIfRegisterHandle
+EXPORT 18000b9f0 VmsIfIoctlAddToInputBuffer
+EXPORT 18000ba70 VmsIfIoctlDeinitializeOperation
+EXPORT 18000ba80 VmsIfIoctlGetOutputBuffer
+EXPORT 18000baf0 VmsIfIoctlGetOutputRecord
+EXPORT 18000bb00 VmsIfIoctlInitializeOperation
+EXPORT 18000bb40 VmsIfIoctlResizeOutputBuffer
+EXPORT 18000bb50 VmsIfIoctlSendIoctl
+EXPORT 18000bf70 VmsIfDioNicSetAddresses
+EXPORT 18000c020 VmsIfDioNicSetMacAddress
+EXPORT 18000c0c0 VmsIfDioNicSetPacketFilter
+EXPORT 18000c160 VmsIfNicAllocateVF
+EXPORT 18000c300 VmsIfNicCollectInternalStats
+EXPORT 18000c3e0 VmsIfNicCreateEmulated
+EXPORT 18000c410 VmsIfNicDisableMiniport
+EXPORT 18000c510 VmsIfNicDisableOptimizations
+EXPORT 18000c5f0 VmsIfNicEnableMiniport
+EXPORT 18000c6f0 VmsIfNicEnableOptimizations
+EXPORT 18000c7d0 VmsIfNicEndSave
+EXPORT 18000c860 VmsIfNicEnumerate
+EXPORT 18000c8d0 VmsIfNicFreeVF
+EXPORT 18000c9b0 VmsIfNicGetAddresses
+EXPORT 18000cb60 VmsIfNicGetInfo
+EXPORT 18000cc70 VmsIfNicGetInternalStats
+EXPORT 18000ce70 VmsIfNicGetStats
+EXPORT 18000cfb0 VmsIfNicGetStatus
+EXPORT 18000d110 VmsIfNicGetVmqInfo
+EXPORT 18000d300 VmsIfNicGetVrssEntryCount
+EXPORT 18000d410 VmsIfNicGetVrssInfo
+EXPORT 18000d5b0 VmsIfNicRelearnMac
+EXPORT 18000d700 VmsIfNicRestore
+EXPORT 18000d7b0 VmsIfNicSendStatus
+EXPORT 18000d880 VmsIfNicSetInfo
+EXPORT 18000d9c0 VmsIfNicSuspendSynthetic
+EXPORT 18000da30 VmsIfNicVmphuBegin
+EXPORT 18000daa0 VmsIfNicVmphuComplete
+EXPORT 18000db10 VmsIfDioNicSetPacketFilterEx
+EXPORT 18000de30 VmsIfNicEnumerateEx
+EXPORT 18000df10 VmsIfNicGetInfoEx
+EXPORT 18000e020 VmsIfNicSendStatusEx
+EXPORT 18000e110 VmsIfExecMonitorConfigGet
+EXPORT 18000e200 VmsIfExecMonitorConfigSet
+EXPORT 18000e2b0 VmsIfExecMonitorOpsGet
+EXPORT 18000e360 VmsIfExecMonitorOpsGetCurrentInterval
+EXPORT 18000e410 VmsIfExecMonitorOpsGetHistory
+EXPORT 18000e4c0 VmsIfExecMonitorOpsGetRangeBasedHistory
+EXPORT 18000e5b0 VmsIfExecMonitorPendingGet
+EXPORT 18000e660 VmsIfExecMonitorReset
+EXPORT 18000e6d0 VmsIfGetInitState
+EXPORT 18000e870 VmsIfSwitchDeregisterProtocol
+EXPORT 18000e8e0 VmsIfSwitchDisableOptimization
+EXPORT 18000e950 VmsIfSwitchEnableOptimization
+EXPORT 18000e9c0 VmsIfSwitchServicingEnd
+EXPORT 18000ea30 VmsIfSwitchServicingStart
+EXPORT 18000eaa0 VmsIfSwitchShutdown
+EXPORT 18000eb10 VmsIfGlobalParameterQuery
+EXPORT 18000ec20 VmsIfGlobalParameterSet
+EXPORT 18000ece0 VmsIfPortEnumerate
+EXPORT 18000ede0 VmsIfPortEnumerateLearnedMacAddresses
+EXPORT 18000ef00 VmsIfPortFeatureStatusFree
+EXPORT 18000ef30 VmsIfPortFeatureStatusQuery
+EXPORT 18000f110 VmsIfPortGetEncapInfo
+EXPORT 18000f260 VmsIfPortGetHandleCount
+EXPORT 18000f380 VmsIfPortGetInfo
+EXPORT 18000f4c0 VmsIfPortGetStats
+EXPORT 18000f620 VmsIfPortGetVlanSettings
+EXPORT 18000f780 VmsIfPortOpenWithHandle
+EXPORT 18000fac0 VmsIfPortPropertyEnumerate
+EXPORT 18000fd60 VmsIfPortPropertyQuery
+EXPORT 180010250 VmsIfPortSetEncapInfo
+EXPORT 1800103c0 VmsIfPortSetInfo
+EXPORT 180010770 VmsIfPortSetSecurityInfo
+EXPORT 1800108e0 VmsIfPortSetVlanSettings
+EXPORT 180010de0 VmsIfPortEnumerateEx
+EXPORT 180010e80 VmsIfPortGetInfoEx
+EXPORT 180010f90 VmsIfPortSetEncapInfoEx
+EXPORT 1800110a0 VmsIfProcClearProfilerStats
+EXPORT 180011110 VmsIfProcGetProfilerStats
+EXPORT 180011210 VmsIfProcGetStats
+EXPORT 180011350 VmsIfProcsEnumerate
+EXPORT 1800113c0 VmsIfVmqGroupsEnumerate
+EXPORT 180011470 VmsIfProcsEnumerateEx
+EXPORT 1800117e0 VmsIfSwitchEnumerate
+EXPORT 180011850 VmsIfSwitchFeatureStatusQuery
+EXPORT 180011a00 VmsIfSwitchGetInfo
+EXPORT 180011b10 VmsIfSwitchGetInternalStats
+EXPORT 180011c10 VmsIfSwitchGetStats
+EXPORT 180011d60 VmsIfSwitchListenIcmpEcho
+EXPORT 180011f90 VmsIfSwitchPropertyAdd
+EXPORT 180012260 VmsIfSwitchPropertyEnumerate
+EXPORT 1800124d0 VmsIfSwitchPropertyQuery
+EXPORT 180012680 VmsIfSwitchPropertyRemove
+EXPORT 180012900 VmsIfSwitchPropertyUpdate
+EXPORT 180012bd0 VmsIfSwitchSendIcmpEcho
+EXPORT 180012e60 VmsIfSwitchSetInfo
+EXPORT 1800130b0 VmsIfSwitchValidateLearnedMacAddress
+EXPORT 180013210 VmsIfVswitchCallerAuditEnumerate
+EXPORT 180013490 VmsIfSwitchEnumerateEx
+EXPORT 180013530 VmsIfSwitchGetInfoEx
+EXPORT 180013640 VmsIfVswitchCallerAuditEnumerateEx
+EXPORT 18001f310 VmsIfInitializeEventServer
+EXPORT 18001f3e0 VmsIfShutdownEventServer
+EXPORT 18001f450 VmsIfNicConnect
+EXPORT 18001f5d0 VmsIfNicConnectEx
+EXPORT 18001f6b0 VmsIfNicDeleteEmulated
+EXPORT 18001f6e0 VmsIfNicDeleteMiniport
+EXPORT 18001f7b0 VmsIfNicDeleteMiniportLW
+EXPORT 18001f890 VmsIfNicDeleteSynthetic
+EXPORT 18001f8c0 VmsIfNicDisconnect
+EXPORT 18001f9d0 VmsIfNicDisconnectEx
+EXPORT 18001faa0 VmsIfNicGetDropReasons
+EXPORT 18001fd60 VmsIfNicInitializeMiniport
+EXPORT 18001ffe0 VmsIfNicInitializeMiniportLW
+EXPORT 180020280 VmsIfNicMorphToEmulatedNic
+EXPORT 180020400 VmsIfNicMorphToEmulatedNicEx
+EXPORT 1800204e0 VmsIfNicMorphToSynthNic
+EXPORT 180020750 VmsIfNicNotifyInitializeExternal
+EXPORT 180020790 VmsIfNicNotifyInitializeMiniport
+EXPORT 1800207b0 VmsIfNicNotifyRestored
+EXPORT 1800207d0 VmsIfNicPausedEmulated
+EXPORT 1800207f0 VmsIfNicPausedSynthetic
+EXPORT 1800208c0 VmsIfNicResumeEmulated
+EXPORT 180020930 VmsIfNicResumeSynthetic
+EXPORT 180020a20 VmsIfNicSetConnectionInfo
+EXPORT 180020b50 VmsIfPhysicalNicGetStoredVlanId
+EXPORT 180020c70 VmsIfPhysicalNicRemove
+EXPORT 180020c90 VmsIfPortCreate
+EXPORT 180020e60 VmsIfPortCreateEx
+EXPORT 180021080 VmsIfPortCreateWithHandle
+EXPORT 180021300 VmsIfPortDelete
+EXPORT 180021450 VmsIfPortDeleteEx
+EXPORT 180021560 VmsIfPortPropertyAdd
+EXPORT 180021810 VmsIfPortPropertyRemove
+EXPORT 180021b40 VmsIfPortPropertyUpdate
+EXPORT 180023100 VmsIfPortGetRequiredExtensions
+EXPORT 1800232a0 VmsIfPortSetRequiredExtensions
+EXPORT 180023400 VmsIfSwitchExtensionEnable
+EXPORT 1800236a0 VmsIfSwitchExtensionEnumerate
+EXPORT 1800238d0 VmsIfSwitchExtensionFree
+EXPORT 180023900 VmsIfSwitchExtensionGet
+EXPORT 180023a00 VmsIfSwitchExtensionReorder
+EXPORT 180024010 VmsIfSwitchCreate
+EXPORT 180024250 VmsIfSwitchCreateEx
+EXPORT 180024400 VmsIfSwitchDelete
+EXPORT 1800265e0 VmsIfSwitchResetExtensionMiniport
+
+===== IMPORT XREFS =====
+XREF DeviceIoControl <- ? (at 18002d988)
+XREF DeviceIoControl <- LibIoctlPrivSendIoctl@1800280dc (at 18002838b)
+XREF DeviceIoControl <- LibIoctlPrivSendIoctl@1800280dc (at 180028285)
+XREF DeviceIoControl <- LibIoctlPrivSendIoctl@1800280dc (at 1800281bf)
+XREF DeviceIoControl <- VmsIfDriverOpenRaw@18000a31c (at 18000a3e8)
+XREF DeviceIoControl <- VmsIfCapsQueryCapabilities@180004ff0 (at 18000504e)
+XREF DeviceIoControl <- VmsIfCapsQueryCapabilities@180004ff0 (at 1800050c5)
+XREF CoRegisterClassObject <- ? (at 18002d870)
+XREF CoRegisterClassObject <- AtlComModuleRegisterClassObjects@1800151ac (at 180015233)
+XREF EventRegister <- ? (at 18002dd58)
+XREF EventRegister <- TraceLoggingRegisterEx_EventRegister_EventSetInformation@180001400 (at 18000145c)
+XREF CreateThreadpoolTimer <- ? (at 18002dbc0)
+XREF CreateThreadpoolTimer <- EnsureCoalescedTimer<wil::details::FeatureStateManager>@180005244 (at 18000527e)
+XREF CreateThreadpoolTimer <- EnsureCoalescedTimerSRUM<wil::details::FeatureStateManager>@1800052c8 (at 180005302)
+XREF GetProcAddress <- ? (at 18002d9a8)
+XREF GetProcAddress <- wil_details_GetKernelBaseProcAddress@18000b13c (at 18000b17c)
+XREF GetProcAddress <- wil_details_GetNtDllProcedureAddress@18000b1d8 (at 18000b1f1)
+XREF GetProcAddress <- ProcessHeapAlloc@1800086a8 (at 180008718)
+XREF GetProcAddress <- __scrt_initialize_thread_safe_statics@180004710 (at 180004773)
+XREF GetProcAddress <- __scrt_initialize_thread_safe_statics@180004710 (at 180004760)
+XREF GetProcAddress <- DeleteSubKey@180015fac (at 180015fec)
+XREF GetProcAddress <- DeleteSubKey@180015fac (at 180016025)
+XREF GetProcAddress <- WilDynamicLoadRaiseFailFastException@18000a7a0 (at 18000a7d5)
+XREF CreateFileW <- ? (at 18002d928)
+XREF CreateFileW <- VmsIfDriverOpenRaw@18000a31c (at 18000a390)
+XREF CreateFileW <- VmsIfDriverOpenRaw@18000a31c (at 18000a459)
+XREF EventWriteTransfer <- ? (at 18002dd48)
+XREF EventWriteTransfer <- _tlgWriteTransfer_EventWriteTransfer@180001244 (at 1800012d0)
+XREF RegQueryValueExW <- ? (at 18002da58)
+XREF RegQueryValueExW <- QueryStringValue@1800221b4 (at 1800221fd)
+XREF RegQueryValueExW <- VmsIfpDoesDeviceMatchNetCfgInstanceId@180026248 (at 180026311)
+
+===== DISPATCH TABLES (.rdata) =====
+TABLE @ 18002d088 (100 entries):
+   [18002d088] -> `scalar_deleting_destructor'@0x6442477200
+   [18002d090] -> __clone@0x6442494800
+   [18002d098] -> __clone@0x6442494800
+   [18002d0a0] -> VmsIfpCoreNotifyCapabilityChangeFn@0x6442493152
+   [18002d0a8] -> operator()@0x6442477024
+   [18002d0b0] -> `scalar_deleting_destructor'@0x6442477136
+   [18002d0b8] -> _o__purecall@0x6442468672
+   [18002d0c0] -> _o__purecall@0x6442468672
+   [18002d0c8] -> _o__purecall@0x6442468672
+   [18002d0d0] -> _o__purecall@0x6442468672
+   [18002d0d8] -> `vector_deleting_destructor'@0x6442477264
+   [18002d0e0] -> what@0x6442495936
+   [18002d0e8] -> `vector_deleting_destructor'@0x6442533840
+   [18002d0f0] -> Lock@0x6442557120
+   [18002d0f8] -> Unlock@0x6442567696
+   [18002d100] -> GetLockCount@0x6442555328
+   [18002d108] -> GetGITPtr@0x6442555184
+   [18002d110] -> AddCommonRGSReplacements@0x6442534896
+   [18002d118] -> UpdateRegistryFromResourceD@0x6442567728
+   [18002d120] -> UpdateRegistryFromResourceD@0x6442567728
+   [18002d128] -> UpdateRegistryFromResourceS@0x6442569072
+   [18002d130] -> UpdateRegistryFromResourceS@0x6442569088
+   [18002d138] -> QueryInterface@0x6442562576
+   [18002d140] -> AddRef@0x6442534960
+   [18002d148] -> Release@0x6442565664
+   [18002d150] -> CreateInstance@0x6442540880
+   [18002d158] -> LockServer@0x6442557152
+   [18002d160] -> _LocCPQueryInterface@0x6442578336
+   [18002d168] -> AddRef`adjustor{8}'@0x6442534992
+   [18002d170] -> Release`adjustor{8}'@0x6442565648
+   [18002d178] -> GetConnectionInterface@0x6442555088
+   [18002d180] -> GetConnectionPointContainer@0x6442555136
+   [18002d188] -> Advise@0x6442536752
+   [18002d190] -> Unadvise@0x6442567472
+   [18002d198] -> EnumConnections@0x6442542032
+   [18002d1a0] -> QueryInterface@0x6442562512
+   [18002d1a8] -> AddRef@0x6442534960
+   [18002d1b0] -> Release@0x6442565424
+   [18002d1b8] -> EventSourceShutdown@0x6442542752
+   [18002d1c0] -> SwitchCreated@0x6442566768
+   [18002d1c8] -> SwitchDeleted@0x6442566912
+   [18002d1d0] -> ExtensionEnabled@0x6442542992
+   [18002d1d8] -> ExtensionDisabled@0x6442542768
+   [18002d1e0] -> PortCreated@0x6442560512
+   [18002d1e8] -> PortDeleted@0x6442560672
+   [18002d1f0] -> PortPropertyAdded@0x6442560816
+   [18002d1f8] -> PortPropertyUpdated@0x6442561504
+   [18002d200] -> PortPropertyRemoved@0x6442561184
+   [18002d208] -> NicInitializedExternal@0x6442559184
+   [18002d210] -> NicInitializedInternal@0x6442559360
+   [18002d218] -> NicInitializedSynthetic@0x6442559536
+   [18002d220] -> NicInitializedEmulated@0x6442558976
+   [18002d228] -> NicConnected@0x6442558432
+   [18002d230] -> NicDisconnected@0x6442558880
+   [18002d238] -> NicRestored@0x6442559936
+   [18002d240] -> NicDeletedMiniport@0x6442558688
+   [18002d248] -> NicDeletedSynthetic@0x6442558784
+   [18002d250] -> NicDeletedEmulated@0x6442558592
+   [18002d258] -> NicPausedEmulatedDuringLM@0x6442559744
+   [18002d260] -> NicPausedSyntheticDuringLM@0x6442559840
+   [18002d268] -> NicResumeFailedEmulatedDuringLM@0x6442560032
+   [18002d270] -> NicResumeFailedSyntheticDuringLM@0x6442560128
+   [18002d278] -> PhysicalNicAddedToSwitchTeam@0x6442560320
+   [18002d280] -> PhysicalNicRemovedFromSwitch@0x6442560416
+   [18002d288] -> `vector_deleting_destructor'@0x6442533664
+   [18002d290] -> QueryInterface@0x6442562608
+   [18002d298] -> AddRef@0x6442535008
+   [18002d2a0] -> GetCategoryMap@0x6442554944
+   [18002d2a8] -> AddReplacement@0x6442535024
+   [18002d2b0] -> ClearReplacements@0x6442538496
+   [18002d2b8] -> `scalar_deleting_destructor'@0x6442533920
+   [18002d2c0] -> QueryInterface@0x6442562480
+   [18002d2c8] -> AddRef@0x6442534944
+   [18002d2d0] -> Release@0x6442565312
+   [18002d2d8] -> Next@0x6442557328
+   [18002d2e0] -> Skip@0x6442566064
+   [18002d2e8] -> Reset@0x6442565792
+   [18002d2f0] -> Clone@0x6442538672
+   [18002d2f8] -> `scalar_deleting_destructor'@0x6442533600
+   [18002d300] -> QueryInterface@0x6442562448
+   [18002d308] -> AddRef@0x6442534944
+   [18002d310] -> Release@0x6442565312
+   [18002d318] -> Next@0x6442557200
+   [18002d320] -> Skip@0x6442565968
+   [18002d328] -> Reset@0x6442565792
+   [18002d330] -> Clone@0x6442538576
+   [18002d338] -> `vector_deleting_destructor'@0x6442533536
+   [18002d340] -> QueryInterface@0x6442562544
+   [18002d348] -> AddRef@0x6442534976
+   [18002d350] -> Release@0x6442565536
+   [18002d358] -> EnumConnectionPoints@0x6442541520
+   [18002d360] -> FindConnectionPoint@0x6442543216
+   [18002d368] -> `vector_deleting_destructor'@0x6442533728
+   [18002d370] -> _o__purecall@0x6442468672
+   [18002d378] -> _o__purecall@0x6442468672
+   [18002d380] -> _o__purecall@0x6442468672
+   [18002d388] -> CreateInstance@0x6442540880
+   [18002d390] -> LockServer@0x6442557152
+   [18002d398] -> `vector_deleting_destructor'@0x6442590528
+   [18002d3a0] -> `vector_deleting_destructor'@0x6442590592
+TABLE @ 18002d7c0 (6 entries):
+   [18002d7c0] -> DevObjOpenDevRegKey@0x139
+   [18002d7c8] -> DevObjDestroyDeviceInfoList@0x140
+   [18002d7d0] -> DevObjChangeState@0x141
+   [18002d7d8] -> DevObjGetClassDevs@0x142
+   [18002d7e0] -> DevObjCreateDeviceInfoList@0x143
+   [18002d7e8] -> DevObjEnumDeviceInfo@0x144
+TABLE @ 18002d7f8 (7 entries):
+   [18002d7f8] -> NetSetupClose@0x145
+   [18002d800] -> NetSetupFreeObjects@0x146
+   [18002d808] -> NetSetupSetObjectProperties@0x147
+   [18002d810] -> NetSetupCommit@0x148
+   [18002d818] -> NetSetupInitialize@0x149
+   [18002d820] -> NetSetupGetObjects@0x150
+   [18002d828] -> NetSetupRollback@0x151
+TABLE @ 18002d858 (11 entries):
+   [18002d858] -> CoUninitialize@0x118
+   [18002d860] -> StringFromGUID2@0x119
+   [18002d868] -> CoDisconnectContext@0x120
+   [18002d870] -> CoRegisterClassObject@0x121
+   [18002d878] -> CLSIDFromString@0x122
+   [18002d880] -> CoTaskMemRealloc@0x123
+   [18002d888] -> CoRevokeClassObject@0x124
+   [18002d890] -> CoInitializeEx@0x125
+   [18002d898] -> CoTaskMemFree@0x126
+   [18002d8a0] -> CoTaskMemAlloc@0x127
+   [18002d8a8] -> CoCreateInstance@0x128
+TABLE @ 18002d8b8 (3 entries):
+   [18002d8b8] -> OutputDebugStringW@0x64
+   [18002d8c0] -> IsDebuggerPresent@0x65
+   [18002d8c8] -> DebugBreak@0x66
+TABLE @ 18002d908 (3 entries):
+   [18002d908] -> UnhandledExceptionFilter@0x69
+   [18002d910] -> GetLastError@0x70
+   [18002d918] -> SetLastError@0x71
+TABLE @ 18002d948 (3 entries):
+   [18002d948] -> HeapFree@0x98
+   [18002d950] -> HeapAlloc@0x99
+   [18002d958] -> GetProcessHeap@0x100
+TABLE @ 18002d978 (3 entries):
+   [18002d978] -> GetOverlappedResult@0x73
+   [18002d980] -> CancelIoEx@0x74
+   [18002d988] -> DeviceIoControl@0x75
+TABLE @ 18002d998 (11 entries):
+   [18002d998] -> GetModuleFileNameA@0x42
+   [18002d9a0] -> GetModuleHandleExW@0x43
+   [18002d9a8] -> GetProcAddress@0x44
+   [18002d9b0] -> FreeLibrary@0x45
+   [18002d9b8] -> SizeofResource@0x46
+   [18002d9c0] -> LoadResource@0x47
+   [18002d9c8] -> DisableThreadLibraryCalls@0x48
+   [18002d9d0] -> LoadLibraryExW@0x49
+   [18002d9d8] -> GetModuleHandleW@0x50
+   [18002d9e0] -> FindResourceExW@0x51
+   [18002d9e8] -> GetModuleFileNameW@0x52
+TABLE @ 18002da50 (8 entries):
+   [18002da50] -> RegDeleteValueW@0x129
+   [18002da58] -> RegQueryValueExW@0x130
+   [18002da60] -> RegOpenKeyExW@0x131
+   [18002da68] -> RegCloseKey@0x132
+   [18002da70] -> RegQueryInfoKeyW@0x133
+   [18002da78] -> RegCreateKeyExW@0x134
+   [18002da80] -> RegSetValueExW@0x135
+   [18002da88] -> RegEnumKeyExW@0x136
+TABLE @ 18002da98 (3 entries):
+   [18002da98] -> RtlCaptureContext@0x61
+   [18002daa0] -> RtlVirtualUnwind@0x62
+   [18002daa8] -> RtlLookupFunctionEntry@0x63
+TABLE @ 18002daf0 (22 entries):
+   [18002daf0] -> WaitForSingleObjectEx@0x76
+   [18002daf8] -> SetEvent@0x77
+   [18002db00] -> InitializeCriticalSectionAndSpinCount@0x78
+   [18002db08] -> InitializeSRWLock@0x79
+   [18002db10] -> ResetEvent@0x80
+   [18002db18] -> CreateEventW@0x81
+   [18002db20] -> CreateEventA@0x82
+   [18002db28] -> InitializeCriticalSection@0x83
+   [18002db30] -> DeleteCriticalSection@0x84
+   [18002db38] -> AcquireSRWLockShared@0x85
+   [18002db40] -> CreateMutexExW@0x86
+   [18002db48] -> CreateSemaphoreExW@0x87
+   [18002db50] -> ReleaseSRWLockShared@0x88
+   [18002db58] -> EnterCriticalSection@0x89
+   [18002db60] -> OpenSemaphoreW@0x90
+   [18002db68] -> LeaveCriticalSection@0x91
+   [18002db70] -> AcquireSRWLockExclusive@0x92
+   [18002db78] -> ReleaseSemaphore@0x93
+   [18002db80] -> ReleaseSRWLockExclusive@0x94
+   [18002db88] -> ReleaseMutex@0x95
+   [18002db90] -> WaitForSingleObject@0x96
+   [18002db98] -> InitializeCriticalSectionEx@0x97
+TABLE @ 18002dbe8 (7 entries):
+   [18002dbe8] -> _o__initialize_narrow_environment@0x3
+   [18002dbf0] -> _o__initialize_onexit_table@0x4
+   [18002dbf8] -> _o__invalid_parameter_noinfo@0x5
+   [18002dc00] -> _o__invalid_parameter_noinfo_noreturn@0x6
+   [18002dc08] -> _o__purecall@0x7
+   [18002dc10] -> _o__recalloc@0x8
+   [18002dc18] -> _o__register_onexit_function@0x9
+TABLE @ 18002dc28 (14 entries):
+   [18002dc28] -> _o__seh_filter_dll@0x11
+   [18002dc30] -> memmove@0x12
+   [18002dc38] -> _o__wcsicmp@0x13
+   [18002dc40] -> _o_calloc@0x14
+   [18002dc48] -> _o_free@0x15
+   [18002dc50] -> _o_malloc@0x16
+   [18002dc58] -> _o_terminate@0x17
+   [18002dc60] -> _o_wcscpy_s@0x18
+   [18002dc68] -> _o_wcsncpy_s@0x19
+   [18002dc70] -> __C_specific_handler@0x20
+   [18002dc78] -> __current_exception@0x21
+   [18002dc80] -> __current_exception_context@0x22
+   [18002dc88] -> _o__crt_atexit@0x23
+   [18002dc90] -> __CxxFrameHandler4@0x24
+TABLE @ 18002dca0 (11 entries):
+   [18002dca0] -> __CxxFrameHandler3@0x26
+   [18002dca8] -> _CxxThrowException@0x27
+   [18002dcb0] -> _o__execute_onexit_table@0x28
+   [18002dcb8] -> _o__errno@0x29
+   [18002dcc0] -> _o___stdio_common_vswprintf@0x30
+   [18002dcc8] -> _o___std_type_info_destroy_list@0x31
+   [18002dcd0] -> _o___std_exception_destroy@0x32
+   [18002dcd8] -> _o___std_exception_copy@0x33
+   [18002dce0] -> _o__configure_narrow_argv@0x34
+   [18002dce8] -> _o__cexit@0x35
+   [18002dcf0] -> _o__callnewh@0x36
+TABLE @ 18002dd48 (4 entries):
+   [18002dd48] -> EventWriteTransfer@0x110
+   [18002dd50] -> EventUnregister@0x111
+   [18002dd58] -> EventRegister@0x112
+   [18002dd60] -> EventSetInformation@0x113
+TABLE @ 18002dd70 (9 entries):
+   [18002dd70] -> FwpmProviderCreateEnumHandle0@0x152
+   [18002dd78] -> FwpmEngineOpen0@0x153
+   [18002dd80] -> FwpmProviderEnum0@0x154
+   [18002dd88] -> FwpmFreeMemory0@0x155
+   [18002dd90] -> FwpmProviderDestroyEnumHandle0@0x156
+   [18002dd98] -> FwpmFilterDestroyEnumHandle0@0x157
+   [18002dda0] -> FwpmFilterEnum0@0x158
+   [18002dda8] -> FwpmFilterCreateEnumHandle0@0x159
+   [18002ddb0] -> FwpmEngineClose0@0x160
+TABLE @ 18002ddc0 (3 entries):
+   [18002ddc0] -> RtlGUIDFromString@0x114
+   [18002ddc8] -> RtlInitUnicodeString@0x115
+   [18002ddd0] -> RtlNtStatusToDosError@0x116
+TABLE @ 18002dde0 (5 entries):
+   [18002dde0] -> _guard_check_icall@0x6442468480
+   [18002dde8] -> _guard_check_icall@0x6442468480
+   [18002ddf0] -> _guard_dispatch_icall@0x6442625472
+   [18002ddf8] -> _guard_xfg_dispatch_icall_nop@0x6442625504
+   [18002de00] -> _guard_xfg_dispatch_icall_nop@0x6442625504
+TABLE @ 18002de18 (13 entries):
+   [18002de18] -> `dynamic_initializer_for_'_AtlBaseModule''@0x6442464320
+   [18002de20] -> `dynamic_initializer_for_'_AtlWinModule''@0x6442464352
+   [18002de28] -> `dynamic_initializer_for_'g_header_init_InitializeResultExceptions''@0x6442463792
+   [18002de30] -> `dynamic_initializer_for_'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''@0x6442463968
+   [18002de38] -> `dynamic_initializer_for_'g_processLocalData''@0x6442464080
+   [18002de40] -> `dynamic_atexit_destructor_for_'g_threadFailureCallbacks''@0x6442464112
+   [18002de48] -> `dynamic_initializer_for_'g_header_init_InitializeResultHeader''@0x6442463840
+   [18002de50] -> `dynamic_initializer_for_'g_featureStateManager''@0x6442463696
+   [18002de58] -> `dynamic_initializer_for_'g_header_init_InitializeStagingHeaderInternalApi''@0x6442463904
+   [18002de60] -> `dynamic_initializer_for_'VmsIfHandleTypeName''@0x6442463584
+   [18002de68] -> `dynamic_initializer_for_'_AtlComModule''@0x6442464176
+   [18002de70] -> `dynamic_initializer_for_'_Module''@0x6442464240
+   [18002de78] -> pConnMap''@0x6442464144
+TABLE @ 18002de90 (3 entries):
+   [18002de90] -> initialize_legacy_wide_specifiers@0x6442464416
+   [18002de98] -> initialize_msvcrt_compatibility@0x6442464496
+   [18002dea0] -> __scrt_initialize_thread_safe_statics@0x6442469136
+TABLE @ 18003fcc8 (81 entries):
+   [18003fcc8] -> VmsIfCapsFindCapability@0x6442470896
+   [18003fcd0] -> VmsIfCapsInitializeLibrary@0x6442471120
+   [18003fcd8] -> VmsIfCapsIsFixPresent@0x6442471344
+   [18003fce0] -> VmsIfDioNicSetAddresses@0x6442499952
+   [18003fce8] -> VmsIfDioNicSetPacketFilter@0x6442500288
+   [18003fcf0] -> VmsIfDriverClose@0x6442497008
+   [18003fcf8] -> VmsIfDriverOpenWithFileName@0x6442497248
+   [18003fd00] -> VmsIfExecMonitorConfigSet@0x6442508800
+   [18003fd08] -> VmsIfExecMonitorOpsGetCurrentInterval@0x6442509152
+   [18003fd10] -> VmsIfExecMonitorOpsGetRangeBasedHistory@0x6442509504
+   [18003fd18] -> VmsIfExecMonitorReset@0x6442509920
+   [18003fd20] -> VmsIfGlobalParameterQuery@0x6442511120
+   [18003fd28] -> VmsIfInitializeEventServer@0x6442578704
+   [18003fd30] -> VmsIfIoctlDeinitializeOperation@0x6442498672
+   [18003fd38] -> VmsIfIoctlGetOutputRecord@0x6442498800
+   [18003fd40] -> VmsIfIoctlResizeOutputBuffer@0x6442498880
+   [18003fd48] -> FreeProcessHeap@0x6442479680
+   [18003fd50] -> VmsIfNicCollectInternalStats@0x6442500864
+   [18003fd58] -> VmsIfNicConnectEx@0x6442579408
+   [18003fd60] -> VmsIfNicCreateEmulated@0x6442501088
+   [18003fd68] -> VmsIfNicDeleteMiniport@0x6442579680
+   [18003fd70] -> VmsIfNicDeleteSynthetic@0x6442580112
+   [18003fd78] -> VmsIfNicDisableOptimizations@0x6442501392
+   [18003fd80] -> VmsIfNicDisconnectEx@0x6442580432
+   [18003fd88] -> VmsIfNicEnableOptimizations@0x6442501872
+   [18003fd90] -> VmsIfNicEnumerate@0x6442502240
+   [18003fd98] -> VmsIfNicFreeVF@0x6442502352
+   [18003fda0] -> VmsIfNicGetDropReasons@0x6442580640
+   [18003fda8] -> VmsIfNicGetInfoEx@0x6442508048
+   [18003fdb0] -> VmsIfNicGetStats@0x6442503792
+   [18003fdb8] -> VmsIfNicGetVmqInfo@0x6442504464
+   [18003fdc0] -> VmsIfNicGetVrssInfo@0x6442505232
+   [18003fdc8] -> VmsIfNicInitializeMiniportLW@0x6442581984
+   [18003fdd0] -> VmsIfNicMorphToEmulatedNicEx@0x6442583040
+   [18003fdd8] -> VmsIfNicNotifyInitializeExternal@0x6442583888
+   [18003fde0] -> VmsIfNicNotifyRestored@0x6442583984
+   [18003fde8] -> VmsIfNicPausedSynthetic@0x6442584048
+   [18003fdf0] -> VmsIfNicRestore@0x6442505984
+   [18003fdf8] -> VmsIfNicResumeSynthetic@0x6442584368
+   [18003fe00] -> VmsIfNicSendStatusEx@0x6442508320
+   [18003fe08] -> VmsIfNicSetInfo@0x6442506368
+   [18003fe10] -> VmsIfNicVmphuBegin@0x6442506800
+   [18003fe18] -> VmsIfPhysicalNicGetStoredVlanId@0x6442584912
+   [18003fe20] -> VmsIfPortCreate@0x6442585232
+   [18003fe28] -> VmsIfPortCreateWithHandle@0x6442586240
+   [18003fe30] -> VmsIfPortDeleteEx@0x6442587216
+   [18003fe38] -> VmsIfPortEnumerateEx@0x6442520032
+   [18003fe40] -> VmsIfPortFeatureStatusFree@0x6442512128
+   [18003fe48] -> VmsIfPortGetEncapInfo@0x6442512656
+   [18003fe50] -> VmsIfPortGetInfo@0x6442513280
+   [18003fe58] -> VmsIfPortGetRequiredExtensions@0x6442594560
+   [18003fe60] -> VmsIfPortGetVlanSettings@0x6442513952
+   [18003fe68] -> VmsIfPortPropertyAdd@0x6442587488
+   [18003fe70] -> VmsIfPortFeatureStatusFree@0x6442512128
+   [18003fe78] -> VmsIfPortPropertyQuery@0x6442515808
+   [18003fe80] -> VmsIfPortPropertyUpdate@0x6442588992
+   [18003fe88] -> VmsIfPortSetEncapInfoEx@0x6442520464
+   [18003fe90] -> VmsIfPortSetRequiredExtensions@0x6442594976
+   [18003fe98] -> VmsIfPortSetVlanSettings@0x6442518752
+   [18003fea0] -> VmsIfProcGetProfilerStats@0x6442520848
+   [18003fea8] -> VmsIfProcsEnumerate@0x6442521424
+   [18003feb0] -> VmsIfRegisterHandle@0x6442497552
+   [18003feb8] -> VmsIfSwitchCreate@0x6442598416
+   [18003fec0] -> VmsIfSwitchDelete@0x6442599424
+   [18003fec8] -> VmsIfSwitchDisableOptimization@0x6442510560
+   [18003fed0] -> VmsIfSwitchEnumerate@0x6442522592
+   [18003fed8] -> VmsIfSwitchExtensionEnable@0x6442595328
+   [18003fee0] -> VmsIfSwitchExtensionFree@0x6442596560
+   [18003fee8] -> VmsIfSwitchExtensionReorder@0x6442596864
+   [18003fef0] -> VmsIfSwitchFeatureStatusQuery@0x6442522704
+   [18003fef8] -> VmsIfSwitchGetInfoEx@0x6442530096
+   [18003ff00] -> VmsIfSwitchGetStats@0x6442523664
+   [18003ff08] -> VmsIfSwitchPropertyAdd@0x6442524560
+   [18003ff10] -> VmsIfPortFeatureStatusFree@0x6442512128
+   [18003ff18] -> VmsIfSwitchPropertyQuery@0x6442525904
+   [18003ff20] -> VmsIfSwitchPropertyUpdate@0x6442526976
+   [18003ff28] -> VmsIfSwitchResetExtensionMiniport@0x6442608096
+   [18003ff30] -> VmsIfSwitchServicingEnd@0x6442510784
+   [18003ff38] -> VmsIfSwitchSetInfo@0x6442528352
+   [18003ff40] -> VmsIfSwitchValidateLearnedMacAddress@0x6442528944
+   [18003ff48] -> VmsIfVswitchCallerAuditEnumerate@0x6442529296
+
+===== KEY DECOMPILES =====
+DLLMAIN_SYMBOL DllMain @ 180004d50
+
+////////// DECOMP entry @ 180003850 //////////
+
+void entry(HMODULE param_1,ulong param_2,longlong param_3,_SECURITY_ATTRIBUTES *param_4)
+
+{
+  if (param_2 == 1) {
+    __security_init_cookie();
+  }
+  dllmain_dispatch(param_1,param_2,param_3,param_4);
+  return;
+}
+
+
+
+////////// DECOMP VmsIfInitializeEventServer @ 18001f310 //////////
+
+long VmsIfInitializeEventServer
+               (VmsManagementEventsServer *param_1,undefined *param_2,_GUID *param_3,_GUID *param_4)
+
+{
+  long lVar1;
+  VmsManagementEventsServer *pVVar2;
+  long local_res8 [8];
+  
+                    /* 0x1f310  25  VmsIfInitializeEventServer */
+  lVar1 = 0;
+  if (g_VmsManagementEventsServer == (VmsManagementEventsServer *)0x0) {
+    pVVar2 = operator_new(0x38);
+    *(undefined8 *)pVVar2 = 0;
+    pVVar2[8] = (VmsManagementEventsServer)0x0;
+    *(undefined8 *)(pVVar2 + 0x20) = 0;
+    *(undefined8 *)(pVVar2 + 0x28) = 0;
+    *(undefined8 *)(pVVar2 + 0x30) = 0;
+    param_1 = pVVar2 + 0x10;
+    InitializeSRWLock((PSRWLOCK)param_1);
+    pVVar2[0x18] = (VmsManagementEventsServer)0x0;
+    g_VmsManagementEventsServer = pVVar2;
+    lVar1 = VmsManagementEventsServer::Connect(param_1);
+    if (lVar1 < 0) {
+      if (2 < DAT_180043b68) {
+        param_2 = &DAT_180038cc3;
+        local_res8[0] = lVar1;
+        _tlgWriteTemplate<long___cdecl(_tlgProvider_t_const*___ptr64,void_const*___ptr64,_GUID_const*___ptr64,_GUID_const*___ptr64,unsigned_int,_EVENT_DATA_DESCRIPTOR*___ptr64),&long___cdecl__tlgWriteTransfer_EventWriteTransfer(struct__tlgProvider_t_const*___ptr64,void_const*___ptr64,struct__GUID_const*___ptr64,struct__GUID_const*___ptr64,unsigned_int,struct__EVENT_DATA_DESCRIPTOR*___ptr64),_GUID_const*___ptr64,_GUID_const*___ptr64>
+        ::Write<_tlgWrapperByVal<4>_>
+                  ((_tlgProvider_t *)param_1,&DAT_180038cc3,param_3,param_4,
+                   (_tlgWrapperByVal<4> *)local_res8);
+      }
+      if (g_VmsManagementEventsServer == (VmsManagementEventsServer *)0x0) {
+        return lVar1;
+      }
+      VmsIfShutdownEventServer(param_1,param_2,param_3,param_4);
+      return lVar1;
+    }
+  }
+  else if (2 < DAT_180043b68) {
+    _tlgWriteTemplate<long___cdecl(_tlgProvider_t_const*___ptr64,void_const*___ptr64,_GUID_const*___ptr64,_GUID_const*___ptr64,unsigned_int,_EVENT_DATA_DESCRIPTOR*___ptr64),&long___cdecl__tlgWriteTransfer_EventWriteTransfer(struct__tlgProvider_t_const*___ptr64,void_const*___ptr64,struct__GUID_const*___ptr64,struct__GUID_const*___ptr64,unsigned_int,struct__EVENT_DATA_DESCRIPTOR*___ptr64),_GUID_const*___ptr64,_GUID_const*___ptr64>
+    ::Write<>((_tlgProvider_t *)param_1,&DAT_1800388ed,param_3,param_4);
+  }
+  if (4 < DAT_180043b68) {
+    _tlgWriteTemplate<long___cdecl(_tlgProvider_t_const*___ptr64,void_const*___ptr64,_GUID_const*___ptr64,_GUID_const*___ptr64,unsigned_int,_EVENT_DATA_DESCRIPTOR*___ptr64),&long___cdecl__tlgWriteTransfer_EventWriteTransfer(struct__tlgProvider_t_const*___ptr64,void_const*___ptr64,struct__GUID_const*___ptr64,struct__GUID_const*___ptr64,unsigned_int,struct__EVENT_DATA_DESCRIPTOR*___ptr64),_GUID_const*___ptr64,_GUID_const*___ptr64>
+    ::Write<>((_tlgProvider_t *)param_1,&DAT_18003a153,param_3,param_4);
+  }
+  return lVar1;
+}
+
+
+
+////////// DECOMP VmsIfShutdownEventServer @ 18001f3e0 //////////
+
+void VmsIfShutdownEventServer
+               (VmsManagementEventsServer *param_1,undefined8 param_2,_GUID *param_3,_GUID *param_4)
+
+{
+  VmsManagementEventsServer *pVVar1;
+  
+                    /* 0x1f3e0  124  VmsIfShutdownEventServer */
+  if (g_VmsManagementEventsServer != (VmsManagementEventsServer *)0x0) {
+    VmsManagementEventsServer::FireEventSourceShutdown(param_1);
+    VmsManagementEventsServer::Disconnect(param_1);
+    pVVar1 = g_VmsManagementEventsServer;
+    if (g_VmsManagementEventsServer != (VmsManagementEventsServer *)0x0) {
+      VmsManagementEventsServer::~VmsManagementEventsServer(g_VmsManagementEventsServer);
+      operator_delete__(pVVar1);
+      param_1 = pVVar1;
+    }
+    g_VmsManagementEventsServer = (VmsManagementEventsServer *)0x0;
+  }
+  if (4 < DAT_180043b68) {
+    _tlgWriteTemplate<long___cdecl(_tlgProvider_t_const*___ptr64,void_const*___ptr64,_GUID_const*___ptr64,_GUID_const*___ptr64,unsigned_int,_EVENT_DATA_DESCRIPTOR*___ptr64),&long___cdecl__tlgWriteTransfer_EventWriteTransfer(struct__tlgProvider_t_const*___ptr64,void_const*___ptr64,struct__GUID_const*___ptr64,struct__GUID_const*___ptr64,unsigned_int,struct__EVENT_DATA_DESCRIPTOR*___ptr64),_GUID_const*___ptr64,_GUID_const*___ptr64>
+    ::Write<>((_tlgProvider_t *)param_1,&DAT_18003ae3e,param_3,param_4);
+  }
+  return;
+}
+
+
+
+////////// DECOMP VmsIfIoctlSendIoctl @ 18000bb50 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+DWORD VmsIfIoctlSendIoctl(undefined8 *param_1)
+
+{
+  longlong lVar1;
+  DWORD DVar2;
+  
+                    /* 0xbb50  32  VmsIfIoctlSendIoctl */
+  if (param_1 == (undefined8 *)0x0) {
+    DVar2 = 0x57;
+    (**(code **)(PTR_DAT_180044548 + 0x18))
+              (1,L"LibIoctlDeviceIoControl: Invalid parameter: NULL OperationContext");
+  }
+  else {
+    DVar2 = LibIoctlPrivConstructInputBuffer((longlong)param_1);
+    if (DVar2 == 0) {
+      if (*(int *)((longlong)param_1 + 0x4c) == -1) {
+        DVar2 = 0x10dd;
+        (**(code **)(PTR_DAT_180044548 + 0x18))
+                  (1,
+                   L"LibIoctlDeviceIoControl: legacy output buffer size is specified as LIB_IOCTL_LEGACY_REQUESTED_SIZE, and user failed to call SetOutputBufferSizeIfLegacy() before calling this function. error=%d"
+                   ,0x10dd);
+        (**(code **)(PTR_DAT_180044548 + 0x18))
+                  (1,
+                   L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+                   ,param_1,*(uint *)((longlong)param_1 + 0x14) >> 2 & 0xfff,param_1[3],param_1[7],
+                   *(undefined4 *)(param_1 + 9),param_1[8],*(undefined4 *)((longlong)param_1 + 0x4c)
+                  );
+      }
+      else {
+        if (*(int *)((longlong)param_1 + 0x4c) != 0) {
+          if (param_1[8] != 0) {
+            (**(code **)(PTR_DAT_180044548 + 0x10))();
+            param_1[8] = 0;
+          }
+          lVar1 = (**(code **)(PTR_DAT_180044548 + 8))(*(undefined4 *)((longlong)param_1 + 0x4c));
+          param_1[8] = lVar1;
+          if (lVar1 == 0) {
+            (**(code **)(PTR_DAT_180044548 + 0x18))
+                      (1,
+                       L"LibIoctlDeviceIoControl: Fail to allocate initial output buffer of size %d, error=%d"
+                       ,*(undefined4 *)((longlong)param_1 + 0x4c),0xe);
+            (**(code **)(PTR_DAT_180044548 + 0x18))
+                      (1,
+                       L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+                       ,param_1,*(uint *)((longlong)param_1 + 0x14) >> 2 & 0xfff,param_1[3],
+                       param_1[7],*(undefined4 *)(param_1 + 9),param_1[8],
+                       *(undefined4 *)((longlong)param_1 + 0x4c));
+            *(undefined4 *)((longlong)param_1 + 0x4c) = 0;
+            return 0xe;
+          }
+        }
+        DVar2 = LibIoctlPrivSendIoctl(param_1);
+      }
+    }
+  }
+  return DVar2;
+}
+
+
+
+////////// DECOMP VmsIfDriverOpen @ 18000b4a0 //////////
+
+void VmsIfDriverOpen(_VMSIF_HANDLE **param_1,ulong param_2,undefined8 param_3,
+                    _SECURITY_ATTRIBUTES *param_4)
+
+{
+  void *in_stack_ffffffffffffffe8;
+  
+                    /* 0xb4a0  12  VmsIfDriverOpen */
+  VmsIfDriverOpenRaw((ushort *)L"\\\\.\\VmSwitch",param_2,3,param_4,3,0x100080,
+                     in_stack_ffffffffffffffe8,param_1);
+  return;
+}
+
+
+
+////////// DECOMP VmsIfRegisterHandle @ 18000b610 //////////
+
+undefined4 VmsIfRegisterHandle(void *param_1,undefined8 *param_2)
+
+{
+  _VMSIF_HANDLE *p_Var1;
+  undefined4 uVar2;
+  
+                    /* 0xb610  123  VmsIfRegisterHandle */
+  if (param_1 == (void *)0xffffffffffffffff) {
+    uVar2 = 6;
+  }
+  else {
+    uVar2 = 0;
+    if (param_2 == (undefined8 *)0x0) {
+      uVar2 = 0x57;
+    }
+    else {
+      *param_2 = 0xffffffffffffffff;
+      EnterCriticalSection(&g_VmsIfHandleCountLock);
+      p_Var1 = VmsIfpEncodeHandle(param_1,0x40000000);
+      DAT_180047370 = DAT_180047370 + 1;
+      *param_2 = p_Var1;
+    }
+  }
+  LeaveCriticalSection(&g_VmsIfHandleCountLock);
+  return uVar2;
+}
+
+
+
+////////// DECOMP VmsIfIoctlGetOutputRecord @ 18000baf0 //////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+int VmsIfIoctlGetOutputRecord
+              (longlong param_1,uint param_2,int param_3,undefined4 *param_4,uint *param_5,
+              int *param_6,longlong *param_7)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int aiStackX_8 [2];
+  uint uStackX_10;
+  undefined8 in_stack_ffffffffffffffa8;
+  undefined4 uVar4;
+  
+                    /* 0xbaf0  29  VmsIfIoctlGetOutputRecord */
+  uVar4 = (undefined4)((ulonglong)in_stack_ffffffffffffffa8 >> 0x20);
+  uVar3 = 0;
+  aiStackX_8[0] = 0;
+  uStackX_10 = param_2;
+  if ((((param_1 == 0) || (param_3 == 0)) || (param_5 == (uint *)0x0)) ||
+     (param_7 == (longlong *)0x0)) {
+    iVar1 = 0x57;
+    (**(code **)(PTR_DAT_180044548 + 0x18))
+              (1,
+               L"LibIoctlGetRecordEx: Invalid parameter. OperationContext=%p, RecordType=%d, RecordVersion=%p, FixedSize=%p, Record=%p, error=%d"
+               ,param_1,param_3,param_4,param_5,param_7,0x57);
+  }
+  else {
+    iVar1 = LibIoctlGetArrayRecordInfoEx(param_1,param_2,param_3,param_4,param_5,aiStackX_8);
+    if (iVar1 == 0) {
+      if (aiStackX_8[0] == 1) {
+        iVar1 = LibIoctlGetArrayRecordElementEx(param_1,uStackX_10,param_3,0,param_6,param_7);
+        if (iVar1 == 0) {
+          if (param_6 == (int *)0x0) {
+            iVar2 = 0;
+          }
+          else {
+            iVar2 = *param_6;
+          }
+          if (param_4 != (undefined4 *)0x0) {
+            uVar3 = *param_4;
+          }
+          (**(code **)(PTR_DAT_180044548 + 0x18))
+                    (4,
+                     L"LibIoctlGetRecordEx: RecordType=%d. Got record with info: RecordVersion=%d, FixedSize=%d, VariableBufferSize=%d, Record=%p"
+                     ,param_3,uVar3,*param_5,iVar2,param_7);
+        }
+      }
+      else {
+        iVar1 = 2;
+        (**(code **)(PTR_DAT_180044548 + 0x18))
+                  (1,
+                   L"LibIoctlGetRecordEx: Found more than 1 element (%d) for the record RecordType=%d, error=%d"
+                   ,aiStackX_8[0],param_3,2);
+        (**(code **)(PTR_DAT_180044548 + 0x18))
+                  (1,
+                   L"Context=0x%p, IOCTL=0x%x, LegacyInfo=%p, InputBuffer=0x%p, InputBufferSize=%d, OutputBuffer=0x%p, OutputBufferSize=%d"
+                   ,param_1,*(uint *)(param_1 + 0x14) >> 2 & 0xfff,*(undefined8 *)(param_1 + 0x18),
+                   *(undefined8 *)(param_1 + 0x38),CONCAT44(uVar4,*(undefined4 *)(param_1 + 0x48)),
+                   *(undefined8 *)(param_1 + 0x40),*(undefined4 *)(param_1 + 0x4c));
+      }
+    }
+  }
+  return iVar1;
+}
+
+

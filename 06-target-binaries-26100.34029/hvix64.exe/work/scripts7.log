@@ -1,0 +1,120 @@
+INFO  Using log config file: jar:file:/D:/Tools/AI/Msrc/lab/tools/re-suite/ghidra-home/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\Administrator\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (825 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (2246 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    D:\Tools\AI\Msrc\lab\tools\re-suite\ghidra-home\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\hvix64.exe\work (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\hvix64.exe\ghidra-proj\HVEntry (HeadlessAnalyzer)  
+INFO  Opening project: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\hvix64.exe\ghidra-proj\HVEntry (HeadlessProject)  
+INFO  REPORT: Processing project file: /hvix64.exe (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompAddr.java 'D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\hvix64.exe\work\r3.out' '0xfffff80000331feb' '0xfffff8000033f7a0' '0xfffff80000340651' '0xfffff80000340630' '0xfffff80000351912' '0xfffff8000035dfff' '0xfffff80000330f09' '0xfffff80000331cef' '0xfffff80000333fd9' '0xfffff8000023c796' '0xfffff800003a68a0'  (HeadlessAnalyzer)  
+INFO  SCRIPT: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\hvix64.exe\work\DecompAddr.java (HeadlessAnalyzer)  
+WARN  Decompiling fffff80000331fc8, pcode error at fffff80000331fef: Unable to resolve constructor at fffff80000331fef (DecompileCallback)  
+WARN  Decompiling fffff80000340630, pcode error at fffff80000340655: Unable to resolve constructor at fffff80000340655 (DecompileCallback)  
+WARN  Decompiling fffff80000340630, pcode error at fffff80000340655: Unable to resolve constructor at fffff80000340655 (DecompileCallback)  
+WARN  Decompiling fffff8000035183c, pcode error at fffff80000351c46: Unable to resolve constructor at fffff80000351c46 (DecompileCallback)  
+WARN  Decompiling fffff8000035183c, pcode error at fffff80000351c1b: Unable to resolve constructor at fffff80000351c1b (DecompileCallback)  
+WARN  Decompiling fffff8000035183c, pcode error at fffff80000351bf0: Unable to resolve constructor at fffff80000351bf0 (DecompileCallback)  
+WARN  Decompiling fffff8000035183c, pcode error at fffff80000351bb4: Unable to resolve constructor at fffff80000351bb4 (DecompileCallback)  
+WARN  Decompiling fffff8000035183c, pcode error at fffff80000351b7f: Unable to resolve constructor at fffff80000351b7f (DecompileCallback)  
+WARN  Decompiling fffff8000035183c, pcode error at fffff80000351b49: Unable to resolve constructor at fffff80000351b49 (DecompileCallback)  
+WARN  Decompiling fffff8000035183c, pcode error at fffff80000351b21: Unable to resolve constructor at fffff80000351b21 (DecompileCallback)  
+WARN  Decompiling fffff8000035183c, pcode error at fffff80000351af9: Unable to resolve constructor at fffff80000351af9 (DecompileCallback)  
+WARN  Decompiling fffff8000035183c, pcode error at fffff80000351ad2: Unable to resolve constructor at fffff80000351ad2 (DecompileCallback)  
+WARN  Decompiling fffff8000035183c, pcode error at fffff80000351a64: Unable to resolve constructor at fffff80000351a64 (DecompileCallback)  
+WARN  Decompiling fffff8000035183c, pcode error at fffff80000351a36: Unable to resolve constructor at fffff80000351a36 (DecompileCallback)  
+WARN  Decompiling fffff8000035183c, pcode error at fffff80000351a0a: Unable to resolve constructor at fffff80000351a0a (DecompileCallback)  
+WARN  Decompiling fffff8000035183c, pcode error at fffff800003519e3: Unable to resolve constructor at fffff800003519e3 (DecompileCallback)  
+WARN  Decompiling fffff8000035183c, pcode error at fffff800003519bc: Unable to resolve constructor at fffff800003519bc (DecompileCallback)  
+WARN  Decompiling fffff8000035183c, pcode error at fffff80000351995: Unable to resolve constructor at fffff80000351995 (DecompileCallback)  
+WARN  Decompiling fffff8000035183c, pcode error at fffff8000035196e: Unable to resolve constructor at fffff8000035196e (DecompileCallback)  
+WARN  Decompiling fffff8000035183c, pcode error at fffff80000351942: Unable to resolve constructor at fffff80000351942 (DecompileCallback)  
+WARN  Decompiling fffff8000035183c, pcode error at fffff80000351916: Unable to resolve constructor at fffff80000351916 (DecompileCallback)  
+WARN  Decompiling fffff8000035183c, pcode error at fffff800003518e8: Unable to resolve constructor at fffff800003518e8 (DecompileCallback)  
+WARN  Decompiling fffff8000035183c, pcode error at fffff800003518b3: Unable to resolve constructor at fffff800003518b3 (DecompileCallback)  
+WARN  Decompiling fffff8000035183c, pcode error at fffff80000351873: Unable to resolve constructor at fffff80000351873 (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035e31f: Unable to resolve constructor at fffff8000035e31f (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035e2e2: Unable to resolve constructor at fffff8000035e2e2 (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035e2b7: Unable to resolve constructor at fffff8000035e2b7 (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035e28c: Unable to resolve constructor at fffff8000035e28c (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035e262: Unable to resolve constructor at fffff8000035e262 (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035e234: Unable to resolve constructor at fffff8000035e234 (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035e202: Unable to resolve constructor at fffff8000035e202 (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035e1d0: Unable to resolve constructor at fffff8000035e1d0 (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035e1a2: Unable to resolve constructor at fffff8000035e1a2 (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035e174: Unable to resolve constructor at fffff8000035e174 (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035e13c: Unable to resolve constructor at fffff8000035e13c (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035e111: Unable to resolve constructor at fffff8000035e111 (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035e0e6: Unable to resolve constructor at fffff8000035e0e6 (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035e0bb: Unable to resolve constructor at fffff8000035e0bb (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035e090: Unable to resolve constructor at fffff8000035e090 (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035e061: Unable to resolve constructor at fffff8000035e061 (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035e035: Unable to resolve constructor at fffff8000035e035 (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035e003: Unable to resolve constructor at fffff8000035e003 (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035dfc9: Unable to resolve constructor at fffff8000035dfc9 (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035df9b: Unable to resolve constructor at fffff8000035df9b (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035df6d: Unable to resolve constructor at fffff8000035df6d (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035df3f: Unable to resolve constructor at fffff8000035df3f (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035df14: Unable to resolve constructor at fffff8000035df14 (DecompileCallback)  
+WARN  Decompiling fffff8000035de4c, pcode error at fffff8000035de99: Unable to resolve constructor at fffff8000035de99 (DecompileCallback)  
+WARN  Decompiling fffff80000330e30, pcode error at fffff800003315f1: Unable to resolve constructor at fffff800003315f1 (DecompileCallback)  
+WARN  Decompiling fffff80000330e30, pcode error at fffff800003316c7: Unable to resolve constructor at fffff800003316c7 (DecompileCallback)  
+WARN  Decompiling fffff80000330e30, pcode error at fffff80000331835: Unable to resolve constructor at fffff80000331835 (DecompileCallback)  
+WARN  Decompiling fffff80000330e30, pcode error at fffff800003317e6: Unable to resolve constructor at fffff800003317e6 (DecompileCallback)  
+WARN  Decompiling fffff80000330e30, pcode error at fffff800003317bc: Unable to resolve constructor at fffff800003317bc (DecompileCallback)  
+WARN  Decompiling fffff80000330e30, pcode error at fffff80000331783: Unable to resolve constructor at fffff80000331783 (DecompileCallback)  
+WARN  Decompiling fffff80000330e30, pcode error at fffff80000331759: Unable to resolve constructor at fffff80000331759 (DecompileCallback)  
+WARN  Decompiling fffff80000330e30, pcode error at fffff80000331730: Unable to resolve constructor at fffff80000331730 (DecompileCallback)  
+WARN  Decompiling fffff80000330e30, pcode error at fffff80000331706: Unable to resolve constructor at fffff80000331706 (DecompileCallback)  
+WARN  Decompiling fffff80000330e30, pcode error at fffff800003316b6: Unable to resolve constructor at fffff800003316b6 (DecompileCallback)  
+WARN  Decompiling fffff80000330e30, pcode error at fffff80000331683: Unable to resolve constructor at fffff80000331683 (DecompileCallback)  
+WARN  Decompiling fffff80000330e30, pcode error at fffff80000331654: Unable to resolve constructor at fffff80000331654 (DecompileCallback)  
+WARN  Decompiling fffff80000330e30, pcode error at fffff8000033162a: Unable to resolve constructor at fffff8000033162a (DecompileCallback)  
+WARN  Decompiling fffff80000330e30, pcode error at fffff8000033159d: Unable to resolve constructor at fffff8000033159d (DecompileCallback)  
+WARN  Decompiling fffff80000330e30, pcode error at fffff80000331560: Unable to resolve constructor at fffff80000331560 (DecompileCallback)  
+WARN  Decompiling fffff80000330e30, pcode error at fffff80000331529: Unable to resolve constructor at fffff80000331529 (DecompileCallback)  
+WARN  Decompiling fffff80000330e30, pcode error at fffff800003314c1: Unable to resolve constructor at fffff800003314c1 (DecompileCallback)  
+WARN  Decompiling fffff80000330e30, pcode error at fffff80000330fe4: Unable to resolve constructor at fffff80000330fe4 (DecompileCallback)  
+WARN  Decompiling fffff80000330e30, pcode error at fffff80000330f0d: Unable to resolve constructor at fffff80000330f0d (DecompileCallback)  
+WARN  Decompiling fffff80000331c90, pcode error at fffff80000331cf3: Unable to resolve constructor at fffff80000331cf3 (DecompileCallback)  
+WARN  Decompiling fffff80000333d98, pcode error at fffff80000333fdd: Unable to resolve constructor at fffff80000333fdd (DecompileCallback)  
+WARN  Decompiling fffff80000333d98, pcode error at fffff80000333f9f: Unable to resolve constructor at fffff80000333f9f (DecompileCallback)  
+WARN  Decompiling fffff80000333d98, pcode error at fffff80000333f56: Unable to resolve constructor at fffff80000333f56 (DecompileCallback)  
+WARN  Decompiling fffff80000333d98, pcode error at fffff80000333f2a: Unable to resolve constructor at fffff80000333f2a (DecompileCallback)  
+WARN  Decompiling fffff80000333d98, pcode error at fffff80000333eff: Unable to resolve constructor at fffff80000333eff (DecompileCallback)  
+WARN  Decompiling fffff800003a68a0, pcode error at fffff800003a68ab: Unable to resolve constructor at fffff800003a68ab (DecompileCallback)  
+INFO  DecompAddr.java> WROTE D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\hvix64.exe\work\r3.out (GhidraScript)  
+INFO  REPORT: Execute script: DisasmRange.java 'D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\hvix64.exe\work\asm2.txt' '0xfffff800003a7460' '0xfffff800003a7800' '0xfffff8000033f7c0' '0xfffff8000033fa40'  (HeadlessAnalyzer)  
+INFO  SCRIPT: D:\Tools\AI\Msrc\hyper-v\06-target-binaries-26100.34029\hvix64.exe\work\DisasmRange.java (HeadlessAnalyzer)  
+INFO  DisasmRange.java> done (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /hvix64.exe (HeadlessAnalyzer)  

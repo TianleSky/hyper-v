@@ -1,0 +1,223 @@
+| 调用码 | 处理函数 | 名称/角色（推断） | 输入尺寸 | rep元素 | flags | fast尺寸 | statsID |
+|---|---|---|---|---|---|---|---|
+| 0x001 | FUN_fffff800002a35b0 | HvCallSendSyntheticClusterIpi | 8 | 0 | 0x0000 | 0 | 68 |
+| 0x002 | FUN_fffff8000022b0c0 | HvCallFlushVirtualAddressSpace | 24 | 0 | 0x0000 | 0 | 68 |
+| 0x003 | FUN_fffff80000200490 | HvCallFlushVirtualAddressList | 24 | 8 | 0x0001 | 0 | 68 |
+| 0x004 | FUN_fffff8000029fd70 | 疑似 HvCallSwitchVirtualAddressSpace | 8 | 0 | 0x0000 | 0 | 63 |
+| 0x005 | FUN_fffff80000295ee0 | 疑似 HvCallFlushLogicalAddressSpace | 16 | 0 | 0x0000 | 0 | 65 |
+| 0x006 | FUN_fffff8000029e2d0 | 疑似 HvCallFlushLogicalAddressList | 0 | 0 | 0x0008 | 0 | 65 |
+| 0x007 | FUN_fffff80000296150 | 未确认 | 32 | 0 | 0x0000 | 0 | 65 |
+| 0x008 | FUN_fffff80000218580 | HvCallNotifyLongSpinWait | 8 | 0 | 0x0000 | 0 | 64 |
+| 0x009 | FUN_fffff8000029ff80 | 未确认 | 16 | 0 | 0x0002 | 0 | 65 |
+| 0x00A | FUN_fffff800002a0890 | 未确认 | 16 | 0 | 0x0000 | 0 | 65 |
+| 0x00B | FUN_fffff8000021f710 | 未确认 | 16 | 0 | 0x0000 | 0 | 67 |
+| 0x00C | FUN_fffff800002a28c0 | 未确认 | 16 | 8 | 0x0001 | 0 | 62 |
+| 0x00D | FUN_fffff800002a63f0 | 疑似 VTL/VSM 管理（EnablePartitionVtl 族） | 16 | 0 | 0x0000 | 0 | 195 |
+| 0x00E | FUN_fffff800002a6290 | 疑似 VTL/VSM 管理 | 16 | 0 | 0x0000 | 0 | 195 |
+| 0x00F | FUN_fffff800002a64e0 | 疑似 VTL/VSM 管理（输入0xF0，似 EnableVpVtl） | 240 | 0 | 0x0000 | 0 | 195 |
+| 0x010 | FUN_fffff800002a6340 | 疑似 VTL/VSM 管理 | 16 | 0 | 0x0000 | 0 | 195 |
+| 0x011 | FUN_fffff80000215540 | 疑似 HvCallVtlCall | 0 | 0 | 0x0004 | 0 | 65 |
+| 0x012 | FUN_fffff80000214ef0 | 疑似 HvCallVtlReturn | 0 | 0 | 0x0004 | 0 | 65 |
+| 0x013 | FUN_fffff800002a1840 | HvCallFlushVirtualAddressSpaceEx | 32 | 0 | 0x0002 | 0 | 68 |
+| 0x014 | FUN_fffff800002000d0 | HvCallFlushVirtualAddressListEx | 32 | 8 | 0x0003 | 0 | 68 |
+| 0x015 | FUN_fffff8000021f480 | HvCallSendSyntheticClusterIpiEx | 24 | 0 | 0x0002 | 0 | 67 |
+| 0x016 | FUN_fffff8000028dfe0 | 未确认 | 24 | 0 | 0x0000 | 0 | 65 |
+| 0x017 | FUN_fffff8000028df00 | 未确认 | 8 | 8 | 0x0001 | 0 | 65 |
+| 0x018 | FUN_fffff8000028dcf0 | 未确认 | 40 | 0 | 0x0000 | 0 | 65 |
+| 0x01B | FUN_fffff800002a70b0 | 未确认 | 32 | 0 | 0x0000 | 0 | 65 |
+| 0x01C | FUN_fffff800002a6920 | 未确认 | 16 | 0 | 0x0000 | 0 | 65 |
+| 0x01D | FUN_fffff800002a1710 | 疑似 HvCallGpaPageSetVisibility | 0 | 0 | 0x0000 | 0 | 62 |
+| 0x040 | FUN_fffff80000298d00 | 未确认 | 56 | 0 | 0x0000 | 0 | 65 |
+| 0x041 | FUN_fffff80000299380 | HvCallCreatePartition | 8 | 0 | 0x0000 | 0 | 65 |
+| 0x042 | FUN_fffff80000299060 | HvCallDeletePartition | 8 | 0 | 0x0000 | 0 | 65 |
+| 0x043 | FUN_fffff80000298fa0 | HvCallGetPartitionProperty | 8 | 0 | 0x0000 | 0 | 65 |
+| 0x044 | FUN_fffff80000299230 | HvCallSetPartitionProperty | 16 | 0 | 0x0000 | 0 | 65 |
+| 0x045 | FUN_fffff80000299b70 | 未确认 | 24 | 0 | 0x0000 | 0 | 65 |
+| 0x046 | FUN_fffff800002991f0 | 疑似 HvCallGetPartitionId | 0 | 0 | 0x0000 | 0 | 65 |
+| 0x047 | FUN_fffff800002990e0 | 疑似 HvCallGetVpIndexFromApicId | 16 | 0 | 0x0000 | 0 | 65 |
+| 0x048 | FUN_fffff800002a73d0 | 未确认 | 8 | 8 | 0x0001 | 0 | 198 |
+| 0x049 | FUN_fffff800002a7d10 | 未确认 | 16 | 0 | 0x0001 | 8 | 198 |
+| 0x04A | FUN_fffff800002a7910 | 未确认 | 16 | 0 | 0x0000 | 0 | 198 |
+| 0x04B | FUN_fffff800002a1fe0 | HvCallMapGpaPages | 24 | 8 | 0x0001 | 0 | 62 |
+| 0x04C | FUN_fffff800002a4220 | HvCallUnmapGpaPages | 24 | 0 | 0x0001 | 0 | 62 |
+| 0x04D | FUN_fffff800002a84d0 | HvCallCreatePort | 24 | 0 | 0x0000 | 0 | 65 |
+| 0x04E | FUN_fffff8000029c620 | HvCallCreateVp | 40 | 0 | 0x0000 | 0 | 69 |
+| 0x04F | FUN_fffff8000029c8f0 | HvCallDeleteVp | 16 | 0 | 0x0000 | 0 | 69 |
+| 0x050 | FUN_fffff8000022b160 | HvCallGetVpRegisters | 16 | 4 | 0x0001 | 16 | 69 |
+| 0x051 | FUN_fffff8000022b550 | HvCallSetVpRegisters | 16 | 32 | 0x0001 | 0 | 69 |
+| 0x052 | FUN_fffff800002a36d0 | 未确认 | 32 | 0 | 0x0000 | 0 | 68 |
+| 0x053 | FUN_fffff800002a2f90 | 未确认 | 32 | 0 | 0x0000 | 0 | 68 |
+| 0x054 | FUN_fffff800002a4440 | 未确认 | 48 | 0 | 0x0000 | 0 | 68 |
+| 0x055 | FUN_fffff800002a4d90 | 疑似 HvCallConnectPort | 32 | 0 | 0x0000 | 0 | 67 |
+| 0x056 | FUN_fffff800002a4f20 | 疑似 HvCallDeletePort | 8 | 0 | 0x0000 | 0 | 67 |
+| 0x057 | FUN_fffff800002a5710 | 未确认 | 56 | 0 | 0x0000 | 0 | 66 |
+| 0x058 | FUN_fffff800002a5730 | 未确认 | 16 | 0 | 0x0000 | 0 | 66 |
+| 0x059 | FUN_fffff800002a5340 | 未确认 | 72 | 0 | 0x0000 | 0 | 66 |
+| 0x05A | FUN_fffff800002a59a0 | 未确认 | 24 | 0 | 0x0000 | 0 | 66 |
+| 0x05B | FUN_fffff800002a58a0 | 未确认 | 16 | 0 | 0x0000 | 0 | 66 |
+| 0x05C | FUN_fffff800002a5d10 | HvCallPostMessage | 256 | 0 | 0x0000 | 0 | 66 |
+| 0x05D | FUN_fffff80000212220 | HvCallSignalEvent | 8 | 0 | 0x0000 | 0 | 66 |
+| 0x05E | FUN_fffff800002a9110 | HvCallPostMessageDirect | 16 | 0 | 0x0000 | 0 | 65 |
+| 0x05F | FUN_fffff800002a9260 | HvCallSignalEventDirect | 4096 | 0 | 0x0000 | 0 | 65 |
+| 0x060 | FUN_fffff800002a9a90 | 未确认 | 32 | 0 | 0x0000 | 0 | 196 |
+| 0x061 | FUN_fffff800002a98d0 | 未确认 | 8 | 0 | 0x0000 | 0 | 196 |
+| 0x062 | FUN_fffff800002a9400 | 未确认 | 16 | 0 | 0x0000 | 0 | 196 |
+| 0x063 | FUN_fffff800002a96b0 | 未确认 | 8 | 0 | 0x0000 | 0 | 196 |
+| 0x064 | FUN_fffff800002a9ef0 | 未确认 | 16 | 0 | 0x0000 | 0 | 196 |
+| 0x065 | FUN_fffff800002aa250 | 未确认 | 16 | 0 | 0x0000 | 0 | 196 |
+| 0x066 | FUN_fffff80000229130 | 未确认 | 544 | 0 | 0x0000 | 0 | 196 |
+| 0x067 | FUN_fffff80000223400 | 未确认 | 8 | 0 | 0x0000 | 0 | 196 |
+| 0x068 | FUN_fffff800002285d0 | 未确认 | 8 | 0 | 0x0000 | 0 | 196 |
+| 0x069 | FUN_fffff800002a0940 | 未确认 | 4096 | 0 | 0x0000 | 0 | 65 |
+| 0x06A | FUN_fffff800002a0ae0 | 未确认 | 16 | 0 | 0x0000 | 0 | 65 |
+| 0x06B | FUN_fffff800002a09e0 | 未确认 | 8 | 0 | 0x0000 | 0 | 65 |
+| 0x06C | FUN_fffff800002978b0 | 疑似 HvCallMapVpStateBuffer | 24 | 0 | 0x0000 | 0 | 65 |
+| 0x06D | FUN_fffff80000297990 | 疑似 HvCallMapVpStateBufferLarge | 24 | 0 | 0x0000 | 0 | 65 |
+| 0x06E | FUN_fffff800002a22f0 | 疑似 HvCallUnmapVpStateBuffer | 16 | 16 | 0x0001 | 0 | 62 |
+| 0x06F | FUN_fffff800002ab3b0 | 未确认 | 40 | 0 | 0x0000 | 0 | 65 |
+| 0x070 | FUN_fffff800002a5fe0 | 未确认 | 32 | 0 | 0x0000 | 0 | 66 |
+| 0x076 | FUN_fffff800002a67d0 | 未确认 | 16 | 0 | 0x0000 | 0 | 63 |
+| 0x077 | FUN_fffff800002a6c60 | 未确认 | 16 | 0 | 0x0000 | 0 | 63 |
+| 0x078 | FUN_fffff800002a6bc0 | 未确认 | 8 | 0 | 0x0000 | 0 | 63 |
+| 0x079 | FUN_fffff800002a6c90 | 未确认 | 40 | 0 | 0x0000 | 0 | 63 |
+| 0x07A | FUN_fffff800002a6820 | 未确认 | 8 | 0 | 0x0000 | 0 | 63 |
+| 0x07B | FUN_fffff800002aa860 | 未确认 | 16 | 0 | 0x0000 | 0 | 65 |
+| 0x07C | FUN_fffff800002949d0 | 未确认 | 72 | 0 | 0x0002 | 0 | 193 |
+| 0x07D | FUN_fffff800002954b0 | 未确认 | 40 | 0 | 0x0000 | 0 | 193 |
+| 0x07E | FUN_fffff80000295130 | HvCallRetargetDeviceInterrupt | 56 | 0 | 0x0002 | 0 | 193 |
+| 0x07F | FUN_fffff80000295150 | 未确认 | 56 | 0 | 0x0002 | 0 | 193 |
+| 0x080 | FUN_fffff80000293430 | 未确认 | 32 | 0 | 0x0000 | 0 | 193 |
+| 0x082 | FUN_fffff800002934c0 | 疑似 HvCallMapDeviceInterrupt | 40 | 0 | 0x0002 | 0 | 193 |
+| 0x083 | FUN_fffff80000294090 | 疑似 HvCallUnmapDeviceInterrupt | 16 | 0 | 0x0000 | 0 | 193 |
+| 0x084 | FUN_fffff8000029b680 | 未确认 | 8 | 0 | 0x0000 | 0 | 65 |
+| 0x085 | FUN_fffff8000029b6f0 | 未确认 | 8 | 0 | 0x0000 | 0 | 65 |
+| 0x086 | FUN_fffff8000029b880 | 未确认 | 88 | 0 | 0x0000 | 0 | 65 |
+| 0x087 | FUN_fffff80000299420 | 未确认 | 8 | 0 | 0x0000 | 0 | 65 |
+| 0x088 | FUN_fffff80000211420 | 未确认 | 0 | 16 | 0x0001 | 16 | 63 |
+| 0x089 | FUN_fffff800002a6d30 | 未确认 | 0 | 32 | 0x0001 | 0 | 63 |
+| 0x08A | FUN_fffff800002a6a20 | 未确认 | 8 | 0 | 0x0000 | 0 | 65 |
+| 0x08B | FUN_fffff800002a5c40 | 未确认 | 8 | 0 | 0x0000 | 0 | 66 |
+| 0x08C | FUN_fffff8000029d560 | 未确认 | 128 | 0 | 0x0000 | 0 | 69 |
+| 0x08D | FUN_fffff80000299b00 | 未确认 | 8 | 0 | 0x0000 | 0 | 65 |
+| 0x08E | FUN_fffff800002a07f0 | 未确认 | 32 | 0 | 0x0000 | 0 | 65 |
+| 0x08F | FUN_fffff80000295d70 | 未确认 | 24 | 0 | 0x0000 | 0 | 65 |
+| 0x090 | FUN_fffff800002a27c0 | 未确认 | 16 | 8 | 0x0001 | 0 | 62 |
+| 0x091 | FUN_fffff800002a89c0 | 未确认 | 64 | 0 | 0x0000 | 0 | 65 |
+| 0x092 | FUN_fffff800002a8b00 | 未确认 | 32 | 0 | 0x0000 | 0 | 65 |
+| 0x094 | FUN_fffff800002a4c60 | 未确认 | 32 | 0 | 0x0000 | 0 | 67 |
+| 0x095 | FUN_fffff800002a5360 | 未确认 | 56 | 0 | 0x0000 | 0 | 66 |
+| 0x096 | FUN_fffff800002a4fc0 | 未确认 | 72 | 0 | 0x0000 | 0 | 66 |
+| 0x097 | FUN_fffff800002a1710 | 未确认 | 24 | 0 | 0x0000 | 0 | 65 |
+| 0x099 | FUN_fffff8000029df00 | 疑似 HvCallTranslateVirtualAddressEx | 240 | 0 | 0x0000 | 0 | 65 |
+| 0x09A | FUN_fffff800002a5ae0 | 未确认 | 16 | 4 | 0x0001 | 4 | 65 |
+| 0x09B | FUN_fffff800002aa6f0 | 未确认 | 8 | 0 | 0x0000 | 0 | 63 |
+| 0x09C | FUN_fffff800002ab160 | 未确认 | 536 | 0 | 0x0000 | 0 | 63 |
+| 0x09D | FUN_fffff80000293de0 | 未确认 | 32 | 0 | 0x0000 | 0 | 199 |
+| 0x09E | FUN_fffff80000293fb0 | 未确认 | 16 | 0 | 0x0000 | 0 | 199 |
+| 0x09F | FUN_fffff80000295310 | 未确认 | 24 | 0 | 0x0000 | 0 | 199 |
+| 0x0A0 | FUN_fffff80000294880 | 未确认 | 16 | 0 | 0x0000 | 0 | 199 |
+| 0x0A1 | FUN_fffff800002947f0 | 未确认 | 16 | 8 | 0x0001 | 0 | 199 |
+| 0x0A2 | FUN_fffff80000293ae0 | 未确认 | 24 | 0 | 0x0000 | 0 | 199 |
+| 0x0A3 | FUN_fffff800002942c0 | 未确认 | 16 | 0 | 0x0000 | 0 | 199 |
+| 0x0A4 | FUN_fffff80000294480 | 未确认 | 24 | 0 | 0x0000 | 0 | 199 |
+| 0x0A5 | FUN_fffff80000294390 | 未确认 | 24 | 0 | 0x0000 | 0 | 199 |
+| 0x0A6 | FUN_fffff80000293390 | 未确认 | 0 | 32 | 0x0001 | 0 | 199 |
+| 0x0A7 | FUN_fffff80000293ce0 | 未确认 | 40 | 0 | 0x0000 | 0 | 199 |
+| 0x0A8 | FUN_fffff80000293ed0 | 未确认 | 16 | 0 | 0x0000 | 0 | 199 |
+| 0x0A9 | FUN_fffff80000295240 | 未确认 | 8 | 0 | 0x0002 | 0 | 199 |
+| 0x0AA | FUN_fffff800002948e0 | 未确认 | 24 | 0 | 0x0000 | 0 | 193 |
+| 0x0AB | FUN_fffff800002953f0 | 未确认 | 16 | 0 | 0x0002 | 0 | 193 |
+| 0x0AC | FUN_fffff800002a3770 | 未确认 | 32 | 0 | 0x0000 | 0 | 68 |
+| 0x0AD | FUN_fffff800002a7eb0 | 未确认 | 24 | 0 | 0x0000 | 0 | 65 |
+| 0x0AE | FUN_fffff800002a34a0 | 未确认 | 16 | 8 | 0x0001 | 0 | 62 |
+| 0x0AF | FUN_fffff800002a17d0 | 未确认 | 16 | 0 | 0x0000 | 0 | 144 |
+| 0x0B0 | FUN_fffff800002a1740 | 未确认 | 16 | 8 | 0x0001 | 0 | 145 |
+| 0x0B1 | FUN_fffff800002a1580 | 未确认 | 32 | 0 | 0x0000 | 0 | 197 |
+| 0x0B2 | FUN_fffff80000293630 | 未确认 | 32 | 0 | 0x0000 | 0 | 197 |
+| 0x0B3 | FUN_fffff800002a1d30 | 未确认 | 40 | 8 | 0x0001 | 0 | 197 |
+| 0x0B4 | FUN_fffff800002a4020 | 未确认 | 32 | 0 | 0x0001 | 0 | 197 |
+| 0x0B5 | FUN_fffff8000029fb20 | 未确认 | 0 | 0 | 0x0002 | 0 | 194 |
+| 0x0B6 | FUN_fffff8000029fbe0 | 未确认 | 8 | 0 | 0x0000 | 0 | 194 |
+| 0x0B7 | FUN_fffff8000029fcf0 | 未确认 | 16 | 0 | 0x0000 | 0 | 194 |
+| 0x0B8 | FUN_fffff800002a0240 | 未确认 | 24 | 0 | 0x0000 | 0 | 194 |
+| 0x0B9 | FUN_fffff8000029fc30 | 未确认 | 8 | 0 | 0x0000 | 0 | 194 |
+| 0x0BA | FUN_fffff8000029fe50 | 未确认 | 8 | 0 | 0x0000 | 0 | 194 |
+| 0x0BB | FUN_fffff8000029fea0 | 未确认 | 16 | 0 | 0x0000 | 0 | 194 |
+| 0x0BC | FUN_fffff800002a11e0 | 未确认 | 16 | 0 | 0x0001 | 0 | 65 |
+| 0x0BD | FUN_fffff800002a80f0 | 未确认 | 16 | 0 | 0x0002 | 0 | 65 |
+| 0x0BE | FUN_fffff800002a2d40 | 未确认 | 24 | 0 | 0x0001 | 0 | 62 |
+| 0x0BF | FUN_fffff800002a3e80 | 未确认 | 16 | 0 | 0x0001 | 0 | 62 |
+| 0x0C0 | FUN_fffff800002a6110 | 未确认 | 16 | 0 | 0x0000 | 0 | 66 |
+| 0x0C1 | FUN_fffff800002a5db0 | 未确认 | 280 | 0 | 0x0000 | 0 | 66 |
+| 0x0C2 | FUN_fffff8000029ca10 | 未确认 | 32 | 0 | 0x0000 | 0 | 65 |
+| 0x0C3 | FUN_fffff80000294dc0 | 未确认 | 8 | 0 | 0x0000 | 0 | 193 |
+| 0x0C4 | FUN_fffff80000294120 | 未确认 | 16 | 0 | 0x0000 | 0 | 197 |
+| 0x0C5 | FUN_fffff800002a1650 | 未确认 | 24 | 0 | 0x0000 | 0 | 197 |
+| 0x0C7 | FUN_fffff800002a2120 | 未确认 | 32 | 16 | 0x0001 | 0 | 197 |
+| 0x0C8 | FUN_fffff800002a4320 | 未确认 | 24 | 8 | 0x0001 | 0 | 197 |
+| 0x0C9 | FUN_fffff800002a18f0 | 未确认 | 24 | 0 | 0x0001 | 1 | 62 |
+| 0x0CA | FUN_fffff800002a1b40 | 未确认 | 16 | 8 | 0x0001 | 1 | 62 |
+| 0x0CC | FUN_fffff800002a2e20 | 未确认 | 24 | 0 | 0x0001 | 4 | 62 |
+| 0x0CD | FUN_fffff800002a2b60 | 未确认 | 24 | 4 | 0x0001 | 0 | 62 |
+| 0x0CE | FUN_fffff80000293bd0 | 未确认 | 40 | 0 | 0x0000 | 0 | 197 |
+| 0x0D0 | FUN_fffff80000294570 | 未确认 | 32 | 0 | 0x0000 | 0 | 197 |
+| 0x0D1 | FUN_fffff80000294690 | 未确认 | 32 | 8 | 0x0001 | 0 | 197 |
+| 0x0D2 | FUN_fffff800002a1180 | 未确认 | 16 | 8 | 0x0001 | 0 | 62 |
+| 0x0D3 | FUN_fffff800002a3390 | 未确认 | 16 | 8 | 0x0001 | 0 | 62 |
+| 0x0D4 | FUN_fffff800002a12f0 | 未确认 | 16 | 8 | 0x0001 | 8 | 62 |
+| 0x0D7 | FUN_fffff800002a11b0 | 未确认 | 16 | 8 | 0x0001 | 0 | 62 |
+| 0x0D8 | FUN_fffff800002a33c0 | 未确认 | 16 | 8 | 0x0001 | 0 | 62 |
+| 0x0D9 | FUN_fffff800002a0ea0 | 未确认 | 24 | 0 | 0x0001 | 0 | 62 |
+| 0x0DA | FUN_fffff800002a3be0 | 未确认 | 24 | 0 | 0x0001 | 0 | 62 |
+| 0x0DB | FUN_fffff800002a25d0 | 未确认 | 16 | 8 | 0x0001 | 0 | 62 |
+| 0x0DC | FUN_fffff800002a1c30 | 未确认 | 16 | 8 | 0x0001 | 16 | 62 |
+| 0x0DD | FUN_fffff800002a3f50 | 未确认 | 8 | 16 | 0x0001 | 0 | 62 |
+| 0x0DE | FUN_fffff800002aba40 | 未确认 | 16 | 0 | 0x0000 | 0 | 65 |
+| 0x0DF | FUN_fffff800002a82b0 | 未确认 | 16 | 0 | 0x0001 | 1 | 65 |
+| 0x0E0 | FUN_fffff80000294e10 | 未确认 | 32 | 0 | 0x0000 | 0 | 65 |
+| 0x0E1 | FUN_fffff800002a8c70 | 未确认 | 24 | 0 | 0x0000 | 0 | 65 |
+| 0x0E2 | FUN_fffff800002a8f30 | 未确认 | 16 | 0 | 0x0000 | 0 | 65 |
+| 0x0E3 | FUN_fffff8000029cdf0 | 未确认 | 40 | 0 | 0x0002 | 0 | 69 |
+| 0x0E4 | FUN_fffff8000029d720 | 未确认 | 40 | 0 | 0x0002 | 0 | 69 |
+| 0x0E5 | FUN_fffff800002a4db0 | 未确认 | 24 | 0 | 0x0002 | 0 | 65 |
+| 0x0E7 | FUN_fffff8000029f830 | 未确认 | 8 | 0 | 0x0000 | 0 | 65 |
+| 0x0E8 | FUN_fffff8000029f830 | 未确认 | 8 | 0 | 0x0000 | 0 | 65 |
+| 0x0E9 | FUN_fffff8000029f6c0 | 未确认 | 2080 | 0 | 0x0000 | 0 | 65 |
+| 0x0EA | FUN_fffff80000295090 | 未确认 | 56 | 0 | 0x0000 | 0 | 193 |
+| 0x0EB | FUN_fffff80000294ba0 | 未确认 | 40 | 0 | 0x0000 | 0 | 193 |
+| 0x0EC | FUN_fffff80000295570 | 未确认 | 16 | 0 | 0x0000 | 0 | 193 |
+| 0x0ED | FUN_fffff80000294cd0 | 未确认 | 48 | 0 | 0x0000 | 0 | 193 |
+| 0x0EE | FUN_fffff8000023fdf0 | 未确认 | 8 | 0 | 0x0000 | 0 | 63 |
+| 0x0EF | FUN_fffff800002abb40 | 未确认 | 16 | 8 | 0x0001 | 0 | 65 |
+| 0x0F1 | FUN_fffff80000298c50 | 未确认 | 3344 | 0 | 0x0000 | 0 | 65 |
+| 0x0F2 | FUN_fffff800002abc30 | 未确认 | 24 | 0 | 0x0000 | 0 | 65 |
+| 0x0F3 | FUN_fffff800002a5f10 | 未确认 | 8 | 0 | 0x0000 | 0 | 66 |
+| 0x0F4 | FUN_fffff8000028ee30 | 未确认 | 24 | 24 | 0x0001 | 16 | 69 |
+| 0x0F5 | FUN_fffff800002a3270 | 未确认 | 0 | 8 | 0x0001 | 8 | 63 |
+| 0x0F6 | FUN_fffff800002ab150 | 未确认 | 1 | 0 | 0x0002 | 0 | 65 |
+| 0x0F7 | FUN_fffff800002a33f0 | 未确认 | 16 | 0 | 0x0001 | 0 | 65 |
+| 0x0F8 | FUN_fffff800002ab100 | 未确认 | 0 | 0 | 0x0000 | 0 | 65 |
+| 0x0FB | FUN_fffff800002a7bd0 | 未确认 | 8 | 8 | 0x0001 | 0 | 65 |
+| 0x0FC | FUN_fffff8000029dfe0 | 未确认 | 16 | 0 | 0x0000 | 0 | 65 |
+| 0x0FD | FUN_fffff800002a7650 | 未确认 | 0 | 0 | 0x0000 | 0 | 65 |
+| 0x0FF | FUN_fffff800002a7540 | 未确认 | 8 | 8 | 0x0001 | 0 | 198 |
+| 0x100 | FUN_fffff80000295190 | 未确认 | 24 | 0 | 0x0000 | 0 | 193 |
+| 0x101 | FUN_fffff800002992d0 | 未确认 | 24 | 0 | 0x0000 | 0 | 65 |
+| 0x102 | FUN_fffff800002a19f0 | 未确认 | 32 | 0 | 0x0001 | 1 | 62 |
+| 0x103 | FUN_fffff80000299800 | 未确认 | 32 | 0 | 0x0000 | 0 | 65 |
+| 0x104 | FUN_fffff800002a6b20 | 未确认 | 8 | 0 | 0x0000 | 0 | 65 |
+| 0x105 | FUN_fffff800002a7a60 | 未确认 | 16 | 0 | 0x0000 | 0 | 65 |
+| 0x106 | FUN_fffff800002a2440 | 未确认 | 16 | 0 | 0x0000 | 0 | 65 |
+| 0x107 | FUN_fffff800002a24d0 | 未确认 | 80 | 0 | 0x0000 | 0 | 65 |
+| 0x108 | FUN_fffff800002a1f10 | 未确认 | 0 | 16 | 0x0001 | 0 | 63 |
+| 0x109 | FUN_fffff800002a4150 | 未确认 | 0 | 16 | 0x0001 | 0 | 63 |
+| 0x10A | FUN_fffff80000299bd0 | 未确认 | 24 | 0 | 0x0002 | 0 | 65 |
+| 0x10B | FUN_fffff80000293a00 | 未确认 | 24 | 0 | 0x0000 | 0 | 199 |
+| 0x10C | FUN_fffff800002941f0 | 未确认 | 16 | 0 | 0x0000 | 0 | 199 |
+| 0x10D | FUN_fffff80000294f40 | 未确认 | 32 | 0 | 0x0000 | 0 | 197 |
+| 0x10E | FUN_fffff80000295640 | 未确认 | 16 | 0 | 0x0000 | 0 | 197 |
+| 0x10F | FUN_fffff80000295e00 | 未确认 | 16 | 0 | 0x0000 | 0 | 65 |
+| 0x112 | FUN_fffff800002a1290 | 未确认 | 8 | 8 | 0x0001 | 0 | 65 |
+| 0x113 | FUN_fffff800002a1290 | 未确认 | 8 | 8 | 0x0001 | 0 | 65 |
+| 0x114 | FUN_fffff8000029e350 | 疑似（快速调用白名单成员，能力位0x2000000000） | 24 | 0 | 0x0002 | 0 | 65 |
+| 0x115 | FUN_fffff800002a0180 | 未确认 | 280 | 0 | 0x0000 | 0 | 194 |

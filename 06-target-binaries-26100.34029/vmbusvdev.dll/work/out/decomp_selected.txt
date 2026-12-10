@@ -1,0 +1,1679 @@
+
+//////// entry @ 180001f00 ////////
+
+void entry(undefined *param_1,uint param_2,void *param_3)
+
+{
+  if (param_2 == 1) {
+    __security_init_cookie();
+  }
+  dllmain_dispatch(param_1,param_2,param_3);
+  return;
+}
+
+
+
+//////// tls_callback_0 @ 180001f50 ////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+
+void tls_callback_0(undefined8 param_1,int param_2)
+
+{
+  longlong lVar1;
+  undefined **ppuVar2;
+  
+  if ((param_2 == 2) &&
+     (lVar1 = *(longlong *)((longlong)ThreadLocalStoragePointer + (ulonglong)_tls_index * 8),
+     *(char *)(lVar1 + 0x10) != '\x01')) {
+    *(undefined1 *)(lVar1 + 0x10) = 1;
+    for (ppuVar2 = &PTR_tls_TraceContext___180025198; ppuVar2 != (undefined **)&DAT_1800251a0;
+        ppuVar2 = ppuVar2 + 1) {
+      if ((code *)*ppuVar2 != (code *)0x0) {
+        (*(code *)*ppuVar2)();
+      }
+    }
+  }
+  return;
+}
+
+
+
+//////// DllCanUnloadNow @ 18001bfd0 ////////
+
+HRESULT __stdcall DllCanUnloadNow(void)
+
+{
+  HRESULT HVar1;
+  
+                    /* 0x1bfd0  1  DllCanUnloadNow */
+  HVar1 = 0;
+  if ((*(int *)(DAT_18003b520 + 0x28) != 0) || (Vml::VmSharableObject::gm_AllocatedObjectCount != 0)
+     ) {
+    HVar1 = 1;
+  }
+  return HVar1;
+}
+
+
+
+//////// DllGetClassObject @ 18001c000 ////////
+
+HRESULT __stdcall DllGetClassObject(IID *rclsid,IID *riid,LPVOID *ppv)
+
+{
+  long lVar1;
+  
+                    /* 0x1c000  2  DllGetClassObject */
+  lVar1 = Vml::VmComDllModule<VmbusVdevModule,Vml::VmDllModule<VmbusVdevModule>_>::DllGetClassObject
+                    ((VmComDllModule<VmbusVdevModule,Vml::VmDllModule<VmbusVdevModule>_> *)rclsid,
+                     rclsid,riid,ppv);
+  return lVar1;
+}
+
+
+
+//////// DllGetClassObject @ 180019d0c ////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+/* public: long __cdecl Vml::VmComDllModule<class VmbusVdevModule,class Vml::VmDllModule<class
+   VmbusVdevModule> >::DllGetClassObject(struct _GUID const & __ptr64,struct _GUID const &
+   __ptr64,void * __ptr64 * __ptr64) __ptr64 */
+
+long __thiscall
+Vml::VmComDllModule<VmbusVdevModule,Vml::VmDllModule<VmbusVdevModule>_>::DllGetClassObject
+          (VmComDllModule<VmbusVdevModule,Vml::VmDllModule<VmbusVdevModule>_> *this,_GUID *param_1,
+          _GUID *param_2,void **param_3)
+
+{
+  longlong *plVar1;
+  longlong lVar2;
+  int iVar3;
+  long lVar4;
+  undefined **ppuVar5;
+  void *unaff_retaddr;
+  undefined1 auStack_38 [32];
+  longlong *local_18;
+  ulonglong local_10;
+  
+  local_10 = __security_cookie ^ (ulonglong)auStack_38;
+  if (param_3 == (void **)0x0) {
+                    /* WARNING: Subroutine does not return */
+    wil::details::in1diag3::_Throw_Hr
+              (unaff_retaddr,0x167c,"onecore\\vm\\common/vml/VmCom.h",-0x7fffbffd);
+  }
+  *param_3 = (void *)0x0;
+  local_18 = (longlong *)0x0;
+  ppuVar5 = &g_ObjectMap;
+  do {
+    plVar1 = (longlong *)*ppuVar5;
+    if (plVar1 == (longlong *)0x0) {
+LAB_180019d7e:
+      plVar1 = local_18;
+      if (local_18 == (longlong *)0x0) {
+        lVar4 = -0x7ffbfeef;
+      }
+      else {
+        iVar3 = (**(code **)*local_18)(local_18,param_2,param_3);
+        if (iVar3 < 0) {
+                    /* WARNING: Subroutine does not return */
+          wil::details::in1diag3::_Throw_Hr
+                    (unaff_retaddr,0x168f,"onecore\\vm\\common/vml/VmCom.h",iVar3);
+        }
+        (**(code **)(*plVar1 + 0x10))(plVar1);
+        lVar4 = 0;
+      }
+      return lVar4;
+    }
+    lVar2._0_4_ = param_1->Data1;
+    lVar2._4_2_ = param_1->Data2;
+    lVar2._6_2_ = param_1->Data3;
+    if ((lVar2 == *plVar1) && (*(longlong *)param_1->Data4 == plVar1[1])) {
+      local_18 = (longlong *)(*(code *)ppuVar5[2])();
+      goto LAB_180019d7e;
+    }
+    ppuVar5 = ppuVar5 + 6;
+  } while( true );
+}
+
+
+
+//////// DllMain @ 180019e18 ////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* public: int __cdecl Vml::VmDllModule<class VmbusVdevModule>::DllMain(struct HINSTANCE__ *
+   __ptr64,unsigned long,void * __ptr64) __ptr64 */
+
+int __thiscall
+Vml::VmDllModule<VmbusVdevModule>::DllMain
+          (VmDllModule<VmbusVdevModule> *this,HINSTANCE__ *param_1,ulong param_2,void *param_3)
+
+{
+  undefined *puVar1;
+  VmDllModule<VmbusVdevModule> *this_00;
+  undefined **ppuVar2;
+  
+  this_00 = DAT_18003b520;
+  if (param_2 == 0) {
+    if (param_3 == (void *)0x0) {
+      ppuVar2 = &g_ObjectMap;
+      puVar1 = g_ObjectMap;
+      while (puVar1 != (undefined *)0x0) {
+        if ((code *)ppuVar2[3] != (code *)0x0) {
+          (*(code *)ppuVar2[3])();
+        }
+        ppuVar2 = ppuVar2 + 6;
+        puVar1 = *ppuVar2;
+      }
+      VmModule<VmbusVdevModule>::Finalize((VmModule<VmbusVdevModule> *)this_00);
+    }
+  }
+  else if (param_2 == 1) {
+    AttachToProcess(DAT_18003b520,param_1);
+  }
+  return 1;
+}
+
+
+
+//////// DllMain @ 18001c014 ////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+
+int DllMain(undefined *param_1,nothrow_t *param_2,void *param_3)
+
+{
+  undefined8 *puVar1;
+  int iVar2;
+  VmbusTraceProvider *pVVar3;
+  code *pcVar4;
+  ulong uVar5;
+  undefined1 auStack_d8 [32];
+  FailureInfo local_b8 [160];
+  ulonglong local_18;
+  
+  local_18 = __security_cookie ^ (ulonglong)auStack_d8;
+  iVar2 = 1;
+  uVar5 = (ulong)param_2;
+  if (uVar5 == 1) {
+    param_2 = &std::nothrow;
+    DAT_18003b520 = operator_new(0x30,&std::nothrow);
+    if (DAT_18003b520 == (undefined8 *)0x0) {
+      DAT_18003b520 = (undefined8 *)0x0;
+      SetLastError(0xe);
+      return 0;
+    }
+    DAT_18003b520[1] = 0;
+    pcVar4 = VmbusTraceProvider::FallbackTelemetryCallback;
+    DAT_18003b520[2] = 0;
+    DAT_18003b520[3] = 0;
+    DAT_18003b520[4] = 0;
+    *(undefined4 *)(DAT_18003b520 + 5) = 0;
+    *DAT_18003b520 = VmbusVdevModule::vftable;
+    if ((wil::details::g_pfnTelemetryCallback != (_func_void_bool_FailureInfo_ptr *)0x0) &&
+       (wil::details::g_pfnTelemetryCallback != VmbusTraceProvider::FallbackTelemetryCallback)) {
+      memset(local_b8,0,0x98);
+                    /* WARNING: Subroutine does not return */
+      wil::details::WilFailFast(local_b8);
+    }
+    wil::details::g_pfnTelemetryCallback = VmbusTraceProvider::FallbackTelemetryCallback;
+    pVVar3 = VmbusTraceProvider::Instance();
+    *(undefined4 *)(pVVar3 + 0x14) = 2;
+    param_1 = pcVar4;
+  }
+  if (((DAT_18003b520 != (undefined8 *)0x0) &&
+      (iVar2 = Vml::VmDllModule<VmbusVdevModule>::DllMain
+                         ((VmDllModule<VmbusVdevModule> *)param_1,(HINSTANCE__ *)param_2,uVar5,
+                          param_3), puVar1 = DAT_18003b520, uVar5 == 0)) && (param_3 == (void *)0x0)
+     ) {
+    if (DAT_18003b520 != (undefined8 *)0x0) {
+      *DAT_18003b520 = VmbusVdevModule::vftable;
+      operator_delete__(puVar1);
+    }
+    DAT_18003b520 = (undefined8 *)0x0;
+  }
+  return iVar2;
+}
+
+
+
+//////// CreateInstance @ 180019a80 ////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+/* public: virtual long __cdecl Vml::VmComClassObject<class VmbusVdev>::CreateInstance(struct
+   IUnknown * __ptr64,struct _GUID const & __ptr64,void * __ptr64 * __ptr64) __ptr64 */
+
+long __thiscall
+Vml::VmComClassObject<VmbusVdev>::CreateInstance
+          (VmComClassObject<VmbusVdev> *this,IUnknown *param_1,_GUID *param_2,void **param_3)
+
+{
+  longlong lVar1;
+  int iVar2;
+  long lVar3;
+  VmbusVdev *this_00;
+  void *pvVar4;
+  VmSharableObject *this_01;
+  type_info *ptVar5;
+  longlong *plVar6;
+  void *unaff_retaddr;
+  undefined1 auStack_58 [40];
+  void *local_30;
+  ulonglong local_28;
+  
+  local_28 = __security_cookie ^ (ulonglong)auStack_58;
+  if (param_3 == (void **)0x0) {
+                    /* WARNING: Subroutine does not return */
+    wil::details::in1diag3::_Throw_Hr
+              (unaff_retaddr,0xc88,"onecore\\vm\\common/vml/VmCom.h",-0x7fffbffd);
+  }
+  *param_3 = (void *)0x0;
+  if ((param_1 != (IUnknown *)0x0) &&
+     ((lVar1._0_4_ = param_2->Data1, lVar1._4_2_ = param_2->Data2, lVar1._6_2_ = param_2->Data3,
+      lVar1 != 0 || (*(longlong *)param_2->Data4 != 0x46000000000000c0)))) {
+    lVar3 = wil::verify_hresult<long>(-0x7fffbffe);
+                    /* WARNING: Subroutine does not return */
+    wil::details::in1diag3::_Throw_Hr(unaff_retaddr,0x338,"onecore\\vm\\common/vml/VmCom.h",lVar3);
+  }
+  local_30 = (void *)0x0;
+  this_00 = operator_new(0x238);
+  ptVar5 = (type_info *)0x0;
+  memset(this_00,0,0x238);
+  pvVar4 = (void *)VmbusVdev::VmbusVdev(this_00);
+  if (pvVar4 == (void *)0x0) {
+    this_01 = (VmSharableObject *)0x0;
+  }
+  else {
+    this_01 = (VmSharableObject *)
+              ((longlong)*(int *)(*(longlong *)((longlong)pvVar4 + 8) + 4) + 8 + (longlong)pvVar4);
+  }
+  VmSharableObject::AddUserInternal(this_01,ptVar5);
+  plVar6 = (longlong *)(-(ulonglong)(pvVar4 != (void *)0x0) & (longlong)pvVar4 + 0x18U);
+  if (param_1 == (IUnknown *)0x0) {
+    iVar2 = (**(code **)*plVar6)(plVar6,param_2,&local_30);
+    (**(code **)(*plVar6 + 0x10))(plVar6);
+  }
+  else {
+    *(IUnknown **)((longlong)pvVar4 + 0x10) = param_1;
+    iVar2 = 0;
+    local_30 = pvVar4;
+  }
+  if (-1 < iVar2) {
+    *param_3 = local_30;
+    return 0;
+  }
+                    /* WARNING: Subroutine does not return */
+  wil::details::in1diag3::_Throw_Hr(unaff_retaddr,0x353,"onecore\\vm\\common/vml/VmCom.h",iVar2);
+}
+
+
+
+//////// VmbusVdev @ 18000d96c ////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* public: __cdecl VmbusVdev::VmbusVdev(void) __ptr64 */
+
+VmbusVdev * __thiscall VmbusVdev::VmbusVdev(VmbusVdev *this)
+
+{
+  VmSharableObject *this_00;
+  uchar uVar1;
+  undefined7 extraout_var;
+  VmbusVdev *pVVar2;
+  uint uVar3;
+  undefined8 in_R8;
+  undefined8 in_R9;
+  void *unaff_retaddr;
+  ulonglong local_res8;
+  
+  *(undefined1 **)(this + 8) = &_vbtable_;
+  Vml::VmSharableObject::VmSharableObject((VmSharableObject *)(this + 0x1e8));
+  *(undefined8 *)(this + 0x10) = 0;
+  if (Vml::VmModuleBase::gm_ModuleBase == (VmModuleBase *)0x0) {
+    uVar1 = VmlIsDebugTraceEnabled(2);
+    if ((int)CONCAT71(extraout_var,uVar1) != 0) {
+      VmlDebugTrace(2,
+                    L"A derivative of VmModuleBase has not been constructed!\n   This usually occurs because a portion of the VML has been\n   used in a component that is not built from one of the VML\n   module classes.\n"
+                    ,in_R8,in_R9);
+    }
+                    /* WARNING: Subroutine does not return */
+    wil::details::in1diag3::_FailFast_Unexpected
+              (unaff_retaddr,0xa9,"onecore\\vm\\common\\vml\\VmModules.h");
+  }
+  (**(code **)(*(longlong *)Vml::VmModuleBase::gm_ModuleBase + 8))
+            (Vml::VmModuleBase::gm_ModuleBase,1);
+  *(undefined8 *)(this + 0x20) = 0;
+  *(undefined8 *)(this + 0x28) = 0;
+  *(undefined8 *)(this + 0x30) = 0;
+  *(undefined8 *)(this + 0x38) = 7;
+  *(undefined2 *)(this + 0x20) = 0;
+  *(undefined8 *)(this + 0x40) = 0;
+  *(undefined8 *)(this + 0x48) = 0;
+  *(undefined8 *)(this + 0x50) = 0;
+  *(undefined8 *)(this + 0x58) = 7;
+  *(undefined2 *)(this + 0x40) = 0;
+  *(undefined8 *)(this + 0x60) = 0;
+  *(undefined8 *)(this + 0x68) = 0;
+  *(undefined8 *)(this + 0x70) = 0;
+  *(undefined8 *)(this + 0x78) = 0;
+  *(undefined8 *)(this + 0x80) = 0;
+  *(undefined8 *)(this + 0x88) = 0;
+  *(undefined8 *)(this + 0x90) = 0;
+  *(undefined8 *)(this + 0x98) = 7;
+  *(undefined2 *)(this + 0x80) = 0;
+  *(undefined8 *)(this + 0xa0) = 0;
+  *(undefined4 *)(this + 0xa8) = 0;
+  _eh_vector_constructor_iterator_
+            (this + 0xb0,8,4,Microsoft::WRL::ComPtr<IUnknown>::ComPtr<IUnknown>,
+             Microsoft::WRL::ComPtr<IUnknown>::~ComPtr<IUnknown>);
+  *(undefined ***)this = vftable_for_Vml__VmComObject_;
+  *(undefined ***)(this + 0x18) =
+       vftable_for_VirtualDeviceEx<VirtualDeviceBase,ConfigurationSchema<Config::Devices::VMBus::VMBusDevice,513,1024,4294967295>,ServiceDependencies<ISecurityManager,IVmMemoryManagement,IVmPartitionServices,IVmHandleBrokerServices>_>_
+  ;
+  *(undefined ***)(this + 0xd0) = vftable_for_IVmbusServices_;
+  *(undefined ***)(this + 0xd8) = vftable_for_ITransferableHandles_;
+  *(undefined ***)(this + (longlong)*(int *)(*(longlong *)(this + 8) + 4) + 8) =
+       vftable_for_Vml__VmSharableObject_;
+  *(undefined4 *)(this + 0xe8) = 0;
+  InitializeSRWLock((PSRWLOCK)(this + 0xe0));
+  *(undefined8 *)(this + 0xf0) = 0xffffffffffffffff;
+  *(undefined8 *)(this + 0xf8) = 0;
+  this[0x140] = (VmbusVdev)0x0;
+  InitializeConditionVariable((PCONDITION_VARIABLE)(this + 0x148));
+  this_00 = (VmSharableObject *)(this + 0x150);
+  Vml::VmSharableObject::VmSharableObject(this_00);
+  *(undefined4 *)(this + 0x1a0) = 0;
+  *(undefined8 *)(this + 0x1a8) = 0;
+  *(undefined8 *)(this + 0x1b0) = 0xffffffffffffffff;
+  *(undefined8 *)(this + 0x1b8) = 0;
+  *(undefined ***)this_00 = Vml::VmCompletionHandlerIoMethodCaller<VmbusVdev>::vftable;
+  *(undefined8 *)(this + 0x1c0) = 0;
+  *(undefined8 *)(this + 0x1c8) = 0;
+  *(undefined8 *)(this + 0x1d0) = 0;
+  *(undefined2 *)(this + 0x1e4) = 0;
+  *(undefined8 *)(this + 0x100) = 0;
+  *(undefined8 *)(this + 0x108) = 0;
+  *(undefined8 *)(this + 0x110) = 0;
+  *(undefined8 *)(this + 0x118) = 0;
+  *(undefined8 *)(this + 0x120) = 0;
+  *(undefined8 *)(this + 0x128) = 0;
+  *(undefined8 *)(this + 0x130) = 0;
+  *(undefined8 *)(this + 0x138) = 0;
+  if ((this_00 < this) || (uVar3 = 0x20000000, (VmSharableObject *)(this + 0x238) < this_00)) {
+    uVar3 = 0;
+  }
+  pVVar2 = this + (longlong)*(int *)(*(longlong *)(this + 8) + 4) + 8;
+  if (((*(longlong *)(this + 0x158) == 0) && ((*(uint *)(this + 0x160) & 0x7000000) == 0)) &&
+     ((*(uint *)(pVVar2 + 0x10) & 0x7000000) == 0)) {
+    *(VmbusVdev **)(this + 0x158) = pVVar2;
+    *(undefined8 *)(this + 0x170) = *(undefined8 *)(pVVar2 + 0x18);
+    *(VmSharableObject **)(pVVar2 + 0x18) = this_00;
+    local_res8 = (ulonglong)uVar3;
+    LOCK();
+    *(ulonglong *)(this + 0x160) = *(ulonglong *)(this + 0x160) | local_res8;
+    UNLOCK();
+    *(VmbusVdev **)(this + 0x1c0) = this;
+    *(code **)(this + 0x1c8) = OnCompletion;
+    *(undefined8 *)(this + 0x1d0) = 0;
+    return this;
+  }
+                    /* WARNING: Subroutine does not return */
+  wil::details::in1diag3::_FailFast_Unexpected
+            (unaff_retaddr,0x13a8,"onecore\\vm\\common\\vml\\VmSharableObject.h");
+}
+
+
+
+//////// VMBusUserModeTransportImpl @ 18001c440 ////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* public: __cdecl VMBusUserModeTransportImpl::VMBusUserModeTransportImpl(struct
+   IVMBusTransport::Config const & __ptr64,struct IVMBusTransportClient & __ptr64) __ptr64 */
+
+VMBusUserModeTransportImpl * __thiscall
+VMBusUserModeTransportImpl::VMBusUserModeTransportImpl
+          (VMBusUserModeTransportImpl *this,Config *param_1,IVMBusTransportClient *param_2)
+
+{
+  VMBusUserModeTransportImpl *pVVar1;
+  undefined8 *pv;
+  longlong *plVar2;
+  int *piVar3;
+  int iVar4;
+  ushort uVar5;
+  undefined8 uVar6;
+  PTP_WAIT pwa;
+  PTP_WORK pwk;
+  HANDLE hObject;
+  longlong lVar7;
+  longlong *plVar8;
+  DWORD DVar9;
+  void *pvVar10;
+  undefined **ppuVar11;
+  undefined8 *puVar12;
+  PTP_WAIT p_Var13;
+  PTP_WORK p_Var14;
+  VMBusUserModeTransportImpl *pVVar15;
+  void *unaff_retaddr;
+  VMBusUserModeTransportImpl *local_1e8;
+  VMBusUserModeTransportImpl *local_1e0;
+  undefined8 local_1d8;
+  longlong *plStack_1d0;
+  undefined8 local_1c8;
+  undefined8 uStack_1c0;
+  undefined8 local_1b8;
+  undefined8 uStack_1b0;
+  undefined8 local_1a8;
+  ushort uStack_1a0;
+  undefined2 uStack_19e;
+  undefined4 uStack_19c;
+  undefined1 local_198;
+  undefined7 uStack_197;
+  undefined4 uStack_190;
+  undefined4 uStack_18c;
+  undefined4 uStack_188;
+  undefined4 uStack_184;
+  undefined4 uStack_180;
+  undefined4 uStack_17c;
+  undefined4 uStack_178;
+  undefined4 uStack_174;
+  undefined4 uStack_170;
+  undefined4 local_16c;
+  undefined4 uStack_168;
+  undefined4 uStack_164;
+  undefined4 uStack_160;
+  undefined4 local_15c;
+  undefined4 uStack_158;
+  undefined4 uStack_154;
+  undefined4 uStack_150;
+  undefined4 local_14c;
+  undefined4 uStack_148;
+  undefined4 uStack_144;
+  undefined4 uStack_140;
+  undefined4 local_13c;
+  undefined4 uStack_138;
+  undefined4 uStack_134;
+  undefined4 uStack_130;
+  undefined4 local_12c;
+  undefined4 uStack_128;
+  undefined4 uStack_124;
+  undefined4 uStack_120;
+  undefined4 uStack_11c;
+  VMBusUserModeTransportImpl *local_118;
+  undefined4 local_108;
+  undefined4 uStack_104;
+  undefined4 uStack_100;
+  undefined4 uStack_fc;
+  undefined8 local_f8;
+  undefined8 uStack_f0;
+  undefined8 local_e8;
+  undefined8 uStack_e0;
+  undefined8 local_d8;
+  undefined8 uStack_d0;
+  undefined8 local_c8;
+  undefined8 uStack_c0;
+  undefined8 local_b8;
+  undefined8 uStack_b0;
+  undefined8 local_a8;
+  undefined8 uStack_a0;
+  undefined8 local_98;
+  undefined8 uStack_90;
+  undefined8 local_88;
+  undefined8 uStack_80;
+  undefined8 local_78;
+  undefined8 uStack_70;
+  undefined8 local_68;
+  undefined8 uStack_60;
+  undefined8 local_58;
+  undefined8 uStack_50;
+  undefined4 local_48;
+  undefined4 uStack_44;
+  undefined4 uStack_40;
+  undefined4 uStack_3c;
+  
+  *(undefined8 *)this = 0;
+  *(undefined8 *)(this + 8) = 0;
+  *(undefined8 *)(this + 0x10) = 0;
+  *(undefined8 *)(this + 0x18) = 0;
+  *(undefined8 *)(this + 0x20) = 0;
+  *(undefined8 *)(this + 0x28) = 0;
+  *(undefined8 *)(this + 0x30) = 0;
+  *(undefined8 *)(this + 0x38) = 0;
+  *(undefined8 *)(this + 0x40) = 0;
+  *(undefined8 *)(this + 0x48) = 0;
+  *(IVMBusTransportClient **)(this + 0x50) = param_2;
+  local_118 = this;
+  memset(this + 0x80,0,0xc0);
+  *(undefined8 *)(this + 0x140) = 0;
+  *(undefined8 *)(this + 0x148) = 0;
+  *(undefined8 *)(this + 0x150) = 0;
+  *(undefined8 *)(this + 0x158) = 0;
+  *(undefined2 *)(this + 0x160) = 0;
+  this[0x162] = (VMBusUserModeTransportImpl)0x0;
+  this[0x163] = (VMBusUserModeTransportImpl)((byte)(*(uint *)(param_1 + 0xc0) >> 3) & 1);
+  this[0x164] = (VMBusUserModeTransportImpl)
+                ((byte)((ushort)*(undefined2 *)(param_1 + 0x42) >> 0xe) & 1);
+  local_1e8 = this + 0x168;
+  *(undefined8 *)local_1e8 = 0;
+  *(undefined8 *)(this + 0x170) = 0xffffffffffffffff;
+  pVVar1 = this + 0x178;
+  *(undefined8 *)pVVar1 = 0;
+  *(undefined8 *)(this + 0x180) = 0;
+  local_1e0 = pVVar1;
+  pvVar10 = operator_new(0x50);
+  *(void **)pvVar10 = pvVar10;
+  *(void **)((longlong)pvVar10 + 8) = pvVar10;
+  *(void **)((longlong)pvVar10 + 0x10) = pvVar10;
+  *(undefined2 *)((longlong)pvVar10 + 0x18) = 0x101;
+  *(void **)pVVar1 = pvVar10;
+  *(undefined4 *)(this + 0x188) = 1;
+  *(undefined4 *)(this + 0x18c) = 0x800000;
+  *(undefined8 *)(this + 400) = 0xffffffffffffffff;
+  uVar5 = *(ushort *)(param_1 + 0x42);
+  if ((uVar5 >> 0xd & 1) == 0) {
+                    /* WARNING: Subroutine does not return */
+    wil::details::in1diag3::_Throw_Hr
+              (unaff_retaddr,0x34,"onecore\\vm\\common\\vmbuspipeio\\vmbususermodetransport.cpp",
+               -0x7ff8ffce);
+  }
+  memset(&local_1c8,0,0xb0);
+  local_1c8 = *(undefined8 *)(param_1 + 0x1c);
+  uStack_1c0 = *(undefined8 *)(param_1 + 0x24);
+  local_1b8 = *(undefined8 *)(param_1 + 0x2c);
+  uStack_1b0 = *(undefined8 *)(param_1 + 0x34);
+  uStack_19e = *(undefined2 *)(param_1 + 0x40);
+  if ((uVar5 & 1) != 0) {
+    uStack_1a0 = uStack_1a0 | 1;
+  }
+  if (((uVar5 & 0x10) != 0) || (((byte)param_1[0xc0] & 8) == 0)) {
+    uStack_1a0 = uStack_1a0 | 0x10;
+  }
+  if ((short)uVar5 < 0) {
+    local_198 = 2;
+  }
+  if ((uVar5 & 0x1000) != 0) {
+    uStack_1a0 = uStack_1a0 | 0x1000;
+  }
+  if ((uVar5 & 0x100) != 0) {
+    uStack_1a0 = uStack_1a0 | 0x100;
+  }
+  if ((*(uint *)(param_1 + 0xc0) & 4) == 0) {
+    if ((*(uint *)(param_1 + 0xc0) & 8) == 0) {
+                    /* WARNING: Subroutine does not return */
+      wil::details::in1diag3::_Throw_Win32
+                (unaff_retaddr,0x5f,"onecore\\vm\\common\\vmbuspipeio\\vmbususermodetransport.cpp",
+                 0x32);
+    }
+    uStack_190 = (undefined4)*(undefined8 *)(param_1 + 0x44);
+    uStack_18c = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x44) >> 0x20);
+    uStack_188 = (undefined4)*(undefined8 *)(param_1 + 0x4c);
+    uStack_184 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x4c) >> 0x20);
+    uStack_180 = (undefined4)*(undefined8 *)(param_1 + 0x54);
+    uStack_17c = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x54) >> 0x20);
+    uStack_178 = (undefined4)*(undefined8 *)(param_1 + 0x5c);
+    uStack_174 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x5c) >> 0x20);
+    uStack_170 = (undefined4)*(undefined8 *)(param_1 + 100);
+    local_16c = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 100) >> 0x20);
+    uStack_168 = (undefined4)*(undefined8 *)(param_1 + 0x6c);
+    uStack_164 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x6c) >> 0x20);
+    uStack_160 = (undefined4)*(undefined8 *)(param_1 + 0x74);
+    local_15c = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x74) >> 0x20);
+    uStack_158 = (undefined4)*(undefined8 *)(param_1 + 0x7c);
+    uStack_154 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x7c) >> 0x20);
+    uStack_150 = (undefined4)*(undefined8 *)(param_1 + 0x84);
+    local_14c = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x84) >> 0x20);
+    uStack_148 = (undefined4)*(undefined8 *)(param_1 + 0x8c);
+    uStack_144 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x8c) >> 0x20);
+    uStack_140 = (undefined4)*(undefined8 *)(param_1 + 0x94);
+    local_13c = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x94) >> 0x20);
+    uStack_138 = (undefined4)*(undefined8 *)(param_1 + 0x9c);
+    uStack_134 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x9c) >> 0x20);
+    uStack_130 = (undefined4)*(undefined8 *)(param_1 + 0xa4);
+    local_12c = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0xa4) >> 0x20);
+    uStack_128 = (undefined4)*(undefined8 *)(param_1 + 0xac);
+    uStack_124 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0xac) >> 0x20);
+  }
+  else {
+    uStack_190 = 4;
+    uStack_18c = (undefined4)*(undefined8 *)(param_1 + 0x44);
+    uStack_188 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x44) >> 0x20);
+    uStack_184 = (undefined4)*(undefined8 *)(param_1 + 0x4c);
+    uStack_180 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x4c) >> 0x20);
+    uStack_17c = (undefined4)*(undefined8 *)(param_1 + 0x54);
+    uStack_178 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x54) >> 0x20);
+    uStack_174 = (undefined4)*(undefined8 *)(param_1 + 0x5c);
+    uStack_170 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x5c) >> 0x20);
+    local_16c = (undefined4)*(undefined8 *)(param_1 + 100);
+    uStack_168 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 100) >> 0x20);
+    uStack_164 = (undefined4)*(undefined8 *)(param_1 + 0x6c);
+    uStack_160 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x6c) >> 0x20);
+    local_15c = (undefined4)*(undefined8 *)(param_1 + 0x74);
+    uStack_158 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x74) >> 0x20);
+    uStack_154 = (undefined4)*(undefined8 *)(param_1 + 0x7c);
+    uStack_150 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x7c) >> 0x20);
+    local_14c = (undefined4)*(undefined8 *)(param_1 + 0x84);
+    uStack_148 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x84) >> 0x20);
+    uStack_144 = (undefined4)*(undefined8 *)(param_1 + 0x8c);
+    uStack_140 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x8c) >> 0x20);
+    local_13c = (undefined4)*(undefined8 *)(param_1 + 0x94);
+    uStack_138 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x94) >> 0x20);
+    uStack_134 = (undefined4)*(undefined8 *)(param_1 + 0x9c);
+    uStack_130 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0x9c) >> 0x20);
+    local_12c = (undefined4)*(undefined8 *)(param_1 + 0xa4);
+    uStack_128 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0xa4) >> 0x20);
+    uStack_124 = (undefined4)*(undefined8 *)(param_1 + 0xac);
+    uStack_120 = (undefined4)((ulonglong)*(undefined8 *)(param_1 + 0xac) >> 0x20);
+  }
+  uStack_c0 = CONCAT44(uStack_19c,CONCAT22(uStack_19e,uStack_1a0));
+  local_c8 = local_1a8;
+  local_b8 = CONCAT71(uStack_197,local_198);
+  uStack_b0 = CONCAT44(uStack_18c,uStack_190);
+  local_a8 = CONCAT44(uStack_184,uStack_188);
+  uStack_a0 = CONCAT44(uStack_17c,uStack_180);
+  local_98 = CONCAT44(uStack_174,uStack_178);
+  uStack_90 = CONCAT44(local_16c,uStack_170);
+  local_88 = CONCAT44(uStack_164,uStack_168);
+  uStack_80 = CONCAT44(local_15c,uStack_160);
+  local_78 = CONCAT44(uStack_154,uStack_158);
+  uStack_70 = CONCAT44(local_14c,uStack_150);
+  local_68 = CONCAT44(uStack_144,uStack_148);
+  uStack_60 = CONCAT44(local_13c,uStack_140);
+  local_58 = CONCAT44(uStack_134,uStack_138);
+  uStack_50 = CONCAT44(local_12c,uStack_130);
+  local_48 = uStack_128;
+  uStack_44 = uStack_124;
+  uStack_40 = uStack_120;
+  uStack_3c = uStack_11c;
+  ppuVar11 = &PTR_u_offer_180024918;
+  if (*(longlong *)(param_1 + 8) == 0) {
+    ppuVar11 = &PTR_u_____VMBus_offer_180024928;
+  }
+  local_108 = *(undefined4 *)ppuVar11;
+  uStack_104 = *(undefined4 *)((longlong)ppuVar11 + 4);
+  uStack_100 = *(undefined4 *)(ppuVar11 + 1);
+  uStack_fc = *(undefined4 *)((longlong)ppuVar11 + 0xc);
+  local_e8 = local_1c8;
+  uStack_e0 = uStack_1c0;
+  local_d8 = local_1b8;
+  uStack_d0 = uStack_1b0;
+  VMBus::Channel::Channel((Channel *)(this + 0x198),*(longlong *)(param_1 + 8),&local_108,&local_e8)
+  ;
+  *(undefined8 *)(this + 0x2c8) = 0;
+  uVar6 = *(undefined8 *)(this + 0x2a8);
+  local_1e0 = this + 0x2d0;
+  puVar12 = operator_new(0x18);
+  *puVar12 = 0;
+  puVar12[1] = 0;
+  *(undefined4 *)(puVar12 + 1) = 1;
+  *(undefined4 *)((longlong)puVar12 + 0xc) = 1;
+  *puVar12 = std::_Ref_count_obj2<<lambda_25b051592d3803a8f5dcce4dc7f54cbf>_>::vftable;
+  pv = puVar12 + 2;
+  *pv = this;
+  local_f8 = 0;
+  uStack_f0 = 0;
+  local_1e8 = (VMBusUserModeTransportImpl *)&local_1d8;
+  *(undefined8 *)(this + 0x2d0) = uVar6;
+  *(undefined8 **)(this + 0x2d8) = pv;
+  *(undefined8 **)(this + 0x2e0) = puVar12;
+  local_1d8 = 0;
+  plStack_1d0 = (longlong *)0x0;
+  *(undefined8 *)(this + 0x2e8) = 0;
+  p_Var13 = CreateThreadpoolWait
+                      (VMBus::InterruptHandler::
+                       WaitCallback<<lambda_25b051592d3803a8f5dcce4dc7f54cbf>_>,pv,
+                       (PTP_CALLBACK_ENVIRON)0x0);
+  pwa = *(PTP_WAIT *)(this + 0x2e8);
+  if (pwa != (PTP_WAIT)0x0) {
+    DVar9 = GetLastError();
+    SetThreadpoolWait(pwa,(HANDLE)0x0,(PFILETIME)0x0);
+    WaitForThreadpoolWaitCallbacks(pwa,1);
+    CloseThreadpoolWait(pwa);
+    SetLastError(DVar9);
+  }
+  plVar8 = plStack_1d0;
+  *(PTP_WAIT *)(this + 0x2e8) = p_Var13;
+  if (p_Var13 != (PTP_WAIT)0x0) {
+    if (plStack_1d0 != (longlong *)0x0) {
+      LOCK();
+      plVar2 = plStack_1d0 + 1;
+      lVar7 = *plVar2;
+      *(int *)plVar2 = (int)*plVar2 + -1;
+      UNLOCK();
+      if ((int)lVar7 == 1) {
+        (**(code **)*plStack_1d0)(plStack_1d0);
+        LOCK();
+        piVar3 = (int *)((longlong)plVar8 + 0xc);
+        iVar4 = *piVar3;
+        *piVar3 = *piVar3 + -1;
+        UNLOCK();
+        if (iVar4 == 1) {
+          (**(code **)(*plVar8 + 8))(plVar8);
+        }
+      }
+    }
+    p_Var14 = CreateThreadpoolWork(PollWorkCallback,this,(PTP_CALLBACK_ENVIRON)0x0);
+    pwk = *(PTP_WORK *)(this + 0x2c8);
+    if (pwk != (PTP_WORK)0x0) {
+      DVar9 = GetLastError();
+      WaitForThreadpoolWorkCallbacks(pwk,1);
+      CloseThreadpoolWork(pwk);
+      SetLastError(DVar9);
+    }
+    *(PTP_WORK *)(this + 0x2c8) = p_Var14;
+    if (p_Var14 != (PTP_WORK)0x0) {
+      if (this[0x164] != (VMBusUserModeTransportImpl)0x0) {
+        pVVar15 = (VMBusUserModeTransportImpl *)VMBus::OpenRdmaHandle(&local_1e8);
+        pVVar1 = this + 400;
+        if (pVVar1 != pVVar15) {
+          uVar6 = *(undefined8 *)pVVar15;
+          hObject = *(HANDLE *)pVVar1;
+          if ((longlong)hObject - 1U < 0xfffffffffffffffe) {
+            DVar9 = GetLastError();
+            CloseHandle(hObject);
+            SetLastError(DVar9);
+          }
+          *(undefined8 *)pVVar1 = uVar6;
+          *(undefined8 *)pVVar15 = 0xffffffffffffffff;
+        }
+        if (local_1e8 + -1 < (VMBusUserModeTransportImpl *)0xfffffffffffffffe) {
+          CloseHandle(local_1e8);
+        }
+      }
+      return this;
+    }
+                    /* WARNING: Subroutine does not return */
+    wil::details::in1diag3::Throw_GetLastError
+              (unaff_retaddr,0x27,"onecore\\vm\\common\\vmbuspipeio\\vmbususermodetransport.cpp");
+  }
+                    /* WARNING: Subroutine does not return */
+  wil::details::in1diag3::Throw_GetLastError
+            (unaff_retaddr,0x18,"onecore\\vm\\dv\\vmbus\\user\\interrupthandler.cpp");
+}
+
+
+
+//////// InnerQueryInterface @ 180013360 ////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* public: virtual long __cdecl VmbusVdev::InnerQueryInterface(struct _GUID const & __ptr64,void *
+   __ptr64 * __ptr64) __ptr64 */
+
+long __thiscall VmbusVdev::InnerQueryInterface(VmbusVdev *this,_GUID *param_1,void **param_2)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  longlong lVar3;
+  longlong lVar4;
+  VmbusVdev *pVVar5;
+  
+  if (param_2 == (void **)0x0) {
+    return -0x7fffbffd;
+  }
+  lVar1._0_4_ = param_1->Data1;
+  lVar1._4_2_ = param_1->Data2;
+  lVar1._6_2_ = param_1->Data3;
+  if ((lVar1 != 0) || (*(longlong *)param_1->Data4 != 0x46000000000000c0)) {
+    lVar2._0_4_ = param_1->Data1;
+    lVar2._4_2_ = param_1->Data2;
+    lVar2._6_2_ = param_1->Data3;
+    if ((lVar2 == 0x4d878a8a0693ed7d) && (*(longlong *)param_1->Data4 == 0x9c3dc6b8031168a4)) {
+      pVVar5 = this + 0x18;
+    }
+    else {
+      lVar3._0_4_ = param_1->Data1;
+      lVar3._4_2_ = param_1->Data2;
+      lVar3._6_2_ = param_1->Data3;
+      if ((lVar3 == 0x4120f87fece3f556) && (*(longlong *)param_1->Data4 == 0xa90c5e5ea5aa379e)) {
+        pVVar5 = this + 0xd0;
+      }
+      else {
+        lVar4._0_4_ = param_1->Data1;
+        lVar4._4_2_ = param_1->Data2;
+        lVar4._6_2_ = param_1->Data3;
+        if ((lVar4 != 0x460e3b71c11390be) || (*(longlong *)param_1->Data4 != 0x3500ac45267eab8)) {
+          *param_2 = (void *)0x0;
+          return -0x7fffbffe;
+        }
+        pVVar5 = this + 0xd8;
+      }
+    }
+    this = (VmbusVdev *)(-(ulonglong)(this != (VmbusVdev *)0x0) & (ulonglong)pVVar5);
+  }
+  *param_2 = this;
+  if (this == (VmbusVdev *)0x0) {
+    return -0x7fffbffe;
+  }
+  (**(code **)(*(longlong *)this + 8))();
+  return 0;
+}
+
+
+
+//////// InnerQueryInterface @ 18001a3d0 ////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* public: virtual long __cdecl Vml::VmComClassObject<class VmbusVdev>::InnerQueryInterface(struct
+   _GUID const & __ptr64,void * __ptr64 * __ptr64) __ptr64 */
+
+long __thiscall
+Vml::VmComClassObject<VmbusVdev>::InnerQueryInterface
+          (VmComClassObject<VmbusVdev> *this,_GUID *param_1,void **param_2)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  
+  if (param_2 == (void **)0x0) {
+    return -0x7fffbffd;
+  }
+  lVar1._0_4_ = param_1->Data1;
+  lVar1._4_2_ = param_1->Data2;
+  lVar1._6_2_ = param_1->Data3;
+  if ((lVar1 != 0) || (*(longlong *)param_1->Data4 != 0x46000000000000c0)) {
+    lVar2._0_4_ = param_1->Data1;
+    lVar2._4_2_ = param_1->Data2;
+    lVar2._6_2_ = param_1->Data3;
+    if ((lVar2 != 1) || (*(longlong *)param_1->Data4 != 0x46000000000000c0)) {
+      *param_2 = (void *)0x0;
+      return -0x7fffbffe;
+    }
+    this = (VmComClassObject<VmbusVdev> *)
+           (-(ulonglong)(this != (VmComClassObject<VmbusVdev> *)0x0) & (ulonglong)(this + 0x10));
+  }
+  *param_2 = this;
+  if (this == (VmComClassObject<VmbusVdev> *)0x0) {
+    return -0x7fffbffe;
+  }
+  (**(code **)(*(longlong *)this + 8))();
+  return 0;
+}
+
+
+
+//////// QueryInterface @ 1800150c0 ////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct
+   Microsoft::WRL::RuntimeClassFlags<6>,0,0,0,struct ISequentialStream>::QueryInterface(struct _GUID
+   const & __ptr64,void * __ptr64 * __ptr64) __ptr64 */
+
+long __thiscall
+Microsoft::WRL::Details::
+RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<6>,0,0,0,ISequentialStream>::QueryInterface
+          (RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<6>,0,0,0,ISequentialStream> *this,
+          _GUID *param_1,void **param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  long lVar3;
+  
+  lVar3 = 0;
+  *param_2 = (void *)0x0;
+  if (((((param_1->Data1 == 0) &&
+        (iVar1._0_2_ = param_1->Data2, iVar1._2_2_ = param_1->Data3, iVar1 == 0)) &&
+       (*(int *)param_1->Data4 == 0xc0)) && (*(int *)(param_1->Data4 + 4) == 0x46000000)) ||
+     (((param_1->Data1 == 0xc733a30 &&
+       (iVar2._0_2_ = param_1->Data2, iVar2._2_2_ = param_1->Data3, iVar2 == 0x11ce2a1c)) &&
+      ((*(int *)param_1->Data4 == -0x55ff1a53 && (*(int *)(param_1->Data4 + 4) == 0x3d774400)))))) {
+    *param_2 = this;
+    (**(code **)(*(longlong *)this + 8))();
+  }
+  else {
+    lVar3 = -0x7fffbffe;
+  }
+  return lVar3;
+}
+
+
+
+//////// QueryInterface @ 180015140 ////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct
+   Microsoft::WRL::RuntimeClassFlags<6>,0,0,0,struct IVMBusTransport>::QueryInterface(struct _GUID
+   const & __ptr64,void * __ptr64 * __ptr64) __ptr64 */
+
+long __thiscall
+Microsoft::WRL::Details::
+RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<6>,0,0,0,IVMBusTransport>::QueryInterface
+          (RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<6>,0,0,0,IVMBusTransport> *this,
+          _GUID *param_1,void **param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  long lVar3;
+  
+  lVar3 = 0;
+  *param_2 = (void *)0x0;
+  if (((((param_1->Data1 == 0) &&
+        (iVar1._0_2_ = param_1->Data2, iVar1._2_2_ = param_1->Data3, iVar1 == 0)) &&
+       (*(int *)param_1->Data4 == 0xc0)) && (*(int *)(param_1->Data4 + 4) == 0x46000000)) ||
+     (((param_1->Data1 == 0x70fb8583 &&
+       (iVar2._0_2_ = param_1->Data2, iVar2._2_2_ = param_1->Data3, iVar2 == 0x4dae3193)) &&
+      ((*(int *)param_1->Data4 == 0x429620a9 && (*(int *)(param_1->Data4 + 4) == 0x7da64ca8)))))) {
+    *param_2 = this;
+    (**(code **)(*(longlong *)this + 8))();
+  }
+  else {
+    lVar3 = -0x7fffbffe;
+  }
+  return lVar3;
+}
+
+
+
+//////// QueryInterface @ 1800151c0 ////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* public: virtual long __cdecl VmbusVdev::QueryInterface(struct _GUID const & __ptr64,void *
+   __ptr64 * __ptr64) __ptr64 */
+
+long __thiscall VmbusVdev::QueryInterface(VmbusVdev *this,_GUID *param_1,void **param_2)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  longlong lVar3;
+  longlong lVar4;
+  undefined8 *puVar5;
+  long lVar6;
+  VmbusVdev *pVVar7;
+  
+  puVar5 = *(undefined8 **)(this + -8);
+  pVVar7 = this + -0x18;
+  if (puVar5 != (undefined8 *)0x0) {
+    lVar6 = (**(code **)*puVar5)(puVar5);
+    return lVar6;
+  }
+  if (param_2 != (void **)0x0) {
+    lVar1._0_4_ = param_1->Data1;
+    lVar1._4_2_ = param_1->Data2;
+    lVar1._6_2_ = param_1->Data3;
+    if ((lVar1 != 0) || (*(longlong *)param_1->Data4 != 0x46000000000000c0)) {
+      lVar2._0_4_ = param_1->Data1;
+      lVar2._4_2_ = param_1->Data2;
+      lVar2._6_2_ = param_1->Data3;
+      if ((lVar2 != 0x4d878a8a0693ed7d) || (*(longlong *)param_1->Data4 != 0x9c3dc6b8031168a4)) {
+        lVar3._0_4_ = param_1->Data1;
+        lVar3._4_2_ = param_1->Data2;
+        lVar3._6_2_ = param_1->Data3;
+        if ((lVar3 == 0x4120f87fece3f556) && (*(longlong *)param_1->Data4 == 0xa90c5e5ea5aa379e)) {
+          this = this + 0xb8;
+        }
+        else {
+          lVar4._0_4_ = param_1->Data1;
+          lVar4._4_2_ = param_1->Data2;
+          lVar4._6_2_ = param_1->Data3;
+          if ((lVar4 != 0x460e3b71c11390be) || (*(longlong *)param_1->Data4 != 0x3500ac45267eab8)) {
+            *param_2 = (void *)0x0;
+            return -0x7fffbffe;
+          }
+          this = this + 0xc0;
+        }
+      }
+      pVVar7 = (VmbusVdev *)(-(ulonglong)(pVVar7 != (VmbusVdev *)0x0) & (ulonglong)this);
+    }
+    *param_2 = pVVar7;
+    if (pVVar7 == (VmbusVdev *)0x0) {
+      return -0x7fffbffe;
+    }
+    (**(code **)(*(longlong *)pVVar7 + 8))();
+    return 0;
+  }
+  return -0x7fffbffd;
+}
+
+
+
+//////// PowerOnRestore @ 180014bd0 ////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* WARNING: Removing unreachable block (ram,0x000180014d08) */
+/* public: virtual long __cdecl VmbusVdev::PowerOnRestore(struct IVirtualDeviceRepository *
+   __ptr64,enum VDEVStateFlags) __ptr64 */
+
+long __thiscall
+VmbusVdev::PowerOnRestore(VmbusVdev *this,IVirtualDeviceRepository *param_1,VDEVStateFlags param_2)
+
+{
+  uchar uVar1;
+  long lVar2;
+  int iVar3;
+  uint uVar4;
+  void *pvVar5;
+  undefined7 extraout_var;
+  ulonglong uVar6;
+  uint uVar7;
+  void *unaff_retaddr;
+  undefined1 auStackY_f8 [32];
+  uint local_a8 [2];
+  IVirtualDeviceRepository *local_a0;
+  void *local_98;
+  ushort local_88 [32];
+  ulonglong local_48;
+  
+  local_48 = __security_cookie ^ (ulonglong)auStackY_f8;
+  local_a8[0] = 0;
+  memset(local_88,0,0x40);
+  local_a0 = (IVirtualDeviceRepository *)0x0;
+  lVar2 = PowerOnCold(this,param_2);
+  if (lVar2 < 0) {
+    wil::details::in1diag3::Return_Hr
+              (unaff_retaddr,0x2c7,"onecore\\vm\\dv\\vmbus\\vdev\\dll\\vmbusvdev.cpp",lVar2);
+  }
+  else if ((param_2 & 0x1800) == 0) {
+    lVar2 = (**(code **)(*(longlong *)param_1 + 0x88))(param_1,1);
+    local_a0 = (IVirtualDeviceRepository *)0x0;
+    if (lVar2 < 0) {
+      wil::details::in1diag3::Return_Hr
+                (unaff_retaddr,0x2df,"onecore\\vm\\dv\\vmbus\\vdev\\dll\\vmbusvdev.cpp",lVar2);
+      PowerOff(this,0);
+    }
+    else {
+      local_a0 = param_1;
+      lVar2 = (**(code **)(*(longlong *)param_1 + 0x30))(param_1,*(undefined4 *)(this + 0x88));
+      if (lVar2 < 0) {
+        wil::details::in1diag3::Return_Hr
+                  (unaff_retaddr,0x2e5,"onecore\\vm\\dv\\vmbus\\vdev\\dll\\vmbusvdev.cpp",lVar2);
+        PowerOff(this,0);
+        if (param_1 != (IVirtualDeviceRepository *)0x0) {
+          (**(code **)(*(longlong *)param_1 + 0x90))(param_1);
+        }
+      }
+      else {
+        uVar7 = 0;
+        uVar6 = 0;
+        while (lVar2 = StringCbPrintfW(local_88,0x40,(ushort *)L"VmbusContext%d",uVar6), -1 < lVar2)
+        {
+          iVar3 = (**(code **)(*(longlong *)param_1 + 0x120))(param_1,local_88,local_a8);
+          if (iVar3 < 0) {
+            if (param_1 != (IVirtualDeviceRepository *)0x0) {
+              (**(code **)(*(longlong *)param_1 + 0x90))(param_1);
+            }
+            goto LAB_180014cad;
+          }
+          pvVar5 = operator_new__((ulonglong)local_a8[0],&std::nothrow);
+          local_98 = pvVar5;
+          if (pvVar5 == (void *)0x0) {
+            wil::details::in1diag3::Return_Hr
+                      (unaff_retaddr,0x307,"onecore\\vm\\dv\\vmbus\\vdev\\dll\\vmbusvdev.cpp",
+                       -0x7ff8fff2);
+            operator_delete__((void *)0x0);
+            PowerOff(this,0);
+            if (param_1 == (IVirtualDeviceRepository *)0x0) {
+              return -0x7ff8fff2;
+            }
+            (**(code **)(*(longlong *)param_1 + 0x90))(param_1);
+            return -0x7ff8fff2;
+          }
+          iVar3 = (**(code **)(*(longlong *)param_1 + 0xa8))(param_1,local_88,pvVar5,local_a8[0]);
+          if (iVar3 < 0) {
+            wil::details::in1diag3::Return_Hr
+                      (unaff_retaddr,0x30a,"onecore\\vm\\dv\\vmbus\\vdev\\dll\\vmbusvdev.cpp",iVar3)
+            ;
+            operator_delete__(pvVar5);
+            PowerOff(this,0);
+            if (param_1 == (IVirtualDeviceRepository *)0x0) {
+              return iVar3;
+            }
+            (**(code **)(*(longlong *)param_1 + 0x90))(param_1);
+            return iVar3;
+          }
+          uVar6 = (ulonglong)local_a8[0];
+          uVar4 = IoControl(this + -0x18,0x3ec048,pvVar5,local_a8[0],(void *)0x0,0,(ulong *)0x0);
+          if ((int)uVar4 < 0) {
+            uVar1 = VmlIsDebugTraceEnabled(0x4000);
+            if ((int)CONCAT71(extraout_var,uVar1) != 0) {
+              VmlDebugTraceEx(0x4000,&PTR_u_IOCTL_VMBUS_PUT_180024868,(ulonglong)uVar4,uVar6);
+            }
+            wil::details::in1diag3::Return_Hr
+                      (unaff_retaddr,0x31a,"onecore\\vm\\dv\\vmbus\\vdev\\dll\\vmbusvdev.cpp",uVar4)
+            ;
+            operator_delete__(pvVar5);
+            PowerOff(this,0);
+            if (param_1 == (IVirtualDeviceRepository *)0x0) {
+              return uVar4;
+            }
+            (**(code **)(*(longlong *)param_1 + 0x90))(param_1);
+            return uVar4;
+          }
+          operator_delete__(pvVar5);
+          uVar7 = uVar7 + 1;
+          uVar6 = (ulonglong)uVar7;
+        }
+        wil::details::in1diag3::Return_Hr
+                  (unaff_retaddr,0x2f4,"onecore\\vm\\dv\\vmbus\\vdev\\dll\\vmbusvdev.cpp",lVar2);
+        PowerOff(this,0);
+        if (param_1 != (IVirtualDeviceRepository *)0x0) {
+          (**(code **)(*(longlong *)param_1 + 0x90))(param_1);
+        }
+      }
+    }
+  }
+  else {
+    lVar2 = IoControl(this + -0x18,0x3ec0e4,(void *)0x0,0,(void *)0x0,0,(ulong *)0x0);
+    if (lVar2 < 0) {
+      wil::details::in1diag3::Return_Hr
+                (unaff_retaddr,0x2da,"onecore\\vm\\dv\\vmbus\\vdev\\dll\\vmbusvdev.cpp",lVar2);
+      PowerOff(this,0);
+    }
+    else {
+LAB_180014cad:
+      lVar2 = 0;
+    }
+  }
+  return lVar2;
+}
+
+
+
+//////// Save @ 180016890 ////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+/* WARNING: Removing unreachable block (ram,0x00018001692f) */
+/* public: virtual long __cdecl VmbusVdev::Save(struct IVirtualDeviceRepository * __ptr64,enum
+   VDEVStateFlags) __ptr64 */
+
+long __thiscall
+VmbusVdev::Save(VmbusVdev *this,IVirtualDeviceRepository *param_1,VDEVStateFlags param_2)
+
+{
+  uint uVar1;
+  int iVar2;
+  long lVar3;
+  undefined4 *puVar4;
+  uint uVar5;
+  void *unaff_retaddr;
+  undefined1 auStackY_d8 [32];
+  ulonglong local_98;
+  undefined4 *local_90;
+  int local_88 [2];
+  IVirtualDeviceRepository *local_80;
+  ushort local_78 [32];
+  ulonglong local_38;
+  
+  local_38 = __security_cookie ^ (ulonglong)auStackY_d8;
+  local_98 = 0;
+  local_88[0] = 0;
+  local_88[1] = 0;
+  memset(local_78,0,0x40);
+  local_80 = (IVirtualDeviceRepository *)0x0;
+  iVar2 = (**(code **)(*(longlong *)param_1 + 0x88))(param_1,1,0);
+  local_80 = (IVirtualDeviceRepository *)0x0;
+  if (iVar2 < 0) {
+    wil::details::in1diag3::Return_Hr
+              (unaff_retaddr,0x3f5,"onecore\\vm\\dv\\vmbus\\vdev\\dll\\vmbusvdev.cpp",iVar2);
+  }
+  else {
+    local_80 = param_1;
+    iVar2 = (**(code **)(*(longlong *)param_1 + 0x28))(param_1,*(undefined4 *)(this + 0x88));
+    if (iVar2 < 0) {
+      wil::details::in1diag3::Return_Hr
+                (unaff_retaddr,0x3fb,"onecore\\vm\\dv\\vmbus\\vdev\\dll\\vmbusvdev.cpp",iVar2);
+      if (param_1 != (IVirtualDeviceRepository *)0x0) {
+        (**(code **)(*(longlong *)param_1 + 0x90))(param_1);
+      }
+    }
+    else {
+      local_98 = CONCAT71(local_98._1_7_,1);
+      uVar5 = 0;
+      iVar2 = StringCbPrintfW(local_78,0x40,(ushort *)L"VmbusContext%d",0);
+      if (-1 < iVar2) {
+        do {
+          local_90 = (undefined4 *)((ulonglong)local_90 & 0xffffffff00000000);
+          lVar3 = IoControl(this + -0x18,0x3ec046,&local_98,8,local_88,8,(ulong *)&local_90);
+          if ((lVar3 < 0) && ((int)local_90 == 0)) {
+            wil::details::in1diag3::Return_Hr
+                      (unaff_retaddr,0x420,"onecore\\vm\\dv\\vmbus\\vdev\\dll\\vmbusvdev.cpp",lVar3)
+            ;
+            if (param_1 == (IVirtualDeviceRepository *)0x0) {
+              return lVar3;
+            }
+            (**(code **)(*(longlong *)param_1 + 0x90))(param_1);
+            return lVar3;
+          }
+          if (local_88[0] == 0) {
+            iVar2 = (**(code **)(*(longlong *)param_1 + 0x98))(param_1);
+            if (-1 < iVar2) {
+              if (param_1 != (IVirtualDeviceRepository *)0x0) {
+                (**(code **)(*(longlong *)param_1 + 0x90))(param_1);
+              }
+              return 0;
+            }
+            wil::details::in1diag3::Return_Hr
+                      (unaff_retaddr,0x44d,"onecore\\vm\\dv\\vmbus\\vdev\\dll\\vmbusvdev.cpp",iVar2)
+            ;
+            if (param_1 == (IVirtualDeviceRepository *)0x0) {
+              return iVar2;
+            }
+            (**(code **)(*(longlong *)param_1 + 0x90))(param_1);
+            return iVar2;
+          }
+          uVar1 = local_88[0] + 8;
+          puVar4 = operator_new__((ulonglong)uVar1,&std::nothrow);
+          local_90 = puVar4;
+          if (puVar4 == (undefined4 *)0x0) {
+            wil::details::in1diag3::Return_Hr
+                      (unaff_retaddr,0x434,"onecore\\vm\\dv\\vmbus\\vdev\\dll\\vmbusvdev.cpp",
+                       -0x7ff8fff2);
+            operator_delete__((void *)0x0);
+            if (param_1 != (IVirtualDeviceRepository *)0x0) {
+              (**(code **)(*(longlong *)param_1 + 0x90))(param_1);
+            }
+            return -0x7ff8fff2;
+          }
+          lVar3 = IoControl(this + -0x18,0x3ec046,&local_98,8,puVar4,uVar1,(ulong *)0x0);
+          if (lVar3 < 0) {
+            wil::details::in1diag3::Return_Hr
+                      (unaff_retaddr,0x440,"onecore\\vm\\dv\\vmbus\\vdev\\dll\\vmbusvdev.cpp",lVar3)
+            ;
+            operator_delete__(puVar4);
+            if (param_1 == (IVirtualDeviceRepository *)0x0) {
+              return lVar3;
+            }
+            (**(code **)(*(longlong *)param_1 + 0x90))(param_1);
+            return lVar3;
+          }
+          iVar2 = (**(code **)(*(longlong *)param_1 + 0xe8))(param_1,local_78,puVar4 + 2,*puVar4);
+          if (iVar2 < 0) {
+            wil::details::in1diag3::Return_Hr
+                      (unaff_retaddr,0x448,"onecore\\vm\\dv\\vmbus\\vdev\\dll\\vmbusvdev.cpp",iVar2)
+            ;
+            operator_delete__(puVar4);
+            if (param_1 == (IVirtualDeviceRepository *)0x0) {
+              return iVar2;
+            }
+            (**(code **)(*(longlong *)param_1 + 0x90))(param_1);
+            return iVar2;
+          }
+          local_98 = local_98 & 0xffffffffffffff00;
+          operator_delete__(puVar4);
+          uVar5 = uVar5 + 1;
+          iVar2 = StringCbPrintfW(local_78,0x40,(ushort *)L"VmbusContext%d",(ulonglong)uVar5);
+        } while (-1 < iVar2);
+      }
+      wil::details::in1diag3::Return_Hr
+                (unaff_retaddr,0x412,"onecore\\vm\\dv\\vmbus\\vdev\\dll\\vmbusvdev.cpp",iVar2);
+      if (param_1 != (IVirtualDeviceRepository *)0x0) {
+        (**(code **)(*(longlong *)param_1 + 0x90))(param_1);
+      }
+    }
+  }
+  return iVar2;
+}
+
+
+
+//////// GetVmbusHandle @ 180011400 ////////
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+/* public: virtual long __cdecl VmbusVdev::GetVmbusHandle(void * __ptr64 * __ptr64) __ptr64 */
+
+long __thiscall VmbusVdev::GetVmbusHandle(VmbusVdev *this,void **param_1)
+
+{
+  HANDLE hSourceHandle;
+  BOOL BVar1;
+  DWORD DVar2;
+  HANDLE hTargetProcessHandle;
+  HANDLE hSourceProcessHandle;
+  undefined1 auStackY_58 [32];
+  HANDLE local_18;
+  ulonglong local_10;
+  
+  local_10 = __security_cookie ^ (ulonglong)auStackY_58;
+  local_18 = (void *)0x0;
+  hTargetProcessHandle = GetCurrentProcess();
+  hSourceHandle = *(HANDLE *)(this + 0x20);
+  hSourceProcessHandle = GetCurrentProcess();
+  BVar1 = DuplicateHandle(hSourceProcessHandle,hSourceHandle,hTargetProcessHandle,&local_18,0,0,2);
+  if (BVar1 == 0) {
+    *param_1 = (void *)0xffffffffffffffff;
+    DVar2 = GetLastError();
+    if (0 < (int)DVar2) {
+      DVar2 = DVar2 & 0xffff | 0x80070000;
+    }
+  }
+  else {
+    *param_1 = local_18;
+    DVar2 = 0;
+  }
+  return DVar2;
+}
+
+
+
+//////// GetVmbusPipeTransport @ 1800114d0 ////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* public: virtual long __cdecl VmbusVdev::GetVmbusPipeTransport(struct IVMBusTransport * __ptr64 *
+   __ptr64) __ptr64 */
+
+long __thiscall VmbusVdev::GetVmbusPipeTransport(VmbusVdev *this,IVMBusTransport **param_1)
+
+{
+  undefined8 uVar1;
+  IVMBusTransport *pIVar2;
+  uint uVar3;
+  char *in_R8;
+  void *unaff_retaddr;
+  
+  uVar1 = *(undefined8 *)(this + 0x20);
+  uVar3 = 0x800276fa;
+  pIVar2 = operator_new(0x20,&std::nothrow);
+  if (pIVar2 == (IVMBusTransport *)0x0) {
+    pIVar2 = (IVMBusTransport *)0x0;
+  }
+  else {
+    *(undefined ***)pIVar2 = IVMBusTransport::vftable;
+    *(undefined4 *)(pIVar2 + 0xc) = 1;
+    *(undefined ***)pIVar2 =
+         Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<6>,IVMBusTransport>::vftable
+    ;
+    if (Microsoft::WRL::Details::ModuleBase::module_ != (ModuleBase *)0x0) {
+      (**(code **)(*(longlong *)Microsoft::WRL::Details::ModuleBase::module_ + 8))();
+    }
+    *(undefined ***)pIVar2 = VMBusUserModeTransport::vftable;
+    *(undefined8 *)(pIVar2 + 0x10) = uVar1;
+    *(undefined8 *)(pIVar2 + 0x18) = 0;
+  }
+  if (pIVar2 != (IVMBusTransport *)0x0) {
+    *param_1 = pIVar2;
+    return 0;
+  }
+                    /* WARNING: Subroutine does not return */
+  wil::details::in1diag3::_Throw_NullAlloc(unaff_retaddr,uVar3,in_R8);
+}
+
+
+
+//////// FromConfigurationXml<Config::Devices::VMBus::VMBusDevice> @ 18000ab54 ////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+/* struct std::pair<bool,class std::vector<struct std::pair<class std::basic_string<unsigned
+   short,struct std::char_traits<unsigned short>,class std::allocator<unsigned short> >,enum
+   Marshal::UnmarshalError>,class std::allocator<struct std::pair<class std::basic_string<unsigned
+   short,struct std::char_traits<unsigned short>,class std::allocator<unsigned short> >,enum
+   Marshal::UnmarshalError> > > > __cdecl Marshal::FromConfigurationXml<struct
+   Config::Devices::VMBus::VMBusDevice>(struct ISequentialStream * __ptr64,bool,struct
+   Config::Devices::VMBus::VMBusDevice * __ptr64,enum Marshal::UnmarshalFlags) */
+
+ISequentialStream * __cdecl
+Marshal::FromConfigurationXml<Config::Devices::VMBus::VMBusDevice>
+          (ISequentialStream *param_1,bool param_2,VMBusDevice *param_3,UnmarshalFlags param_4)
+
+{
+  undefined8 uVar1;
+  undefined8 uVar2;
+  undefined8 uVar3;
+  ISequentialStream IVar4;
+  int iVar5;
+  undefined7 in_register_00000011;
+  void *unaff_retaddr;
+  undefined1 auStack_118 [32];
+  undefined **local_f8;
+  undefined ***local_f0;
+  undefined ***local_e8;
+  longlong *local_d8;
+  undefined4 local_d0;
+  undefined **local_c8;
+  undefined **ppuStack_c0;
+  undefined8 local_b8;
+  undefined **local_a8;
+  undefined8 *local_a0;
+  undefined8 local_98;
+  longlong *local_90;
+  undefined8 local_88;
+  undefined8 uStack_80;
+  undefined8 local_78;
+  undefined8 uStack_70;
+  undefined8 local_68;
+  undefined1 local_60;
+  undefined4 local_5f;
+  undefined2 local_5b;
+  undefined1 local_59;
+  undefined **local_58;
+  undefined **ppuStack_50;
+  undefined8 local_48;
+  undefined8 uStack_40;
+  undefined8 local_38;
+  undefined8 uStack_30;
+  ulonglong local_28;
+  
+  local_28 = __security_cookie ^ (ulonglong)auStack_118;
+  local_d0 = 0;
+  local_58 = (undefined **)0x0;
+  local_f0 = &local_58;
+  local_f8 = (undefined **)0x1800271f0;
+  iVar5 = CreateXmlReaderInputWithEncodingName(CONCAT71(in_register_00000011,param_2),0,L"UTF-16",1)
+  ;
+  if (iVar5 < 0) {
+                    /* WARNING: Subroutine does not return */
+    wil::details::in1diag3::_Throw_Hr
+              (unaff_retaddr,0x43e,"OneCore\\Internal\\VM\\inc\\MarshalXml.h",iVar5);
+  }
+  local_d0 = 2;
+  local_d8 = (longlong *)0x0;
+  iVar5 = CreateXmlReader(&_GUID_7279fc81_709d_4095_b63d_69fe4b0d9030,&local_d8,0);
+  if (iVar5 < 0) {
+                    /* WARNING: Subroutine does not return */
+    wil::details::in1diag3::_Throw_Hr
+              (unaff_retaddr,0x441,"OneCore\\Internal\\VM\\inc\\MarshalXml.h",iVar5);
+  }
+  iVar5 = (**(code **)(*local_d8 + 0x18))(local_d8,local_58);
+  if (iVar5 < 0) {
+                    /* WARNING: Subroutine does not return */
+    wil::details::in1diag3::_Throw_Hr
+              (unaff_retaddr,0x442,"OneCore\\Internal\\VM\\inc\\MarshalXml.h",iVar5);
+  }
+  iVar5 = (**(code **)(*local_d8 + 0x28))(local_d8,1,1);
+  if (-1 < iVar5) {
+    if (local_58 != (undefined **)0x0) {
+      (**(code **)(*local_58 + 0x10))();
+    }
+    local_90 = local_d8;
+    uStack_80 = 0;
+    local_78 = 0;
+    uStack_70 = 7;
+    local_88 = 0;
+    local_68 = 0;
+    local_60 = 0;
+    local_5f = 0;
+    local_5b = 0;
+    local_59 = 0;
+    local_48 = 0;
+    uStack_40 = 0;
+    local_38 = 0;
+    uStack_30 = 2;
+    local_a8 = UnmarshalContext::vftable;
+    local_a0 = &local_48;
+    local_98 = 0;
+    local_58 = &Details::
+                ObjectTypeInfo<Marshal::TypeList<unsigned_int,unsigned_int,Marshal::ModifiedType<Schema::VirtualMachines::Resources::VMBusMessageRedirection,Marshal::AsInteger>_>,Marshal::Details::XmlTypeData,Marshal::Details::XmlTypeInfo>
+                ::Value;
+    ppuStack_50 = &Vml::VmSharableObject::gm_AllocatedObjectList;
+    local_c8 = &Details::
+                ObjectTypeInfo<Marshal::TypeList<unsigned_int,unsigned_int,Marshal::ModifiedType<Schema::VirtualMachines::Resources::VMBusMessageRedirection,Marshal::AsInteger>_>,Marshal::Details::BaseTypeData,Marshal::Details::BaseTypeInfo>
+                ::Value;
+    ppuStack_c0 = &Details::
+                   ObjectTypeInfo<Marshal::TypeList<unsigned_int,unsigned_int,Marshal::ModifiedType<Schema::VirtualMachines::Resources::VMBusMessageRedirection,Marshal::AsInteger>_>,Marshal::Details::XmlTypeData,Marshal::Details::XmlTypeInfo>
+                   ::Value;
+    local_e8 = &local_58;
+    local_f0 = &local_c8;
+    local_f8 = &Config::Devices::VMBus::VMBusDevice_ClassData;
+    IVar4 = (ISequentialStream)Details::ReadObjectXml(&local_90);
+    uVar3 = local_38;
+    uVar2 = uStack_40;
+    uVar1 = local_48;
+    local_38 = 0;
+    uStack_40 = 0;
+    local_48 = 0;
+    *param_1 = IVar4;
+    local_b8 = 0;
+    ppuStack_c0 = (undefined **)0x0;
+    local_c8 = (undefined **)0x0;
+    *(undefined8 *)(param_1 + 8) = uVar1;
+    *(undefined8 *)(param_1 + 0x10) = uVar2;
+    *(undefined8 *)(param_1 + 0x18) = uVar3;
+    std::
+    vector<std::pair<std::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>,Marshal::UnmarshalError>_>_>
+    ::
+    ~vector<std::pair<std::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>,Marshal::UnmarshalError>_>_>
+              ((vector<std::pair<std::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>,Marshal::UnmarshalError>_>_>
+                *)&local_c8);
+    std::
+    vector<std::pair<std::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>,Marshal::UnmarshalError>_>_>
+    ::
+    ~vector<std::pair<std::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>,Marshal::UnmarshalError>_>_>
+              ((vector<std::pair<std::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>,Marshal::UnmarshalError>_>_>
+                *)&local_48);
+    std::
+    basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>::
+    ~basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+              ((basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+                *)&local_88);
+    if (local_d8 != (longlong *)0x0) {
+      (**(code **)(*local_d8 + 0x10))();
+    }
+    return param_1;
+  }
+                    /* WARNING: Subroutine does not return */
+  wil::details::in1diag3::_Throw_Hr
+            (unaff_retaddr,0x444,"OneCore\\Internal\\VM\\inc\\MarshalXml.h",iVar5);
+}
+
+
+
+//////// FromRepositoryXml<IVirtualDeviceRepository*___ptr64&___ptr64,Config::Devices::VMBus::VMBusDevice> @ 18000ae0c ////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+/* struct std::pair<bool,class std::vector<struct std::pair<class std::basic_string<unsigned
+   short,struct std::char_traits<unsigned short>,class std::allocator<unsigned short> >,enum
+   Marshal::UnmarshalError>,class std::allocator<struct std::pair<class std::basic_string<unsigned
+   short,struct std::char_traits<unsigned short>,class std::allocator<unsigned short> >,enum
+   Marshal::UnmarshalError> > > > __cdecl Marshal::FromRepositoryXml<struct IVirtualDeviceRepository
+   * __ptr64 & __ptr64,struct Config::Devices::VMBus::VMBusDevice>(struct IVirtualDeviceRepository *
+   __ptr64 & __ptr64,struct Config::Devices::VMBus::VMBusDevice * __ptr64,enum
+   Marshal::UnmarshalFlags) */
+
+IVirtualDeviceRepository ** __cdecl
+Marshal::
+FromRepositoryXml<IVirtualDeviceRepository*___ptr64&___ptr64,Config::Devices::VMBus::VMBusDevice>
+          (IVirtualDeviceRepository **param_1,VMBusDevice *param_2,UnmarshalFlags param_3)
+
+{
+  ulonglong uVar1;
+  int iVar2;
+  longlong *plVar3;
+  VMBusDevice *pVVar4;
+  void *unaff_retaddr;
+  undefined1 auStack_88 [48];
+  undefined4 local_58;
+  longlong local_50;
+  longlong *local_48;
+  IVirtualDeviceRepository **local_40;
+  undefined8 local_38;
+  longlong *local_30;
+  ulonglong local_28;
+  
+  local_28 = __security_cookie ^ (ulonglong)auStack_88;
+  local_58 = 0;
+  local_30 = (longlong *)0x0;
+  local_40 = param_1;
+  wil::MakeOrThrow<Marshal::Details::UTF16StringWriter>();
+  local_38 = (longlong *)((ulonglong)local_38._4_4_ << 0x20);
+  pVVar4 = (VMBusDevice *)&local_38;
+  iVar2 = (**(code **)(**(longlong **)param_2 + 0x140))(*(longlong **)param_2,local_30);
+  if (iVar2 < 0) {
+                    /* WARNING: Subroutine does not return */
+    wil::details::in1diag3::_Throw_Hr
+              (unaff_retaddr,0x19d,"OneCore\\Internal\\VM\\inc\\MarshalVirtualDeviceRepository.h",
+               iVar2);
+  }
+  plVar3 = local_30 + 2;
+  uVar1 = local_30[4];
+  if (7 < (ulonglong)local_30[5]) {
+    plVar3 = (longlong *)*plVar3;
+  }
+  if ((uVar1 != 0xffffffffffffffff) && ((plVar3 != (longlong *)0x0 || (uVar1 == 0)))) {
+    local_38 = (longlong *)0x0;
+    if (uVar1 < 0x7fffffffffffffff) {
+      local_50 = uVar1 * 2;
+      if ((plVar3 != (longlong *)0x0) || (local_48 = (longlong *)0x0, local_50 == 0)) {
+        local_48 = plVar3;
+        wil::MakeOrThrow<Marshal::Details::ByteArrayReader,gsl::span<gsl::byte_const_,_1>_>
+                  ((span<gsl::byte_const_,_1> *)&local_38);
+        FromConfigurationXml<Config::Devices::VMBus::VMBusDevice>
+                  ((ISequentialStream *)param_1,SUB81(local_38,0),pVVar4,param_3);
+        plVar3 = local_38;
+        local_58 = 4;
+        if (local_38 != (longlong *)0x0) {
+          local_38 = (longlong *)0x0;
+          (**(code **)(*plVar3 + 0x10))();
+        }
+        plVar3 = local_30;
+        if (local_30 != (longlong *)0x0) {
+          local_30 = (longlong *)0x0;
+          (**(code **)(*plVar3 + 0x10))();
+        }
+        return param_1;
+      }
+    }
+                    /* WARNING: Subroutine does not return */
+    gsl::details::terminate();
+  }
+                    /* WARNING: Subroutine does not return */
+  gsl::details::terminate();
+}
+
+
+
+//////// GetVmmsFastRestoreOnLaunch @ 1800115a0 ////////
+
+/* WARNING: Function: _guard_dispatch_icall$thunk$10345483385596137414 replaced with injection:
+   guard_dispatch_icall */
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+/* public: virtual bool __cdecl VirtualizationSettings::GetVmmsFastRestoreOnLaunch(void)const
+   __ptr64 */
+
+bool __thiscall VirtualizationSettings::GetVmmsFastRestoreOnLaunch(VirtualizationSettings *this)
+
+{
+  char cVar1;
+  undefined1 auStack_38 [32];
+  int local_18 [2];
+  ulonglong local_10;
+  
+  local_10 = __security_cookie ^ (ulonglong)auStack_38;
+  local_18[0] = 0;
+  cVar1 = (**(code **)(**(longlong **)(this + 8) + 0x38))
+                    (*(longlong **)(this + 8),L"VmmsFastRestoreOnLaunch",local_18);
+  return cVar1 != '\0' && local_18[0] != 0;
+}
+
+

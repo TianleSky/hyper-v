@@ -1,0 +1,17 @@
+=== XREFS TO fffff8000024c708 ===
+   from fffff80000402b74 in ?
+   from fffff8000024bd40 in FUN_fffff8000024bcf0@fffff8000024bcf0
+   from fffff800002507e9 in FUN_fffff80000250780@fffff80000250780
+=== XREFS TO fffff8000024c808 ===
+   from fffff80000402b80 in ?
+   from fffff80000250875 in FUN_fffff80000250830@fffff80000250830
+=== XREFS TO fffff8000024cb5c ===
+   from fffff80000402bb0 in ?
+   from fffff8000024c7ce in FUN_fffff8000024c708@fffff8000024c708
+   from fffff8000024c91c in FUN_fffff8000024c808@fffff8000024c808
+=== XREFS TO fffff8000024c438 ===
+   from fffff80000402b38 in ?
+   from fffff8000024cea7 in FUN_fffff8000024cb5c@fffff8000024cb5c
+=== XREFS TO fffff8000024c4b4 ===
+   from fffff80000402b44 in ?
+   from fffff8000024ce59 in FUN_fffff8000024cb5c@fffff8000024cb5c

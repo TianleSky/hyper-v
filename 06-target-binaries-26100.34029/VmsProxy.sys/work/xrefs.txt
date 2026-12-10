@@ -1,0 +1,109 @@
+XREF TO IoCreateDevice @ EXTERNAL:0000001f
+    from 140008138 in ?  (DATA)
+    from 1400097b9 in IoDevObjCreateDeviceSecure@1400096a0  (COMPUTED_CALL)
+[no symbol] IoCreateDeviceSecure
+XREF TO IoCreateSymbolicLink @ EXTERNAL:00000006
+    from 140008070 in ?  (DATA)
+    from 14000b40e in DriverEntry@14000b078  (COMPUTED_CALL)
+XREF TO IoRegisterDriverReinitialization @ EXTERNAL:00000008
+    from 140008080 in ?  (DATA)
+    from 14000b4a7 in DriverEntry@14000b078  (COMPUTED_CALL)
+XREF TO IoWMIRegistrationControl @ EXTERNAL:00000036
+    from 1400081f0 in ?  (DATA)
+    from 140009192 in WppInitKm@140009100  (COMPUTED_CALL)
+    from 14000908d in WppCleanupKm@140009050  (COMPUTED_CALL)
+XREF TO MmGetSystemRoutineAddress @ EXTERNAL:00000037
+    from 1400081f8 in ?  (DATA)
+    from 14000a1d4 in SepSddlSecurityDescriptorFromSDDLString@14000a198  (COMPUTED_CALL)
+    from 1400095e6 in WdmlibIoCreateDeviceSecure@1400095a8  (COMPUTED_CALL)
+    from 140009629 in WdmlibIoCreateDeviceSecure@1400095a8  (COMPUTED_CALL)
+    from 14000920b in WppLoadTracingSupport@1400091dc  (COMPUTED_CALL)
+    from 140009239 in WppLoadTracingSupport@1400091dc  (COMPUTED_CALL)
+    from 140009267 in WppLoadTracingSupport@1400091dc  (COMPUTED_CALL)
+    from 1400092c2 in WppLoadTracingSupport@1400091dc  (COMPUTED_CALL)
+    from 1400092f5 in WppLoadTracingSupport@1400091dc  (COMPUTED_CALL)
+XREF TO IofCompleteRequest @ EXTERNAL:0000000b
+    from 140008098 in ?  (DATA)
+    from 140001ae2 in VmsProxyWrite@140001a00  (COMPUTED_CALL)
+    from 140001938 in VmsProxyVmswitchRegister@1400016bc  (COMPUTED_CALL)
+    from 140001592 in VmsProxyRead@1400014b0  (COMPUTED_CALL)
+    from 14000113f in VmsProxyClose@140001020  (COMPUTED_CALL)
+    from 1400013ec in VmsProxyDeviceControl@1400012c0  (COMPUTED_CALL)
+    from 14000128f in VmsProxyCreate@140001170  (COMPUTED_CALL)
+XREF TO IoDeleteDevice @ EXTERNAL:0000001e
+    from 140008130 in ?  (DATA)
+    from 1400097e8 in IoDevObjCreateDeviceSecure@1400096a0  (COMPUTED_CALL)
+XREF TO IoIsWdmVersionAvailable @ EXTERNAL:00000021
+    from 140008148 in ?  (DATA)
+    from 14000a03f in SepSddlGetSidForString@140009fb8  (COMPUTED_CALL)
+[no symbol] IoValidateDeviceIoControlAccess
+XREF TO ZwSetSecurityObject @ EXTERNAL:0000001b
+    from 140008118 in ?  (DATA)
+    from 140002f56 in VmsProxyGrantVmGroupAccessToDevice@140002a0c  (COMPUTED_CALL)
+    from 1400098f0 in IopDevObjApplyPostCreationSettings@140009834  (COMPUTED_CALL)
+XREF TO ZwQuerySecurityObject @ EXTERNAL:00000011
+    from 1400080c8 in ?  (DATA)
+    from 140002ae1 in VmsProxyGrantVmGroupAccessToDevice@140002a0c  (COMPUTED_CALL)
+    from 140002b8d in VmsProxyGrantVmGroupAccessToDevice@140002a0c  (COMPUTED_CALL)
+XREF TO RtlAddAccessAllowedAce @ EXTERNAL:00000038
+    from 140008200 in ?  (DATA)
+    from 140009ad2 in SepSddlAddAceToAcl@140009a04  (COMPUTED_CALL)
+    from 140002e45 in VmsProxyGrantVmGroupAccessToDevice@140002a0c  (COMPUTED_CALL)
+    from 140002e93 in VmsProxyGrantVmGroupAccessToDevice@140002a0c  (COMPUTED_CALL)
+XREF TO RtlInitializeSid @ EXTERNAL:0000000e
+    from 1400080b0 in ?  (DATA)
+    from 14000273a in VmsProxyAllocateVmGroupSid@14000269c  (COMPUTED_CALL)
+    from 140002884 in VmsProxyAllocateVmWorkerProcessCapabilitySid@14000280c  (COMPUTED_CALL)
+XREF TO RtlSubAuthoritySid @ EXTERNAL:0000000f
+    from 1400080b8 in ?  (DATA)
+    from 1400027b4 in VmsProxyAllocateVmGroupSid@14000269c  (COMPUTED_CALL)
+    from 1400027ce in VmsProxyAllocateVmGroupSid@14000269c  (COMPUTED_CALL)
+    from 1400028e5 in VmsProxyAllocateVmWorkerProcessCapabilitySid@14000280c  (COMPUTED_CALL)
+    from 1400028ff in VmsProxyAllocateVmWorkerProcessCapabilitySid@14000280c  (COMPUTED_CALL)
+    from 140002919 in VmsProxyAllocateVmWorkerProcessCapabilitySid@14000280c  (COMPUTED_CALL)
+    from 140002933 in VmsProxyAllocateVmWorkerProcessCapabilitySid@14000280c  (COMPUTED_CALL)
+    from 14000294d in VmsProxyAllocateVmWorkerProcessCapabilitySid@14000280c  (COMPUTED_CALL)
+    from 140002967 in VmsProxyAllocateVmWorkerProcessCapabilitySid@14000280c  (COMPUTED_CALL)
+    from 140002981 in VmsProxyAllocateVmWorkerProcessCapabilitySid@14000280c  (COMPUTED_CALL)
+    from 14000299b in VmsProxyAllocateVmWorkerProcessCapabilitySid@14000280c  (COMPUTED_CALL)
+    from 1400029b5 in VmsProxyAllocateVmWorkerProcessCapabilitySid@14000280c  (COMPUTED_CALL)
+    from 1400029cf in VmsProxyAllocateVmWorkerProcessCapabilitySid@14000280c  (COMPUTED_CALL)
+XREF TO RtlLengthRequiredSid @ EXTERNAL:0000000d
+    from 1400080a8 in ?  (DATA)
+    from 1400026d2 in VmsProxyAllocateVmGroupSid@14000269c  (COMPUTED_CALL)
+    from 140002842 in VmsProxyAllocateVmWorkerProcessCapabilitySid@14000280c  (COMPUTED_CALL)
+XREF TO SeExports @ EXTERNAL:00000026
+    from 140008170 in ?  (DATA)
+[no symbol] EtwRegisterClassicProvider
+[no symbol] EtwUnregister
+[no symbol] WmiTraceMessage
+[no symbol] WmiQueryTraceInformation
+[no symbol] PsGetVersion
+XREF TO ExAllocatePool2 @ EXTERNAL:00000004
+    from 140008060 in ?  (DATA)
+    from 1400026eb in VmsProxyAllocateVmGroupSid@14000269c  (COMPUTED_CALL)
+    from 14000285b in VmsProxyAllocateVmWorkerProcessCapabilitySid@14000280c  (COMPUTED_CALL)
+    from 140002b2d in VmsProxyGrantVmGroupAccessToDevice@140002a0c  (COMPUTED_CALL)
+    from 140002cd4 in VmsProxyGrantVmGroupAccessToDevice@140002a0c  (COMPUTED_CALL)
+    from 140001764 in VmsProxyVmswitchRegister@1400016bc  (COMPUTED_CALL)
+    from 14000b263 in DriverEntry@14000b078  (COMPUTED_CALL)
+XREF TO ExAllocatePoolWithTag @ EXTERNAL:00000024
+    from 140008160 in ?  (DATA)
+    from 14000a295 in SepSddlSecurityDescriptorFromSDDLString@14000a198  (COMPUTED_CALL)
+    from 140009a67 in SepSddlAddAceToAcl@140009a04  (COMPUTED_CALL)
+    from 140009977 in SeSddlSecurityDescriptorFromSDDL@140009924  (COMPUTED_CALL)
+    from 14000ac10 in CmRegUtilUcValueGetFullBuffer@14000abc8  (COMPUTED_CALL)
+    from 14000aca2 in CmRegUtilUcValueGetFullBuffer@14000abc8  (COMPUTED_CALL)
+    from 14000add5 in CmRegUtilUcValueSetUcString@14000ad44  (COMPUTED_CALL)
+    from 140009d0d in SepSddlGetAclForString@140009bf0  (COMPUTED_CALL)
+    from 140009cca in SepSddlGetAclForString@140009bf0  (COMPUTED_CALL)
+XREF TO KeSetEvent @ EXTERNAL:0000000c
+    from 1400080a0 in ?  (DATA)
+    from 1400018a1 in VmsProxyVmswitchRegister@1400016bc  (COMPUTED_CALL)
+XREF TO KeWaitForSingleObject @ EXTERNAL:00000035
+    from 1400081e8 in ?  (DATA)
+    from 140001a54 in VmsProxyWrite@140001a00  (COMPUTED_CALL)
+    from 140001504 in VmsProxyRead@1400014b0  (COMPUTED_CALL)
+    from 1400010b2 in VmsProxyClose@140001020  (COMPUTED_CALL)
+    from 14000131d in VmsProxyDeviceControl@1400012c0  (COMPUTED_CALL)
+    from 140001202 in VmsProxyCreate@140001170  (COMPUTED_CALL)

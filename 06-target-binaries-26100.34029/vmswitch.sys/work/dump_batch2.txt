@@ -1,0 +1,1056 @@
+=== 1. FUNCTION FAMILIES ===
+
+[family ^RndisDevHost]
+  RndisDevHostDeviceCompletePacket@140011c50
+  RndisDevHostInternalPrepareRndisPacketMessage@140041850
+  RndisDevHostInternalAllocateSingleSubAllocation@140043048
+  RndisDevHostInternalAllocateSubAllocations@1400430bc
+  RndisDevHostIndicateMessages@140043e7c
+  RndisDevHostHandlePacketMessages@140044018
+  RndisDevHostInternalFindPacketsInMessage@1400441a8
+  RndisDevHostInternalParsePacketMessage@140044310
+  RndisDevHostInternalParseRndisPacket@14004471c
+  RndisDevHostInternalParsePerPacketInfo@140044894
+  RndisDevHostInternalAdvanceMdlChain@140045fb8
+  RndisDevHostCompleteMessage@140053c98
+  RndisDevHostInternalFreeSubAllocation@140053dcc
+  RndisDevHostReleaseChannel@140058c1c
+  RndisDevHostMarkChannelReleased@140058c48
+  RndisDevHostInternalCopyIntoSubAllocation@14005d980
+  RndisDevHostInitializeOpContext@14005fd28
+  RndisDevHostDeviceIndicatePackets@140061110
+  RndisDevHostCleanupOpContext@140063170
+  RndisDevHostDestroyBuffers@1400632d4
+  RndisDevHostControlMessageWorkerRoutine@140063a10
+  RndisDevHostHandleControlMessage@140063a44
+  RndisDevHostAcquireOperation@140063d24
+  RndisDevHostInternalIsReceiveBuffersReady@140063e44
+  RndisDevHostCompleteControlMessage@140080e4c
+  RndisDevHostReleaseOperation@140080f04
+  RndisDevHostInternalClearCtrlMessageList@1400838f4
+  RndisDevHostAcquireOperationByIndex@1401a763c
+  RndisDevHostClearBuffers@1401a7bec
+  RndisDevHostDeviceCompleteReset@1401a7c5c
+  RndisDevHostDeviceCompleteSet@1401a7d40
+  RndisDevHostDeviceCompleteSetEx@1401a7e78
+  RndisDevHostDeviceIndicatePDBuffers@1401a8030
+  RndisDevHostDeviceIndicateStatus@1401a8dfc
+  RndisDevHostDeviceInternalSendCtlMsgToVm@1401a9114
+  RndisDevHostDispatchControlMessage@1401a92b8
+  RndisDevHostGetInternalStatistics@1401a96c8
+  RndisDevHostHandleHaltMessage@1401a9770
+  RndisDevHostHandleInitializeMessage@1401a9820
+  RndisDevHostHandleKeepAliveMessage@1401a9b00
+  RndisDevHostHandleQueryMessage@1401a9d50
+  RndisDevHostHandleResetMessage@1401aa080
+  RndisDevHostHandleSetExMessage@1401aa1f0
+  RndisDevHostHandleSetMessage@1401aa4a0
+  RndisDevHostInternalReallocateSubAllocation@1401aa704
+  RndisDevHostInternalSendQueryCompleteMessage@1401aab38
+  RndisDevHostRestore@1401aacf0
+  RndisDevHostRestoreMessage@1401aaf6c
+  RndisDevHostSave@1401ab3e4
+  RndisDevHostSaveMessage@1401ab65c
+  RndisDevHostSetBuffers@1401ab774
+  RndisDevHostSetConfig@1401abb24
+
+[family ^VmsVmNicPvtVersion]
+  VmsVmNicPvtVersion1HandleRndisSendMessage@140032a74
+  VmsVmNicPvtVersion1HandleRevokeReceiveBufferMessage@14019d090
+  VmsVmNicPvtVersion1HandleRevokeSendBufferMessage@14019d240
+  VmsVmNicPvtVersion1HandleSendNdisVersionMessage@14019d2f0
+  VmsVmNicPvtVersion1HandleSendReceiveBufferMessage@14019d500
+  VmsVmNicPvtVersion1HandleSendSendBufferMessage@14019d740
+  VmsVmNicPvtVersion2HandleSendNdisConfigMessage@14019d9b0
+  VmsVmNicPvtVersion4HandleSwitchDataPathMessage@14019dcd0
+  VmsVmNicPvtVersion5HandleOidQueryEx@14019df80
+  VmsVmNicPvtVersion5HandleSubChannelMessage@14019e280
+  VmsVmNicPvtVersion6HandleRxPdBatch@1401a3e50
+  VmsVmNicPvtVersion6HandleTxPdBatch@1401a45c0
+
+[family ^VmsNdk]
+  VmsNdkHandleOidRequest@14002a8fc
+  VmsNdkCloseNDKAdapterHandler@140137870
+  VmsNdkDisableOnFailover@140137d0c
+  VmsNdkFindAndRemoveAdapter@140137f34
+  VmsNdkGetNicFromVPortId@140137fe4
+  VmsNdkOpenNDKAdapterHandler@140138208
+  VmsNdkRequestRdma@1401388bc
+  VmsNdkRequestRdmaForHostVNic@140138944
+  VmsNdkRequestRdmaForVmNic@140138c44
+  VmsNdkScheduleSendPnPEventWorkItem@140138fc8
+  VmsNdkSendPendingRdmaRequests@14013902c
+  VmsNdkSendPnPEvent@140139294
+  VmsNdkSendPnPEventToAllMiniports@140139720
+  VmsNdkSendPnPEventWorkerRoutine@140139c00
+  VmsNdkSetVPortNdkParams@140139d28
+  VmsNdkUpdateVPortParamsForNdk@140139fbc
+
+[family ^PktCap]
+  PktCapAttachProvider@1401bdf60
+  PktCapClientUninitialize@1401bdfd0
+  PktCapDetachProvider@1401be030
+  PktCapGetSourceInfo@1401be070
+  PktCapLogEvent@1401be09c
+  PktCapLogNetPacket@1401be15c
+  PktCapLogPdPacket@1401be1f0
+  PktCapReference@1401be2f8
+  PktCapRundownNotification@1401be320
+  PktCapSetEnabledLayers@1401be350
+
+[family ^PktMon]
+  PktMonClientNblLogNdis@14006816c
+  PktMonClientNblLog@1400681a4
+  PktMonClientComponentUnregister@1400719bc
+  PktMonClientEnableCallback@1400788f0
+  PktMonAttachProvider@1401ba960
+  PktMonClientAddEdgeEx@1401baaa8
+  PktMonClientComponentRegister@1401babd4
+  PktMonClientComponentRegisterEx@1401bac04
+  PktMonClientInitialize@1401bada4
+  PktMonClientSetCompProperty@1401bae18
+  PktMonCompEnableCallback@1401baeb0
+  PktMonDetachProvider@1401baf10
+
+[family ^VmsIoExt]
+  VmsIoExtForwardNetBufferLists@14000be50
+  VmsIoExtUpdateWhiteListOidsThroughExtStack@14002f0c4
+  VmsIoExtMpNdisPDExtProviderAddPDBufferDestination@1400d7260
+  VmsIoExtMpNdisPDExtProviderCopyPDBufferInfo@1400d73d0
+  VmsIoExtMpNdisPDExtProviderDeregisterClient@1400d7630
+  VmsIoExtMpNdisPDExtProviderGetFreePDBuffer@1400d7730
+  VmsIoExtMpNdisPDExtProviderGetPDBufferClientContext@1400d7940
+  VmsIoExtMpNdisPDExtProviderGetPDBufferDestinations@1400d7970
+  VmsIoExtMpNdisPDExtProviderGetPDBufferForwardingDetail@1400d79e0
+  VmsIoExtMpNdisPDExtProviderGetSwitchInfo@1400d79f0
+  VmsIoExtMpNdisPDExtProviderGrowPDBufferDestinations@1400d7ae0
+  VmsIoExtMpNdisPDExtProviderInjectPDBuffer@1400d7bd0
+  VmsIoExtMpNdisPDExtProviderRegisterClient@1400d7cb0
+  VmsIoExtMpNdisPDExtProviderReturnPDBuffer@1400d8010
+  VmsIoExtMpNdisPDExtProviderSetupBufferFromPDBuffer@1400d8030
+  VmsIoExtMpNdisPDExtProviderUpdatePDBufferDestinations@1400d8060
+
+[family ^VmsExtMppOid]
+  VmsExtMppOidSwitchNicArrayHandler@1400d5f10
+  VmsExtMppOidSwitchNicOidRequestHandler@1400d5fb0
+  VmsExtMppOidSwitchNicRestoreHandler@1400d62f0
+  VmsExtMppOidSwitchNicSaveHandler@1400d64c0
+  VmsExtMppOidSwitchNicStateChange@1400d65c0
+  VmsExtMppOidSwitchParametersHandler@1400d69d0
+  VmsExtMppOidSwitchPortArrayHandler@1400d6b20
+  VmsExtMppOidSwitchPortPropertiesEnumHandler@1400d6bc0
+  VmsExtMppOidSwitchPortStateChange@1400d6dc0
+  VmsExtMppOidSwitchPropertiesEnumHandler@1400d6e90
+  VmsExtMppOidSwitchPropertyUpdateHandler@1400d7070
+
+=== 2. MEMORY QWORD DUMPS ===
+
+[dump 1401c4000 .. 1401c4200]
+  +0 (1401c4000): 0x20000
+  +8 (1401c4008): 0x1401c7088  -> ?
+  +10 (1401c4010): 0x1401c7708  -> ?
+  +18 (1401c4018): 0x1401c7720  -> ?
+  +20 (1401c4020): 0x1401c7738  -> ?
+  +28 (1401c4028): 0x1401c7758  -> ?
+  +30 (1401c4030): 0x1401c7778  -> ?
+  +38 (1401c4038): 0x1401c7790  -> ?
+  +40 (1401c4040): 0x1401c77a8  -> ?
+  +48 (1401c4048): 0x1401c77c0  -> ?
+  +50 (1401c4050): 0x1401c77d8  -> ?
+  +58 (1401c4058): 0x1401c77e8  -> ?
+  +60 (1401c4060): 0x1401c77f8  -> ?
+  +68 (1401c4068): 0x1401c7810  -> ?
+  +70 (1401c4070): 0x1401c7830  -> ?
+  +78 (1401c4078): 0x1401c7850  -> ?
+  +80 (1401c4080): 0x1401c7868  -> ?
+  +88 (1401c4088): 0x1401c7880  -> ?
+  +90 (1401c4090): 0x1401c7898  -> ?
+  +98 (1401c4098): 0x1401c78b0  -> ?
+  +a0 (1401c40a0): 0x1401c78c8  -> ?
+  +a8 (1401c40a8): 0x1401c78e0  -> ?
+  +b0 (1401c40b0): 0x1401c7900  -> ?
+  +b8 (1401c40b8): 0x1401c7918  -> ?
+  +c0 (1401c40c0): 0x1401c7930  -> ?
+  +c8 (1401c40c8): 0x1401c7950  -> ?
+  +d0 (1401c40d0): 0x0
+  +d8 (1401c40d8): 0x0
+  +e0 (1401c40e0): 0x1401a9820  -> RndisDevHostHandleInitializeMessage@1401a9820
+  +e8 (1401c40e8): 0x1401a9770  -> RndisDevHostHandleHaltMessage@1401a9770
+  +f0 (1401c40f0): 0x1401a9d50  -> RndisDevHostHandleQueryMessage@1401a9d50
+  +f8 (1401c40f8): 0x1401aa4a0  -> RndisDevHostHandleSetMessage@1401aa4a0
+  +100 (1401c4100): 0x1401aa080  -> RndisDevHostHandleResetMessage@1401aa080
+  +108 (1401c4108): 0x0
+  +110 (1401c4110): 0x1401a9b00  -> RndisDevHostHandleKeepAliveMessage@1401a9b00
+  +118 (1401c4118): 0x1401aa1f0  -> RndisDevHostHandleSetExMessage@1401aa1f0
+  +120 (1401c4120): 0x20
+  +128 (1401c4128): 0x1400788f0  -> PktMonClientEnableCallback@1400788f0
+  +130 (1401c4130): 0x1401baeb0  -> PktMonCompEnableCallback@1401baeb0
+  +138 (1401c4138): 0x140084b10  -> _guard_check_icall@140084b10
+  +140 (1401c4140): 0x20
+  +148 (1401c4148): 0x1401be070  -> PktCapGetSourceInfo@1401be070
+  +150 (1401c4150): 0x1401be350  -> PktCapSetEnabledLayers@1401be350
+  +158 (1401c4158): 0x1401be320  -> PktCapRundownNotification@1401be320
+  +160 (1401c4160): 0x480000
+  +168 (1401c4168): 0x1401bdf60  -> PktCapAttachProvider@1401bdf60
+  +170 (1401c4170): 0x1401be030  -> PktCapDetachProvider@1401be030
+  +178 (1401c4178): 0x140084b10  -> _guard_check_icall@140084b10
+  +180 (1401c4180): 0x280000
+  +188 (1401c4188): 0x1401c7988  -> ?
+  +190 (1401c4190): 0x1401fe160  -> ?
+  +198 (1401c4198): 0x0
+  +1a0 (1401c41a0): 0x0
+  +1a8 (1401c41a8): 0x1401f9368  -> ?
+  +1b0 (1401c41b0): 0x0
+  +1b8 (1401c41b8): 0x1401f9448  -> ?
+  +1c0 (1401c41c0): 0x0
+  +1c8 (1401c41c8): 0x1401f9560  -> ?
+  +1d0 (1401c41d0): 0x0
+  +1d8 (1401c41d8): 0x1401f9090  -> ?
+  +1e0 (1401c41e0): 0x1401f94b8  -> ?
+  +1e8 (1401c41e8): 0x0
+  +1f0 (1401c41f0): 0x1401f9100  -> ?
+  +1f8 (1401c41f8): 0x0
+
+[dump 1401fac40 .. 1401fae00]
+  +0 (1401fac40): 0x140084b10  -> _guard_check_icall@140084b10
+  +8 (1401fac48): 0x140189310  -> VmsEtwTraceLineBufferSample@140189310
+  +10 (1401fac50): 0x14019d2f0  -> VmsVmNicPvtVersion1HandleSendNdisVersionMessage@14019d2f0
+  +18 (1401fac58): 0x14019d500  -> VmsVmNicPvtVersion1HandleSendReceiveBufferMessage@14019d500
+  +20 (1401fac60): 0x0
+  +28 (1401fac68): 0x14019d090  -> VmsVmNicPvtVersion1HandleRevokeReceiveBufferMessage@14019d090
+  +30 (1401fac70): 0x14019d740  -> VmsVmNicPvtVersion1HandleSendSendBufferMessage@14019d740
+  +38 (1401fac78): 0x0
+  +40 (1401fac80): 0x14019d240  -> VmsVmNicPvtVersion1HandleRevokeSendBufferMessage@14019d240
+  +48 (1401fac88): 0x0
+  +50 (1401fac90): 0x0
+  +58 (1401fac98): 0x0
+  +60 (1401faca0): 0x0
+  +68 (1401faca8): 0x0
+  +70 (1401facb0): 0x0
+  +78 (1401facb8): 0x0
+  +80 (1401facc0): 0x0
+  +88 (1401facc8): 0x0
+  +90 (1401facd0): 0x0
+  +98 (1401facd8): 0x0
+  +a0 (1401face0): 0x0
+  +a8 (1401face8): 0x0
+  +b0 (1401facf0): 0x0
+  +b8 (1401facf8): 0x0
+  +c0 (1401fad00): 0x0
+  +c8 (1401fad08): 0x0
+  +d0 (1401fad10): 0x0
+  +d8 (1401fad18): 0x14019d9b0  -> VmsVmNicPvtVersion2HandleSendNdisConfigMessage@14019d9b0
+  +e0 (1401fad20): 0x0
+  +e8 (1401fad28): 0x0
+  +f0 (1401fad30): 0x0
+  +f8 (1401fad38): 0x14019dcd0  -> VmsVmNicPvtVersion4HandleSwitchDataPathMessage@14019dcd0
+  +100 (1401fad40): 0x0
+  +108 (1401fad48): 0x14019df80  -> VmsVmNicPvtVersion5HandleOidQueryEx@14019df80
+  +110 (1401fad50): 0x0
+  +118 (1401fad58): 0x14019e280  -> VmsVmNicPvtVersion5HandleSubChannelMessage@14019e280
+  +120 (1401fad60): 0x0
+  +128 (1401fad68): 0x0
+  +130 (1401fad70): 0x1
+  +138 (1401fad78): 0x140053b40  -> VmsVmNicPvtKmclPacketSent@140053b40
+  +140 (1401fad80): 0x2
+  +148 (1401fad88): 0x140199070  -> VmsVmNicPvtControlMesgSent@140199070
+  +150 (1401fad90): 0x3
+  +158 (1401fad98): 0x140199070  -> VmsVmNicPvtControlMesgSent@140199070
+  +160 (1401fada0): 0x4
+  +168 (1401fada8): 0x140199070  -> VmsVmNicPvtControlMesgSent@140199070
+  +170 (1401fadb0): 0x5
+  +178 (1401fadb8): 0x140199070  -> VmsVmNicPvtControlMesgSent@140199070
+  +180 (1401fadc0): 0x6
+  +188 (1401fadc8): 0x1401a3a30  -> VmsVmNicPvtKmclPdPacketSent@1401a3a30
+  +190 (1401fadd0): 0x480000
+  +198 (1401fadd8): 0x1401ba960  -> PktMonAttachProvider@1401ba960
+  +1a0 (1401fade0): 0x1401baf10  -> PktMonDetachProvider@1401baf10
+  +1a8 (1401fade8): 0x140084b10  -> _guard_check_icall@140084b10
+  +1b0 (1401fadf0): 0x280000
+  +1b8 (1401fadf8): 0x1401c7998  -> ?
+
+[dump 1401fa000 .. 1401fa020]
+  +0 (1401fa000): 0x1401c7d40  -> ?
+  +8 (1401fa008): 0x0
+  +10 (1401fa010): 0x25
+  +18 (1401fa018): 0x2800000100
+
+=== 3. CODE REFS TO DISPATCH TABLES ===
+
+[refs to 1401c40e0]
+
+[refs to 1401fac50]
+  1401bbdb6 [DATA] in QosInit@1401bbd34
+  1401fd920 [DATA] in ?
+
+[refs to 1401fac40]
+
+[refs to 1401fa028]
+
+[refs to 1401fa9c0]
+  1400845ac [READ] in terminate@1400845a8
+
+[refs to 1401faba0]
+
+=== 4. VmsCdCtlDeviceObjectInternal REFS ===
+symbol at 140200408
+  1400862bb [READ] in VmsUninitializeDriver@1400861f4
+  1400862ce [READ_WRITE] in VmsUninitializeDriver@1400861f4
+  140085630 [DATA] in DriverEntry@140084b58
+  140085637 [DATA] in DriverEntry@140084b58
+
+=== 5. MAJORFUNCTION-STYLE STORES (disp 0x60..0x160, src=func) ===
+(found 0)
+
+=== 6. DECOMPILATIONS ===
+
+=== DECOMP: VmsVmNicPvtKmclProcessPacket @ 140031930 ===
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+void VmsVmNicPvtKmclProcessPacket
+               (undefined8 param_1,undefined8 param_2,uint *param_3,uint param_4,uint param_5)
+
+{
+  char cVar1;
+  char cVar2;
+  uint uVar3;
+  undefined4 uVar4;
+  uint uVar5;
+  int iVar6;
+  undefined4 uVar7;
+  longlong lVar8;
+  longlong lVar9;
+  ulonglong uVar10;
+  undefined8 uVar11;
+  undefined8 in_stack_ffffffffffffff58;
+  undefined8 in_stack_ffffffffffffff60;
+  uint uVar14;
+  longlong lVar12;
+  undefined4 uVar15;
+  undefined8 uVar13;
+  ulonglong in_stack_ffffffffffffff68;
+  uint *in_stack_ffffffffffffff70;
+  char *in_stack_ffffffffffffff78;
+  undefined8 local_48;
+  undefined8 local_40;
+  
+  uVar14 = (uint)((ulonglong)in_stack_ffffffffffffff60 >> 0x20);
+  local_48 = 0;
+  cVar1 = KeGetCurrentIrql();
+  if (cVar1 == '\x02') {
+    uVar3 = KeGetCurrentProcessorNumberEx(0);
+    uVar10 = (ulonglong)uVar3;
+    if (((uVar3 == 0xffffffff) ||
+        (cVar2 = VmsCpuSetContainsProcessor(&VmsKnownProcessors,uVar10), cVar2 == '\0')) ||
+       (lVar9 = uVar10 * 0x1540 + VmsPlanCpuTable, lVar9 == 0)) {
+      uVar4 = KeGetCurrentProcessorNumberEx(0);
+                    /* WARNING: Subroutine does not return */
+      KeBugCheckEx(0x121,uVar10,uVar4,0,0);
+    }
+    NetDispatchProfilerEnter(lVar9 + 0x480,1);
+  }
+  lVar8 = VmbChannelGetPointer(param_1);
+  lVar9 = *(longlong *)(lVar8 + 8);
+  local_40 = 0;
+  local_48 = local_48 & 0xfffffffffffffffe | 2;
+  if (param_4 < *(uint *)(lVar9 + 0x2c0)) {
+    uVar14 = 1;
+    WPP_RECORDER_SF_s(VmsIfrNicLog);
+    uVar4 = (undefined4)((ulonglong)in_stack_ffffffffffffff70 >> 0x20);
+    MicrosoftTelemetryAssertTriggeredNoArgsKM();
+    VmbChannelPacketFail(param_2);
+    iVar6 = -0x3fffffdd;
+    in_stack_ffffffffffffff70 = (uint *)CONCAT44(uVar4,0xc0000023);
+    WPP_RECORDER_SF_LLd(VmsIfrNicLog,2);
+    goto LAB_140031a7b;
+  }
+  cVar2 = NvspFormatsCheckNvspMessage(param_3,param_4);
+  if (cVar2 == '\0') {
+    VmbChannelPacketFail(param_2);
+    iVar6 = -0x3fffffff;
+    goto LAB_140031a7b;
+  }
+  uVar3 = *param_3;
+  if ((uVar3 == 0x6b) && (1 < *(int *)(lVar9 + 0x244))) {
+    if ((param_5 & 1) != 0) {
+      iVar6 = VmbChannelPacketGetExternalData(param_2,0,&local_40);
+      if (iVar6 != 0) {
+        if (iVar6 != 0x103) {
+          VmbChannelPacketComplete(param_2,0,0);
+        }
+        in_stack_ffffffffffffff70 =
+             (uint *)CONCAT44((int)((ulonglong)in_stack_ffffffffffffff70 >> 0x20),iVar6);
+        WPP_RECORDER_SF_qqd(VmsIfrNicLog,2,0x14,0x5d,
+                            &WPP_e9157892de4a38c3d233175a24a5244a_Traceguids,param_2,&local_40,
+                            in_stack_ffffffffffffff70);
+        uVar14 = (uint)((ulonglong)param_2 >> 0x20);
+        goto LAB_140031a7b;
+      }
+    }
+    lVar9 = *(longlong *)(lVar8 + 0x48);
+    if ((lVar9 == 0) || ((cVar1 == '\0' && (*(void **)(lVar9 + 0x358) == SystemReserved1[0xf])))) {
+      VmsVmNicPvtVersion1HandleRndisSendMessage(lVar8,param_3,local_40,param_2);
+    }
+    else {
+      if ((2 < (byte)(WPP_GLOBAL_Control[0x29] - 1)) || (*(short *)(WPP_GLOBAL_Control + 0x48) != 0)
+         ) {
+        lVar12 = lVar8;
+        in_stack_ffffffffffffff70 = SystemReserved1[0xf];
+        WPP_RECORDER_SF_qqq(*(undefined8 *)(WPP_GLOBAL_Control + 0x40),0,0x18,0x5e,
+                            &WPP_e9157892de4a38c3d233175a24a5244a_Traceguids,lVar8,lVar9,
+                            SystemReserved1[0xf]);
+        uVar14 = (uint)((ulonglong)lVar12 >> 0x20);
+      }
+      VmbChannelPacketDeferUntilPolled(param_2);
+      *(undefined1 *)(lVar8 + 0x50) = 1;
+      KeSetEvent(*(longlong *)(lVar8 + 0x48) + 0x10,0,0);
+    }
+    iVar6 = 0;
+    goto LAB_140031a7b;
+  }
+  uVar5 = VmsTraceCategorizeEntryPoint(4,uVar3,1);
+  LOCK();
+  UNLOCK();
+  local_48._0_4_ =
+       (uVar5 & 3) << 9 | (uint)local_48 & 0x2001 | 0x2000 | (DAT_140200f24 + 1) * 0x10000 | 2;
+  DAT_140200f24 = DAT_140200f24 + 1;
+  local_48._4_4_ = uVar3;
+  uVar3 = VmsTraceIsCategoryEnabled(uVar5 & 3);
+  in_stack_ffffffffffffff78 = (char *)((ulonglong)in_stack_ffffffffffffff78 & 0xffffffffffffff00);
+  in_stack_ffffffffffffff70 = (uint *)CONCAT71((int7)((ulonglong)in_stack_ffffffffffffff70 >> 8),1);
+  in_stack_ffffffffffffff68 = in_stack_ffffffffffffff68 & 0xffffffffffffff00;
+  lVar12 = (ulonglong)uVar14 << 0x20;
+  local_48 = CONCAT44(local_48._4_4_,(uint)local_48 & 0xfffffffe | uVar3 & 1);
+  uVar11 = CONCAT71((int7)((ulonglong)in_stack_ffffffffffffff58 >> 8),4);
+  VmsWppTraceApi(&local_48,"VmsVmNicPvtKmclProcessPacket",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvmchannel.c",0xfc5,uVar11,lVar12,
+                 in_stack_ffffffffffffff68,in_stack_ffffffffffffff70,in_stack_ffffffffffffff78);
+  uVar4 = (undefined4)((ulonglong)uVar11 >> 0x20);
+  if ((local_48 & 1) != 0) {
+    in_stack_ffffffffffffff78 = "VmsVmNicPvtKmclProcessPacket";
+    in_stack_ffffffffffffff70 =
+         (uint *)(CONCAT44((int)((ulonglong)in_stack_ffffffffffffff70 >> 0x20),(uint)local_48 >> 2)
+                 & 0xffffffff0000007f);
+    in_stack_ffffffffffffff68 = CONCAT44((int)(in_stack_ffffffffffffff68 >> 0x20),0xfc7);
+    WPP_RECORDER_SF_sddsqddLddd();
+  }
+  uVar11 = CONCAT71((int7)((ulonglong)lVar12 >> 8),1);
+  VmsIfrInfoParamsObjNicSafe
+            (&local_48,*(undefined8 *)(lVar9 + 0x2a8),"VmsVmNicPvtKmclProcessPacket",
+             "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvmchannel.c",CONCAT44(uVar4,0xfc8),uVar11,
+             in_stack_ffffffffffffff68,in_stack_ffffffffffffff70,in_stack_ffffffffffffff78);
+  uVar4 = (undefined4)(in_stack_ffffffffffffff68 >> 0x20);
+  uVar14 = (uint)((ulonglong)uVar11 >> 0x20);
+  if (*(short *)(lVar8 + 0x10) == 0) {
+    VmsVmNicPvtKmclProcessingCompleteInternal(param_1);
+    uVar3 = *param_3;
+    if (((((uVar3 == 1) || (uVar3 == 0x65)) ||
+         ((uVar3 == 0x67 || (((uVar3 == 0x68 || (uVar3 == 0x6a)) || (uVar3 == 0x81)))))) ||
+        ((uVar3 == 0x83 || (uVar3 == 0x85)))) && (cVar1 != '\0')) {
+      VmbChannelPacketDeferToPassive(param_2);
+    }
+    else if (uVar3 < 100) {
+      if (uVar3 != 1) goto LAB_140032172;
+      VmsVmNicPvtHandleInitMessage(local_48,lVar9,param_3,param_2);
+    }
+    else {
+      if (uVar3 <= *(int *)(lVar9 + 0x2b0) + 100U) {
+        if (*(int *)(lVar9 + 0x244) < 2) {
+          uVar15 = 1;
+          WPP_RECORDER_SF_s(VmsIfrNicLog);
+          MicrosoftTelemetryAssertTriggeredNoArgsKM();
+          uVar11 = 0x62;
+          uVar7 = *(undefined4 *)(lVar9 + 0x244);
+        }
+        else {
+          iVar6 = *(int *)(lVar9 + 0x254);
+          if (((iVar6 == 0x50000) || (iVar6 == 0x40000)) ||
+             ((iVar6 == 0x30002 || ((iVar6 == 2 || (iVar6 == 0x60000 || iVar6 == 0x60001)))))) {
+            if (uVar3 < 0x6e) {
+              if (uVar3 != 0x6d) {
+                if (((uVar3 != 100) && (uVar3 != 0x65)) && (uVar3 != 0x67)) {
+                  iVar6 = uVar3 - 0x68;
+LAB_140032063:
+                  if ((iVar6 != 0) && (iVar6 != 2)) {
+                    uVar14 = 1;
+                    WPP_RECORDER_SF_s(VmsIfrNicLog);
+                    MicrosoftTelemetryAssertTriggeredNoArgsKM();
+                    goto LAB_1400321a5;
+                  }
+                }
+LAB_1400320a2:
+                if ((param_5 & 1) != 0) {
+                  iVar6 = VmbChannelPacketGetExternalData(param_2,0,&local_40);
+                  if (iVar6 != 0) {
+                    if (iVar6 != 0x103) {
+                      VmbChannelPacketComplete(param_2,0,0);
+                    }
+                    in_stack_ffffffffffffff70 =
+                         (uint *)CONCAT44((int)((ulonglong)in_stack_ffffffffffffff70 >> 0x20),iVar6)
+                    ;
+                    WPP_RECORDER_SF_qqd(VmsIfrNicLog,2,0x14,0x65,
+                                        &WPP_e9157892de4a38c3d233175a24a5244a_Traceguids,param_2,
+                                        &local_40,in_stack_ffffffffffffff70);
+                    uVar14 = (uint)((ulonglong)param_2 >> 0x20);
+                    goto LAB_140031a7b;
+                  }
+                }
+                (**(code **)(*(longlong *)(lVar9 + 0x2b8) + (ulonglong)(*param_3 - 100) * 8))
+                          (local_48,lVar9,param_3,local_40,param_2);
+                goto LAB_1400321bb;
+              }
+            }
+            else if (uVar3 != 0x6f) {
+              if ((uVar3 != 0x7d) && (uVar3 != 0x81)) {
+                iVar6 = uVar3 - 0x83;
+                goto LAB_140032063;
+              }
+              goto LAB_1400320a2;
+            }
+            VmbChannelPacketComplete(param_2,0,0);
+            goto LAB_1400321bb;
+          }
+          uVar15 = 1;
+          WPP_RECORDER_SF_s(VmsIfrNicLog);
+          MicrosoftTelemetryAssertTriggeredNoArgsKM();
+          uVar11 = 100;
+          uVar7 = *(undefined4 *)(lVar9 + 0x254);
+        }
+        iVar6 = -0x3ffffe7c;
+        uVar13 = CONCAT44(uVar15,uVar7);
+        WPP_RECORDER_SF_ld(VmsIfrNicLog,2,0x14,uVar11,
+                           &WPP_e9157892de4a38c3d233175a24a5244a_Traceguids,uVar13,
+                           CONCAT44(uVar4,0xc0000184));
+        uVar14 = (uint)((ulonglong)uVar13 >> 0x20);
+        goto LAB_140031bf9;
+      }
+LAB_140032172:
+      uVar14 = 1;
+      WPP_RECORDER_SF_s(VmsIfrNicLog);
+      MicrosoftTelemetryAssertTriggeredNoArgsKM();
+LAB_1400321a5:
+      VmbChannelPacketComplete(param_2,0,0);
+    }
+LAB_1400321bb:
+    iVar6 = 0;
+  }
+  else {
+    iVar6 = -0x3fffff45;
+    WPP_RECORDER_SF_Ld(VmsIfrNicLog);
+LAB_140031bf9:
+    VmbChannelPacketComplete(param_2,0,0);
+  }
+LAB_140031a7b:
+  if (cVar1 == '\x02') {
+    uVar3 = KeGetCurrentProcessorNumberEx(0);
+    uVar10 = (ulonglong)uVar3;
+    if (((uVar3 == 0xffffffff) ||
+        (cVar1 = VmsCpuSetContainsProcessor(&VmsKnownProcessors,uVar10), cVar1 == '\0')) ||
+       (lVar9 = uVar10 * 0x1540 + VmsPlanCpuTable, lVar9 == 0)) {
+      uVar4 = KeGetCurrentProcessorNumberEx(0);
+                    /* WARNING: Subroutine does not return */
+      KeBugCheckEx(0x121,uVar10,uVar4,0,0);
+    }
+    NetDispatchProfilerLeave(lVar9 + 0x480);
+  }
+  if (iVar6 < 0) {
+    in_stack_ffffffffffffff78 =
+         (char *)CONCAT44((int)((ulonglong)in_stack_ffffffffffffff78 >> 0x20),param_4);
+    WPP_RECORDER_SF_qqqLDd();
+    uVar14 = (uint)((ulonglong)param_1 >> 0x20);
+    in_stack_ffffffffffffff70 = param_3;
+  }
+  VmsWppTraceApi(&local_48,"VmsVmNicPvtKmclProcessPacket",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvmchannel.c",0x10c1,4,
+                 CONCAT44(uVar14,iVar6),1,(ulonglong)in_stack_ffffffffffffff70 & 0xffffffffffffff00,
+                 (ulonglong)in_stack_ffffffffffffff78 & 0xffffffffffffff00);
+  return;
+}
+
+
+
+=== DECOMP: VmsVmNicPvtKmclChannelOpened @ 140192990 ===
+
+undefined8 VmsVmNicPvtKmclChannelOpened(void)
+
+{
+  uint *puVar1;
+  uint uVar2;
+  uint uVar3;
+  longlong lVar4;
+  ulonglong local_res10;
+  undefined8 in_stack_ffffffffffffff88;
+  undefined8 uVar5;
+  undefined4 uVar6;
+  undefined8 in_stack_ffffffffffffff90;
+  uint uVar9;
+  longlong lVar7;
+  char *pcVar8;
+  uint in_stack_ffffffffffffff98;
+  undefined4 in_stack_ffffffffffffffa0;
+  ulonglong in_stack_ffffffffffffffa8;
+  char *pcVar10;
+  
+  uVar9 = (uint)((ulonglong)in_stack_ffffffffffffff90 >> 0x20);
+  local_res10 = 0;
+  lVar4 = VmbChannelGetPointer();
+  VmsWppTraceInitializeContextEx(&local_res10,3,2,1);
+  pcVar10 = (char *)(in_stack_ffffffffffffffa8 & 0xffffffffffffff00);
+  uVar2 = CONCAT31((int3)((uint)in_stack_ffffffffffffffa0 >> 8),1);
+  in_stack_ffffffffffffff98 = in_stack_ffffffffffffff98 & 0xffffff00;
+  lVar7 = (ulonglong)uVar9 << 0x20;
+  uVar5 = CONCAT71((int7)((ulonglong)in_stack_ffffffffffffff88 >> 8),4);
+  VmsWppTraceApi(&local_res10,"VmsVmNicPvtKmclChannelOpened",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvmchannel.c",0x9ef,uVar5,lVar7,
+                 in_stack_ffffffffffffff98,uVar2,pcVar10);
+  uVar6 = (undefined4)((ulonglong)uVar5 >> 0x20);
+  puVar1 = (uint *)(lVar4 + 0x70);
+  if ((local_res10 & 1) != 0) {
+    uVar2 = (uint)(local_res10 >> 2) & 0x7f;
+    pcVar10 = "VmsVmNicPvtKmclChannelOpened";
+    in_stack_ffffffffffffff98 = 0x9f0;
+    WPP_RECORDER_SF_sddsqddLddd();
+  }
+  pcVar8 = (char *)CONCAT71((int7)((ulonglong)lVar7 >> 8),1);
+  VmsIfrInfoParamsObjNicSafe
+            (&local_res10,*(undefined8 *)(*(longlong *)(lVar4 + 8) + 0x2a8),
+             "VmsVmNicPvtKmclChannelOpened","onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvmchannel.c"
+             ,CONCAT44(uVar6,0x9f1),pcVar8,in_stack_ffffffffffffff98,uVar2,pcVar10);
+  if (((byte)*puVar1 & 5) != 1) {
+    pcVar8 = "ChannelState->IsAllocated && ChannelState->IsOpened == 0";
+    WPP_RECORDER_SF_s(VmsIfrLog);
+    if (((byte)*puVar1 & 5) != 1) {
+      MicrosoftTelemetryAssertTriggeredNoArgsKM();
+    }
+  }
+  do {
+    uVar9 = *(uint *)(lVar4 + 0x70);
+    if ((uVar9 - 1 & 0xfffffffd) != 0) {
+      pcVar8 = (char *)CONCAT44((int)((ulonglong)pcVar8 >> 0x20),uVar9);
+      WPP_RECORDER_SF_L(VmsIfrLog,2,0x14,0xe,&WPP_7f9c2ac2fa983072b55dd04e2689be0b_Traceguids,pcVar8
+                       );
+      MicrosoftTelemetryAssertTriggeredArgsMsgKM();
+      goto LAB_140192b53;
+    }
+    LOCK();
+    uVar3 = *puVar1;
+    if (uVar9 == uVar3) {
+      *puVar1 = uVar9 | 4;
+      uVar3 = uVar9;
+    }
+    UNLOCK();
+  } while (uVar3 != uVar9);
+  VmsVmNicHandleChannelOpen(lVar4,local_res10);
+LAB_140192b53:
+  VmsWppTraceApi(&local_res10,"VmsVmNicPvtKmclChannelOpened",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\vmsvmchannel.c",0x9fd,4,
+                 (ulonglong)pcVar8 & 0xffffffff00000000,in_stack_ffffffffffffff98 & 0xffffff00,
+                 uVar2 & 0xffffff00,(ulonglong)pcVar10 & 0xffffffffffffff00);
+  return 0;
+}
+
+
+
+=== DECOMP: VmsCdInitialize @ 14008b910 ===
+
+void VmsCdInitialize(undefined8 param_1)
+
+{
+  VmsIoctlInitialize(param_1,ExFreePool_exref);
+  DAT_140200888 = &DAT_140200880;
+  DAT_140200880 = &DAT_140200880;
+  DAT_140200898 = NdisAllocateRWLock(VmsMiniportHandle);
+  if (DAT_140200898 == 0) {
+    WPP_RECORDER_SF_(VmsIfrLog,2,0x14,0xc,&WPP_37e4495ad84b3e8f3e1366754a49d47d_Traceguids);
+  }
+  else {
+    DAT_140200878 = 1;
+  }
+  return;
+}
+
+
+
+=== DECOMP: VmsProxyOpenDevice @ 140087098 ===
+
+int VmsProxyOpenDevice(undefined8 param_1,undefined8 *param_2,undefined8 *param_3)
+
+{
+  int iVar1;
+  undefined8 local_res8;
+  undefined8 local_res10;
+  undefined4 uVar2;
+  undefined8 local_58;
+  undefined8 uStack_50;
+  undefined8 local_48;
+  undefined8 local_40;
+  undefined8 local_38;
+  undefined4 local_30;
+  undefined4 local_2c;
+  undefined8 local_28;
+  undefined8 uStack_20;
+  
+  *param_2 = 0;
+  *param_3 = 0;
+  local_res8 = 0;
+  local_2c = 0;
+  local_40 = 0;
+  local_48 = 0x30;
+  local_58 = 0;
+  uStack_50 = 0;
+  local_30 = 0x240;
+  local_28 = 0;
+  uStack_20 = 0;
+  local_38 = param_1;
+  iVar1 = ZwOpenFile(&local_res8,0x100080,&local_48,&local_58,3,0x60);
+  if (iVar1 < 0) {
+    local_res8 = 0;
+    WPP_RECORDER_SF_id(VmsIfrLog,2,0x14,10,&WPP_71480661d36e3616b4da69fbf2a21545_Traceguids,
+                       &local_48,iVar1);
+  }
+  else {
+    uVar2 = 0;
+    local_res10 = 0;
+    iVar1 = ObReferenceObjectByHandle
+                      (local_res8,0x100080,*(undefined8 *)IoFileObjectType_exref,0,&local_res10,0);
+    if (-1 < iVar1) {
+      *param_2 = local_res8;
+      *param_3 = local_res10;
+      return iVar1;
+    }
+    WPP_RECORDER_SF_L(VmsIfrLog,2,0x14,0xb,&WPP_71480661d36e3616b4da69fbf2a21545_Traceguids,
+                      CONCAT44(uVar2,iVar1));
+    ZwClose(local_res8);
+  }
+  WPP_RECORDER_SF_Zd(VmsIfrLog,2,0x14,0xc,&WPP_71480661d36e3616b4da69fbf2a21545_Traceguids,param_1,
+                     iVar1);
+  return iVar1;
+}
+
+
+
+=== DECOMP: RndisDevHostHandleInitializeMessage @ 1401a9820 ===
+
+/* WARNING: Function: __security_check_cookie replaced with injection: security_check_cookie */
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+/* WARNING: Type propagation algorithm not settling */
+
+void RndisDevHostHandleInitializeMessage(ulonglong param_1,longlong param_2,longlong *param_3)
+
+{
+  longlong lVar1;
+  undefined4 uVar2;
+  undefined1 auStack_f8 [32];
+  longlong *local_d8;
+  char *local_d0;
+  longlong *local_c8;
+  uint local_c0;
+  uint local_b8;
+  undefined4 local_b0;
+  undefined4 local_a8;
+  undefined4 local_a0;
+  undefined4 local_98;
+  ulonglong local_88 [2];
+  undefined8 uStack_78;
+  undefined8 local_70;
+  undefined8 uStack_68;
+  undefined8 local_60;
+  undefined8 uStack_58;
+  undefined4 local_50;
+  ulonglong local_48;
+  
+  local_48 = __security_cookie ^ (ulonglong)auStack_f8;
+  lVar1 = *param_3;
+  uVar2 = 0;
+  local_b8 = CONCAT31(local_b8._1_3_,1);
+  local_c0 = CONCAT31(local_c0._1_3_,1);
+  local_c8 = (longlong *)((ulonglong)local_c8 & 0xffffffffffffff00);
+  local_d0 = (char *)((ulonglong)local_d0 & 0xffffffff00000000);
+  local_d8 = (longlong *)CONCAT71(local_d8._1_7_,4);
+  local_88[0] = param_1;
+  VmsWppTraceApi(local_88,"RndisDevHostHandleInitializeMessage",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\host.c",0x2090);
+  local_88[1] = 0;
+  uStack_78 = 0;
+  local_50 = 0;
+  local_70 = 0;
+  uStack_68 = 0;
+  local_60 = 0;
+  uStack_58 = 0;
+  if (*(uint *)(param_2 + 0x98) < 0x34) {
+    local_d0 = "!\"CtrlMessagesAllocatedBufferSize too small\"";
+    local_d8 = (longlong *)&WPP_a4cfd1d2b1d332c50518037a3e70c095_Traceguids;
+    WPP_RECORDER_SF_s(VmsIfrLog);
+    MicrosoftTelemetryAssertTriggeredNoArgsKM();
+    uVar2 = 0xc0000001;
+    local_c8 = (longlong *)CONCAT44(local_c8._4_4_,0xc0000001);
+    local_d0 = (char *)CONCAT44(local_d0._4_4_,*(undefined4 *)(param_2 + 0x98));
+    local_d8 = (longlong *)&WPP_a4cfd1d2b1d332c50518037a3e70c095_Traceguids;
+    WPP_RECORDER_SF_Ld(VmsIfrLog);
+    local_c0 = 0xc0000001;
+    local_d8 = (longlong *)&WPP_a4cfd1d2b1d332c50518037a3e70c095_Traceguids;
+    local_d0 = (char *)param_2;
+    local_c8 = param_3;
+    WPP_RECORDER_SF_qqd(VmsIfrLog,2,0x14,0xb0);
+    RndisDevHostCompleteControlMessage(param_2,param_3);
+  }
+  else {
+    if ((local_88[0] & 1) != 0) {
+      local_98 = *(undefined4 *)(lVar1 + 0x28);
+      local_a0 = *(undefined4 *)(lVar1 + 0x24);
+      local_a8 = *(undefined4 *)(lVar1 + 0x20);
+      local_b0 = *(undefined4 *)(lVar1 + 0x1c);
+      local_c0 = (uint)(local_88[0] >> 2) & 0x7f;
+      WPP_RECORDER_SF_sddsDddd();
+    }
+    local_88[1] = 0x3480000002;
+    if ((*(int *)(lVar1 + 0x20) == 1) && (*(int *)(lVar1 + 0x24) == 0)) {
+      uStack_78 = (ulonglong)*(uint *)(lVar1 + 0x1c);
+    }
+    else {
+      uStack_78 = CONCAT44(0xc0000001,*(uint *)(lVar1 + 0x1c));
+      local_d0 = "!\"Invalid request RNDIS version.\"";
+      local_d8 = (longlong *)&WPP_a4cfd1d2b1d332c50518037a3e70c095_Traceguids;
+      WPP_RECORDER_SF_s(VmsIfrLog);
+      MicrosoftTelemetryAssertTriggeredNoArgsKM();
+    }
+    local_50 = 0;
+    local_d8 = (longlong *)((ulonglong)local_d8 & 0xffffffff00000000);
+    local_70 = 1;
+    uStack_68 = 1;
+    local_60 = 0xefffffff00000008;
+    uStack_58 = 3;
+    *(undefined4 *)(param_3[0x71] + 0xc) = 0x34;
+    RndisDevHostInternalCopyIntoSubAllocation(param_2,local_88 + 1,0x34,param_3[0x71]);
+    local_b8 = 0x20ef;
+    local_c8 = (longlong *)0x1401e2d30;
+    local_d0 = (char *)CONCAT44(local_d0._4_4_,*(undefined4 *)((longlong)param_3 + 0x39c));
+    local_d8 = param_3;
+    RndisDevHostDeviceInternalSendCtlMsgToVm
+              ((uint)local_88[0] >> 9 & 3,local_88 + 1,param_2,param_3[0x71]);
+    (**(code **)(param_2 + 0x128))(*(undefined8 *)(param_2 + 0x100));
+  }
+  local_b8 = local_b8 & 0xffffff00;
+  local_c0 = local_c0 & 0xffffff00;
+  local_c8 = (longlong *)CONCAT71(local_c8._1_7_,1);
+  local_d0 = (char *)CONCAT44(local_d0._4_4_,uVar2);
+  local_d8 = (longlong *)CONCAT71(local_d8._1_7_,4);
+  VmsWppTraceApi(local_88,"RndisDevHostHandleInitializeMessage",
+                 "onecore\\vm\\dv\\net\\nvsp\\driver\\vm\\host.c",0x2108);
+  return;
+}
+
+
+
+=== DECOMP: VmsExtMpOidRequest @ 14002f250 ===
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+uint VmsExtMpOidRequest(undefined8 param_1,longlong param_2)
+
+{
+  int iVar1;
+  uint uVar2;
+  ulonglong uVar3;
+  uint uVar4;
+  undefined8 uVar5;
+  uint local_res8 [2];
+  undefined4 uVar6;
+  undefined8 in_stack_ffffffffffffffd0;
+  undefined4 uVar8;
+  uint *puVar7;
+  undefined8 in_stack_ffffffffffffffd8;
+  undefined4 uVar9;
+  
+  uVar8 = (undefined4)((ulonglong)in_stack_ffffffffffffffd0 >> 0x20);
+  uVar9 = (undefined4)((ulonglong)in_stack_ffffffffffffffd8 >> 0x20);
+  VmsExtIoTraceOid();
+  uVar6 = 1;
+  uVar2 = VmsIoExtUpdateWhiteListOidsThroughExtStack
+                    (param_1,*(undefined4 *)(param_2 + 0x20),*(undefined8 *)(param_2 + 0x28),0,
+                     "VmsExtMpOidRequest");
+  local_res8[0] = uVar2;
+  if (uVar2 == 0) {
+    for (uVar3 = 0; (uint)uVar3 < 0x1f; uVar3 = (ulonglong)((uint)uVar3 + 1)) {
+      if (((&VmsExtMpOidHandlers)[uVar3 * 4] == *(int *)(param_2 + 4)) &&
+         (*(int *)(&DAT_1401fa7d4 + uVar3 * 0x10) == *(int *)(param_2 + 0x20))) {
+        if ((code *)(&PTR_VmsExtMppOidSwitchNicOidRequestHandler_1401fa7d8)[uVar3 * 2] ==
+            (code *)0x0) {
+          local_res8[0] = 0;
+        }
+        else {
+          local_res8[0] =
+               (*(code *)(&PTR_VmsExtMppOidSwitchNicOidRequestHandler_1401fa7d8)[uVar3 * 2])
+                         (param_1,param_2);
+        }
+        break;
+      }
+    }
+    uVar4 = local_res8[0];
+    if (local_res8[0] != 0x103) {
+      iVar1 = *(int *)(param_2 + 4);
+      if (((iVar1 == 0) || (iVar1 == 1)) || (iVar1 == 0xc)) {
+        puVar7 = local_res8;
+        VmsExtIoPvtTraceOid(param_1,*(undefined4 *)(param_2 + 0x20),*(undefined8 *)(param_2 + 0x28),
+                            *(undefined4 *)(param_2 + 0x30),CONCAT44(uVar6,4),puVar7);
+        uVar8 = (undefined4)((ulonglong)puVar7 >> 0x20);
+      }
+      uVar2 = VmsIoExtUpdateWhiteListOidsThroughExtStack
+                        (param_1,*(undefined4 *)(param_2 + 0x20),*(undefined8 *)(param_2 + 0x28),1,
+                         "VmsExtMpOidRequest");
+      if (uVar4 != 0) goto LAB_14002f374;
+      if (uVar2 == 0) {
+        return 0;
+      }
+      uVar5 = 100;
+      goto LAB_14002f34c;
+    }
+    VmsEtwTraceExtensibilityOidResult();
+  }
+  else {
+    uVar5 = 99;
+LAB_14002f34c:
+    WPP_RECORDER_SF_ld(VmsIfrLog,2,0x14,uVar5,&WPP_07a1cefe9f9731a55f71b114dd045b93_Traceguids,
+                       CONCAT44(uVar8,*(undefined4 *)(param_2 + 0x20)),CONCAT44(uVar9,uVar2));
+    uVar4 = uVar2;
+  }
+  if (uVar4 == 0) {
+    return 0;
+  }
+LAB_14002f374:
+  if ((uVar4 != 0x103) && (uVar4 != 0xc00000bb)) {
+    WPP_RECORDER_SF_qqd(VmsIfrLog,2,0x14,0x65,&WPP_07a1cefe9f9731a55f71b114dd045b93_Traceguids,
+                        param_1,param_2,uVar4);
+  }
+  return uVar4;
+}
+
+
+
+=== DECOMP: VmsPtNicOidRequestComplete @ 14010f540 ===
+
+/* WARNING: Function: _guard_dispatch_icall replaced with injection: guard_dispatch_icall */
+
+void VmsPtNicOidRequestComplete(longlong param_1,longlong param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  code *pcVar2;
+  undefined4 uVar3;
+  undefined8 uVar4;
+  longlong lVar5;
+  undefined4 uVar6;
+  undefined8 in_stack_ffffffffffffffa8;
+  undefined4 uVar7;
+  
+  uVar7 = (undefined4)((ulonglong)in_stack_ffffffffffffffa8 >> 0x20);
+  lVar5 = 0;
+  uVar3 = 0;
+  uVar4 = 0;
+  uVar6 = 0;
+  ExecMonitorOperationCompleted(param_2,1,5,0);
+  VmsPtPvtTraceOidCompletion(param_2 + 0x130,param_2,param_3,"VmsPtNicOidRequestComplete");
+  if ((param_1 == 0) || (lVar5 = *(longlong *)(param_1 + 8), lVar5 == 0)) {
+    uVar7 = 1;
+    WPP_RECORDER_SF_s(VmsIfrLog);
+    MicrosoftTelemetryAssertTriggeredNoArgsKM();
+  }
+  if (*(longlong *)(lVar5 + 0xcf0) == 0) {
+    uVar7 = 1;
+    WPP_RECORDER_SF_s(VmsIfrLog);
+    MicrosoftTelemetryAssertTriggeredNoArgsKM();
+  }
+  iVar1 = *(int *)(param_2 + 4);
+  if (iVar1 == 0) {
+LAB_14010f6a2:
+    uVar6 = *(undefined4 *)(param_2 + 0x30);
+    *(undefined4 *)(param_2 + 0x120) = *(undefined4 *)(param_2 + 0x38);
+    uVar3 = *(undefined4 *)(param_2 + 0x34);
+LAB_14010f6b2:
+    *(undefined4 *)(param_2 + 0x124) = uVar3;
+  }
+  else {
+    if (iVar1 != 1) {
+      if (iVar1 == 2) goto LAB_14010f6a2;
+      if (iVar1 != 0xc) {
+        uVar7 = 1;
+        WPP_RECORDER_SF_s(VmsIfrLog);
+        MicrosoftTelemetryAssertTriggeredNoArgsKM();
+        goto LAB_14010f6bf;
+      }
+      uVar6 = *(undefined4 *)(param_2 + 0x34);
+      *(undefined4 *)(param_2 + 0x120) = *(undefined4 *)(param_2 + 0x44);
+      *(undefined4 *)(param_2 + 0x128) = *(undefined4 *)(param_2 + 0x40);
+      uVar3 = *(undefined4 *)(param_2 + 0x3c);
+      goto LAB_14010f6b2;
+    }
+    uVar6 = *(undefined4 *)(param_2 + 0x30);
+    *(undefined4 *)(param_2 + 0x120) = *(undefined4 *)(param_2 + 0x38);
+    *(undefined4 *)(param_2 + 0x128) = *(undefined4 *)(param_2 + 0x34);
+  }
+  uVar3 = *(undefined4 *)(param_2 + 0x20);
+  uVar4 = *(undefined8 *)(param_2 + 0x28);
+LAB_14010f6bf:
+  if (*(char *)(param_2 + 300) == '\x01') {
+    *(undefined4 *)(param_2 + 0x100) = param_3;
+    NdisSetEvent((undefined8 *)(param_2 + 0x108));
+  }
+  else {
+    pcVar2 = *(code **)(param_2 + 0x108);
+    if (pcVar2 != (code *)0x0) {
+      (*pcVar2)(lVar5,*(undefined4 *)(param_2 + 4),uVar3,uVar4,CONCAT44(uVar7,uVar6),
+                *(undefined8 *)(param_2 + 0xf8),*(undefined4 *)(param_2 + 0x120),
+                *(undefined4 *)(param_2 + 0x128),*(undefined4 *)(param_2 + 0x124),param_3);
+    }
+    VmsOmNicDecrementControlCount(lVar5,0,7);
+    ExFreePoolWithTag(param_2,0);
+  }
+  return;
+}
+
+
+
+=== DECOMP: QosInit @ 1401bbd34 ===
+
+ulonglong QosInit(void)
+
+{
+  uint uVar1;
+  undefined **ppuVar2;
+  ulonglong uVar3;
+  undefined4 *in_R9;
+  bool bVar4;
+  
+  QosgInitializedModules = 0;
+  QosgNblCadLookasideList = &VmsNblCadLookasideList;
+  uVar1 = KeQueryTimeIncrement();
+  QosgLastSendBoundary = 0;
+  QosgBoundaryPeriod = uVar1 / 10;
+  QosgRandomValue = KeQueryPerformanceCounter(0);
+  bVar4 = VmsEtwDispatchTable == (undefined *)0x0;
+  *in_R9 = 0x70;
+  if (bVar4) {
+LAB_1401bbd9c:
+    uVar3 = 0xc000000d;
+  }
+  else {
+    for (ppuVar2 = &PTR_VmsEtwTraceFlowControlInterval_1401fac18; (longlong)ppuVar2 < 0x1401fac50;
+        ppuVar2 = ppuVar2 + 1) {
+      if (*ppuVar2 == (undefined *)0x0) goto LAB_1401bbd9c;
+    }
+    QosgInitializedModules = QosgInitializedModules | 1;
+    QosgEtwDispatchTable = &VmsEtwDispatchTable;
+    uVar1 = QosTimerInitialize();
+    uVar3 = (ulonglong)uVar1;
+    if (-1 < (int)uVar1) {
+      QosgInitializedModules = QosgInitializedModules | 2;
+      goto LAB_1401bbda6;
+    }
+  }
+  QosTerminate();
+LAB_1401bbda6:
+  return uVar3 & 0xffffffff;
+}
+
+

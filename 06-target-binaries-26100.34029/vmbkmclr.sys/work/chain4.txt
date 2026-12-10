@@ -1,0 +1,18 @@
+--- InInterruptArrived @ 140001530
+    [DATA] at 140022060 in ?
+    [DATA] at 14001e458 in ?
+    [DATA] at 14001e4a8 in ?
+    [DATA] at 14001e4c4 in ?
+    [DATA] at 14001e4dc in ?
+    [DATA] at 14001e4f8 in ?
+    [DATA] at 14001e50c in ?
+    [DATA] at 14001e51c in ?
+    [DATA] at 14001e530 in ?
+    [DATA] at 14001e54c in ?
+    [UNCONDITIONAL_CALL] at 140001373 in KmclpVmbusIsr@140001340
+--- KmclpResumePausedChannelAndUnlock @ 14000a12c
+    [DATA] at 140022960 in ?
+    [UNCONDITIONAL_CALL] at 14000a0e7 in KmclpClientFindVmbusAndUnlock@140009cbc
+    [UNCONDITIONAL_CALL] at 14000bd5e in KmclpStartChannelAndUnlock@14000bbb4
+    [UNCONDITIONAL_CALL] at 14000bb4a in KmclpWaitForActionWorkerRoutine@14000b7e0
+    [UNCONDITIONAL_CALL] at 140016c16 in KmclpVmbusArrivalNotification@1400169f0

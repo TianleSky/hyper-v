@@ -1,0 +1,48 @@
+COUNT	47
+180024010	.?AVtype_info@@
+180024030	.?AVexception@std@@
+180024048	.?AVbad_alloc@std@@
+180024060	.?AVbad_array_new_length@std@@
+180024078	.?AV?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@
+180024090	ERR:Address ram:1910f0851 does not exist in memory
+180024098	ERR:Address ram:1c8c48b58 does not exist in memory
+1800240a8	.?AV?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@
+1800240d8	.?AVResultException@wil@@
+180024130	.?AVVmMachineLocalSettingsStore@Vml@@
+180024138	ERR:Address ram:1c8fa8be9 does not exist in memory
+1800241b0	.?AV?$VmCompletionHandlerIoMethodCaller@VVmbusVdev@@@Vml@@
+1800241f0	.?AUIVMBusTransport@@
+180024238	.?AV?$RuntimeClass@U?$RuntimeClassFlags@$05@WRL@Microsoft@@UISequentialStream@@@WRL@Microsoft@@
+180024270	.?AV?$RuntimeClass@U?$RuntimeClassFlags@$05@WRL@Microsoft@@UIVMBusTransport@@@WRL@Microsoft@@
+1800242c0	.?AVVmbusVdev@@
+1800242f8	.?AVVmbusVdev@@
+180024330	.?AVVirtualizationSettings@@
+1800243b0	ERR:Address ram:1821e9f15 does not exist in memory
+180024460	.?AVISettingsStore@@
+1800244e0	.?AVVmThreadpool@Vml@@
+180024518	.?AVVmThreadpool@Vml@@
+180024568	.?AVVmNewThreadpool@Vml@@
+1800245a0	.?AVVmNewThreadpool@Vml@@
+1800245f0	.?AVVmCompletionHandlerIo@Vml@@
+180024630	.?AVVmCompletionHandler@Vml@@
+180024670	.?AVUnmarshalContext@Marshal@@
+180024680	.?AVUnmarshalFieldContext@Details@Marshal@@
+180024690	.?AV?$VmComClassObject@VVmbusVdev@@@Vml@@
+1800246c8	.?AV?$VmComClassObject@VVmbusVdev@@@Vml@@
+180024700	.?AVVmbusTraceProvider@@
+180024708	ERR:Address ram:109440011 does not exist in memory
+180024728	.?AVTraceLoggingProvider@wil@@
+180024750	.?AVVmbusVdevModule@@
+180024790	.?AVlength_error@std@@
+1800247a8	.?AVlogic_error@std@@
+1800247c0	.?AVbad_function_call@std@@
+1800247d8	.?AV?$_Ref_count_obj2@V<lambda_25b051592d3803a8f5dcce4dc7f54cbf>@@@std@@
+180024800	.?AV?$_Func_impl_no_alloc@V<lambda_c2baa6c6f2465f471839e66996a1b73e>@@X_N@std@@
+180024838	.?AV?$_Func_impl_no_alloc@V<lambda_dbbed1ab1f078589af387ec62aef3fc5>@@X$$V@std@@
+180027a88	.?AV?$VmComClassObject@VVmbusVdev@@@Vml@@
+180027ab8	.?AVUTF16StringWriter@Details@Marshal@@
+180027af0	.?AVByteArrayReader@Details@Marshal@@
+180027b28	.?AVVmbusVdev@@
+180027bd8	.?AVVmbusVdev@@
+180027c08	.?AVVmbusVdev@@
+180027c40	.?AVVMBusUserModeTransport@@

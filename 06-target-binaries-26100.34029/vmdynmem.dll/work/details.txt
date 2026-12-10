@@ -1,0 +1,975 @@
+######## GLOBAL SYMBOLS ########
+180001008	Label	??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U3@U2@U?$_tlgWrapSz@G@@U2@U3@U2@U3@U4@U2@U3@U4@U2@U2@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@454AEBU?$_tlgWrapSz@G@@45456456445@Z
+180001538	Label	??$Write@U?$_tlgWrapSz@D@@U1@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByRef@$0BA@@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@3AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByRef@$0BA@@@@Z
+180001624	Label	??$Write@U?$_tlgWrapSz@D@@U1@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByRef@$0BA@@@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@3AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByRef@$0BA@@@4@Z
+180001720	Label	??$Write@U?$_tlgWrapSz@D@@U1@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByRef@$0BA@@@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@3AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByRef@$0BA@@@AEBU?$_tlgWrapSz@G@@@Z
+180001844	Label	??$Write@U?$_tlgWrapSz@D@@U1@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByRef@$0BA@@@U?$_tlgWrapSz@G@@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@3AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByRef@$0BA@@@AEBU?$_tlgWrapSz@G@@4@Z
+180001978	Label	??$Write@U?$_tlgWrapSz@D@@U1@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByRef@$0BA@@@U?$_tlgWrapSz@G@@U4@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@3AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByRef@$0BA@@@AEBU?$_tlgWrapSz@G@@6@Z
+180001ad8	Label	??$Write@U?$_tlgWrapSz@D@@U1@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByRef@$0BA@@@U?$_tlgWrapSz@G@@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@3AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByRef@$0BA@@@AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapperByVal@$07@@@Z
+180001c0c	Label	??$Write@U?$_tlgWrapSz@D@@U1@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByRef@$0BA@@@U2@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@3AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByRef@$0BA@@@4AEBU?$_tlgWrapSz@G@@@Z
+180001d40	Label	??$Write@U?$_tlgWrapSz@D@@U1@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByRef@$0BA@@@U2@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@3AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByRef@$0BA@@@4AEBU?$_tlgWrapperByVal@$07@@@Z
+180001e4c	Label	??$Write@U?$_tlgWrapperByRef@$0BA@@@U1@U1@U?$_tlgWrapperByVal@$07@@U2@U2@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByRef@$0BA@@@33AEBU?$_tlgWrapperByVal@$07@@4444@Z
+180001f34	Label	??$Write@U?$_tlgWrapperByRef@$0BA@@@U?$_tlgWrapSz@G@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByRef@$0BA@@@AEBU?$_tlgWrapSz@G@@@Z
+180001fe4	Label	??$Write@U?$_tlgWrapperByRef@$0BA@@@U?$_tlgWrapSz@G@@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByRef@$0BA@@@AEBU?$_tlgWrapSz@G@@4@Z
+180004d30	Label	??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@QEAXVVmpModuleInfo@Vml@@@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXVVmpModuleInfo@Vml@@@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@QEAXVVmpModuleInfo@Vml@@@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@QEAXVVmpModuleInfo@Vml@@@std@@PEAX@1@@Z
+180004ed0	Label	??$insert@U?$pair@PEAXVVmpModuleInfo@Vml@@@std@@$0A@@?$map@PEAXVVmpModuleInfo@Vml@@U?$less@PEAX@std@@V?$allocator@U?$pair@QEAXVVmpModuleInfo@Vml@@@std@@@4@@std@@QEAA?AU?$pair@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXVVmpModuleInfo@Vml@@@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@PEAXVVmpModuleInfo@Vml@@@1@@Z
+18000555c	Label	??1?$_Alloc_construct_ptr@V?$allocator@U?$_Tree_node@U?$pair@QEAXVVmpModuleInfo@Vml@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ
+18000555c	Label	??1?$_Tree_temp_node_alloc@V?$allocator@U?$_Tree_node@U?$pair@QEAXVVmpModuleInfo@Vml@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ
+180005580	Label	??1?$_Tree@V?$_Tmap_traits@PEAXVVmpModuleInfo@Vml@@U?$less@PEAX@std@@V?$allocator@U?$pair@QEAXVVmpModuleInfo@Vml@@@std@@@4@$0A@@std@@@std@@QEAA@XZ
+180005688	Label	??1?$pair@PEAXVVmpModuleInfo@Vml@@@std@@QEAA@XZ
+180005da0	Label	??1VmpModuleInfo@Vml@@QEAA@XZ
+1800068f0	Label	?AttachToProcess@?$VmDllModule@VVmDynMemModule@@@Vml@@AEAAXPEAUHINSTANCE__@@@Z
+180006a74	Label	?CacheModulePath@Details@Vml@@YAXXZ
+180006e14	Label	?DllGetClassObject@?$VmComDllModule@VVmDynMemModule@@V?$VmDllModule@VVmDynMemModule@@@Vml@@@Vml@@QEAAJAEBU_GUID@@0PEAPEAX@Z
+180006f20	Label	?DllMain@?$VmDllModule@VVmDynMemModule@@@Vml@@QEAAHPEAUHINSTANCE__@@KPEAX@Z
+180006f84	Label	?DllRegisterServer@?$VmComDllModule@VVmDynMemModule@@V?$VmDllModule@VVmDynMemModule@@@Vml@@@Vml@@QEAAJXZ
+180007120	Label	?DllUnregisterServer@?$VmComDllModule@VVmDynMemModule@@V?$VmDllModule@VVmDynMemModule@@@Vml@@@Vml@@QEAAJXZ
+180007404	Label	?Finalize@?$VmModule@VVmDynMemModule@@@Vml@@QEAAXXZ
+1800079a8	Label	?GetCurrentModuleName@Vml@@YAPEBGXZ
+1800079d0	Label	?GetCurrentModuleName@details@wil@@YAPEBDXZ
+180007da4	Label	?GetModuleInfoFromPc@VmpModuleInfo@Vml@@SAPEBV12@PEAX@Z
+1800085d0	Label	?Initalize@VmpModuleInfo@Vml@@SAXXZ
+18000865c	Label	?InitializeSelf@VmDynMemModule@@QEAAXXZ
+1800087ac	Label	?K32GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z
+18000c160	Label	?VmlEtwTraceFilterCallback@@YAXPEBU_GUID@@KE_K1PEAU_EVENT_FILTER_DESCRIPTOR@@PEAX@Z
+18000c2d4	Label	?VmlpEtwInitializeModuleDescriptors@@YAKPEAPEAXKPEAUVmlEventDataForStackTrace@@@Z
+18000cff0	Label	?_Insert_node@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXVVmpModuleInfo@Vml@@@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@QEAXVVmpModuleInfo@Vml@@@std@@PEAX@2@U?$_Tree_id@PEAU?$_Tree_node@U?$pair@QEAXVVmpModuleInfo@Vml@@@std@@PEAX@std@@@2@QEAU32@@Z
+18000d400	Label	?RestoreDelegateThreadState@VmModuleBase@Vml@@UEAAXPEAX@Z
+18000e9a0	Label	??$CreateAndBeginOperation@AEA_K@VmPerfTraceComponent@Vml@@QEAAPEAVVmPerfTraceOperationRef@1@VVmGuid@1@0AEBU_EVENT_DESCRIPTOR@@AEA_K@Z
+18000ea80	Label	??$DispatchEx@$$V@?$VmDelegateInterface@X$$V@Vml@@QEAA?AV?$future@X@std@@XZ
+180010244	Label	??$VmEventWrite@AEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAV12@AEA_K@@YAXPEBU_EVENT_DESCRIPTOR@@IAEBU_GUID@@AEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@2AEA_K@Z
+180010300	Label	??$VmEventWrite@AEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAV12@_K@@YAXPEBU_EVENT_DESCRIPTOR@@IAEBU_GUID@@AEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@2$$QEA_K@Z
+1800103c4	Label	??$VmEventWriteAndReport@PEBGPEBG@@YAXPEBU_EVENT_DESCRIPTOR@@IAEBU_GUID@@PEBG$$QEAPEBG3@Z
+180010f7c	Label	??$_Emplace_reallocate@AEAV?$basic_string_view@GU?$char_traits@G@std@@@std@@AEAW4UnmarshalError@Marshal@@@?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@AEAAPEAU?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@1@QEAU21@AEAV?$basic_string_view@GU?$char_traits@G@std@@@1@AEAW4UnmarshalError@Marshal@@@Z
+180012e08	Label	??0VmPerfTraceOperation@Vml@@QEAA@AEAVVmPerfTraceComponent@1@AEBU_GUID@@1@Z
+180015d20	Label	?DecreaseMemory@DynMemDevice@@UEAAJPEA_KEU_GUID@@@Z
+180016f84	Label	?FindField@Details@Marshal@@YAIAEBUClassData@2@V?$basic_string_view@GU?$char_traits@G@std@@@std@@AEBVUnmarshalContext@2@@Z
+180017da0	Label	?GetDependencies@?$Mixin@V?$Mixin@VVirtualDeviceBaseLegacy@@@?$ConfigurationSchema@UDynamicMemoryDevice@DynamicMemory@Devices@Config@@$0BAA@$0CAA@$0BAA@@@@?$ServiceDependencies@UIVmbusServices@@UIVmBios@@UIVmMemoryTopology@@UIVmMemoryManagement@@UIVmVidMemoryManagement@@UIVmGuestMemoryAccess@@@@UEAAJPEAUIVirtualDeviceRepository@@PEAIPEAPEAU_GUID@@1@Z
+1800188c4	Label	?GetVmId@VirtualDeviceBase@@QEBAAEBU_GUID@@XZ
+180018b50	Label	?GuidToString@CommonUtilities@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBU_GUID@@_N@Z
+180019290	Label	?IncreaseMemory@DynMemDevice@@UEAAJPEA_KEU_GUID@@@Z
+18001aa20	Label	?InnerQueryInterface@DynMemDevice@@UEAAJAEBU_GUID@@PEAPEAX@Z
+18001ad90	Label	?Log_CaughtException@in1diag3@details@wil@@YAJPEAXIPEBD@Z
+18001adb0	Label	?Log_Hr@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z
+18001b250	Label	?GetTelemetryProviderGuid@?$VmModule@VVmDynMemModule@@@Vml@@UEBAPEBU_GUID@@XZ
+18001b250	Label	?GetDelegateThreadState@VmModuleBase@Vml@@UEAAPEAXXZ
+18001b250	Label	?GetTelemetryProviderHandle@?$VmModule@VVmDynMemModule@@@Vml@@UEBAPEBU_tlgProvider_t@@XZ
+180020280	Label	?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$05@WRL@Microsoft@@$0A@$0A@$0A@UISequentialStream@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z
+180020300	Label	?QueryInterface@DynMemDevice@@UEAAJAEBU_GUID@@PEAPEAX@Z
+180020330	Label	?QueryInterface@DynMemDevice@@WBEA@EAAJAEBU_GUID@@PEAPEAX@Z
+180020350	Label	?QueryInterface@DynMemDevice@@WBFA@EAAJAEBU_GUID@@PEAPEAX@Z
+180020370	Label	?QueryInterface@DynMemDevice@@WBFI@EAAJAEBU_GUID@@PEAPEAX@Z
+180020390	Label	?QueryInterface@DynMemDevice@@WBGA@EAAJAEBU_GUID@@PEAPEAX@Z
+180020f40	Label	?QueueNewTask@DynMemDevice@@AEAAJPEA_KEU_GUID@@W4DmTaskType@@@Z
+1800250a0	Label	?SetVmId@VmPerfTraceOperation@Vml@@QEAAXAEBU_GUID@@@Z
+1800252e4	Label	?SkipValue@JsonParser@Marshal@@QEAA?AV?$basic_string_view@GU?$char_traits@G@std@@@std@@XZ
+180025850	Label	?StringCompareCaseInsensitive@Details@Marshal@@YAHV?$basic_string_view@GU?$char_traits@G@std@@@std@@0@Z
+1800258f8	Label	?StringEqual@Details@Marshal@@YA_NV?$basic_string_view@GU?$char_traits@G@std@@@std@@0AEBVUnmarshalContext@2@@Z
+180025fa4	Label	?ToString@VmGuid@Vml@@SAXAEBU_GUID@@AEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@H@Z
+18002689c	Label	?VmEventReportCommon@@YAXPEBU_EVENT_DESCRIPTOR@@IAEBU_GUID@@PEBGKPEBU_EVENT_DATA_DESCRIPTOR@@PEBI@Z
+180026c3c	Label	?WriteValue@JsonWriter@Marshal@@QEAAXV?$basic_string_view@GU?$char_traits@G@std@@@std@@@Z
+180029660	Label	??_EVmDynMemModule@@UEAAPEAXI@Z
+180029660	Label	??_GVmDynMemModule@@UEAAPEAXI@Z
+1800296d0	Label	?CreateInstance@?$VmComClassObject@VDynMemDevice@@@Vml@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z
+180029900	Label	?InnerQueryInterface@?$VmComClassObject@VDynMemDevice@@@Vml@@UEAAJAEBU_GUID@@PEAPEAX@Z
+1800299f0	Label	?LockServerForClassObject@?$VmComDllModule@VVmDynMemModule@@V?$VmDllModule@VVmDynMemModule@@@Vml@@@Vml@@UEAAXH@Z
+1800299f0	Label	?LockServer@?$VmComDllModule@VVmDynMemModule@@V?$VmDllModule@VVmDynMemModule@@@Vml@@@Vml@@UEAAXH@Z
+180029b60	Label	?QueryInterface@?$VmComClassObject@VDynMemDevice@@@Vml@@UEAAJAEBU_GUID@@PEAPEAX@Z
+18002ea68	Label	??0DynMemTask@@QEAA@W4DmTaskType@@VVmGuid@Vml@@U_GUID@@@Z
+18002f6d0	Label	`scalar_deleting_destructor'
+18003170c	Label	?InitializePerformanceCounters@VMBusPipeIO@@AEAAJPEBGAEBU_GUID@@01@Z
+180031be4	Label	?Log_Win32@in1diag3@details@wil@@YAKPEAXIPEBDK@Z
+180033728	Label	?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+18003a008	Label	vftable_meta_ptr
+18003a010	Label	vftable
+18003a028	Label	vftable_meta_ptr
+18003a030	Label	vftable
+18003a040	Label	vftable_meta_ptr
+18003a048	Label	vftable
+18003a058	Label	vftable_meta_ptr
+18003a060	Label	vftable
+18003a070	Label	vftable_meta_ptr
+18003a078	Label	vftable
+18003a090	Label	vftable[3]
+18003a098	Label	vftable[4]
+18003a0a0	Label	vftable_meta_ptr
+18003a0a8	Label	vftable
+18003a0d0	Label	vftable_meta_ptr
+18003a0d8	Label	vftable
+18003a0e8	Label	vftable_meta_ptr
+18003a0f0	Label	vftable
+18003a120	Label	vftable_meta_ptr
+18003a128	Label	vftable
+18003a1a0	Label	vftable_meta_ptr
+18003a1a8	Label	vftable
+18003a3c8	Label	vftable_meta_ptr
+18003a3d0	Label	vftable
+18003a410	Label	vftable_meta_ptr
+18003a418	Label	vftable
+18003a448	Label	vftable_meta_ptr
+18003a450	Label	vftable
+18003a458	Label	vftable_meta_ptr
+18003a460	Label	vftable
+18003a468	Label	vftable[1]
+18003a480	Label	vftable_meta_ptr
+18003a488	Label	vftable{for_IMemoryOperations}
+18003a4c0	Label	vftable_meta_ptr
+18003a4c8	Label	vftable{for_Vml::VmSharableObject}
+18003a4f8	Label	vftable_meta_ptr
+18003a500	Label	vftable
+18003a530	Label	vftable_meta_ptr
+18003a538	Label	vftable
+18003a540	Label	vftable[1]
+18003a570	Label	vftable[7]
+18003a5b0	Label	vftable_meta_ptr
+18003a5b8	Label	vftable{for_IModifiableResourceDevice}
+18003a5e8	Label	vftable_meta_ptr
+18003a5f0	Label	vftable{for_Vml::VmComObject}
+18003a620	Label	vftable_meta_ptr
+18003a628	Label	vftable{for_VirtualDevice<ConfigurationSchema<Config::Devices::DynamicMemory::DynamicMemoryDevice,256,512,256>,ServiceDependencies<IVmbusServices,IVmBios,IVmMemoryTopology,IVmMemoryManagement,IVmVidMemoryManagement,IVmGuestMemoryAccess>_>}
+18003a6d8	Label	vftable_meta_ptr
+18003a6e0	Label	vftable{for_IVirtualDeviceMemoryInfo}
+18003a708	Label	vftable_meta_ptr
+18003a710	Label	vftable{for_Vml::VmSharableObject}
+18003a740	Label	vftable_meta_ptr
+18003a748	Label	vftable
+18003a750	Label	vftable_meta_ptr
+18003a758	Label	vftable{for_Vml::VmSharableObject}
+18003a788	Label	vftable_meta_ptr
+18003a790	Label	vftable
+18003a798	Label	vftable_meta_ptr
+18003a7a0	Label	vftable
+18003a7a8	Label	vftable_meta_ptr
+18003a7b0	Label	vftable
+18003a7b8	Label	vftable_meta_ptr
+18003a7c0	Label	vftable
+18003a7d0	Label	vftable_meta_ptr
+18003a7d8	Label	vftable
+18003a808	Label	vftable_meta_ptr
+18003a810	Label	vftable
+18003a840	Label	vftable_meta_ptr
+18003a848	Label	vftable{for_IQueryableResourceDevice}
+18003a868	Label	vftable_meta_ptr
+18003a870	Label	vftable{for_Vml::VmDispatcher}
+18003a8b8	Label	vftable_meta_ptr
+18003a8c0	Label	vftable{for_IDynMemDevice}
+18003a920	Label	vftable_meta_ptr
+18003a928	Label	vftable{for_Vml::VmDispatcher}
+18003a970	Label	vftable_meta_ptr
+18003a978	Label	vftable
+18003a988	Label	vftable_meta_ptr
+18003a990	Label	vftable{for_IVMBusPipeIOCallbacks}
+18003a9c0	Label	vftable_meta_ptr
+18003a9c8	Label	vftable
+18003a9f8	Label	vftable_meta_ptr
+18003aa00	Label	vftable{for_Vml::VmSingletonObject<Vml::VmComClassObject<DynMemDevice>,Vml::VmComClassObject<class_DynMemDevice>_>}
+18003aa30	Label	vftable_meta_ptr
+18003aa38	Label	vftable
+18003aa60	Label	vftable_meta_ptr
+18003aa68	Label	??_7VmDynMemModule@@6B@
+18003aa68	Label	vftable
+18003aa90	Label	vftable[5]
+18003aa98	Label	vftable[6]
+18003aaa0	Label	vftable_meta_ptr
+18003aaa8	Label	vftable{for_Vml::VmComObject}
+18003aad8	Label	vftable_meta_ptr
+18003aae0	Label	vftable
+18003aae8	Label	vftable_meta_ptr
+18003aaf0	Label	vftable
+18003aaf8	Label	vftable[1]
+18003ab10	Label	vftable_meta_ptr
+18003ab18	Label	vftable
+18003ab28	Label	vftable_meta_ptr
+18003ab30	Label	vftable
+18003ab40	Label	vftable_meta_ptr
+18003ab48	Label	vftable
+18003ab58	Label	vftable_meta_ptr
+18003ab60	Label	vftable
+18003ab70	Label	vftable_meta_ptr
+18003ab78	Label	vftable
+18003ab80	Label	vftable[1]
+18003ab98	Label	vftable_meta_ptr
+18003aba0	Label	vftable
+18003abc0	Label	vftable_meta_ptr
+18003abc8	Label	vftable
+18003abd0	Label	vftable[1]
+18003abe8	Label	vftable_meta_ptr
+18003abf0	Label	vftable
+18003ac00	Label	vftable_meta_ptr
+18003ac08	Label	vftable
+18003ac38	Label	vftable_meta_ptr
+18003ac40	Label	vftable
+18003ac50	Label	vftable_meta_ptr
+18003ac58	Label	vftable
+18003ac68	Label	vftable_meta_ptr
+18003ac70	Label	vftable
+18003ac78	Label	vftable_meta_ptr
+18003ac80	Label	vftable{for_IVMBusTransportClient}
+18003ac88	Label	vftable_meta_ptr
+18003ac90	Label	vftable{for_Vml::VmSingletonObject<VMBusPipeIOStats,VMBusPipeIOStats>}
+18003acc0	Label	vftable_meta_ptr
+18003acc8	Label	vftable
+18003ad08	Label	vftable_meta_ptr
+18003ad10	Label	vftable
+18003ad40	Label	vftable_meta_ptr
+18003ad48	Label	vftable
+18003ad78	Label	vftable_meta_ptr
+18003ad80	Label	vftable{for_IStatisticsRegistrar}
+18003ad98	Label	vftable_meta_ptr
+18003ada0	Label	vftable{for_Vml::VmSharableObject}
+18003add0	Label	vftable_meta_ptr
+18003add8	Label	vftable
+18003adf0	Label	vftable_meta_ptr
+18003adf8	Label	vftable{for_IStatisticsRegistrar}
+18003ae10	Label	vftable_meta_ptr
+18003ae18	Label	vftable{for_Vml::VmSingletonObject<VMBusPipeIOStats,VMBusPipeIOStats>}
+18003ae48	Label	vftable_meta_ptr
+18003ae50	Label	vftable
+18003ae70	Label	vftable_meta_ptr
+18003ae78	Label	vftable
+18003aec0	Label	?traceParameters@?4??SetVmId@VmPerfTraceOperation@Vml@@QEAAXAEBU_GUID@@@Z@4UExceptionTraceParameters@3@B
+18003aed0	Label	?traceParameters@?7???$CreateAndBeginOperation@AEA_K@VmPerfTraceComponent@Vml@@QEAAPEAVVmPerfTraceOperationRef@2@VVmGuid@2@0AEBU_EVENT_DESCRIPTOR@@AEA_K@Z@4UExceptionTraceParameters@2@B
+18003b6a0	Label	_load_config_used
+18003b848	Label	__imp_StringFromCLSID
+18003b938	Label	__imp_GetModuleHandleW
+18003b948	Label	__imp_GetModuleHandleExW
+18003b950	Label	__imp_GetModuleFileNameA
+18003b958	Label	__imp_GetModuleFileNameW
+18003ba18	Label	__imp_K32GetModuleInformation
+18003be68	Label	__guard_xfg_check_icall_fptr
+18003be78	Label	__guard_xfg_dispatch_icall_fptr
+18003be80	Label	__guard_xfg_table_dispatch_icall_fptr
+18003c810	Label	GUID_NULL
+18003c860	Label	s_string_too_long
+18003c9f0	Label	??_C@_0BO@ELAFCPOP@RtlDisownModuleHeapAllocation@
+18003c9f0	Label	s_RtlDisownModuleHeapAllocation
+18003cb80	Label	??_C@_0CG@BAPKBCFO@onecore?2vm?2common?2vml?2VmModuleU@
+18003cb80	Label	s_onecore\vm\common\vml\VmModuleU
+18003cde8	Label	??_C@_0O@BKMDNGIM@WilStaging_02@
+18003cde8	Label	s_WilStaging_02
+18003ce60	Label	u_%hs_is_taking_a
+18003d148	Label	?g_DvClientAssertsMaskName@@3QBGB
+18003d148	Label	g_DvClientAssertsMaskName
+18003d170	Label	?g_VmlRegistryPath@Vml@@3QBGB
+18003d170	Label	g_VmlRegistryPath
+18003d1f0	Label	?g_SettingsRegistryPath@Vml@@3QBGB
+18003d1f0	Label	g_SettingsRegistryPath
+18003d268	Label	?g_VmlRegistryKeyName@Vml@@3QBGB
+18003d268	Label	g_VmlRegistryKeyName
+18003d5a0	Label	_GUID_7f2d6c5b_34c5_4eca_a216_859249aff423
+18003d5a8	Label	_GUID_7f2d6c5b_34c5_4eca_a216_859249aff423+8
+18003da30	Label	??_C@_0CC@DHJLELAE@onecore?2vm?2common?2vml?2VmModules@
+18003da30	Label	s_onecore\vm\common\vml\VmModules
+18003ddc8	Label	??_C@_1CG@NNOIIDKH@?$AAS?$AAe?$AAn?$AAd?$AAi?$AAn?$AAg?$AAI?$AAn?$AAf?$AAo?$AAr?$AAm?$AAa?$AAt@
+18003f180	Label	u_Attempting_to_a
+18003f1f0	Label	u_Attempting_to_r
+18003fb48	Label	_GUID_35edffbf_52d9_4144_83d5_0043fa2d74da
+18003fb50	Label	_GUID_35edffbf_52d9_4144_83d5_0043fa2d74da+8
+18003fbc8	Label	_GUID_0693ed7d_8a8a_4d87_a468_1103b8c63d9c
+18003fbd0	Label	_GUID_0693ed7d_8a8a_4d87_a468_1103b8c63d9c+8
+18003fbe8	Label	_GUID_0c733a30_2a1c_11ce_ade5_00aa0044773d
+18003fbec	Label	_GUID_0c733a30_2a1c_11ce_ade5_00aa0044773d+4
+18003fbf0	Label	_GUID_0c733a30_2a1c_11ce_ade5_00aa0044773d+8
+18003fbf4	Label	_GUID_0c733a30_2a1c_11ce_ade5_00aa0044773d+0xc
+18003fc38	Label	_GUID_2e223c59_62c4_4d03_93e4_05674b3b94eb
+18003fc40	Label	_GUID_2e223c59_62c4_4d03_93e4_05674b3b94eb+8
+18003fcd8	Label	_GUID_7279fc81_709d_4095_b63d_69fe4b0d9030
+18003fd28	Label	_GUID_00000000_0000_0000_c000_000000000046
+18003fd2c	Label	_GUID_00000000_0000_0000_c000_000000000046+4
+18003fd30	Label	_GUID_00000000_0000_0000_c000_000000000046+8
+18003fd34	Label	_GUID_00000000_0000_0000_c000_000000000046+0xc
+18003fe10	Label	_GUID_0c27cfdd_1613_4a0c_bd12_e8d369669152
+18003ff10	Label	?IID@?$ServiceList@UIVmbusServices@@UIVmBios@@UIVmMemoryTopology@@UIVmMemoryManagement@@UIVmVidMemoryManagement@@UIVmGuestMemoryAccess@@@Details@@2V?$array@U_GUID@@$05@std@@B
+18003ff10	Label	IID
+18003ffa0	Label	_GUID_758f8814_50a5_44fe_8266_c908cde5e74d
+180040120	Label	_GUID_20beef08_c3ab_44d8_92c3_03ec0cf398dc
+180040130	Label	_GUID_a5008a47_067a_4b5c_9baf_14bf60599be7
+180040138	Label	_GUID_a5008a47_067a_4b5c_9baf_14bf60599be7+8
+180040208	Label	u_CLSID
+180040348	Label	_GUID_00000001_0000_0000_c000_000000000046
+180040350	Label	_GUID_00000001_0000_0000_c000_000000000046+8
+1800415f8	Label	s_wrong_protocol_type
+180042800	Label	??_R1A@?0A@EA@?$VmDelegateInterface@X$$V@Vml@@8
+180042ca8	Label	??_R2?$VmDelegateInterface@X$$V@Vml@@8
+180043b20	Label	??_R3?$VmDelegateInterface@X$$V@Vml@@8
+180043f20	Label	??_R2?$VmComDllModule@VVmDynMemModule@@V?$VmDllModule@VVmDynMemModule@@@Vml@@@Vml@@8
+180043ff0	Label	??_R3VmDynMemModule@@8
+180044048	Label	??_R3?$VmModule@VVmDynMemModule@@@Vml@@8
+1800440c8	Label	??_R1A@?0A@EA@?$VmModule@VVmDynMemModule@@@Vml@@8
+1800440f0	Label	??_R1A@?0A@EA@VmDynMemModule@@8
+180044118	Label	??_R3?$VmDllModule@VVmDynMemModule@@@Vml@@8
+180044170	Label	??_R1A@?0A@EA@VmModuleBase@Vml@@8
+180044200	Label	??_R1A@?0A@EA@?$VmComDllModule@VVmDynMemModule@@V?$VmDllModule@VVmDynMemModule@@@Vml@@@Vml@@8
+180044268	Label	??_R2?$VmModule@VVmDynMemModule@@@Vml@@8
+180044280	Label	??_R2VmModuleBase@Vml@@8
+1800442c0	Label	??_R2VmDynMemModule@@8
+180044348	Label	??_R1A@?0A@EA@?$VmDllModule@VVmDynMemModule@@@Vml@@8
+180044370	Label	??_R2?$VmDllModule@VVmDynMemModule@@@Vml@@8
+1800443e0	Label	??_R3VmModuleBase@Vml@@8
+1800443f8	Label	??_R3?$VmComDllModule@VVmDynMemModule@@V?$VmDllModule@VVmDynMemModule@@@Vml@@@Vml@@8
+180044478	Label	??_R4VmDynMemModule@@6B@
+18004e000	Label	?g_TraceOutput@@3R6AXGPEBG@ZEA
+18004e000	Label	g_TraceOutput
+18004e001	Label	g_TraceOutput+1
+18004e010	Label	?g_ObjectMap@@3PAU_VML_COM_INTERFACE_ENTRY@Vml@@A
+18004e010	Label	g_ObjectMap
+18004e1e8	Label	?g_featureStateManager@details@wil@@3V?$shutdown_aware_object@VFeatureStateManager@details@wil@@@2@A
+18004e1e8	Label	g_featureStateManager
+18004e2f0	Label	?g_processLocalData@details@wil@@3V?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@2@A
+18004e2f0	Label	g_processLocalData
+18004e300	Label	?g_Module@@3VVmDynMemModule@@A
+18004e300	Label	g_Module
+18004e330	Label	PTR_vftable_18004e330
+18004e3d8	Label	PTR_vftable_18004e3d8
+18004e3f0	Label	PTR_vftable_18004e3f0
+18004e498	Label	PTR_vftable_18004e498
+18004e9b8	Label	??_R0?AV?$VmDelegateInterface@X$$V@Vml@@@8
+18004f890	Label	??_R0?AV?$VmComDllModule@VVmDynMemModule@@V?$VmDllModule@VVmDynMemModule@@@Vml@@@Vml@@@8
+18004f8f8	Label	??_R0?AV?$VmModule@VVmDynMemModule@@@Vml@@@8
+18004f930	Label	??_R0?AVVmModuleBase@Vml@@@8
+18004f9d0	Label	??_R0?AV?$VmDllModule@VVmDynMemModule@@@Vml@@@8
+18004fab0	Label	??_R0?AVVmDynMemModule@@@8
+18004ff90	Label	__memset_fast_string_threshold
+18004ffa8	Label	?g_TraceLevel@@3GA
+18004ffa8	Label	g_TraceLevel
+180050078	Label	g_header_init_InitializeStagingSRUMFeatureReporting
+180050079	Label	g_header_init_InitializeResultHeader
+180050080	Label	?g_threadFailureCallbacks@details@wil@@3V?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@A
+180050080	Label	g_threadFailureCallbacks
+1800500d0	Label	g_header_init_InitializeStagingHeaderInternalApi
+1800500d1	Label	g_header_init_WilInitialize_ResultMacros_DesktopOrSystem
+1800500d2	Label	g_header_init_InitializeResultExceptions
+1800500d8	Label	?g_enabledStateManager@details@wil@@3V?$shutdown_aware_object@VEnabledStateManager@details@wil@@@2@A
+1800500d8	Label	g_enabledStateManager
+180050150	Label	?g_VmDynMemVmlEtwTrace@@3U_VML_ETW_TRACE@@A
+180050150	Label	g_VmDynMemVmlEtwTrace
+1800588b8	Label	g_wil_details_pfnRtlNotifyFeatureUsage
+1800588c8	Label	g_wil_details_pfnRtlQueryFeatureConfiguration
+1800588d0	Label	g_wil_details_pfnRtlRegisterFeatureConfigurationChangeNotification
+1800588d8	Label	g_wil_details_pfnRtlUnregisterFeatureConfigurationChangeNotification
+1800588e0	Label	?g_pfnIsDebuggerPresent@wil@@3P6A_NX_EEA
+1800588e0	Label	g_pfnIsDebuggerPresent
+1800588e8	Label	?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA
+1800588e8	Label	g_pProcessLocalData
+1800588f0	Label	?g_fIsDebuggerPresent@wil@@3_NA
+1800588f0	Label	g_fIsDebuggerPresent
+1800588f8	Label	g_pfnResultLoggingCallback
+180058900	Label	?g_fBreakOnFailure@wil@@3_NA
+180058900	Label	g_fBreakOnFailure
+180058908	Label	?g_pfnResultFromCaughtException@wil@@3P6AJX_EEA
+180058908	Label	g_pfnResultFromCaughtException
+180058910	Label	?g_pfnNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@@_EEA
+180058910	Label	g_pfnNotifyFailure
+180058918	Label	?g_pThreadFailureCallbacks@details@wil@@3PEAV?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@EA
+180058918	Label	g_pThreadFailureCallbacks
+180058920	Label	?g_resultMessageCallbackSet@details@wil@@3_NA
+180058920	Label	g_resultMessageCallbackSet
+180058928	Label	?g_pfnTelemetryCallback@details@wil@@3P6AX_NAEBUFailureInfo@2@@_EEA
+180058928	Label	g_pfnTelemetryCallback
+180058930	Label	?g_pfnFormatNtStatusMsg@details@wil@@3P6AXJPEAGK@ZEA
+180058930	Label	g_pfnFormatNtStatusMsg
+180058938	Label	g_pfnResultFromCaughtException_CppWinRt
+180058940	Label	?g_pfnLoggingCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA
+180058940	Label	g_pfnLoggingCallback
+180058948	Label	?g_pfnGetContextAndNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@PEAD_K@_EEA
+180058948	Label	g_pfnGetContextAndNotifyFailure
+180058950	Label	?g_pfnDllShutdownInProgress@details@wil@@3P6AEX_EEA
+180058950	Label	g_pfnDllShutdownInProgress
+180058958	Label	?g_pfnDebugBreak@details@wil@@3P6AXX_EEA
+180058958	Label	g_pfnDebugBreak
+180058960	Label	g_pfnThrowPlatformException
+180058968	Label	?g_pfnRethrow@details@wil@@3P6AXXZEA
+180058968	Label	g_pfnRethrow
+180058970	Label	?g_pfnOriginateCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA
+180058970	Label	g_pfnOriginateCallback
+180058978	Label	?g_pfnFailfastWithContextCallback@details@wil@@3P6AXAEBUFailureInfo@2@@_EEA
+180058978	Label	g_pfnFailfastWithContextCallback
+180058980	Label	g_pfnResultFromCaughtExceptionInternal
+180058988	Label	g_pfnResultFromCaughtException_WinRt
+180058990	Label	?g_processShutdownInProgress@details@wil@@3_NA
+180058990	Label	g_processShutdownInProgress
+180058998	Label	?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA
+180058998	Label	g_pfnThrowResultException
+1800589a0	Label	?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA
+1800589a0	Label	g_pfnRaiseFailFastException
+1800589a8	Label	?g_pfnGetModuleName@details@wil@@3P6APEBDX_EEA
+1800589a8	Label	g_pfnGetModuleName
+1800589b0	Label	?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@_EEA
+1800589b0	Label	g_pfnRtlNtStatusToDosErrorNoTeb
+1800589b8	Label	?g_pfnWilFailFast@wil@@3P6A_NAEBUFailureInfo@1@@_EEA
+1800589b8	Label	g_pfnWilFailFast
+1800589c0	Label	?g_moduleFailureReportFlags@wil@@3W4WilFailureReportFlags@@A
+1800589c0	Label	g_moduleFailureReportFlags
+1800589c8	Label	g_wil_details_internalRecordFeatureUsage
+1800589d0	Label	?g_TraceEnabled@@3RC_JC
+1800589d0	Label	g_TraceEnabled
+180058ad0	Label	?g_TraceEventEnabled@@3P6AEG@ZEA
+180058ad0	Label	g_TraceEventEnabled
+180058ad8	Label	?fetchedRtlDisownModuleHeapAllocation@?1??ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z@4_NA
+180058ad8	Label	fetchedRtlDisownModuleHeapAllocation
+180058ae0	Label	?s_fModuleValid@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4_NC
+180058ae0	Label	s_fModuleValid
+180058af0	Label	g_wil_details_RecordSRUMFeatureUsage
+180058b08	Label	?wil_details_kernelbaseModuleHandle@?1??wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z@4PEAUHINSTANCE__@@EA
+180058b08	Label	wil_details_kernelbaseModuleHandle
+180058b10	Label	g_wil_details_internalSubscribeFeatureStateChangeNotification
+180058b18	Label	g_wil_details_pfnNtQueryWnfStateData
+180058b20	Label	g_wil_details_realtimeFeatureUsageHook
+180058b28	Label	g_wil_details_apiRecordFeatureUsage
+180058b48	Label	?g_ModuleName@Details@Vml@@3PEBGEB
+180058b48	Label	g_ModuleName
+180058b4c	Label	g_ModuleName+4
+180058b4e	Label	g_ModuleName+6
+180058b50	Label	?g_ModulePath@Details@Vml@@3PAGA
+180058b50	Label	g_ModulePath
+180058d58	Label	?g_ModulePathInitOnce@Details@Vml@@3T_RTL_RUN_ONCE@@A
+180058d58	Label	g_ModulePathInitOnce
+180058d60	Label	?gm_ModuleInfoMapLock@VmpModuleInfo@Vml@@0U_RTL_SRWLOCK@@A
+180058d60	Label	gm_ModuleInfoMapLock
+180058d68	Label	?gm_ModuleInfoMap@VmpModuleInfo@Vml@@0PEAV?$map@PEAXVVmpModuleInfo@Vml@@U?$less@PEAX@std@@V?$allocator@U?$pair@QEAXVVmpModuleInfo@Vml@@@std@@@4@@std@@EA
+180058d68	Label	gm_ModuleInfoMap
+180058d70	Label	?gm_ModuleBase@VmModuleBase@Vml@@1PEAV12@EA
+180058d70	Label	gm_ModuleBase
+180058d80	Label	?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA
+180058d80	Label	s_szModule
+180058dc0	Label	?pfnRtlDisownModuleHeapAllocation@?1??ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z@4P6AJPEAX1@_EEA
+180058dc0	Label	pfnRtlDisownModuleHeapAllocation
+180058dc8	Label	g_wil_details_apiSubscribeFeatureStateChangeNotification
+180058dd0	Label	g_wil_details_pfnLogStagedFeatureUsage
+180058de0	Label	?g_VmlEtwTrace@@3PEAU_VML_ETW_TRACE@@EA
+180058de0	Label	g_VmlEtwTrace
+180058de8	Label	g_wil_details_pfnNtUpdateWnfStateData
+180058e08	Label	g_wil_details_internalGetFeatureEnabledState
+180058e10	Label	g_wil_details_apiGetFeatureEnabledState
+180058e18	Label	?g_BreakOnChildAssert@@3HA
+180058e18	Label	g_BreakOnChildAssert
+180058e20	Label	g_wil_details_internalUnsubscribeFeatureStateChangeNotification
+180058e30	Label	?wil_details_ntdllModuleHandle@?1??wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ@4PEAU2@EA
+180058e30	Label	wil_details_ntdllModuleHandle
+180058e40	Label	g_wil_details_apiUnsubscribeFeatureStateChangeNotification
+180058e50	Label	g_wil_details_pfnFeatureLoggingHook
+180058e58	Label	?module_@ModuleBase@Details@WRL@Microsoft@@2PEAV1234@EA
+180058e78	Label	?g_RegisterDelegateAtExitInitOnce@Vml@@3T_RTL_RUN_ONCE@@A
+180058e78	Label	g_RegisterDelegateAtExitInitOnce
+180058ed0	Label	?g_DynMemPerfTrace@@3VVmPerfTraceComponent@Vml@@A
+180058ed0	Label	g_DynMemPerfTrace
+######## DATA REFS IN COM FUNCS ########
+---- DllGetClassObject @ 180006e14
+  180006e23 MOV RAX,qword ptr [0x18004ff40]  ->  18004ff40 __security_cookie
+  180006e43 JZ 0x180006eec  ->  180006eec LAB_180006eec
+  180006e54 LEA RCX,[0x18004e010]  ->  18004e010 g_ObjectMap
+  180006e5b MOV RDX,qword ptr [RCX]  ->  18004e010 g_ObjectMap
+  180006e5b MOV RDX,qword ptr [RCX]  ->  180040358 DYNMEM_DEVICE_ID
+  180006e5b MOV RDX,qword ptr [RCX]  ->  18004e040 DAT_18004e040
+  180006e61 JZ 0x180006e86  ->  180006e86 LAB_180006e86
+  180006e66 CMP RAX,qword ptr [RDX]  ->  180040358 DYNMEM_DEVICE_ID
+  180006e69 JNZ 0x180006eaa  ->  180006eaa LAB_180006eaa
+  180006e6f CMP RAX,qword ptr [RDX + 0x8]  ->  180040360 DAT_180040360
+  180006e73 JNZ 0x180006eaa  ->  180006eaa LAB_180006eaa
+  180006e75 MOV RAX,qword ptr [RCX + 0x10]  ->  18004e020 PTR_CreateUnknown_18004e020
+  180006e75 MOV RAX,qword ptr [RCX + 0x10]  ->  18004e050 DAT_18004e050
+  180006e89 JZ 0x180006ec3  ->  180006ec3 LAB_180006ec3
+  180006ea6 JS 0x180006f04  ->  180006f04 LAB_180006f04
+  180006ea8 JMP 0x180006eb0  ->  180006eb0 LAB_180006eb0
+  180006eae JMP 0x180006e5b  ->  180006e5b LAB_180006e5b
+  180006ec1 JMP 0x180006ece  ->  180006ece LAB_180006ece
+  180006ec8 JMP 0x180006ece  ->  180006ece LAB_180006ece
+  180006ef2 LEA R8,[0x18003d068]  ->  18003d068 s_onecore\vm\common\vml\VmCom.h
+  180006f07 LEA R8,[0x18003d068]  ->  18003d068 s_onecore\vm\common\vml\VmCom.h
+---- DllRegisterServer @ 180006f84
+  180006f99 MOV RAX,qword ptr [0x18004ff40]  ->  18004ff40 __security_cookie
+  180006fad LEA RDI,[0x18004e010]  ->  18004e010 g_ObjectMap
+  180006fb6 LEA R14,[0x180058b50]  ->  180058b50 g_ModulePath
+  180006fbd CMP qword ptr [RDI],RSI  ->  18004e010 g_ObjectMap
+  180006fbd CMP qword ptr [RDI],RSI  ->  18004e040 DAT_18004e040
+  180006fc0 JZ 0x1800070d1  ->  1800070d1 LAB_1800070d1
+  180006fc6 MOV RAX,qword ptr [RDI + 0x20]  ->  18004e030 PTR__RegisterClass_18004e030
+  180006fc6 MOV RAX,qword ptr [RDI + 0x20]  ->  18004e060 DAT_18004e060
+  180006fcd JZ 0x1800070c8  ->  1800070c8 LAB_1800070c8
+  180006fea LEA RAX,[0x18003d0d8]  ->  18003d0d8 u_InprocServer32
+  180006ff1 LEA R8,[0x18003d0b8]  ->  18003d0b8 u_InprocHandler32
+  180006ff8 CMP dword ptr [RDI + 0xc],ESI  ->  18004e01c DAT_18004e01c
+  180006ffb CMOVZ R8,RAX  ->  18003d0d8 u_InprocServer32
+  18000700e JZ 0x180007099  ->  180007099 LAB_180007099
+  18000701b CMP word ptr [R14 + RAX*0x2],SI  ->  180058b50 g_ModulePath
+  180007020 JNZ 0x180007018  ->  180007018 LAB_180007018
+  18000702d MOV qword ptr [RSP + 0x20],R14  ->  180058b50 g_ModulePath
+  180007042 CALL qword ptr [0x18003ba30]  ->  18003ba30 __imp_RegSetValueExW
+  180007055 JNZ 0x1800070fd  ->  1800070fd LAB_1800070fd
+  180007063 LEA RAX,[0x18003d0f8]  ->  18003d0f8 u_Free
+  18000706a MOV qword ptr [RSP + 0x20],RAX  ->  18003d0f8 u_Free
+  180007078 LEA RDX,[0x18003d108]  ->  18003d108 u_ThreadingModel
+  180007084 CALL qword ptr [0x18003ba30]  ->  18003ba30 __imp_RegSetValueExW
+  180007097 JNZ 0x18000710a  ->  18000710a LAB_18000710a
+  1800070a1 JZ 0x1800070b4  ->  1800070b4 LAB_1800070b4
+  1800070a3 CALL qword ptr [0x18003ba70]  ->  18003ba70 __imp_RegCloseKey
+  1800070b7 JZ 0x1800070c8  ->  1800070c8 LAB_1800070c8
+  1800070bc CALL qword ptr [0x18003ba70]  ->  18003ba70 __imp_RegCloseKey
+  1800070cc JMP 0x180006fbd  ->  180006fbd LAB_180006fbd
+  1800070d3 JMP 0x1800070d9  ->  1800070d9 LAB_1800070d9
+---- DllUnregisterServer @ 180007120
+  18000712a LEA RBX,[0x18004e010]  ->  18004e010 g_ObjectMap
+  180007131 CMP qword ptr [RBX],0x0  ->  18004e010 g_ObjectMap
+  180007131 CMP qword ptr [RBX],0x0  ->  18004e040 DAT_18004e040
+  180007135 JZ 0x18000714b  ->  18000714b LAB_18000714b
+  180007137 MOV RAX,qword ptr [RBX + 0x28]  ->  18004e038 PTR__UnregisterClass_18004e038
+  180007137 MOV RAX,qword ptr [RBX + 0x28]  ->  18004e068 DAT_18004e068
+  18000713e JZ 0x180007145  ->  180007145 LAB_180007145
+  180007149 JMP 0x180007131  ->  180007131 LAB_180007131
+  18000714d JMP 0x180007153  ->  180007153 LAB_180007153
+---- DllGetClassObject @ 18000da90
+---- DllRegisterServer @ 18000dac0
+---- DllUnregisterServer @ 18000dad0
+---- ~VmComClassObject<DynMemDevice> @ 180029558
+  18002955c LEA RAX,[0x18003aaa8]  ->  18003aaa8 vftable{for_Vml::VmComObject}
+  180029563 MOV qword ptr [RCX],RAX  ->  18003aaa8 vftable{for_Vml::VmComObject}
+  180029566 LEA RAX,[0x18003aa38]  ->  18003aa38 vftable
+  18002956d MOV qword ptr [RCX + 0x10],RAX  ->  18003aa38 vftable
+  180029579 LEA RAX,[0x18003aa00]  ->  18003aa00 vftable{for_Vml::VmSingletonObject<Vml::VmComClassObject<DynMemDevice>,Vml::VmComClassObject<class_DynMemDevice>_>}
+  180029580 MOV qword ptr [RDX + RCX*0x1 + 0x8],RAX  ->  18003aa00 vftable{for_Vml::VmSingletonObject<Vml::VmComClassObject<DynMemDevice>,Vml::VmComClassObject<class_DynMemDevice>_>}
+  180029596 MOV RCX,qword ptr [0x180058d70]  ->  180058d70 gm_ModuleBase
+  1800295a0 JZ 0x1800295b4  ->  1800295b4 LAB_1800295b4
+  1800295c0 JZ 0x1800295d3  ->  1800295d3 LAB_1800295d3
+  1800295c2 LEA RDX,[0x18003d8a0]  ->  18003d8a0 u_A_derivative_of
+  1800295d8 LEA R8,[0x18003da30]  ->  18003da30 s_onecore\vm\common\vml\VmModules
+---- CreateInstance @ 1800296d0
+  1800296e3 MOV RAX,qword ptr [0x18004ff40]  ->  18004ff40 __security_cookie
+  180029703 JZ 0x180029806  ->  180029806 LAB_180029806
+  180029710 JZ 0x180029733  ->  180029733 LAB_180029733
+  180029715 CMP RAX,qword ptr [0x18003fd28]  ->  18003fd28 _GUID_00000000_0000_0000_c000_000000000046
+  18002971c JNZ 0x18002981d  ->  18002981d LAB_18002981d
+  180029726 CMP RAX,qword ptr [0x18003fd30]  ->  18003fd30 _GUID_00000000_0000_0000_c000_000000000046+8
+  18002972d JNZ 0x18002981d  ->  18002981d LAB_18002981d
+  180029768 JNZ 0x18002976e  ->  18002976e LAB_18002976e
+  18002976c JMP 0x18002977d  ->  18002977d LAB_18002977d
+  180029795 JNZ 0x1800297c5  ->  1800297c5 LAB_1800297c5
+  1800297c3 JMP 0x1800297d0  ->  1800297d0 LAB_1800297d0
+  1800297d7 JS 0x180029840  ->  180029840 LAB_180029840
+  1800297de JMP 0x1800297e4  ->  1800297e4 LAB_1800297e4
+  18002980c LEA R8,[0x18003d068]  ->  18003d068 s_onecore\vm\common\vml\VmCom.h
+  18002982f LEA R8,[0x18003d068]  ->  18003d068 s_onecore\vm\common\vml\VmCom.h
+  180029843 LEA R8,[0x18003d068]  ->  18003d068 s_onecore\vm\common\vml\VmCom.h
+######## VTABLE SCAN ########
+-- hit QueryInterface @ slot 18003a0f0:
+  18003a0d8 [1] -> `scalar_deleting_destructor' @ 6442475600
+  18003a0e0 [2] -> what @ 6442506048
+  18003a0f0 [4] -> QueryInterface @ 6442582656   <== KEY
+  18003a0f8 [5] -> AddRef @ 6442535664
+  18003a100 [6] -> Release @ 6442589968
+  18003a108 [7] -> _o__purecall @ 6442465472
+  18003a110 [8] -> _o__purecall @ 6442465472
+  18003a118 [9] -> `vector_deleting_destructor' @ 6442534400
+  18003a128 [11] -> `scalar_deleting_destructor' @ 6442534832
+  18003a130 [12] -> _o__purecall @ 6442465472
+  18003a138 [13] -> _o__purecall @ 6442465472
+  18003a140 [14] -> _o__purecall @ 6442465472
+  18003a148 [15] -> _o__purecall @ 6442465472
+  18003a150 [16] -> _o__purecall @ 6442465472
+  18003a158 [17] -> _o__purecall @ 6442465472
+
+-- hit GetVmmsFastRestoreOnLaunch @ slot 18003a230:
+  18003a210 [0] -> AddTrustedIssuerCertificateHash @ 6442536048
+  18003a218 [1] -> RemoveTrustedIssuerCertificateHash @ 6442590736
+  18003a220 [2] -> GetDefaultVirtualHardDiskCachingMode @ 6442548336
+  18003a228 [3] -> GetAzureFeatureSetEnabled @ 6442546768
+  18003a230 [4] -> GetVmmsFastRestoreOnLaunch @ 6442551552   <== KEY
+  18003a238 [5] -> GetEnhancedMode @ 6442549056
+  18003a240 [6] -> SetEnhancedMode @ 6442601056
+  18003a248 [7] -> GetUseLegacyPnPHostVNics @ 6442551392
+  18003a250 [8] -> GetCurrentVmVersionFromRegistry @ 6442548192
+  18003a258 [9] -> GetDefaultVmVersionFromRegistry @ 6442548496
+  18003a260 [10] -> GetServicingVmVersionFromRegistry @ 6442550896
+  18003a268 [11] -> GetCompatibleVmVersionFromRegistry @ 6442547856
+  18003a270 [12] -> GetSubnodePackingOrder @ 6442551040
+  18003a278 [13] -> SetSubnodePackingOrder @ 6442601456
+  18003a280 [14] -> GetBalancerIncludeMinroot @ 6442546864
+  18003a288 [15] -> SetBalancerIncludeMinroot @ 6442600320
+  18003a290 [16] -> GetRamReservationPolicyFromRegistry @ 6442550800
+  18003a298 [17] -> GetMaximumPressureLevelVmStartup @ 6442549600
+
+-- hit QueryInterface`adjustor{320}' @ slot 18003a488:
+  18003a468 [0] -> _Delete_this @ 6442611024
+  18003a470 [1] -> `vector_deleting_destructor' @ 6442534656
+  18003a478 [2] -> GetTelemetryProviderHandle @ 6442562128
+  18003a488 [4] -> QueryInterface`adjustor{320}' @ 6442582832   <== KEY
+  18003a490 [5] -> AddRef`adjustor{320}' @ 6442535776
+  18003a498 [6] -> Release`adjustor{320}' @ 6442590160
+  18003a4a0 [7] -> IncreaseMemory @ 6442554000
+  18003a4a8 [8] -> DecreaseMemory @ 6442540320
+  18003a4b0 [9] -> OnServiceReset @ 6442565296
+  18003a4b8 [10] -> OnMemoryParametersUpdated @ 6442564960
+  18003a4c8 [12] -> `vector_deleting_destructor'`vtordisp{4294967292,0}' @ 6442534368
+  18003a4d0 [13] -> ReleaseInstance @ 6442505216
+  18003a4d8 [14] -> UnprepareSelf`vtordisp{4294967292,0}' @ 6442606896
+  18003a4e0 [15] -> QuiesceSelf @ 6442587552
+  18003a4e8 [16] -> ReleaseInstance @ 6442505216
+  18003a4f0 [17] -> ReleaseInstance @ 6442505216
+
+-- hit QueryInterface @ slot 18003a500:
+  18003a4e0 [0] -> QuiesceSelf @ 6442587552
+  18003a4e8 [1] -> ReleaseInstance @ 6442505216
+  18003a4f0 [2] -> ReleaseInstance @ 6442505216
+  18003a500 [4] -> QueryInterface @ 6442582656   <== KEY
+  18003a508 [5] -> AddRef @ 6442535664
+  18003a510 [6] -> Release @ 6442589968
+  18003a518 [7] -> Read @ 6442587888
+  18003a520 [8] -> Write @ 6442609168
+  18003a528 [9] -> `scalar_deleting_destructor' @ 6442534704
+  18003a538 [11] -> `scalar_deleting_destructor' @ 6442535152
+  18003a540 [12] -> Open @ 6442565328
+  18003a548 [13] -> OpenSubKey @ 6442566064
+  18003a550 [14] -> EnumKey @ 6442544288
+  18003a558 [15] -> QueryValue @ 6442584144
+  18003a560 [16] -> QueryValue @ 6442583936
+  18003a568 [17] -> QueryValue @ 6442584400
+
+-- hit QueryInterface`adjustor{344}' @ slot 18003a5b8:
+  18003a598 [0] -> SetValue @ 6442601920
+  18003a5a0 [1] -> SetRawValue @ 6442601376
+  18003a5a8 [2] -> DeleteValue @ 6442541712
+  18003a5b8 [4] -> QueryInterface`adjustor{344}' @ 6442582896   <== KEY
+  18003a5c0 [5] -> AddRef`adjustor{344}' @ 6442535840
+  18003a5c8 [6] -> Release`adjustor{344}' @ 6442590224
+  18003a5d0 [7] -> AddResource @ 6442535904
+  18003a5d8 [8] -> RemoveResource @ 6442590592
+  18003a5e0 [9] -> ModifyResource @ 6442561008
+  18003a5f0 [11] -> InnerQueryInterface @ 6442560032
+  18003a5f8 [12] -> InnerAddRef @ 6442559984
+  18003a600 [13] -> InnerRelease @ 6442560304
+  18003a608 [14] -> `scalar_deleting_destructor' @ 6442534752
+  18003a610 [15] -> OnAddRefBounce @ 6442563968
+  18003a618 [16] -> OnReleaseUnderflow @ 6442565232
+
+-- hit InnerQueryInterface @ slot 18003a5f0:
+  18003a5d0 [0] -> AddResource @ 6442535904
+  18003a5d8 [1] -> RemoveResource @ 6442590592
+  18003a5e0 [2] -> ModifyResource @ 6442561008
+  18003a5f0 [4] -> InnerQueryInterface @ 6442560032   <== KEY
+  18003a5f8 [5] -> InnerAddRef @ 6442559984
+  18003a600 [6] -> InnerRelease @ 6442560304
+  18003a608 [7] -> `scalar_deleting_destructor' @ 6442534752
+  18003a610 [8] -> OnAddRefBounce @ 6442563968
+  18003a618 [9] -> OnReleaseUnderflow @ 6442565232
+  18003a628 [11] -> QueryInterface @ 6442582784
+  18003a630 [12] -> AddRef @ 6442535712
+  18003a638 [13] -> Release @ 6442590080
+  18003a640 [14] -> GetDependencies @ 6442548640
+  18003a648 [15] -> Initialize @ 6442556048
+  18003a650 [16] -> Teardown @ 6442605120
+  18003a658 [17] -> StartReservingResources @ 6442604080
+
+-- hit QueryInterface @ slot 18003a628:
+  18003a608 [0] -> `scalar_deleting_destructor' @ 6442534752
+  18003a610 [1] -> OnAddRefBounce @ 6442563968
+  18003a618 [2] -> OnReleaseUnderflow @ 6442565232
+  18003a628 [4] -> QueryInterface @ 6442582784   <== KEY
+  18003a630 [5] -> AddRef @ 6442535712
+  18003a638 [6] -> Release @ 6442590080
+  18003a640 [7] -> GetDependencies @ 6442548640
+  18003a648 [8] -> Initialize @ 6442556048
+  18003a650 [9] -> Teardown @ 6442605120
+  18003a658 [10] -> StartReservingResources @ 6442604080
+  18003a660 [11] -> FinishReservingResources @ 6442545696
+  18003a668 [12] -> FreeReservedResources @ 6442545984
+  18003a670 [13] -> SaveReservedResources @ 6442598576
+  18003a678 [14] -> PowerOnCold @ 6442578816
+  18003a680 [15] -> PowerOnRestore @ 6442580848
+  18003a688 [16] -> PowerOff @ 6442578592
+  18003a690 [17] -> Save @ 6442597120
+
+-- hit SaveReservedResources @ slot 18003a670:
+  18003a650 [0] -> Teardown @ 6442605120
+  18003a658 [1] -> StartReservingResources @ 6442604080
+  18003a660 [2] -> FinishReservingResources @ 6442545696
+  18003a668 [3] -> FreeReservedResources @ 6442545984
+  18003a670 [4] -> SaveReservedResources @ 6442598576   <== KEY
+  18003a678 [5] -> PowerOnCold @ 6442578816
+  18003a680 [6] -> PowerOnRestore @ 6442580848
+  18003a688 [7] -> PowerOff @ 6442578592
+  18003a690 [8] -> Save @ 6442597120
+  18003a698 [9] -> Resume @ 6442596368
+  18003a6a0 [10] -> Pause @ 6442570672
+  18003a6a8 [11] -> EnableOptimizations @ 6442543776
+  18003a6b0 [12] -> StartDisableOptimizations @ 6442603920
+  18003a6b8 [13] -> FinishDisableOptimizations @ 6442545584
+  18003a6c0 [14] -> Reset @ 6442593968
+  18003a6c8 [15] -> PostReset @ 6442578192
+  18003a6d0 [16] -> `vector_deleting_destructor'`adjustor{24}' @ 6442534320
+
+-- hit PowerOnRestore @ slot 18003a680:
+  18003a660 [0] -> FinishReservingResources @ 6442545696
+  18003a668 [1] -> FreeReservedResources @ 6442545984
+  18003a670 [2] -> SaveReservedResources @ 6442598576
+  18003a678 [3] -> PowerOnCold @ 6442578816
+  18003a680 [4] -> PowerOnRestore @ 6442580848   <== KEY
+  18003a688 [5] -> PowerOff @ 6442578592
+  18003a690 [6] -> Save @ 6442597120
+  18003a698 [7] -> Resume @ 6442596368
+  18003a6a0 [8] -> Pause @ 6442570672
+  18003a6a8 [9] -> EnableOptimizations @ 6442543776
+  18003a6b0 [10] -> StartDisableOptimizations @ 6442603920
+  18003a6b8 [11] -> FinishDisableOptimizations @ 6442545584
+  18003a6c0 [12] -> Reset @ 6442593968
+  18003a6c8 [13] -> PostReset @ 6442578192
+  18003a6d0 [14] -> `vector_deleting_destructor'`adjustor{24}' @ 6442534320
+  18003a6e0 [16] -> QueryInterface`adjustor{336}' @ 6442582864
+  18003a6e8 [17] -> AddRef`adjustor{336}' @ 6442535808
+
+-- hit Save @ slot 18003a690:
+  18003a670 [0] -> SaveReservedResources @ 6442598576
+  18003a678 [1] -> PowerOnCold @ 6442578816
+  18003a680 [2] -> PowerOnRestore @ 6442580848
+  18003a688 [3] -> PowerOff @ 6442578592
+  18003a690 [4] -> Save @ 6442597120   <== KEY
+  18003a698 [5] -> Resume @ 6442596368
+  18003a6a0 [6] -> Pause @ 6442570672
+  18003a6a8 [7] -> EnableOptimizations @ 6442543776
+  18003a6b0 [8] -> StartDisableOptimizations @ 6442603920
+  18003a6b8 [9] -> FinishDisableOptimizations @ 6442545584
+  18003a6c0 [10] -> Reset @ 6442593968
+  18003a6c8 [11] -> PostReset @ 6442578192
+  18003a6d0 [12] -> `vector_deleting_destructor'`adjustor{24}' @ 6442534320
+  18003a6e0 [14] -> QueryInterface`adjustor{336}' @ 6442582864
+  18003a6e8 [15] -> AddRef`adjustor{336}' @ 6442535808
+  18003a6f0 [16] -> Release`adjustor{336}' @ 6442590192
+  18003a6f8 [17] -> GetMemoryInfo @ 6442549904
+
+-- hit QueryInterface`adjustor{336}' @ slot 18003a6e0:
+  18003a6c0 [0] -> Reset @ 6442593968
+  18003a6c8 [1] -> PostReset @ 6442578192
+  18003a6d0 [2] -> `vector_deleting_destructor'`adjustor{24}' @ 6442534320
+  18003a6e0 [4] -> QueryInterface`adjustor{336}' @ 6442582864   <== KEY
+  18003a6e8 [5] -> AddRef`adjustor{336}' @ 6442535808
+  18003a6f0 [6] -> Release`adjustor{336}' @ 6442590192
+  18003a6f8 [7] -> GetMemoryInfo @ 6442549904
+  18003a700 [8] -> GetTelemetryProviderHandle @ 6442562128
+  18003a710 [10] -> `vector_deleting_destructor'`adjustor{1896}' @ 6442534336
+  18003a718 [11] -> ReleaseInstance @ 6442505216
+  18003a720 [12] -> ReleaseInstance @ 6442505216
+  18003a728 [13] -> QuiesceSelf @ 6442587552
+  18003a730 [14] -> ReleaseInstance @ 6442505216
+  18003a738 [15] -> ReleaseInstance @ 6442505216
+  18003a748 [17] -> AppendKeySuffix @ 6442537248
+
+-- hit QueryInterface`adjustor{352}' @ slot 18003a848:
+  18003a828 [0] -> _Has_deferred_function @ 6442614048
+  18003a830 [1] -> ReleaseInstance @ 6442505216
+  18003a838 [2] -> _Do_notify @ 6442611120
+  18003a848 [4] -> QueryInterface`adjustor{352}' @ 6442582928   <== KEY
+  18003a850 [5] -> AddRef`adjustor{352}' @ 6442535872
+  18003a858 [6] -> Release`adjustor{352}' @ 6442590256
+  18003a860 [7] -> QueryResource @ 6442583072
+  18003a870 [9] -> _o__purecall @ 6442465472
+  18003a878 [10] -> _o__purecall @ 6442465472
+  18003a880 [11] -> _o__purecall @ 6442465472
+  18003a888 [12] -> _o__purecall @ 6442465472
+  18003a890 [13] -> _o__purecall @ 6442465472
+  18003a898 [14] -> _o__purecall @ 6442465472
+  18003a8a0 [15] -> _o__purecall @ 6442465472
+  18003a8a8 [16] -> _o__purecall @ 6442465472
+  18003a8b0 [17] -> _o__purecall @ 6442465472
+
+-- hit SendProtocolMessage @ slot 18003a8d8:
+  18003a8c0 [1] -> ReturnPages @ 6442596624
+  18003a8c8 [2] -> PassComplete @ 6442569232
+  18003a8d0 [3] -> StatusReportReceived @ 6442604192
+  18003a8d8 [4] -> SendProtocolMessage @ 6442598864   <== KEY
+  18003a8e0 [5] -> LogProtocolVersionMismatch @ 6442560704
+  18003a8e8 [6] -> ProtocolIsReady @ 6442582496
+  18003a8f0 [7] -> SetCapabilities @ 6442600400
+  18003a8f8 [8] -> SuppressPressureReportsOnGuest @ 6442604992
+  18003a900 [9] -> DeviceVersionSupportsNonBalancedPressureReports @ 6442541808
+  18003a908 [10] -> DeviceVersionSupportsNonBalancedPressureReports @ 6442541808
+  18003a910 [11] -> DeviceVersionMaxSupportedProtocolVersion @ 6442541776
+  18003a918 [12] -> GetMemoryOperationAlignmentPageCount @ 6442549936
+  18003a928 [14] -> CreateFastDispatchContext @ 6442539472
+  18003a930 [15] -> DeleteFastDispatchContext @ 6442541648
+  18003a938 [16] -> FastDispatch @ 6442544816
+  18003a940 [17] -> Dispatch @ 6442541840
+
+-- hit OnMessageReceived @ slot 18003a9a8:
+  18003a990 [1] -> OnClientConnected @ 6442564032
+  18003a998 [2] -> OnClientDisconnected @ 6442564160
+  18003a9a0 [3] -> SendNextMessage @ 6442598656
+  18003a9a8 [4] -> OnMessageReceived @ 6442564992   <== KEY
+  18003a9b0 [5] -> OnMessageSent @ 6442565200
+  18003a9b8 [6] -> OnError @ 6442564208
+  18003a9c8 [8] -> QueryInterface @ 6442582656
+  18003a9d0 [9] -> AddRef @ 6442535664
+  18003a9d8 [10] -> Release @ 6442589968
+  18003a9e0 [11] -> Read @ 6442588144
+  18003a9e8 [12] -> Write @ 6442609200
+  18003a9f0 [13] -> `scalar_deleting_destructor' @ 6442534896
+  18003aa00 [15] -> `vector_deleting_destructor'`vtordisp{4294967292,32}' @ 6442620400
+  18003aa08 [16] -> ReleaseInstance @ 6442505216
+  18003aa10 [17] -> UnprepareSelf`vtordisp{4294967292,8}' @ 6442622016
+
+-- hit OnMessageSent @ slot 18003a9b0:
+  18003a990 [0] -> OnClientConnected @ 6442564032
+  18003a998 [1] -> OnClientDisconnected @ 6442564160
+  18003a9a0 [2] -> SendNextMessage @ 6442598656
+  18003a9a8 [3] -> OnMessageReceived @ 6442564992
+  18003a9b0 [4] -> OnMessageSent @ 6442565200   <== KEY
+  18003a9b8 [5] -> OnError @ 6442564208
+  18003a9c8 [7] -> QueryInterface @ 6442582656
+  18003a9d0 [8] -> AddRef @ 6442535664
+  18003a9d8 [9] -> Release @ 6442589968
+  18003a9e0 [10] -> Read @ 6442588144
+  18003a9e8 [11] -> Write @ 6442609200
+  18003a9f0 [12] -> `scalar_deleting_destructor' @ 6442534896
+  18003aa00 [14] -> `vector_deleting_destructor'`vtordisp{4294967292,32}' @ 6442620400
+  18003aa08 [15] -> ReleaseInstance @ 6442505216
+  18003aa10 [16] -> UnprepareSelf`vtordisp{4294967292,8}' @ 6442622016
+  18003aa18 [17] -> QuiesceSelf`vtordisp{4294967292,8}' @ 6442621808
+
+-- hit OnError @ slot 18003a9b8:
+  18003a998 [0] -> OnClientDisconnected @ 6442564160
+  18003a9a0 [1] -> SendNextMessage @ 6442598656
+  18003a9a8 [2] -> OnMessageReceived @ 6442564992
+  18003a9b0 [3] -> OnMessageSent @ 6442565200
+  18003a9b8 [4] -> OnError @ 6442564208   <== KEY
+  18003a9c8 [6] -> QueryInterface @ 6442582656
+  18003a9d0 [7] -> AddRef @ 6442535664
+  18003a9d8 [8] -> Release @ 6442589968
+  18003a9e0 [9] -> Read @ 6442588144
+  18003a9e8 [10] -> Write @ 6442609200
+  18003a9f0 [11] -> `scalar_deleting_destructor' @ 6442534896
+  18003aa00 [13] -> `vector_deleting_destructor'`vtordisp{4294967292,32}' @ 6442620400
+  18003aa08 [14] -> ReleaseInstance @ 6442505216
+  18003aa10 [15] -> UnprepareSelf`vtordisp{4294967292,8}' @ 6442622016
+  18003aa18 [16] -> QuiesceSelf`vtordisp{4294967292,8}' @ 6442621808
+  18003aa20 [17] -> ReleaseInstance @ 6442505216
+
+-- hit QueryInterface @ slot 18003a9c8:
+  18003a9a8 [0] -> OnMessageReceived @ 6442564992
+  18003a9b0 [1] -> OnMessageSent @ 6442565200
+  18003a9b8 [2] -> OnError @ 6442564208
+  18003a9c8 [4] -> QueryInterface @ 6442582656   <== KEY
+  18003a9d0 [5] -> AddRef @ 6442535664
+  18003a9d8 [6] -> Release @ 6442589968
+  18003a9e0 [7] -> Read @ 6442588144
+  18003a9e8 [8] -> Write @ 6442609200
+  18003a9f0 [9] -> `scalar_deleting_destructor' @ 6442534896
+  18003aa00 [11] -> `vector_deleting_destructor'`vtordisp{4294967292,32}' @ 6442620400
+  18003aa08 [12] -> ReleaseInstance @ 6442505216
+  18003aa10 [13] -> UnprepareSelf`vtordisp{4294967292,8}' @ 6442622016
+  18003aa18 [14] -> QuiesceSelf`vtordisp{4294967292,8}' @ 6442621808
+  18003aa20 [15] -> ReleaseInstance @ 6442505216
+  18003aa28 [16] -> ReleaseInstance @ 6442505216
+
+-- hit QueryInterface @ slot 18003aa38:
+  18003aa18 [0] -> QuiesceSelf`vtordisp{4294967292,8}' @ 6442621808
+  18003aa20 [1] -> ReleaseInstance @ 6442505216
+  18003aa28 [2] -> ReleaseInstance @ 6442505216
+  18003aa38 [4] -> QueryInterface @ 6442621792   <== KEY
+  18003aa40 [5] -> AddRef @ 6442620576
+  18003aa48 [6] -> Release @ 6442621952
+  18003aa50 [7] -> CreateInstance @ 6442620624
+  18003aa58 [8] -> LockServer @ 6442621312
+  18003aa68 [10] -> `scalar_deleting_destructor' @ 6442620512
+  18003aa70 [11] -> LockServer @ 6442621424
+  18003aa78 [12] -> LockServer @ 6442621424
+  18003aa80 [13] -> GetTelemetryProviderHandle @ 6442562128
+  18003aa88 [14] -> ReleaseInstance @ 6442505216
+  18003aa90 [15] -> GetTelemetryProviderHandle @ 6442562128
+  18003aa98 [16] -> GetTelemetryProviderHandle @ 6442562128
+
+-- hit CreateInstance @ slot 18003aa50:
+  18003aa38 [1] -> QueryInterface @ 6442621792
+  18003aa40 [2] -> AddRef @ 6442620576
+  18003aa48 [3] -> Release @ 6442621952
+  18003aa50 [4] -> CreateInstance @ 6442620624   <== KEY
+  18003aa58 [5] -> LockServer @ 6442621312
+  18003aa68 [7] -> `scalar_deleting_destructor' @ 6442620512
+  18003aa70 [8] -> LockServer @ 6442621424
+  18003aa78 [9] -> LockServer @ 6442621424
+  18003aa80 [10] -> GetTelemetryProviderHandle @ 6442562128
+  18003aa88 [11] -> ReleaseInstance @ 6442505216
+  18003aa90 [12] -> GetTelemetryProviderHandle @ 6442562128
+  18003aa98 [13] -> GetTelemetryProviderHandle @ 6442562128
+  18003aaa8 [15] -> InnerQueryInterface @ 6442621184
+  18003aab0 [16] -> InnerAddRef @ 6442559984
+  18003aab8 [17] -> InnerRelease @ 6442560304
+
+-- hit InnerQueryInterface @ slot 18003aaa8:
+  18003aa88 [0] -> ReleaseInstance @ 6442505216
+  18003aa90 [1] -> GetTelemetryProviderHandle @ 6442562128
+  18003aa98 [2] -> GetTelemetryProviderHandle @ 6442562128
+  18003aaa8 [4] -> InnerQueryInterface @ 6442621184   <== KEY
+  18003aab0 [5] -> InnerAddRef @ 6442559984
+  18003aab8 [6] -> InnerRelease @ 6442560304
+  18003aac0 [7] -> `vector_deleting_destructor' @ 6442620432
+  18003aac8 [8] -> OnAddRefBounce @ 6442563968
+  18003aad0 [9] -> OnReleaseUnderflow @ 6442565232
+  18003aae0 [11] -> `vector_deleting_destructor' @ 6442642576
+  18003aaf0 [13] -> ReleaseInstance @ 6442505216
+  18003aaf8 [14] -> _Delete_this @ 6442611024
+  18003ab00 [15] -> `scalar_deleting_destructor' @ 6442642512
+  18003ab08 [16] -> GetTelemetryProviderHandle @ 6442562128
+
+######## XREFS ########
+=== XREFS VMBusPipeIO_OnReadCompletion 180031d94 ===
+  [DATA] 18005c3d0 in (no func)
+  [UNCONDITIONAL_CALL] 180032970 in ProcessCompletionList @ 180032634
+  [UNCONDITIONAL_CALL] 180032981 in ProcessCompletionList @ 180032634
+=== XREFS DynMemDevice_OnMessageReceived 18001bd80 ===
+  [DATA] 18005b6c8 in (no func)
+  [DATA] 18003c4b6 in (no func)
+  [DATA] 18003a9a8 in (no func)
+=== XREFS DynMemDevice_OnError 18001ba70 ===
+  [DATA] 18005b698 in (no func)
+  [DATA] 18003c4ac in (no func)
+  [DATA] 18003a9b8 in (no func)
+=== XREFS DynMemDevice_OnMessageSent 18001be50 ===
+  [DATA] 18005b6d4 in (no func)
+  [DATA] 18003c4bb in (no func)
+  [DATA] 18003a9b0 in (no func)
+=== XREFS PH_OnMessageReceived 18002c5a4 ===
+  [DATA] 18005c010 in (no func)
+  [UNCONDITIONAL_CALL] 18001bd91 in OnMessageReceived @ 18001bd80
+=== XREFS DynMemDevice_ctor 180012a28 ===
+  [DATA] 18005aeb8 in (no func)
+  [UNCONDITIONAL_CALL] 18002975d in CreateInstance @ 1800296d0
+=== XREFS VMBusPipeIO_ctor 18003068c ===
+  [DATA] 18005c2e0 in (no func)
+  [UNCONDITIONAL_CALL] 180012c5f in DynMemDevice @ 180012a28
+=== XREFS ClassFactory_CreateInstance 1800296d0 ===
+  [DATA] 18005be6c in (no func)
+  [DATA] 18003c678 in (no func)
+  [DATA] 18003aa50 in (no func)
+=== XREFS CreateProtocolHandler 180015a98 ===
+  [DATA] 18005b29c in (no func)
+  [UNCONDITIONAL_CALL] 180019d7a in Initialize @ 180019a90
+  [UNCONDITIONAL_CALL] 18001f17f in PostReset @ 18001f110
+=== XREFS FastDispatchWorkCallback 180016ee0 ===
+  [DATA] 18005b380 in (no func)
+  [DATA] 18003c3cb in (no func)
+  [DATA] 180015a0e in CreateFastDispatchContext @ 1800159d0
+=== XREFS PipeConnectionTimerCallback 18001ea30 ===
+  [DATA] 18005b7b8 in (no func)
+  [DATA] 18003c4e3 in (no func)
+  [DATA] 180019dec in Initialize @ 180019a90
+=== XREFS PH_Restore 18002d130 ===
+  [DATA] 18005c04c in (no func)
+  [UNCONDITIONAL_CALL] 1800234c9 in Restore @ 180023074
+=== XREFS PH_Save 18002d770 ===
+  [DATA] 18005c064 in (no func)
+  [UNCONDITIONAL_CALL] 180023ca8 in Save @ 180023b00
+  [UNCONDITIONAL_CALL] 180023da6 in Save @ 180023b00
+=== XREFS Dev_Restore 180023074 ===
+  [DATA] 18005b9d4 in (no func)
+  [UNCONDITIONAL_CALL] 18001f6bc in PowerOnHandler @ 18001f490
+=== XREFS Dev_Save 180023b00 ===
+  [DATA] 18005ba04 in (no func)
+  [DATA] 18003c588 in (no func)
+  [DATA] 18003a690 in (no func)
+=== XREFS PowerOnRestore 18001fb70 ===
+  [DATA] 18005b80c in (no func)
+  [DATA] 18003c4f7 in (no func)
+  [DATA] 18003a680 in (no func)
+=== XREFS PipePause 180032154 ===
+  [DATA] 18005c3f4 in (no func)
+  [UNCONDITIONAL_CALL] 18001d3c4 in Pause @ 18001d3b0
+=== XREFS PipeResume 180032368 ===
+  [DATA] 18005c400 in (no func)
+  [UNCONDITIONAL_CALL] 1800238a7 in Resume @ 180023810

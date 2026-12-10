@@ -1,0 +1,89 @@
+
+////////// `dynamic_initializer_for_'VmsIfHandleTypeName'' @ 180001010 //////////
+
+void _dynamic_initializer_for__VmsIfHandleTypeName__(void)
+
+{
+  std::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+  ::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+            ((basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+              *)&DAT_18001ef80,(ushort *)L"UNKNOWN");
+  std::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+  ::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+            ((basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+              *)&DAT_18001efa0,(ushort *)L"PORT");
+  std::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+  ::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+            ((basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+              *)&DAT_18001efc0,(ushort *)L"SWITCH");
+  std::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+  ::basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+            ((basic_string<unsigned_short,std::char_traits<unsigned_short>,std::allocator<unsigned_short>_>
+              *)&DAT_18001efe0,(ushort *)L"NIC");
+  atexit(_dynamic_atexit_destructor_for__VmsIfHandleTypeName__);
+  return;
+}
+
+
+////////// `dynamic_initializer_for_'g_featureStateManager'' @ 180001090 //////////
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void wil::details::_dynamic_initializer_for__g_featureStateManager__(void)
+
+{
+  InitializeCriticalSectionEx((LPCRITICAL_SECTION)&DAT_18001c4d8,0,0);
+  _DAT_18001c520 = 0;
+  _DAT_18001c500 = 0;
+  uRam000000018001c508 = 0;
+  _DAT_18001c510 = 0;
+  uRam000000018001c518 = 0;
+  InitializeCriticalSectionEx((LPCRITICAL_SECTION)&DAT_18001c528,0,0);
+  _DAT_18001c590 = 0;
+  g_featureStateManager = (shutdown_aware_object<wil::details::FeatureStateManager>)0x1;
+  _DAT_18001c550 = 0;
+  uRam000000018001c558 = 0;
+  _DAT_18001c560 = 0;
+  uRam000000018001c568 = 0;
+  _DAT_18001c570 = 0;
+  uRam000000018001c578 = 0;
+  _DAT_18001c580 = 0;
+  uRam000000018001c588 = 0;
+  atexit(_dynamic_atexit_destructor_for__g_featureStateManager__);
+  return;
+}
+
+
+////////// <lambda_invoker_cdecl> @ 180002a20 //////////
+
+/* private: static __cdecl <lambda_152aa9d2a3a0648fa2fa7fcef514b376>::<lambda_invoker_cdecl>(void *
+   __ptr64) */
+
+void __cdecl <lambda_152aa9d2a3a0648fa2fa7fcef514b376>::<lambda_invoker_cdecl>(void *param_1)
+
+{
+  if (*(char *)param_1 != '\0') {
+    wil::details_abi::SubscriptionList::OnSignaled
+              ((SubscriptionList *)((longlong)param_1 + 0x98),(srwlock *)((longlong)param_1 + 0x20))
+    ;
+  }
+  return;
+}
+
+
+////////// <lambda_invoker_cdecl> @ 180002a50 //////////
+
+/* private: static __cdecl <lambda_1ad7ecfab602a777ecf020873216a663>::<lambda_invoker_cdecl>(void *
+   __ptr64) */
+
+void __cdecl <lambda_1ad7ecfab602a777ecf020873216a663>::<lambda_invoker_cdecl>(void *param_1)
+
+{
+  if (*(char *)param_1 != '\0') {
+    wil::details_abi::SubscriptionList::OnSignaled
+              ((SubscriptionList *)((longlong)param_1 + 0x48),(srwlock *)((longlong)param_1 + 0x20))
+    ;
+  }
+  return;
+}
+

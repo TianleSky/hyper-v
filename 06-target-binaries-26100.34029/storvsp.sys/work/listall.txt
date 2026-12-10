@@ -1,0 +1,2015 @@
+===== PROGRAM INFO =====
+name=storvsp.sys
+imageBase=140000000
+format=Portable Executable (PE)
+language=x86:LE:64:default
+
+===== ALL FUNCTIONS =====
+FUNC 140001008  Write<_tlgWrapSz<unsigned_short>,_tlgWrapSz<unsigned_short>,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapBuffer<_UNICODE_STRING>_>  size=0x13d
+FUNC 14000114c  Write<_tlgWrapSz<unsigned_short>,_tlgWrapSz<unsigned_short>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>_>  size=0xf6
+FUNC 14000124c  Write<_tlgWrapperByVal<4>_>  size=0x5d
+FUNC 1400012b0  Write<_tlgWrapSz<unsigned_short>,_tlgWrapSz<unsigned_short>,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<4>,_tlgWrapperByVal<2>_>  size=0x135
+FUNC 1400013ec  Write<_tlgWrapBuffer<_STRING>,_tlgWrapperByVal<4>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<4>_>  size=0xbd
+FUNC 1400014b0  Write<_tlgWrapBuffer<_UNICODE_STRING>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>_>  size=0xed
+FUNC 1400015a4  Write<_tlgWrapBuffer<_UNICODE_STRING>,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByRef<16>_>  size=0xcd
+FUNC 140001678  Write<_tlgWrapBuffer<_UNICODE_STRING>,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByRef<16>,_tlgWrapperByVal<1>_>  size=0xde
+FUNC 140001760  Write<_tlgWrapBuffer<_UNICODE_STRING>,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByRef<16>,_tlgWrapperByRef<16>_>  size=0xe4
+FUNC 14000184c  Write<_tlgWrapBuffer<_UNICODE_STRING>,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByRef<16>,_tlgWrapperByVal<4>_>  size=0xde
+FUNC 140001934  Write<_tlgWrapSz<char>_>  size=0x7d
+FUNC 1400019b8  Write<_tlgWrapperByVal<8>,_tlgWrapBuffer<_STRING>,_tlgWrapperByVal<4>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<4>_>  size=0xc5
+FUNC 140001a84  Write<_tlgWrapperByRef<16>,_tlgWrapBuffer<_UNICODE_STRING>,_tlgWrapperByVal<4>_>  size=0x9d
+FUNC 140001b28  Write<_tlgWrapSz<char>,_tlgWrapperByVal<4>_>  size=0x9c
+FUNC 140001bcc  Write<_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>_>  size=0xb8
+FUNC 140001c8c  Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<1>,_tlgWrapperByRef<16>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<4>,_tlgWrapperByVal<1>_>  size=0x434
+FUNC 1400020d0  VspDeviceProcessQoSStatusResponse  size=0x21e
+FUNC 1400022f8  VspVsmbImpersonateSecurityContext  size=0xed
+FUNC 1400023ec  VspVsmbFileDelete  size=0x9d
+FUNC 140002490  VspHandleSCSIRequest  size=0xd1
+FUNC 140002570  VspDeviceQoSStatusRequestCompletion  size=0x10c
+FUNC 140002690  VspDeviceIssueQoSStatusRequest  size=0x414
+FUNC 140002ab0  VspValidateRequest  size=0x106
+FUNC 140002bd0  VspStartProcessingJobs  size=0x29c
+FUNC 140002e80  VspKickJobsList  size=0x25c
+FUNC 1400030f0  VspPvtKmclProcessingComplete  size=0x2ab
+FUNC 1400033b0  VspWorker  size=0x679
+FUNC 140003a30  VspStartJob  size=0x438
+FUNC 140003e80  StorVspTrace  size=0xb78
+FUNC 140004a00  VspStartNewThread  size=0xc1
+FUNC 140004ad0  VspCalculateChannelAffinity  size=0x91
+FUNC 140004b6c  VspUpdateChannelStats  size=0x57
+FUNC 140004bcc  Write<_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>_>  size=0x14c
+FUNC 140004d20  VspSchedulerProcessJobs  size=0x1d8
+FUNC 140004f00  VspAdapterHandleReportLuns  size=0x253
+FUNC 140005160  VstorCompleteScsiRequest  size=0xe
+FUNC 140005180  VspRequestComplete  size=0x800
+FUNC 140005990  IoPerfBucketizeBytesCounter  size=0x46
+FUNC 1400059e0  VspUpdateDeviceQoSMetrics  size=0x148
+FUNC 140005b30  IoPerfPrivBucketizeImpl  size=0x1b0
+FUNC 140005ce8  IoPerfCheckForSleepSince  size=0x158
+FUNC 140005e50  WPP_RECORDER_SF_sds  size=0x20a
+FUNC 140006070  VspAdapterFindDeviceLocked  size=0xba
+FUNC 140006140  VspPvtKmclProcessPacket  size=0x7fc
+FUNC 140006950  VspAdapterCompareDevice  size=0x1b
+FUNC 140006974  VspHandleAbsentLun0Inquiry  size=0x1ec
+FUNC 140006b70  VspExecuteScsiRequest  size=0x86
+FUNC 140006c00  VspGetRequestType  size=0x4b
+FUNC 140006c60  VspCompleteRequestToInitiator  size=0x117
+FUNC 140006d80  McTemplateK0zzzxqxxxzzxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_EtwWriteTransfer  size=0x6e7
+FUNC 140007470  McGenEventWrite_EtwWriteTransfer  size=0x5a
+FUNC 1400074d4  DvAppendList  size=0x64
+FUNC 140007540  VspGetChannelContext  size=0x15
+FUNC 14000755c  Write<_tlgWrapperByVal<8>,_tlgWrapBuffer<_UNICODE_STRING>,_tlgWrapperByVal<2>,_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperArray<8>,_tlgWrapperArray<8>,_tlgWrapperArray<8>,_tlgWrapperArray<8>_>  size=0x197
+FUNC 1400076fc  Write<_tlgWrapBuffer<_UNICODE_STRING>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>_>  size=0x9a
+FUNC 1400077a0  _tlgWriteTransfer_EtwWriteTransfer  size=0x9d
+FUNC 140007844  IoPerfComputeLargeRatio  size=0xda
+FUNC 140007928  _tlgKeywordOn  size=0x24
+FUNC 140007960  VspIoPerfTimerHandler  size=0x75
+FUNC 1400079dc  RtlStringCchPrintfW  size=0x72
+FUNC 140007a58  ~function<long___cdecl(_ECP_LIST*___ptr64)>  size=0x1e
+FUNC 140007a80  function<long___cdecl(_ECP_LIST*___ptr64)>  size=0x3b
+FUNC 140007ac4  VspVsmbStopImpersonatingSecurityContext  size=0x48
+FUNC 140007b14  VspFreeChannelContext  size=0xf0
+FUNC 140007c0c  Write<_tlgWrapSz<unsigned_short>,_tlgWrapSz<unsigned_short>,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>_>  size=0x189
+FUNC 140007d9c  operator()  size=0x30
+FUNC 140007dd4  VspObjectAcquireRundown  size=0x29
+FUNC 140007e04  VspDeviceCleanNameString  size=0x61
+FUNC 140007e6c  VspObjectReleaseRundown  size=0x19
+FUNC 140007e90  VspDeviceControl  size=0xda
+FUNC 140007f74  VspEmulatedRequestComplete  size=0xb9
+FUNC 140008034  ConvertSrbStatusToNtStatus  size=0x8a
+FUNC 1400080d0  VspIoPerfSendDeviceData  size=0x4d
+FUNC 140008124  RtlStringCchCatW  size=0xcd
+FUNC 140008200  VspDeviceAcquireNotificationCsqLock  size=0x21
+FUNC 140008228  RtlUShortAdd  size=0x1e
+FUNC 140008250  VspDeviceReleaseNotificationCsqLock  size=0x19
+FUNC 140008270  VspAllocateChannelContext  size=0x16c
+FUNC 1400083e4  VspLogBase2  size=0xb
+FUNC 1400083f8  VspObjectInitializeHeader  size=0x2c
+FUNC 140008430  VspDevicePeekNextNotificationIrp  size=0x6
+FUNC 140008440  VspVsmbFileIoctlVstorVsmbOpenFileValidate  size=0x275
+FUNC 1400086c0  RtlUnicodeStringPrintf  size=0x99
+FUNC 140008760  McTemplateK0zzzxqxxxzzxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_EtwWriteTransfer  size=0x4f3
+FUNC 140008c5c  VspVsmbImpersonateRootSecurityContext  size=0x4f
+FUNC 140008cb4  VspDeviceRequiresFsQoSSupport  size=0x28
+FUNC 140008ce4  VspDeviceWriteErrorLog  size=0x40d
+FUNC 1400090f8  VspObjectInitialized  size=0xa
+FUNC 140009120  __report_gsfailure  size=0x8
+FUNC 14000912d  __C_specific_handler  size=0x7
+FUNC 140009140  _purecall  size=0x7
+FUNC 140009154  RtlStringCchCopyW  size=0x69
+FUNC 1400091c8  VspAdapterActivateQoSIdleDeviceDetectionTimer  size=0x5f
+FUNC 140009230  VspAdapterCancelQoSIdleDeviceDetectionTimer  size=0x3f
+FUNC 140009278  VspAdapterHandleInquiry  size=0x1f2
+FUNC 140009480  VspAdapterQoSIdleDeviceDetectionDpc  size=0x2c
+FUNC 1400094b4  VspAdapterSetStorageSettingsInternal  size=0xd0
+FUNC 14000958c  VspAdapterUnlinkDeviceNotificationPacket  size=0xb4
+FUNC 140009648  VspCleanupReservedPacket  size=0x2e
+FUNC 140009680  VspIncreaseChannelRequestContextSize  size=0x84
+FUNC 14000970c  VspInitializeReservedPacket  size=0xfd
+FUNC 140009810  VspPvtKmclChannelClosed  size=0x10
+FUNC 140009828  VspPvtKmclChannelClosedInternal  size=0x26a
+FUNC 140009aa0  VspPvtKmclChannelOpened  size=0xf7
+FUNC 140009ba0  VspPvtKmclChannelStarted  size=0x222
+FUNC 140009dd0  VspPvtKmclChannelSuspend  size=0x55
+FUNC 140009e30  VspReservedPacketCompletionRoutine  size=0x8a
+FUNC 140009ec4  VspSendReservedPacket  size=0x1b8
+FUNC 14000a084  McTemplateK0zq_EtwWriteTransfer  size=0x90
+FUNC 14000a11c  StorVspSendClientMediaNotification  size=0x98
+FUNC 14000a1c0  VspDeviceAcquireMetaOperationCsqLock  size=0x21
+FUNC 14000a1e8  VspDeviceChangeRecoveryState  size=0x272
+FUNC 14000a464  VspDeviceCheckValidity  size=0x1d8
+FUNC 14000a650  VspDeviceCompleteCanceledMetaOperationIrp  size=0x96
+FUNC 14000a6f0  VspDeviceCompleteCanceledNotificationIrp  size=0x72
+FUNC 14000a76c  VspDeviceCompleteRetryRequests  size=0x51
+FUNC 14000a7c4  VspDeviceDisableRetryList  size=0x83
+FUNC 14000a850  VspDeviceEnableRetryList  size=0x46
+FUNC 14000a8a0  VspDeviceGetRecoveryStatus  size=0x92
+FUNC 14000a940  VspDeviceInsertMetaOperationIrp  size=0x27
+FUNC 14000a970  VspDeviceInsertNotificationIrp  size=0x16
+FUNC 14000a990  VspDeviceKsdNotification  size=0x8d
+FUNC 14000aa30  VspDeviceMetaOperationCompletionRoutine  size=0x7b
+FUNC 14000aab4  VspDeviceMetaOperationContextCleanup  size=0x55
+FUNC 14000ab10  VspDevicePeekNextMetaOperationIrp  size=0x45
+FUNC 14000ab5c  VspDeviceQueryMetaOperationProgress  size=0x134
+FUNC 14000aca0  VspDeviceRecoverDiskCompletionRoutine  size=0x158
+FUNC 14000ae00  VspDeviceRecoveryCleanup  size=0xeb
+FUNC 14000af00  VspDeviceRecoveryTimerDpc  size=0xab
+FUNC 14000afc0  VspDeviceReleaseMetaOperationCsqLock  size=0x19
+FUNC 14000afe0  VspDeviceRemoveMetaOperationIrp  size=0x26
+FUNC 14000b010  VspDeviceRemoveNotificationIrp  size=0x19
+FUNC 14000b030  VspDeviceReplayFailedRequestsWorkItemRoutine  size=0xcc
+FUNC 14000b104  VspDeviceSetMaximumByteRate  size=0xcc
+FUNC 14000b1d8  VspDeviceSetMaximumIoRate  size=0xcc
+FUNC 14000b2ac  VspDeviceUpdateAndNotifyQoSStatus  size=0xca
+FUNC 14000b380  Feature_774792507__private_IsEnabledDeviceUsageNoInline  size=0x31
+FUNC 14000b3b8  Feature_774792507__private_IsEnabledFallback  size=0x15
+FUNC 14000b3d4  McTemplateK0zqq_EtwWriteTransfer  size=0xa0
+FUNC 14000b47c  McTemplateK0zqqq_EtwWriteTransfer  size=0xba
+FUNC 14000b540  wil_details_FeatureReporting_IncrementOpportunityInCache  size=0xda
+FUNC 14000b624  wil_details_FeatureReporting_IncrementUsageInCache  size=0xe6
+FUNC 14000b714  wil_details_FeatureReporting_RecordUsageInCache  size=0x17d
+FUNC 14000b898  wil_details_FeatureReporting_ReportUsageToService  size=0x7d
+FUNC 14000b91c  wil_details_FeatureReporting_ReportUsageToServiceDirect  size=0xe8
+FUNC 14000ba0c  wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState  size=0x107
+FUNC 14000bb1c  wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath  size=0x5b
+FUNC 14000bb80  wil_details_GetCurrentFeatureEnabledState  size=0x158
+FUNC 14000bce0  wil_details_IsEnabledFallback  size=0x8c
+FUNC 14000bd74  wil_details_MapReportingKind  size=0x90
+FUNC 14000be20  VstorRegisterParser  size=0xe
+FUNC 14000be40  VstorSendKsdNotification  size=0xe
+FUNC 14000be60  VstorSendMediaNotification  size=0xe
+FUNC 14000be80  VstorSendNotification  size=0x7a
+FUNC 14000bf10  VStorProtocolInitializedV2  size=0x1a
+FUNC 14000bf40  VStorProtocolInitializedV4  size=0x1a
+FUNC 14000bf70  VStorProtocolPropertiesQueried  size=0x3f
+FUNC 14000bfb8  VStorProtocolSetVersionPacketSize  size=0x5b
+FUNC 14000c01c  VStorProtocolStateMachineRestore  size=0xa4
+FUNC 14000c0c8  VStorProtocolStateMachineRun  size=0xa1
+FUNC 14000c170  VStorProtocolStateMachineSave  size=0x4d
+FUNC 14000c1d0  VStorProtocolUninitialized  size=0x10
+FUNC 14000c1f0  VStorProtocolVersionRequested  size=0xb2
+FUNC 14000c2ac  VspQueueSchedulerAndUnlock  size=0xfe
+FUNC 14000c3b4  VspReplenishDeviceQuotas  size=0x19b
+FUNC 14000c558  VspSchedulerEvaluateJobs  size=0x23b
+FUNC 14000c7a0  VspSchedulerTimerDpc  size=0x43
+FUNC 14000c7f0  VspSchedulerWorkItemRoutine  size=0x2d
+FUNC 14000c824  McTemplateK0z_EtwWriteTransfer  size=0x7f
+FUNC 14000c8ac  RtlStringCbPrintfExA  size=0x1c9
+FUNC 14000ca7c  RtlStringCbPrintfW  size=0x75
+FUNC 14000caf8  RtlStringExHandleOtherFlagsA  size=0xb2
+FUNC 14000cbb4  VStorProtocolLogMismatchedVersion  size=0xbe
+FUNC 14000cc80  VspAttemptRecoveryWorkItemRoutine  size=0x73
+FUNC 14000cd00  VspCompleteLun0Inquiry  size=0x90
+FUNC 14000cda0  VspDriverUnload  size=0x78
+FUNC 14000ce20  VspDriverUnloadInternal  size=0x107
+FUNC 14000cf30  VspFailJobs  size=0x52
+FUNC 14000cf8c  VspFindDeviceForLun0Inquiry  size=0xb0
+FUNC 14000d044  VspIsValidSgRequest  size=0xba
+FUNC 14000d108  VspObjectAcquireRundownFromFileObject  size=0x30
+FUNC 14000d140  VspObjectBeginInitialization  size=0x10
+FUNC 14000d158  VspObjectEndInitialization  size=0xb
+FUNC 14000d170  VspQueryInformation  size=0x7c
+FUNC 14000d1f4  VspQueueRetriableRequest  size=0x195
+FUNC 14000d390  VspTelemetryTimer  size=0xb1
+FUNC 14000d448  Feature_1128825144__private_IsEnabledDeviceUsageNoInline  size=0x31
+FUNC 14000d480  Feature_1128825144__private_IsEnabledFallback  size=0x15
+FUNC 14000d4a0  McGenControlCallbackV2  size=0x106
+FUNC 14000d5b0  McGenEventRegister_EtwRegister  size=0x38
+FUNC 14000d5f0  McGenEventUnregister_EtwUnregister  size=0x2d
+FUNC 14000d624  McTemplateK0zqqqq_EtwWriteTransfer  size=0xc2
+FUNC 14000d6f0  McTemplateK0zqqqxxjq_EtwWriteTransfer  size=0xfa
+FUNC 14000d7f4  McTemplateK0zzzz_EtwWriteTransfer  size=0x138
+FUNC 14000d940  WppClassicProviderCallback  size=0x54
+FUNC 14000d99c  _tlgDefineProvider_annotation__TlgTlgAggregateInternalProviderProv  size=0x3
+FUNC 14000d9a8  wil_details_FeatureDescriptors_SkipPadding  size=0x1f
+FUNC 14000d9d0  wil_details_RecordCachedUsage  size=0x144
+FUNC 14000db20  wil_details_RecordFeatureUsageReporting  size=0x7d
+FUNC 14000dba4  McTemplateK0sqs_EtwWriteTransfer  size=0xcc
+FUNC 14000dc78  VspAuthCreateAdapterCreationSecurityDescriptor  size=0x42d
+FUNC 14000e0ac  VspAuthCreateBaseAcl  size=0x2c8
+FUNC 14000e37c  VspAuthCreateDeviceAcl  size=0x1f3
+FUNC 14000e578  VspAuthCreateRestrictedSecurityDescriptor  size=0x398
+FUNC 14000e918  VspAuthGetVmGroupSid  size=0x14b
+FUNC 14000ea6c  VspAuthGetVmWorkerProcessCapabilitySid  size=0x1f1
+FUNC 14000ec64  VspAuthUpdateDeviceSecurity  size=0x269
+FUNC 14000eed4  VspInitializeIoPerf  size=0xf1
+FUNC 14000efcc  VspInitializeIoPerfCheckpoint  size=0xa7
+FUNC 14000f07c  VspIoPerfCleanup  size=0x81
+FUNC 14000f104  McTemplateK0zxhzqx_EtwWriteTransfer  size=0x109
+FUNC 14000f214  McTemplateK0zxhzx_EtwWriteTransfer  size=0xf9
+FUNC 14000f314  operator=<<lambda_c80036cad109b3b65aa306236f6808c8>,void>  size=0x6b
+FUNC 14000f388  operator_delete  size=0x1c
+FUNC 14000f3b0  operator()  size=0x15
+FUNC 14000f3d0  `vector_deleting_destructor'  size=0x26
+FUNC 14000f400  `scalar_deleting_destructor'  size=0x26
+FUNC 14000f430  VspVsmbFileCleanup  size=0x4d
+FUNC 14000f484  VspVsmbFileCreate  size=0x672
+FUNC 14000fb00  VspVsmbFileSaveReparseData  size=0x12d
+FUNC 14000fc34  VspVsmbIsUserTrusted  size=0x159
+FUNC 14000fda0  __clone  size=0x2d
+FUNC 14000fde0  destroy  size=0x3
+FUNC 14000fdec  Feature_2536997176__private_IsEnabledDeviceUsageNoInline  size=0x31
+FUNC 14000fe24  Feature_2536997176__private_IsEnabledFallback  size=0x15
+FUNC 14000fe40  FxStubDriverUnloadCommon  size=0x2f
+FUNC 14000fe80  entry  size=0x2b
+FUNC 14000feb4  FxDriverEntryWorker  size=0x181
+FUNC 140010040  FxStubDriverUnload  size=0x2b
+FUNC 140010074  FxStubBindClasses  size=0x159
+FUNC 1400101d4  FxStubUnbindClasses  size=0xb3
+FUNC 140010290  FxGetNextClassBindInfo  size=0x3f
+FUNC 1400102d8  FxStubInitTypes  size=0xc0
+FUNC 1400103a0  IoPerfEntityEnable  size=0x4
+FUNC 1400103ac  AggregateField  size=0x37
+FUNC 1400103ec  CBufferGetNextOffset  size=0x2b
+FUNC 140010420  CompareEventEntry  size=0x84
+FUNC 1400104ac  ComputeEventEntryHash  size=0x88
+FUNC 14001053c  CreateNewEventEntry  size=0x237
+FUNC 14001077c  DestroyEventEntry  size=0x20
+FUNC 1400107a4  EnableFlushTimer  size=0x53
+FUNC 140010800  FinishHash  size=0x15
+FUNC 14001081c  FlushLookUpTableBucket  size=0x10b
+FUNC 140010930  InsertEventEntryInLookUpTable  size=0x2fe
+FUNC 140010c38  RunningHash  size=0x2a
+FUNC 140010c6c  TlgAggregateAbsorbEvent  size=0xee
+FUNC 140010d70  TlgAggregateInternalFlushTimerCallbackKernelMode  size=0x3d
+FUNC 140010db4  _tlgWriteAgg  size=0x85
+FUNC 140010e48  __GSHandlerCheck  size=0x1d
+FUNC 140010e6c  __GSHandlerCheckCommon  size=0x5f
+FUNC 140010ed6  strcmp  size=0x7
+FUNC 140010ef0  __cpu_features_init  size=0xb4
+FUNC 140010fc0  __security_check_cookie  size=0x1e
+FUNC 140011000  _guard_dispatch_icall  size=0x6
+FUNC 140011030  _guard_dispatch_icall  size=0x2
+FUNC 140011060  _guard_xfg_dispatch_icall_nop  size=0x6
+FUNC 1400110a0  memcmp  size=0xc6
+FUNC 1400111c0  memmove  size=0x219
+FUNC 1400114c0  memset  size=0xec
+FUNC 140011600  __memset_repmovs  size=0x43
+FUNC 140011680  __memset_query  size=0x26
+FUNC 140011700  __memset_spec_ermsb  size=0xe3
+FUNC 140011840  __memset_spec_ermsb_repmovsb  size=0x33
+FUNC 1400118c0  __memset_spec_plain  size=0xd6
+FUNC 140024008  VspGetRegistryUINT32  size=0x15f
+FUNC 140024170  VspDeviceGetAdapterFromHandle  size=0xc7
+FUNC 140024240  VspAdapterIoControl  size=0x246
+FUNC 140024490  IoPerfEntityDisable  size=0x40
+FUNC 1400244d8  IoPerfPcwRemoveEntityFromCache  size=0x3e
+FUNC 140024520  ParserSystemFindParserContextLocked  size=0x35
+FUNC 140024560  VspAdapterBeginRestore  size=0x84
+FUNC 1400245ec  VspAdapterBeginSave  size=0xa0
+FUNC 140024694  VspAdapterCreate  size=0x340
+FUNC 1400249dc  VspAdapterDelete  size=0x248
+FUNC 140024c2c  VspAdapterDissociateDevice  size=0x257
+FUNC 140024e8c  VspAdapterEndSave  size=0x5a
+FUNC 140024ef0  VspAdapterGetInternalStats  size=0x15a
+FUNC 140025054  VspAdapterGetSaveStateData  size=0xb8
+FUNC 140025114  VspAdapterGetStorageSettings  size=0x72
+FUNC 140025190  VspAdapterPause  size=0x211
+FUNC 1400253b0  VspAdapterQoSIdleDeviceDetectionRoutine  size=0xf9
+FUNC 1400254b0  VspAdapterReset  size=0x203
+FUNC 1400256bc  VspAdapterRestoreSaveStateData  size=0x8a
+FUNC 140025750  VspAdapterResume  size=0x231
+FUNC 140025988  VspAdapterScsiTest  size=0xd3
+FUNC 140025a64  VspAdapterSetMaxQueueDepth  size=0xa6
+FUNC 140025b14  VspAdapterStart  size=0x4ea
+FUNC 140026008  VspAdapterTestProcessBatchedIo  size=0x89
+FUNC 140026098  VspOfferSubChannel  size=0x3a7
+FUNC 140026448  VspOpenChannel  size=0x62a
+FUNC 140026a80  VspPvtKmclSubChannelOpened  size=0x94
+FUNC 140026b1c  VspPvtSetInterruptPreferredProcessor  size=0xe6
+FUNC 140026c0c  VspSetChannelQuota  size=0x95
+FUNC 140026ca8  VspDeviceBeginRestore  size=0x64
+FUNC 140026d14  VspDeviceBeginSave  size=0x90
+FUNC 140026dac  VspDeviceCancelDiskRecovery  size=0xac
+FUNC 140026e60  VspDeviceChangeTrackingGetParameters  size=0x56
+FUNC 140026ec0  VspDeviceChangeTrackingStart  size=0x6d
+FUNC 140026f34  VspDeviceChangeTrackingStop  size=0x5f
+FUNC 140026f9c  VspDeviceChangeTrackingSwitchLogs  size=0x88
+FUNC 14002702c  VspDeviceCleanup  size=0x598
+FUNC 1400275cc  VspDeviceCreate  size=0x81b
+FUNC 140027df0  VspDeviceDelete  size=0x6e
+FUNC 140027e68  VspDeviceDissociateAdapter  size=0x232
+FUNC 1400280a4  VspDeviceDuplicateUnicodeString  size=0xa8
+FUNC 140028154  VspDeviceEnableResiliency  size=0xa6
+FUNC 140028204  VspDeviceFreeUnicodeString  size=0x2f
+FUNC 14002823c  VspDeviceGetInformation  size=0x9a
+FUNC 1400282e0  VspDeviceGetQoSInformation  size=0xf1
+FUNC 1400283d8  VspDeviceGetSaveStateData  size=0x21d
+FUNC 1400285fc  VspDeviceMetaOperationCompletionHelper  size=0x47
+FUNC 140028650  VspDeviceMetaOperationCompletionWorkItemRoutine  size=0x11
+FUNC 140028668  VspDeviceNotifyMediaEvent  size=0x48
+FUNC 1400286b8  VspDeviceQueryBehavior  size=0xa6
+FUNC 140028768  VspDeviceQueryChanges  size=0x5b
+FUNC 1400287cc  VspDeviceRecoverDisk  size=0xf5
+FUNC 1400288c8  VspDeviceRegisterRecoveryStatusNotification  size=0xda
+FUNC 1400289ac  VspDeviceRestoreSaveStateData  size=0x271
+FUNC 140028c24  VspDeviceSetAnsiDeviceName  size=0x9a
+FUNC 140028cc8  VspDeviceSetBehavior  size=0x284
+FUNC 140028f54  VspDeviceStartMetaOperation  size=0x2b0
+FUNC 14002920c  wil_RtlStagingConfig_QueryFeatureState  size=0xc5
+FUNC 1400292d8  FcGetNpivInstance  size=0x37d
+FUNC 14002965c  FcRescanVirtualPortWmi  size=0x120
+FUNC 140029784  FcVirtualPortRescan  size=0x143
+FUNC 1400298d0  ParserSystemDereferenceParserContextLocked  size=0x36
+FUNC 14002990c  ParserSystemFreeContext  size=0x33
+FUNC 140029948  ParserSystemGetOverrideParserId  size=0x1c3
+FUNC 140029b14  ParserSystemInitialize  size=0x6c
+FUNC 140029b88  ParserSystemRegister  size=0x37d
+FUNC 140029f0c  ParserSystemUnloadAll  size=0x1e4
+FUNC 14002a0f8  VspBeginRestore  size=0x32a
+FUNC 14002a42c  VspBeginSave  size=0x2a8
+FUNC 14002a6dc  VspEndSave  size=0x21
+FUNC 14002a704  VspValidateAdapterSavedStateInfo  size=0x1f6
+FUNC 14002a904  VspCheckAndRemovePrefix  size=0x6c
+FUNC 14002a978  VspCleanupTelemetryData  size=0xc1
+FUNC 14002aa40  VspDeviceAdd  size=0x5c8
+FUNC 14002b010  VspFileCreate  size=0x3ad
+FUNC 14002b3c4  VspInitializeTelemetry  size=0xd4
+FUNC 14002b4a0  VspParseAndRemoveGuidComponent  size=0x89
+FUNC 14002b530  VspResetChannel  size=0x273
+FUNC 14002b7ac  TraceLoggingRegisterEx_EtwRegister_EtwSetInformation  size=0xa5
+FUNC 14002b858  WppCleanupKm  size=0xa9
+FUNC 14002b908  WppInitKm  size=0xd3
+FUNC 14002b9e4  WppLoadTracingSupport  size=0x13c
+FUNC 14002bb30  WppTraceCallback  size=0x281
+FUNC 14002bdb8  wil_UninitializeFeatureStaging  size=0x50
+FUNC 14002be10  wil_details_BuildFeatureStateCacheFromQueryResults  size=0x61
+FUNC 14002be78  wil_details_EvaluateFeatureDependencies  size=0xae
+FUNC 14002bf30  wil_details_EvaluateFeatureDependencies_GetCachedFeatureEnabledState  size=0x2f
+FUNC 14002bf68  wil_details_EvaluateFeatureDependencies_ReevaluateCachedFeatureEnabledState  size=0xc4
+FUNC 14002c040  wil_details_OnFeatureUsageProviderFlushNotification  size=0x4d
+FUNC 14002c094  wil_details_RecordFeatureUsageCallback  size=0x15
+FUNC 14002c0b0  wil_details_ReevaluateOnFeatureConfigurationChange  size=0x13
+FUNC 14002c0cc  wil_details_UpdateFeatureConfiguredStates  size=0xad
+FUNC 14002c180  StorVspPcGetDeviceName  size=0x28
+FUNC 14002c1b0  VspIoPerfWriteIoSummaryToEventLog  size=0x5ff
+FUNC 14002c7b8  <lambda_c80036cad109b3b65aa306236f6808c8>  size=0x46
+FUNC 14002c808  operator()  size=0x239
+FUNC 14002ca50  VspVsmbCreateFileWorker  size=0x82
+FUNC 14002cadc  VspVsmbDelayCreate  size=0x157
+FUNC 14002cc3c  VspVsmbDispatchIoControl  size=0x165
+FUNC 14002cda8  VspVsmbFileQueryReparseData  size=0x2e6
+FUNC 14002d098  VspVsmbHandleOplockBreakRequest  size=0x22a
+FUNC 14002d2cc  VspVsmbHandleSetInfoRequest  size=0x280
+FUNC 14002d554  VspVsmbHandleSetInformationFileRequest  size=0x5c8
+FUNC 14002db30  VspVsmbIoControlWorker  size=0x66
+FUNC 14002dba0  IoPerfAddEntityToEntityList  size=0x7e
+FUNC 14002dc28  IoPerfCleanupLatencyInfo  size=0x3a
+FUNC 14002dc6c  IoPerfCleanup  size=0xbd
+FUNC 14002dd30  IoPerfFreeEntityData  size=0x154
+FUNC 14002de8c  IoPerfRegistryUpdateConfig  size=0xc3
+FUNC 14002df58  IoPerfPcwAddEntityToCache  size=0xd2
+FUNC 14002e034  IoPerfPcwBuildInstancesForEntity  size=0x368
+FUNC 14002e3a4  IoPerfPcwCollectAllInstances  size=0xf3
+FUNC 14002e4a0  IoPerfPcwCollectData  size=0x50
+FUNC 14002e4f8  IoPerfPcwCollectOneInstance  size=0x12b
+FUNC 14002e62c  IoPerfPcwEnumerateInstances  size=0x118
+FUNC 14002e74c  IoPerfPcwFreeEntityInstances  size=0x92
+FUNC 14002e7e8  IoPerfPcwGetIoTypeCounters  size=0x227
+FUNC 14002ea18  IoPerfPcwRemoveCounter  size=0x91
+FUNC 14002eab0  CancelTimerCallbacksAndDeleteTimer  size=0x89
+FUNC 14002eb40  ComputeFlushPeriod  size=0x9c
+FUNC 14002ebe4  CreateTlgAggregateSession  size=0x150
+FUNC 14002ed3c  DestroyAggregateSession  size=0x43
+FUNC 14002ed88  FlushEventEntryList  size=0x97
+FUNC 14002ee28  LookUpTableFlushPartial  size=0x71
+FUNC 14002eea0  TlgAggregateInternalFlushWorkItemRoutineKernelMode  size=0x84
+FUNC 14002ef2c  UpdateInternalStatsOnFlush  size=0x42
+FUNC 14002ef78  TlgRegisterAggregateProviderEx  size=0x115
+FUNC 14002f094  TlgUnregisterAggregateProvider  size=0x118
+FUNC 14002f1b4  IoPerfSummarizeEntityData  size=0x21c
+FUNC 14002f3e0  IoPerfSnapshotEntityCounters  size=0x327
+FUNC 14002f710  IoPerfGetAndResetMaxLatency  size=0x8c
+FUNC 14002f7a4  VspVsmbDispatchIoControlForProcess  size=0x122
+FUNC 14002f8d0  VspVsmbHandleRelativeCreateFileRequest  size=0xa18
+FUNC 1400302f0  VspVsmbCommonRelativeCreate  size=0xe0b
+FUNC 140031104  VspVsmbHandleQuerySecurityInfoRequest  size=0x2b4
+FUNC 1400313c0  IoPerfPrintLatencyLevels  size=0xe1
+FUNC 1400314a8  IoPerfSummarizeIoTypeData  size=0x289
+FUNC 140031738  IoPerfPrintTimeInterval  size=0x15e
+FUNC 1400318a0  IoPerfGetLatencyNsBucket  size=0x35
+FUNC 1400318e0  VspIoPerfTimerWorkerRoutine  size=0x102
+FUNC 1400319ec  IoPerfPrepareToSendData  size=0x1fa
+FUNC 140031bf0  IoPerfCleanupPeriodicData  size=0x7c
+FUNC 140031c74  IoPerfCleanupSummaryData  size=0x82
+FUNC 140031d00  VspUpdateTelemetryDataWorker  size=0x1b0
+FUNC 140031eb8  VspAdapterPauseChannelAndAcquireMountLock  size=0x35
+FUNC 140031ef4  VspDeviceMountAndAssociateAdapter  size=0x41f
+FUNC 14003231c  VspDeviceParserMount  size=0x3ae
+FUNC 1400326d4  VspAdapterAssociateDevice  size=0x381
+FUNC 140032a5c  VspAdapterReleaseMountLockAndResumeChannel  size=0x38
+FUNC 140032a9c  VspResumeChannelProcessing  size=0x204
+FUNC 140032ca8  VspPauseChannelProcessing  size=0x20c
+FUNC 140032ebc  StorVspPcCreateDeviceCounterSet  size=0x78
+FUNC 140032f3c  VspVsmbShouldDelayFileIoControl  size=0x26
+FUNC 140032f6c  VspDeviceIoControl  size=0x4ac
+FUNC 140033420  VspDeviceSetQoSConfiguration  size=0x590
+FUNC 1400339c0  _tlgEnableCallback  size=0x73
+FUNC 140033a3c  VspIoPerfTelemetrySendDevicePerfData  size=0x186
+FUNC 140033bcc  VspDeviceSendPacket  size=0x1b4
+FUNC 140033d88  IoPerfInitializeCountersData  size=0x12a
+FUNC 140033ebc  IoPerfFreeCountersData  size=0x90
+FUNC 140033f54  VspAdapterCleanup  size=0x1ea
+FUNC 140034150  VspReportTelemetryWorker  size=0x203
+FUNC 14003435c  IoPerfInitializeEntityData  size=0x20b
+FUNC 140034570  VspDeviceTeardownNotificationCsq  size=0x7a
+FUNC 1400345f4  ParserSystemRetrieveTable  size=0x4e9
+FUNC 140034ae4  ParserSystemLoadAndReferenceParserById  size=0x3f9
+FUNC 140034ee4  ParserSystemAllocateParserContext  size=0x152
+FUNC 140035040  ParserSystemGetRegistryPathByParserId  size=0x249
+FUNC 140035290  VspFileClose  size=0x71
+FUNC 140035310  TlgAggregateInternalRegisteredProviderEtwCallback  size=0x72
+FUNC 14003538c  LookUpTableFlushComplete  size=0x394
+FUNC 140035730  TlgAggregateInternalProviderCallback  size=0x61
+FUNC 1400357a0  VspPvtKmclSubChannelClosed  size=0x18
+FUNC 1400357c0  IoPerfPcwBucketizedPerfCounterSetCallback  size=0x77
+FUNC 140035840  VspFileCleanup  size=0xdc
+FUNC 140035924  IoPerfInitializeSummaryData  size=0x11a
+FUNC 140035a48  VspVsmbDelayIoControl  size=0x1b9
+FUNC 140035c10  VspFastIoDeviceControl  size=0x287
+FUNC 140035f10  VspGetSettingsFromRegistry  size=0x1f4
+FUNC 14003610b  fin$0  size=0x23
+FUNC 140038008  __security_init_cookie  size=0x2e
+FUNC 14003803c  DriverEntry  size=0x3e0
+FUNC 140038424  wil_InitializeFeatureStaging  size=0xe6
+FUNC 140038514  wil_details_PopulateInitialConfiguredFeatureStates  size=0xe1
+FUNC 1400385fc  IoPerfInitializeBucketsInfo  size=0x115
+FUNC 140038718  IoPerfInitializeLatencyInfo  size=0xa4
+FUNC 1400387c4  IoPerfInitializeSleepDetection  size=0x8a
+FUNC 140038858  IoPerfValidateConfig  size=0x89
+FUNC 1400388e8  IoPerfInitialize  size=0x27d
+TOTAL_FUNCTIONS=453
+
+===== EXPORTS / ENTRY POINTS =====
+EXPORT 140005160  VstorCompleteScsiRequest
+EXPORT 14000be20  VstorRegisterParser
+EXPORT 14000be40  VstorSendKsdNotification
+EXPORT 14000be60  VstorSendMediaNotification
+EXPORT 14000be80  VstorSendNotification
+EXPORT 14000fe80  entry
+
+===== IMPORTS =====
+IMPORT NTOSKRNL.EXE  IoFileObjectType
+IMPORT NTOSKRNL.EXE  MmUserProbeAddress
+IMPORT NTOSKRNL.EXE  InitSafeBootMode
+IMPORT NTOSKRNL.EXE  SeExports
+IMPORT NTOSKRNL.EXE  PsInitialSystemProcess
+IMPORT NTOSKRNL.EXE  PsPartitionType
+IMPORT NTOSKRNL.EXE  KeBugCheckEx
+IMPORT NTOSKRNL.EXE  __C_specific_handler
+IMPORT NTOSKRNL.EXE  _purecall
+IMPORT NTOSKRNL.EXE  strcmp
+IMPORT NTOSKRNL.EXE  KeEnterCriticalRegion
+IMPORT NTOSKRNL.EXE  ExAcquirePushLockExclusiveEx
+IMPORT NTOSKRNL.EXE  ExAcquireRundownProtection
+IMPORT NTOSKRNL.EXE  ExReleaseRundownProtection
+IMPORT NTOSKRNL.EXE  ExReleasePushLockExclusiveEx
+IMPORT NTOSKRNL.EXE  KeLeaveCriticalRegion
+IMPORT NTOSKRNL.EXE  SeCreateClientSecurityFromSubjectContext
+IMPORT NTOSKRNL.EXE  SeImpersonateClientEx
+IMPORT NTOSKRNL.EXE  SeReleaseSubjectContext
+IMPORT NTOSKRNL.EXE  ZwClose
+IMPORT NTOSKRNL.EXE  ExFreePoolWithTag
+IMPORT NTOSKRNL.EXE  wcsnlen
+IMPORT NTOSKRNL.EXE  KeGetCurrentIrql
+IMPORT NTOSKRNL.EXE  KeAcquireSpinLockRaiseToDpc
+IMPORT NTOSKRNL.EXE  KeReleaseSpinLock
+IMPORT NTOSKRNL.EXE  KeSetSystemGroupAffinityThread
+IMPORT NTOSKRNL.EXE  KfRaiseIrql
+IMPORT NTOSKRNL.EXE  KeAcquireSpinLockAtDpcLevel
+IMPORT NTOSKRNL.EXE  KeRevertToUserGroupAffinityThread
+IMPORT NTOSKRNL.EXE  KeLowerIrql
+IMPORT NTOSKRNL.EXE  MmMapLockedPagesSpecifyCache
+IMPORT NTOSKRNL.EXE  _vsnprintf
+IMPORT NTOSKRNL.EXE  IoGetActivityIdThread
+IMPORT NTOSKRNL.EXE  IoTryQueueWorkItem
+IMPORT NTOSKRNL.EXE  IoQueueWorkItemToNode
+IMPORT NTOSKRNL.EXE  EtwWriteTransfer
+IMPORT NTOSKRNL.EXE  KeAcquireInStackQueuedSpinLock
+IMPORT NTOSKRNL.EXE  KeQueryUnbiasedInterruptTime
+IMPORT NTOSKRNL.EXE  KeReleaseInStackQueuedSpinLock
+IMPORT NTOSKRNL.EXE  ExAllocatePool2
+IMPORT NTOSKRNL.EXE  IoQueueWorkItem
+IMPORT NTOSKRNL.EXE  _vsnwprintf
+IMPORT NTOSKRNL.EXE  PsRevertToSelf
+IMPORT NTOSKRNL.EXE  SeDeleteClientSecurity
+IMPORT NTOSKRNL.EXE  ExWaitForRundownProtectionRelease
+IMPORT NTOSKRNL.EXE  IoFreeWorkItem
+IMPORT NTOSKRNL.EXE  KeCancelTimer
+IMPORT NTOSKRNL.EXE  IofCompleteRequest
+IMPORT NTOSKRNL.EXE  IoAllocateWorkItem
+IMPORT NTOSKRNL.EXE  ExInitializeRundownProtection
+IMPORT NTOSKRNL.EXE  KeInitializeTimerEx
+IMPORT NTOSKRNL.EXE  KeInitializeDpc
+IMPORT NTOSKRNL.EXE  KeSetCoalescableTimer
+IMPORT NTOSKRNL.EXE  RtlInitString
+IMPORT NTOSKRNL.EXE  KeReleaseSpinLockFromDpcLevel
+IMPORT NTOSKRNL.EXE  ExAcquirePushLockSharedEx
+IMPORT NTOSKRNL.EXE  ExReleasePushLockSharedEx
+IMPORT NTOSKRNL.EXE  IoCsqRemoveNextIrp
+IMPORT NTOSKRNL.EXE  IoQueueWorkItemEx
+IMPORT NTOSKRNL.EXE  IoCsqRemoveIrp
+IMPORT NTOSKRNL.EXE  RtlNotifyFeatureUsage
+IMPORT NTOSKRNL.EXE  KeSetTimerEx
+IMPORT NTOSKRNL.EXE  EtwUnregister
+IMPORT NTOSKRNL.EXE  PcwUnregister
+IMPORT NTOSKRNL.EXE  EtwRegister
+IMPORT NTOSKRNL.EXE  RtlArmFeatureUsageProviderFlushNotification
+IMPORT NTOSKRNL.EXE  RtlRecordFeatureUsage
+IMPORT NTOSKRNL.EXE  RtlLengthSid
+IMPORT NTOSKRNL.EXE  RtlCreateSecurityDescriptor
+IMPORT NTOSKRNL.EXE  RtlSetDaclSecurityDescriptor
+IMPORT NTOSKRNL.EXE  RtlSetOwnerSecurityDescriptor
+IMPORT NTOSKRNL.EXE  RtlSetGroupSecurityDescriptor
+IMPORT NTOSKRNL.EXE  RtlLengthSecurityDescriptor
+IMPORT NTOSKRNL.EXE  RtlAbsoluteToSelfRelativeSD
+IMPORT NTOSKRNL.EXE  RtlCreateAcl
+IMPORT NTOSKRNL.EXE  RtlAddAccessAllowedAce
+IMPORT NTOSKRNL.EXE  RtlLengthRequiredSid
+IMPORT NTOSKRNL.EXE  RtlInitializeSid
+IMPORT NTOSKRNL.EXE  RtlSubAuthoritySid
+IMPORT NTOSKRNL.EXE  ObOpenObjectByPointer
+IMPORT NTOSKRNL.EXE  ZwSetSecurityObject
+IMPORT NTOSKRNL.EXE  PcwRegister
+IMPORT NTOSKRNL.EXE  KeFlushQueuedDpcs
+IMPORT NTOSKRNL.EXE  RtlEqualUnicodeString
+IMPORT NTOSKRNL.EXE  SeCaptureSubjectContext
+IMPORT NTOSKRNL.EXE  IoCreateFileEx
+IMPORT NTOSKRNL.EXE  ZwOpenDirectoryObject
+IMPORT NTOSKRNL.EXE  ZwQueryVolumeInformationFile
+IMPORT NTOSKRNL.EXE  IoGetRequestorProcess
+IMPORT NTOSKRNL.EXE  PsReferencePrimaryToken
+IMPORT NTOSKRNL.EXE  SeTokenIsAdmin
+IMPORT NTOSKRNL.EXE  SeQueryInformationToken
+IMPORT NTOSKRNL.EXE  RtlEqualSid
+IMPORT NTOSKRNL.EXE  PsDereferencePrimaryToken
+IMPORT NTOSKRNL.EXE  RtlCopyUnicodeString
+IMPORT NTOSKRNL.EXE  DbgPrintEx
+IMPORT NTOSKRNL.EXE  ExAllocatePoolWithTag
+IMPORT NTOSKRNL.EXE  ExSetTimer
+IMPORT NTOSKRNL.EXE  ExAcquireSpinLockExclusive
+IMPORT NTOSKRNL.EXE  ExReleaseSpinLockExclusive
+IMPORT NTOSKRNL.EXE  KeIsExecutingDpc
+IMPORT NTOSKRNL.EXE  ExAcquireSpinLockShared
+IMPORT NTOSKRNL.EXE  ExAcquireSpinLockSharedAtDpcLevel
+IMPORT NTOSKRNL.EXE  ExReleaseSpinLockShared
+IMPORT NTOSKRNL.EXE  ExReleaseSpinLockSharedFromDpcLevel
+IMPORT NTOSKRNL.EXE  ExQueueWorkItem
+IMPORT NTOSKRNL.EXE  ZwOpenKey
+IMPORT NTOSKRNL.EXE  ZwQueryValueKey
+IMPORT NTOSKRNL.EXE  ObReferenceObjectByHandle
+IMPORT NTOSKRNL.EXE  ObfDereferenceObject
+IMPORT NTOSKRNL.EXE  ExEnterCriticalRegionAndAcquireResourceExclusive
+IMPORT NTOSKRNL.EXE  ExReleaseResourceAndLeaveCriticalRegion
+IMPORT NTOSKRNL.EXE  EtwActivityIdControl
+IMPORT NTOSKRNL.EXE  KeInitializeEvent
+IMPORT NTOSKRNL.EXE  RtlFreeUnicodeString
+IMPORT NTOSKRNL.EXE  RtlRbRemoveNode
+IMPORT NTOSKRNL.EXE  KeQueryNodeActiveAffinity
+IMPORT NTOSKRNL.EXE  KeGetProcessorIndexFromNumber
+IMPORT NTOSKRNL.EXE  PcwCloseInstance
+IMPORT NTOSKRNL.EXE  KeAcquireGuardedMutex
+IMPORT NTOSKRNL.EXE  KeReleaseGuardedMutex
+IMPORT NTOSKRNL.EXE  IoCsqInitializeEx
+IMPORT NTOSKRNL.EXE  IoCsqInitialize
+IMPORT NTOSKRNL.EXE  IoCsqInsertIrpEx
+IMPORT NTOSKRNL.EXE  RtlxUnicodeStringToAnsiSize
+IMPORT NTOSKRNL.EXE  RtlUnicodeStringToAnsiString
+IMPORT NTOSKRNL.EXE  IoGetRelatedDeviceObject
+IMPORT NTOSKRNL.EXE  IoCsqInsertIrp
+IMPORT NTOSKRNL.EXE  RtlQueryFeatureConfiguration
+IMPORT NTOSKRNL.EXE  IoWMIOpenBlock
+IMPORT NTOSKRNL.EXE  IoWMIQueryAllData
+IMPORT NTOSKRNL.EXE  RtlCompareMemory
+IMPORT NTOSKRNL.EXE  RtlInitUnicodeString
+IMPORT NTOSKRNL.EXE  IoWMIExecuteMethod
+IMPORT NTOSKRNL.EXE  KeWaitForSingleObject
+IMPORT NTOSKRNL.EXE  KeSetEvent
+IMPORT NTOSKRNL.EXE  RtlQueryRegistryValuesEx
+IMPORT NTOSKRNL.EXE  RtlGUIDFromString
+IMPORT NTOSKRNL.EXE  KeInitializeGuardedMutex
+IMPORT NTOSKRNL.EXE  ObfReferenceObject
+IMPORT NTOSKRNL.EXE  KeResetEvent
+IMPORT NTOSKRNL.EXE  ZwUnloadDriver
+IMPORT NTOSKRNL.EXE  RtlPrefixUnicodeString
+IMPORT NTOSKRNL.EXE  KeQueryHighestNodeNumber
+IMPORT NTOSKRNL.EXE  IoGetFileObjectGenericMapping
+IMPORT NTOSKRNL.EXE  SeAccessCheck
+IMPORT NTOSKRNL.EXE  EtwSetInformation
+IMPORT NTOSKRNL.EXE  IoWMIRegistrationControl
+IMPORT NTOSKRNL.EXE  MmGetSystemRoutineAddress
+IMPORT NTOSKRNL.EXE  RtlUnregisterFeatureConfigurationChangeNotification
+IMPORT NTOSKRNL.EXE  RtlUnregisterFeatureUsageProvider
+IMPORT NTOSKRNL.EXE  FsRtlAllocateExtraCreateParameter
+IMPORT NTOSKRNL.EXE  FsRtlInsertExtraCreateParameter
+IMPORT NTOSKRNL.EXE  FsRtlFreeExtraCreateParameter
+IMPORT NTOSKRNL.EXE  ZwQueryInformationFile
+IMPORT NTOSKRNL.EXE  ZwCreateEvent
+IMPORT NTOSKRNL.EXE  ZwFsControlFile
+IMPORT NTOSKRNL.EXE  ZwWaitForSingleObject
+IMPORT NTOSKRNL.EXE  ZwClearEvent
+IMPORT NTOSKRNL.EXE  ObDuplicateObject
+IMPORT NTOSKRNL.EXE  ObReferenceObjectByHandleWithTag
+IMPORT NTOSKRNL.EXE  ObfDereferenceObjectWithTag
+IMPORT NTOSKRNL.EXE  FsRtlDissectName
+IMPORT NTOSKRNL.EXE  ZwSetInformationFile
+IMPORT NTOSKRNL.EXE  ExDeleteResourceLite
+IMPORT NTOSKRNL.EXE  RtlDuplicateUnicodeString
+IMPORT NTOSKRNL.EXE  PcwAddInstance
+IMPORT NTOSKRNL.EXE  ExAcquireResourceExclusiveLite
+IMPORT NTOSKRNL.EXE  ExReleaseResourceLite
+IMPORT NTOSKRNL.EXE  ExDeleteTimer
+IMPORT NTOSKRNL.EXE  ExAllocateTimer
+IMPORT NTOSKRNL.EXE  IoSetActivityIdThread
+IMPORT NTOSKRNL.EXE  PsGetCurrentProcess
+IMPORT NTOSKRNL.EXE  IoClearActivityIdThread
+IMPORT NTOSKRNL.EXE  PsGetHostSilo
+IMPORT NTOSKRNL.EXE  PsAttachSiloToCurrentThread
+IMPORT NTOSKRNL.EXE  FsRtlAllocateExtraCreateParameterList
+IMPORT NTOSKRNL.EXE  FsRtlFreeExtraCreateParameterList
+IMPORT NTOSKRNL.EXE  PsDetachSiloFromCurrentThread
+IMPORT NTOSKRNL.EXE  FsRtlIsNonEmptyDirectoryReparsePointAllowed
+IMPORT NTOSKRNL.EXE  ZwQuerySecurityObject
+IMPORT NTOSKRNL.EXE  ExReInitializeRundownProtection
+IMPORT NTOSKRNL.EXE  RtlRbInsertNodeEx
+IMPORT NTOSKRNL.EXE  PcwCreateInstance
+IMPORT NTOSKRNL.EXE  ExAcquireFastMutexUnsafe
+IMPORT NTOSKRNL.EXE  ExReleaseFastMutexUnsafe
+IMPORT NTOSKRNL.EXE  ZwLoadDriver
+IMPORT NTOSKRNL.EXE  ExTryAcquirePushLockExclusiveEx
+IMPORT NTOSKRNL.EXE  ExGetPreviousMode
+IMPORT NTOSKRNL.EXE  RtlQueryFeatureConfigurationChangeStamp
+IMPORT NTOSKRNL.EXE  RtlRegisterFeatureConfigurationChangeNotification
+IMPORT NTOSKRNL.EXE  RtlRegisterFeatureUsageProvider
+IMPORT NTOSKRNL.EXE  KeInitializeSpinLock
+IMPORT NTOSKRNL.EXE  KeQueryActiveProcessorCountEx
+IMPORT NTOSKRNL.EXE  ExInitializeResourceLite
+IMPORT HAL.DLL  KeQueryPerformanceCounter
+IMPORT VMBKMCLR.SYS  VmbChannelGetPointer
+IMPORT VMBKMCLR.SYS  VmbChannelSetPollingMode
+IMPORT VMBKMCLR.SYS  VmbChannelPollRingBuffer
+IMPORT VMBKMCLR.SYS  VmbChannelPacketComplete
+IMPORT VMBKMCLR.SYS  VmbChannelPacketGetClientContext
+IMPORT VMBKMCLR.SYS  VmbChannelPacketEnableDeferredPause
+IMPORT VMBKMCLR.SYS  VmbChannelPacketGetExternalData
+IMPORT VMBKMCLR.SYS  VmbChannelPacketFail
+IMPORT VMBKMCLR.SYS  VmbChannelPacketDeferToPassive
+IMPORT VMBKMCLR.SYS  VmbChannelCleanup
+IMPORT VMBKMCLR.SYS  VmbChannelUpdateClientContextSize
+IMPORT VMBKMCLR.SYS  VmbChannelSizeofPacket
+IMPORT VMBKMCLR.SYS  VmbPacketInitialize
+IMPORT VMBKMCLR.SYS  VmbPacketSetPointer
+IMPORT VMBKMCLR.SYS  VmbPacketSetCompletionRoutine
+IMPORT VMBKMCLR.SYS  VmbChannelGetNodeNumber
+IMPORT VMBKMCLR.SYS  VmbPacketGetPointer
+IMPORT VMBKMCLR.SYS  VmbPacketSend
+IMPORT VMBKMCLR.SYS  VmbChannelGetStatistics
+IMPORT VMBKMCLR.SYS  VmbChannelSaveContinue
+IMPORT VMBKMCLR.SYS  VmbChannelRestoreFromBuffer
+IMPORT VMBKMCLR.SYS  VmbConvertVmbusHandleToKernelHandle
+IMPORT VMBKMCLR.SYS  VmbChannelAllocate
+IMPORT VMBKMCLR.SYS  VmbChannelSetPointer
+IMPORT VMBKMCLR.SYS  VmbChannelInitSetMaximumPacketSize
+IMPORT VMBKMCLR.SYS  VmbChannelInitSetMaximumExternalData
+IMPORT VMBKMCLR.SYS  VmbChannelInitSetClientContextSize
+IMPORT VMBKMCLR.SYS  VmbServerChannelInitSetMonitoredNotifications
+IMPORT VMBKMCLR.SYS  VmbServerChannelInitSetVmbusHandle
+IMPORT VMBKMCLR.SYS  VmbServerChannelInitSetVmId
+IMPORT VMBKMCLR.SYS  VmbServerChannelInitSetTargetVtl
+IMPORT VMBKMCLR.SYS  VmbChannelInitSetProcessPacketCallbacks
+IMPORT VMBKMCLR.SYS  VmbChannelInitSetStateChangeCallbacks
+IMPORT VMBKMCLR.SYS  VmbChannelInitSetPrimaryChannel
+IMPORT VMBKMCLR.SYS  VmbChannelSetTransactionQuota
+IMPORT VMBKMCLR.SYS  VmbServerChannelInitEnableDeferredPause
+IMPORT VMBKMCLR.SYS  VmbChannelEnable
+IMPORT VMBKMCLR.SYS  VmbServerChannelInitSetTargetInterfaceId
+IMPORT VMBKMCLR.SYS  VmbChannelInitSetFriendlyName
+IMPORT VMBKMCLR.SYS  VmbServerChannelInitSetFlags
+IMPORT VMBKMCLR.SYS  VmbServerChannelInitSetOfferData
+IMPORT VMBKMCLR.SYS  VmbChannelGetVirtualProcessorCount
+IMPORT VMBKMCLR.SYS  VmbChannelSetInterruptPolicy
+IMPORT VMBKMCLR.SYS  VmbChannelSaveBegin
+IMPORT VMBKMCLR.SYS  VmbChannelSaveEnd
+IMPORT VMBKMCLR.SYS  VmbChannelPurge
+IMPORT VMBKMCLR.SYS  VmbChannelStart
+IMPORT VMBKMCLR.SYS  VmbChannelPause
+IMPORT VMBKMCLR.SYS  VmbChannelDisable
+IMPORT WPPRECORDER.SYS  WppAutoLogTrace
+IMPORT WPPRECORDER.SYS  imp_WppRecorderReplay
+IMPORT WPPRECORDER.SYS  WppAutoLogStop
+IMPORT WPPRECORDER.SYS  WppAutoLogStart
+IMPORT WDFLDR.SYS  WdfVersionUnbind
+IMPORT WDFLDR.SYS  WdfVersionBind
+IMPORT WDFLDR.SYS  WdfLdrQueryInterface
+IMPORT WDFLDR.SYS  WdfVersionBindClass
+IMPORT WDFLDR.SYS  WdfVersionUnbindClass
+
+===== XREFS TO EXTERNAL SYMBOLS =====
+XREF NTOSKRNL.EXE!IoFileObjectType  <-  ?  (at 140021168, type=DATA)
+XREF NTOSKRNL.EXE!IoFileObjectType  <-  VspVsmbHandleSetInformationFileRequest@14002d554  (at 14002d945, type=READ)
+XREF NTOSKRNL.EXE!IoFileObjectType  <-  VspVsmbHandleQuerySecurityInfoRequest@140031104  (at 1400311d7, type=READ)
+XREF NTOSKRNL.EXE!IoFileObjectType  <-  VspDeviceGetAdapterFromHandle@140024170  (at 140024180, type=READ)
+XREF NTOSKRNL.EXE!MmUserProbeAddress  <-  ?  (at 1400212d0, type=DATA)
+XREF NTOSKRNL.EXE!MmUserProbeAddress  <-  VspFastIoDeviceControl@140035c10  (at 140035c98, type=READ)
+XREF NTOSKRNL.EXE!InitSafeBootMode  <-  ?  (at 140021350, type=DATA)
+XREF NTOSKRNL.EXE!InitSafeBootMode  <-  DriverEntry@14003803c  (at 1400383d4, type=READ)
+XREF NTOSKRNL.EXE!InitSafeBootMode  <-  VspDeviceAdd@14002aa40  (at 14002ab4c, type=READ)
+XREF NTOSKRNL.EXE!SeExports  <-  ?  (at 1400213d8, type=DATA)
+XREF NTOSKRNL.EXE!PsInitialSystemProcess  <-  ?  (at 140021468, type=DATA)
+XREF NTOSKRNL.EXE!PsPartitionType  <-  ?  (at 1400214d8, type=DATA)
+XREF NTOSKRNL.EXE!PsPartitionType  <-  VspVsmbHandleSetInfoRequest@14002d2cc  (at 14002d461, type=READ)
+XREF NTOSKRNL.EXE!KeBugCheckEx  <-  ?  (at 1400215b0, type=DATA)
+XREF NTOSKRNL.EXE!KeBugCheckEx  <-  InsertEventEntryInLookUpTable@140010930  (at 1400109d9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeBugCheckEx  <-  InsertEventEntryInLookUpTable@140010930  (at 140010a41, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!__C_specific_handler  <-  ?  (at 14001f60c, type=DATA)
+XREF NTOSKRNL.EXE!__C_specific_handler  <-  ?  (at 14001bea0, type=DATA)
+XREF NTOSKRNL.EXE!__C_specific_handler  <-  ?  (at 14001ba1c, type=DATA)
+XREF NTOSKRNL.EXE!__C_specific_handler  <-  ?  (at 140021268, type=DATA)
+XREF NTOSKRNL.EXE!__C_specific_handler  <-  __C_specific_handler@14000912d  (at 14000912d, type=COMPUTED_JUMP)
+XREF NTOSKRNL.EXE!_purecall  <-  ?  (at 14001f618, type=DATA)
+XREF NTOSKRNL.EXE!_purecall  <-  ?  (at 140039037, type=DATA)
+XREF NTOSKRNL.EXE!_purecall  <-  ?  (at 140013008, type=DATA)
+XREF NTOSKRNL.EXE!_purecall  <-  ?  (at 140013010, type=DATA)
+XREF NTOSKRNL.EXE!_purecall  <-  ?  (at 140013018, type=DATA)
+XREF NTOSKRNL.EXE!_purecall  <-  ?  (at 140013020, type=DATA)
+XREF NTOSKRNL.EXE!_purecall  <-  ?  (at 140021490, type=DATA)
+XREF NTOSKRNL.EXE!_purecall  <-  _purecall@140009140  (at 140009140, type=COMPUTED_JUMP)
+XREF NTOSKRNL.EXE!strcmp  <-  ?  (at 14001fd98, type=DATA)
+XREF NTOSKRNL.EXE!strcmp  <-  VspFileCreate@14002b010  (at 14002b310, type=UNCONDITIONAL_CALL)
+XREF NTOSKRNL.EXE!strcmp  <-  ?  (at 140021678, type=DATA)
+XREF NTOSKRNL.EXE!strcmp  <-  strcmp@140010ed6  (at 140010ed6, type=COMPUTED_JUMP)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  ?  (at 140021558, type=DATA)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspFileCreate@14002b010  (at 14002b08b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspFastIoDeviceControl@140035c10  (at 140035cf0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspAdapterTestProcessBatchedIo@140026008  (at 140026026, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspPvtKmclChannelClosedInternal@140009828  (at 14000988c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspDeviceSetQoSConfiguration@140033420  (at 140033522, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspFileCleanup@140035840  (at 140035871, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspOfferSubChannel@140026098  (at 14002631c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspOfferSubChannel@140026098  (at 1400263b1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspPauseChannelProcessing@140032ca8  (at 140032db7, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspDeviceProcessQoSStatusResponse@1400020d0  (at 1400020ea, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspIoPerfTimerWorkerRoutine@1400318e0  (at 14003193b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspResetChannel@14002b530  (at 14002b6bb, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspResetChannel@14002b530  (at 14002b640, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspAdapterScsiTest@140025988  (at 140025a05, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspDeviceCancelDiskRecovery@140026dac  (at 140026dec, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspAdapterDelete@1400249dc  (at 140024abb, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspAdapterSetMaxQueueDepth@140025a64  (at 140025a95, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspResumeChannelProcessing@140032a9c  (at 140032ba9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspFileClose@140035290  (at 1400352b6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspDeviceIssueQoSStatusRequest@140002690  (at 140002719, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspDeviceControl@140007e90  (at 140007ea2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspAdapterPauseChannelAndAcquireMountLock@140031eb8  (at 140031ec6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspVsmbHandleSetInfoRequest@14002d2cc  (at 14002d327, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspDeviceMountAndAssociateAdapter@140031ef4  (at 140032181, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspAdapterStart@140025b14  (at 140025f81, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspAdapterHandleReportLuns@140004f00  (at 140004f84, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspFindDeviceForLun0Inquiry@14000cf8c  (at 14000cfa8, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspReplenishDeviceQuotas@14000c3b4  (at 14000c3e9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspAdapterQoSIdleDeviceDetectionRoutine@1400253b0  (at 1400253cb, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspPvtKmclChannelStarted@140009ba0  (at 140009bf6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspDeviceRecoverDisk@1400287cc  (at 1400287f4, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  VspDeviceSendPacket@140033bcc  (at 140033c9d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeEnterCriticalRegion  <-  IoPerfPcwBucketizedPerfCounterSetCallback@1400357c0  (at 1400357d6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  ?  (at 140021540, type=DATA)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  FlushLookUpTableBucket@14001081c  (at 140010850, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspAdapterTestProcessBatchedIo@140026008  (at 140026042, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspPvtKmclChannelClosedInternal@140009828  (at 1400098a4, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspDeviceSetQoSConfiguration@140033420  (at 140033585, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspOfferSubChannel@140026098  (at 140026334, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspOfferSubChannel@140026098  (at 1400263c2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  TlgUnregisterAggregateProvider@14002f094  (at 14002f0b9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspPauseChannelProcessing@140032ca8  (at 140032dcf, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspDeviceProcessQoSStatusResponse@1400020d0  (at 1400020ff, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspIoPerfTimerWorkerRoutine@1400318e0  (at 140031950, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspIoPerfTimerWorkerRoutine@1400318e0  (at 1400319a4, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspUpdateTelemetryDataWorker@140031d00  (at 140031d50, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspReportTelemetryWorker@140034150  (at 1400341b1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspCleanupTelemetryData@14002a978  (at 14002a995, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspDeviceCancelDiskRecovery@140026dac  (at 140026e04, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspAdapterDelete@1400249dc  (at 140024ad0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspAdapterSetMaxQueueDepth@140025a64  (at 140025aad, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspResumeChannelProcessing@140032a9c  (at 140032bc1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspDeviceIssueQoSStatusRequest@140002690  (at 14000272e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspAdapterPauseChannelAndAcquireMountLock@140031eb8  (at 140031edb, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspVsmbHandleSetInfoRequest@14002d2cc  (at 14002d339, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspDeviceMountAndAssociateAdapter@140031ef4  (at 140032196, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspAdapterStart@140025b14  (at 140025f96, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspAdapterHandleReportLuns@140004f00  (at 140004f99, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  TlgRegisterAggregateProviderEx@14002ef78  (at 14002f002, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspFindDeviceForLun0Inquiry@14000cf8c  (at 14000cfc0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspReplenishDeviceQuotas@14000c3b4  (at 14000c3fe, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspAdapterQoSIdleDeviceDetectionRoutine@1400253b0  (at 140025405, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspDeviceRecoverDisk@1400287cc  (at 14002880c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockExclusiveEx  <-  VspDeviceSendPacket@140033bcc  (at 140033cc7, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquireRundownProtection  <-  ?  (at 140021180, type=DATA)
+XREF NTOSKRNL.EXE!ExAcquireRundownProtection  <-  VspDeviceSetQoSConfiguration@140033420  (at 140033535, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquireRundownProtection  <-  VspHandleSCSIRequest@140002490  (at 140002504, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquireRundownProtection  <-  VspDeviceProcessQoSStatusResponse@1400020d0  (at 140002158, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquireRundownProtection  <-  StorVspSendClientMediaNotification@14000a11c  (at 14000a133, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquireRundownProtection  <-  VspPvtKmclProcessPacket@140006140  (at 14000636f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquireRundownProtection  <-  VspIoPerfTimerHandler@140007960  (at 140007998, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquireRundownProtection  <-  VspObjectAcquireRundown@140007dd4  (at 140007de0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquireRundownProtection  <-  VspStartNewThread@140004a00  (at 140004a45, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquireRundownProtection  <-  VspStartJob@140003a30  (at 140003df5, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquireRundownProtection  <-  VspDeviceIssueQoSStatusRequest@140002690  (at 1400026bb, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquireRundownProtection  <-  VspDeviceControl@140007e90  (at 140007ec9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquireRundownProtection  <-  VspQueueSchedulerAndUnlock@14000c2ac  (at 14000c32b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquireRundownProtection  <-  VspExecuteScsiRequest@140006b70  (at 140006bce, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  ?  (at 140021110, type=DATA)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspDeviceReplayFailedRequestsWorkItemRoutine@14000b030  (at 14000b0e5, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspDeviceSetQoSConfiguration@140033420  (at 140033977, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspCompleteRequestToInitiator@140006c60  (at 140006d38, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspAttemptRecoveryWorkItemRoutine@14000cc80  (at 14000ccd7, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspDeviceRecoverDiskCompletionRoutine@14000aca0  (at 14000adc5, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspDeviceRecoverDiskCompletionRoutine@14000aca0  (at 14000ad56, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspDeviceProcessQoSStatusResponse@1400020d0  (at 14000229f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspIoPerfTimerWorkerRoutine@1400318e0  (at 140031913, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  StorVspSendClientMediaNotification@14000a11c  (at 14000a19d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspDeviceQoSStatusRequestCompletion@140002570  (at 140002660, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspDeviceKsdNotification@14000a990  (at 14000a9f8, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspRequestComplete@140005180  (at 140005411, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspDeviceChangeRecoveryState@14000a1e8  (at 14000a430, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspDeviceRecoveryCleanup@14000ae00  (at 14000ae8f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspAdapterCancelQoSIdleDeviceDetectionTimer@140009230  (at 14000925d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspStartJob@140003a30  (at 140003e18, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspObjectReleaseRundown@140007e6c  (at 140007e74, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspDeviceControl@140007e90  (at 140007f0a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VstorSendNotification@14000be80  (at 14000bed1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspDeviceUpdateAndNotifyQoSStatus@14000b2ac  (at 14000b35f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspDeviceCompleteCanceledNotificationIrp@14000a6f0  (at 14000a74b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspFreeChannelContext@140007b14  (at 140007bbc, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspDeviceRecoveryTimerDpc@14000af00  (at 14000af8f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspEmulatedRequestComplete@140007f74  (at 140008000, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspEmulatedRequestComplete@140007f74  (at 140007fbe, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspExecuteScsiRequest@140006b70  (at 140006be9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspWorker@1400033b0  (at 1400036d3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspSchedulerTimerDpc@14000c7a0  (at 14000c7d1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseRundownProtection  <-  VspSchedulerWorkItemRoutine@14000c7f0  (at 14000c80b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  ?  (at 140021538, type=DATA)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  FlushLookUpTableBucket@14001081c  (at 1400108f3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspAdapterTestProcessBatchedIo@140026008  (at 14002606a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspPvtKmclChannelClosedInternal@140009828  (at 140009913, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspDeviceSetQoSConfiguration@140033420  (at 14003395f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspOfferSubChannel@140026098  (at 14002635c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspOfferSubChannel@140026098  (at 1400263ef, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  TlgUnregisterAggregateProvider@14002f094  (at 14002f137, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspPauseChannelProcessing@140032ca8  (at 140032e07, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspDeviceProcessQoSStatusResponse@1400020d0  (at 1400022c1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspIoPerfTimerWorkerRoutine@1400318e0  (at 140031978, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspIoPerfTimerWorkerRoutine@1400318e0  (at 1400319c4, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspUpdateTelemetryDataWorker@140031d00  (at 140031db5, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspReportTelemetryWorker@140034150  (at 14003429b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspCleanupTelemetryData@14002a978  (at 14002aa10, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspDeviceCancelDiskRecovery@140026dac  (at 140026e35, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspAdapterDelete@1400249dc  (at 140024b1c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspAdapterReleaseMountLockAndResumeChannel@140032a5c  (at 140032a6e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspAdapterSetMaxQueueDepth@140025a64  (at 140025adb, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspResumeChannelProcessing@140032a9c  (at 140032bf3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspDeviceIssueQoSStatusRequest@140002690  (at 1400028aa, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspDeviceIssueQoSStatusRequest@140002690  (at 140002a47, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspVsmbHandleSetInfoRequest@14002d2cc  (at 14002d4dc, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspAdapterStart@140025b14  (at 140025fe0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspAdapterHandleReportLuns@140004f00  (at 140004fe8, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  TlgAggregateInternalProviderCallback@140035730  (at 14003577f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  TlgRegisterAggregateProviderEx@14002ef78  (at 14002f05b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspFindDeviceForLun0Inquiry@14000cf8c  (at 14000d00c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspAdapterQoSIdleDeviceDetectionRoutine@1400253b0  (at 14002543d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspReplenishDeviceQuotas@14000c3b4  (at 14000c513, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspDeviceRecoverDisk@1400287cc  (at 140028887, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockExclusiveEx  <-  VspDeviceSendPacket@140033bcc  (at 140033d0e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  ?  (at 1400210d8, type=DATA)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspFastIoDeviceControl@140035c10  (at 140035e06, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspFileCreate@14002b010  (at 14002b364, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspAdapterTestProcessBatchedIo@140026008  (at 140026076, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspPvtKmclChannelClosedInternal@140009828  (at 14000991f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspDeviceSetQoSConfiguration@140033420  (at 140033983, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspFileCleanup@140035840  (at 140035900, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspOfferSubChannel@140026098  (at 140026368, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspOfferSubChannel@140026098  (at 1400263fb, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspPauseChannelProcessing@140032ca8  (at 140032e13, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspDeviceProcessQoSStatusResponse@1400020d0  (at 1400022cd, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspIoPerfTimerWorkerRoutine@1400318e0  (at 140031984, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspResetChannel@14002b530  (at 14002b69c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspResetChannel@14002b530  (at 14002b6ff, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspAdapterScsiTest@140025988  (at 140025a35, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspDeviceCancelDiskRecovery@140026dac  (at 140026e41, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspAdapterDelete@1400249dc  (at 140024b28, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspAdapterReleaseMountLockAndResumeChannel@140032a5c  (at 140032a7a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspAdapterSetMaxQueueDepth@140025a64  (at 140025ae7, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspResumeChannelProcessing@140032a9c  (at 140032bff, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspFileClose@140035290  (at 1400352ef, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspDeviceIssueQoSStatusRequest@140002690  (at 1400028b6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspDeviceControl@140007e90  (at 140007f1d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspDeviceControl@140007e90  (at 140007f38, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspDeviceIssueQoSStatusRequest@140002690  (at 140002a53, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspVsmbHandleSetInfoRequest@14002d2cc  (at 14002d4e8, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspAdapterStart@140025b14  (at 140025fec, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspAdapterHandleReportLuns@140004f00  (at 140004ff4, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspFindDeviceForLun0Inquiry@14000cf8c  (at 14000d018, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspReplenishDeviceQuotas@14000c3b4  (at 14000c51f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspAdapterQoSIdleDeviceDetectionRoutine@1400253b0  (at 140025462, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspPvtKmclChannelStarted@140009ba0  (at 140009c48, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspDeviceRecoverDisk@1400287cc  (at 140028893, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  VspDeviceSendPacket@140033bcc  (at 140033d52, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLeaveCriticalRegion  <-  IoPerfPcwBucketizedPerfCounterSetCallback@1400357c0  (at 140035819, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!SeCreateClientSecurityFromSubjectContext  <-  ?  (at 140021520, type=DATA)
+XREF NTOSKRNL.EXE!SeCreateClientSecurityFromSubjectContext  <-  VspVsmbImpersonateSecurityContext@1400022f8  (at 14000235e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!SeImpersonateClientEx  <-  ?  (at 140021410, type=DATA)
+XREF NTOSKRNL.EXE!SeImpersonateClientEx  <-  VspVsmbImpersonateSecurityContext@1400022f8  (at 1400023a6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!SeReleaseSubjectContext  <-  ?  (at 1400214c0, type=DATA)
+XREF NTOSKRNL.EXE!SeReleaseSubjectContext  <-  VspVsmbFileDelete@1400023ec  (at 14000242b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwClose  <-  ?  (at 1400210d0, type=DATA)
+XREF NTOSKRNL.EXE!ZwClose  <-  VspGetRegistryUINT32@140024008  (at 140024135, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwClose  <-  ParserSystemGetRegistryPathByParserId@140035040  (at 140035250, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwClose  <-  VspAuthUpdateDeviceSecurity@14000ec64  (at 14000eeae, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwClose  <-  VspVsmbHandleRelativeCreateFileRequest@14002f8d0  (at 14002fc60, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwClose  <-  VspVsmbHandleQuerySecurityInfoRequest@140031104  (at 1400312ad, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwClose  <-  VspVsmbHandleSetInformationFileRequest@14002d554  (at 14002daad, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwClose  <-  VspVsmbHandleSetInformationFileRequest@14002d554  (at 14002dac6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwClose  <-  ParserSystemGetOverrideParserId@140029948  (at 140029ad9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwClose  <-  VspVsmbFileQueryReparseData@14002cda8  (at 14002cff5, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwClose  <-  VspVsmbHandleSetInfoRequest@14002d2cc  (at 14002d501, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwClose  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 14003061a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwClose  <-  VspAdapterStart@140025b14  (at 140025b92, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwClose  <-  VspAdapterCleanup@140033f54  (at 14003409c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwClose  <-  VspVsmbFileDelete@1400023ec  (at 14000245e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwClose  <-  VspVsmbFileDelete@1400023ec  (at 140002444, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  ?  (at 1400210b8, type=DATA)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspFastIoDeviceControl@140035c10  (at 140035edf, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspVsmbIsUserTrusted@14000fc34  (at 14000fd5a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspDeviceCleanup@14002702c  (at 1400274dc, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspDeviceCleanup@14002702c  (at 1400274bb, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspDeviceSetQoSConfiguration@140033420  (at 14003394a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfCleanupSummaryData@140031c74  (at 140031ca6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfCleanupSummaryData@140031c74  (at 140031cb6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspAuthCreateAdapterCreationSecurityDescriptor@14000dc78  (at 14000e08c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspAuthCreateAdapterCreationSecurityDescriptor@14000dc78  (at 14000e051, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfCleanup@14002dc6c  (at 14002dd11, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfCleanup@14002dc6c  (at 14002dcf4, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfCleanup@14002dc6c  (at 14002dcd7, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspAuthCreateAdapterCreationSecurityDescriptor@14000dc78  (at 14000e038, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspAuthCreateAdapterCreationSecurityDescriptor@14000dc78  (at 14000e073, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspAuthUpdateDeviceSecurity@14000ec64  (at 14000ee99, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspAuthCreateBaseAcl@14000e0ac  (at 14000e342, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspVsmbHandleRelativeCreateFileRequest@14002f8d0  (at 140030287, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfInitialize@1400388e8  (at 140038b18, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfInitialize@1400388e8  (at 140038b35, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspAuthGetVmGroupSid@14000e918  (at 14000ea05, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  ParserSystemFreeContext@14002990c  (at 14002992d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspCompleteLun0Inquiry@14000cd00  (at 14000cd58, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspCompleteLun0Inquiry@14000cd00  (at 14000cd71, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspCompleteLun0Inquiry@14000cd00  (at 14000cd3e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  DestroyAggregateSession@14002ed3c  (at 14002ed5c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspUpdateTelemetryDataWorker@140031d00  (at 140031e29, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  DestroyAggregateSession@14002ed3c  (at 14002ed6d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfFreeEntityData@14002dd30  (at 14002de5b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfFreeEntityData@14002dd30  (at 14002de41, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfFreeEntityData@14002dd30  (at 14002de27, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfFreeEntityData@14002dd30  (at 14002de0d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspVsmbHandleSetInformationFileRequest@14002d554  (at 14002d86f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspReportTelemetryWorker@140034150  (at 14003424a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspReportTelemetryWorker@140034150  (at 140034270, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspReportTelemetryWorker@140034150  (at 140034302, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspCleanupTelemetryData@14002a978  (at 14002a9e9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspCleanupTelemetryData@14002a978  (at 14002a9d6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspAuthCreateRestrictedSecurityDescriptor@14000e578  (at 14000e8f2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspAuthCreateRestrictedSecurityDescriptor@14000e578  (at 14000e8d9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspHandleAbsentLun0Inquiry@140006974  (at 140006b35, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspHandleAbsentLun0Inquiry@140006974  (at 140006b1d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspHandleAbsentLun0Inquiry@140006974  (at 140006aff, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspVsmbFileQueryReparseData@14002cda8  (at 14002cfe0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspVsmbFileQueryReparseData@14002cda8  (at 14002cf86, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspAdapterDelete@1400249dc  (at 140024bf3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspDeviceDelete@140027df0  (at 140027e22, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspDeviceDelete@140027df0  (at 140027e4c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfPcwRemoveCounter@14002ea18  (at 14002ea7f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspDeviceFreeUnicodeString@140028204  (at 14002821b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspDriverUnloadInternal@14000ce20  (at 14000ce61, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspDriverUnloadInternal@14000ce20  (at 14000ce90, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspDriverUnloadInternal@14000ce20  (at 14000cee6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspDriverUnloadInternal@14000ce20  (at 14000cf08, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspVsmbCreateFileWorker@14002ca50  (at 14002caa7, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspCleanupReservedPacket@140009648  (at 14000965f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspVsmbDelayIoControl@140035a48  (at 140035bc9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspDeviceAdd@14002aa40  (at 14002afdc, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspAuthGetVmWorkerProcessCapabilitySid@14000ea6c  (at 14000eb29, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfFreeCountersData@140033ebc  (at 140033ed1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfFreeCountersData@140033ebc  (at 140033f35, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfFreeCountersData@140033ebc  (at 140033f1c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfFreeCountersData@140033ebc  (at 140033f03, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfFreeCountersData@140033ebc  (at 140033eea, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspDeviceMetaOperationContextCleanup@14000aab4  (at 14000aaf7, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  FcGetNpivInstance@1400292d8  (at 140029590, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 1400305ec, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 140030605, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspFreeChannelContext@140007b14  (at 140007b87, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfInitializeEntityData@14003435c  (at 140034538, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfInitializeEntityData@14003435c  (at 14003451e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfInitializeEntityData@14003435c  (at 140034504, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfInitializeEntityData@14003435c  (at 1400344ea, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfPcwAddEntityToCache@14002df58  (at 14002dfe4, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfPcwFreeEntityInstances@14002e74c  (at 14002e7c2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  DestroyEventEntry@14001077c  (at 14001078b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspAuthCreateDeviceAcl@14000e37c  (at 14000e555, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspAuthCreateDeviceAcl@14000e37c  (at 14000e53e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspEmulatedRequestComplete@140007f74  (at 140007ff0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspAuthCreateDeviceAcl@14000e37c  (at 14000e527, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  operator_delete@14000f388  (at 14000f393, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfCleanupPeriodicData@140031bf0  (at 140031c5f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  IoPerfCleanupPeriodicData@140031bf0  (at 140031c12, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExFreePoolWithTag  <-  VspVsmbFileDelete@1400023ec  (at 140002477, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!wcsnlen  <-  ?  (at 140021118, type=DATA)
+XREF NTOSKRNL.EXE!wcsnlen  <-  VspDeviceSetQoSConfiguration@140033420  (at 140033719, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!wcsnlen  <-  VspDeviceSetQoSConfiguration@140033420  (at 140033698, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!wcsnlen  <-  VspDeviceIssueQoSStatusRequest@140002690  (at 1400027d7, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!wcsnlen  <-  VspDeviceIssueQoSStatusRequest@140002690  (at 140002859, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeGetCurrentIrql  <-  ?  (at 1400210f0, type=DATA)
+XREF NTOSKRNL.EXE!KeGetCurrentIrql  <-  VspPvtKmclChannelClosedInternal@140009828  (at 140009852, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeGetCurrentIrql  <-  VspPvtKmclProcessingComplete@1400030f0  (at 140003182, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeGetCurrentIrql  <-  InsertEventEntryInLookUpTable@140010930  (at 140010981, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeGetCurrentIrql  <-  InsertEventEntryInLookUpTable@140010930  (at 1400109b8, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeGetCurrentIrql  <-  InsertEventEntryInLookUpTable@140010930  (at 140010a1e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeGetCurrentIrql  <-  VspPvtKmclProcessPacket@140006140  (at 14000652f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeGetCurrentIrql  <-  VspDeviceMetaOperationCompletionRoutine@14000aa30  (at 14000aa6a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeGetCurrentIrql  <-  VspDeviceCompleteCanceledMetaOperationIrp@14000a650  (at 14000a6a5, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeGetCurrentIrql  <-  VspKickJobsList@140002e80  (at 140002ee0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeGetCurrentIrql  <-  VspStartProcessingJobs@140002bd0  (at 140002c56, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  ?  (at 140021660, type=DATA)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspDeviceReplayFailedRequestsWorkItemRoutine@14000b030  (at 14000b059, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspPvtKmclChannelClosedInternal@140009828  (at 1400099f0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspDeviceEnableRetryList@14000a850  (at 14000a867, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspDeviceCheckValidity@14000a464  (at 14000a4f3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspDeviceCheckValidity@14000a464  (at 14000a589, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspAttemptRecoveryWorkItemRoutine@14000cc80  (at 14000cc9c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspDeviceGetRecoveryStatus@14000a8a0  (at 14000a8ea, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspDeviceRecoverDiskCompletionRoutine@14000aca0  (at 14000ad75, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspPvtKmclProcessingComplete@1400030f0  (at 14000322c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspDeviceWriteErrorLog@140008ce4  (at 140009016, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspSchedulerProcessJobs@140004d20  (at 140004d99, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspSchedulerProcessJobs@140004d20  (at 140004e81, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspAdapterUnlinkDeviceNotificationPacket@14000958c  (at 1400095b4, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspPvtKmclChannelSuspend@140009dd0  (at 140009df3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspDeviceAcquireMetaOperationCsqLock@14000a1c0  (at 14000a1cd, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspQueueRetriableRequest@14000d1f4  (at 14000d255, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspDeviceChangeRecoveryState@14000a1e8  (at 14000a226, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspDeviceAcquireNotificationCsqLock@140008200  (at 14000820d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspDeviceRecoveryCleanup@14000ae00  (at 14000ae2d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspReservedPacketCompletionRoutine@140009e30  (at 140009e5b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspKickJobsList@140002e80  (at 140002f85, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspPvtKmclChannelOpened@140009aa0  (at 140009b5e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspSendReservedPacket@140009ec4  (at 140009efd, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspDeviceRecoveryTimerDpc@14000af00  (at 14000af1c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspDeviceQueryMetaOperationProgress@14000ab5c  (at 14000abcf, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspPvtKmclChannelStarted@140009ba0  (at 140009c5e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspWorker@1400033b0  (at 140003a0a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspWorker@1400033b0  (at 140003452, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspStartProcessingJobs@140002bd0  (at 140002d00, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockRaiseToDpc  <-  VspDeviceDisableRetryList@14000a7c4  (at 14000a7ed, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  ?  (at 140021338, type=DATA)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspDeviceReplayFailedRequestsWorkItemRoutine@14000b030  (at 14000b086, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspPvtKmclChannelClosedInternal@140009828  (at 140009a6c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspDeviceEnableRetryList@14000a850  (at 14000a87f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspDeviceCheckValidity@14000a464  (at 14000a50a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspDeviceCheckValidity@14000a464  (at 14000a5d9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspAttemptRecoveryWorkItemRoutine@14000cc80  (at 14000ccba, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspDeviceGetRecoveryStatus@14000a8a0  (at 14000a901, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspDeviceRecoverDiskCompletionRoutine@14000aca0  (at 14000add7, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspPvtKmclProcessingComplete@1400030f0  (at 140003327, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspPvtKmclProcessingComplete@1400030f0  (at 1400032d6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspDeviceWriteErrorLog@140008ce4  (at 1400090d3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspSchedulerProcessJobs@140004d20  (at 140004e06, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspAdapterUnlinkDeviceNotificationPacket@14000958c  (at 140009617, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspPvtKmclChannelSuspend@140009dd0  (at 140009e0e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspQueueRetriableRequest@14000d1f4  (at 14000d35f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspDeviceChangeRecoveryState@14000a1e8  (at 14000a250, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspDeviceChangeRecoveryState@14000a1e8  (at 14000a3c7, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspDeviceRecoveryCleanup@14000ae00  (at 14000aea8, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspReservedPacketCompletionRoutine@140009e30  (at 140009e8b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspDeviceReleaseNotificationCsqLock@140008250  (at 140008258, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspKickJobsList@140002e80  (at 140003080, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspKickJobsList@140002e80  (at 14000302f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspQueueSchedulerAndUnlock@14000c2ac  (at 14000c33e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspPvtKmclChannelOpened@140009aa0  (at 140009b79, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspSendReservedPacket@140009ec4  (at 14000a052, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspDeviceRecoveryTimerDpc@14000af00  (at 14000af55, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspDeviceQueryMetaOperationProgress@14000ab5c  (at 14000ac16, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspWorker@1400033b0  (at 1400035f0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspWorker@1400033b0  (at 1400037fd, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspWorker@1400033b0  (at 1400036ab, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspPvtKmclChannelStarted@140009ba0  (at 140009c8c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspWorker@1400033b0  (at 14000348d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspPvtKmclChannelStarted@140009ba0  (at 140009d66, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspStartProcessingJobs@140002bd0  (at 140002dfb, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspStartProcessingJobs@140002bd0  (at 140002daa, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspDeviceDisableRetryList@14000a7c4  (at 14000a81a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLock  <-  VspDeviceReleaseMetaOperationCsqLock@14000afc0  (at 14000afc8, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeSetSystemGroupAffinityThread  <-  ?  (at 1400212b0, type=DATA)
+XREF NTOSKRNL.EXE!KeSetSystemGroupAffinityThread  <-  VspWorker@1400033b0  (at 1400034ab, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeSetSystemGroupAffinityThread  <-  VspWorker@1400033b0  (at 1400039f6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KfRaiseIrql  <-  ?  (at 140021340, type=DATA)
+XREF NTOSKRNL.EXE!KfRaiseIrql  <-  VspWorker@1400033b0  (at 1400034fe, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KfRaiseIrql  <-  VspWorker@1400033b0  (at 14000395f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockAtDpcLevel  <-  ?  (at 140021070, type=DATA)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockAtDpcLevel  <-  VspPvtKmclChannelClosedInternal@140009828  (at 140009a32, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockAtDpcLevel  <-  VspAdapterUnlinkDeviceNotificationPacket@14000958c  (at 1400095c7, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockAtDpcLevel  <-  VspSendReservedPacket@140009ec4  (at 140009f14, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockAtDpcLevel  <-  VspWorker@1400033b0  (at 140003541, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireSpinLockAtDpcLevel  <-  VspSchedulerTimerDpc@14000c7a0  (at 14000c7ad, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeRevertToUserGroupAffinityThread  <-  ?  (at 1400212b8, type=DATA)
+XREF NTOSKRNL.EXE!KeRevertToUserGroupAffinityThread  <-  VspWorker@1400033b0  (at 1400036c3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeLowerIrql  <-  ?  (at 1400212e0, type=DATA)
+XREF NTOSKRNL.EXE!KeLowerIrql  <-  VspWorker@1400033b0  (at 140003941, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!MmMapLockedPagesSpecifyCache  <-  ?  (at 140021348, type=DATA)
+XREF NTOSKRNL.EXE!MmMapLockedPagesSpecifyCache  <-  VspStartJob@140003a30  (at 140003d0b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!_vsnprintf  <-  ?  (at 1400212a8, type=DATA)
+XREF NTOSKRNL.EXE!_vsnprintf  <-  RtlStringCbPrintfExA@14000c8ac  (at 14000c9ea, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!_vsnprintf  <-  StorVspTrace@140003e80  (at 140003f56, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  ?  (at 140021108, type=DATA)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  VspVsmbHandleRelativeCreateFileRequest@14002f8d0  (at 14002f9ed, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  VspVsmbHandleRelativeCreateFileRequest@14002f8d0  (at 14002fe0e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  VspPvtKmclProcessPacket@140006140  (at 1400068c3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  StorVspTrace@140003e80  (at 140003ff5, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  StorVspTrace@140003e80  (at 140004144, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  StorVspTrace@140003e80  (at 1400047b7, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  StorVspTrace@140003e80  (at 14000483d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  StorVspTrace@140003e80  (at 1400048c9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  StorVspTrace@140003e80  (at 1400042c7, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  StorVspTrace@140003e80  (at 140004955, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  StorVspTrace@140003e80  (at 1400049e1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  StorVspTrace@140003e80  (at 14000420a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  StorVspTrace@140003e80  (at 1400043e2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  StorVspTrace@140003e80  (at 140004468, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  StorVspTrace@140003e80  (at 1400044ee, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  StorVspTrace@140003e80  (at 140004596, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  StorVspTrace@140003e80  (at 14000461c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  StorVspTrace@140003e80  (at 1400046a2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  StorVspTrace@140003e80  (at 140004728, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  StorVspTrace@140003e80  (at 140004331, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  StorVspTrace@140003e80  (at 140004358, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  StorVspTrace@140003e80  (at 140004076, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 1400307d5, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetActivityIdThread  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 14003082a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoTryQueueWorkItem  <-  ?  (at 140021308, type=DATA)
+XREF NTOSKRNL.EXE!IoTryQueueWorkItem  <-  VspStartNewThread@140004a00  (at 140004a78, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoQueueWorkItemToNode  <-  ?  (at 140021360, type=DATA)
+XREF NTOSKRNL.EXE!IoQueueWorkItemToNode  <-  VspStartNewThread@140004a00  (at 140004aaa, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwWriteTransfer  <-  ?  (at 140021530, type=DATA)
+XREF NTOSKRNL.EXE!EtwWriteTransfer  <-  Write<_tlgWrapSz<unsigned_short>,_tlgWrapSz<unsigned_short>,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>_>@140007c0c  (at 140007d52, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwWriteTransfer  <-  McGenEventWrite_EtwWriteTransfer@140007470  (at 1400074b9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwWriteTransfer  <-  TlgAggregateAbsorbEvent@140010c6c  (at 140010d3e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwWriteTransfer  <-  VspVsmbHandleRelativeCreateFileRequest@14002f8d0  (at 14002fd93, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwWriteTransfer  <-  VspVsmbHandleRelativeCreateFileRequest@14002f8d0  (at 14002ff00, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwWriteTransfer  <-  FlushEventEntryList@14002ed88  (at 14002edef, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwWriteTransfer  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 14003091b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwWriteTransfer  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 140030aac, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwWriteTransfer  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 140030bc1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwWriteTransfer  <-  _tlgWriteTransfer_EtwWriteTransfer@1400077a0  (at 14000782c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwWriteTransfer  <-  Write<_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>_>@140004bcc  (at 140004cd5, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireInStackQueuedSpinLock  <-  ?  (at 140021608, type=DATA)
+XREF NTOSKRNL.EXE!KeAcquireInStackQueuedSpinLock  <-  IoPerfCheckForSleepSince@140005ce8  (at 140005d3d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeQueryUnbiasedInterruptTime  <-  ?  (at 140021628, type=DATA)
+XREF NTOSKRNL.EXE!KeQueryUnbiasedInterruptTime  <-  IoPerfInitialize@1400388e8  (at 140038ac0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeQueryUnbiasedInterruptTime  <-  IoPerfCheckForSleepSince@140005ce8  (at 140005d5a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeQueryUnbiasedInterruptTime  <-  IoPerfPrepareToSendData@1400319ec  (at 140031a0b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeQueryUnbiasedInterruptTime  <-  IoPerfInitializeEntityData@14003435c  (at 1400344a3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeQueryUnbiasedInterruptTime  <-  IoPerfInitializeSleepDetection@1400387c4  (at 140038836, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeQueryUnbiasedInterruptTime  <-  IoPerfPcwGetIoTypeCounters@14002e7e8  (at 14002e81b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeQueryUnbiasedInterruptTime  <-  IoPerfSnapshotEntityCounters@14002f3e0  (at 14002f534, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseInStackQueuedSpinLock  <-  ?  (at 140021600, type=DATA)
+XREF NTOSKRNL.EXE!KeReleaseInStackQueuedSpinLock  <-  IoPerfCheckForSleepSince@140005ce8  (at 140005e16, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  ?  (at 140021068, type=DATA)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspFastIoDeviceControl@140035c10  (at 140035cc4, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  DriverEntry@14003803c  (at 14003828d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspDeviceSetAnsiDeviceName@140028c24  (at 140028c6a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspDeviceSetQoSConfiguration@140033420  (at 14003360f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  ParserSystemGetRegistryPathByParserId@140035040  (at 1400351d4, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspAuthCreateAdapterCreationSecurityDescriptor@14000dc78  (at 14000dfa3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspVsmbFileCreate@14000f484  (at 14000f54d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspAuthCreateBaseAcl@14000e0ac  (at 14000e0eb, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspDeviceDuplicateUnicodeString@1400280a4  (at 1400280f4, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspAuthGetVmGroupSid@14000e918  (at 14000e967, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspUpdateTelemetryDataWorker@140031d00  (at 140031e6e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspUpdateTelemetryDataWorker@140031d00  (at 140031d98, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspUpdateTelemetryDataWorker@140031d00  (at 140031e10, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspReportTelemetryWorker@140034150  (at 140034185, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspAuthCreateRestrictedSecurityDescriptor@14000e578  (at 14000e845, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspHandleAbsentLun0Inquiry@140006974  (at 1400069e0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspHandleAbsentLun0Inquiry@140006974  (at 140006a06, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspHandleAbsentLun0Inquiry@140006974  (at 140006a3f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspAdapterScsiTest@140025988  (at 1400259cd, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspVsmbFileQueryReparseData@14002cda8  (at 14002ceef, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspDeviceCreate@1400275cc  (at 140027635, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspDeviceCreate@1400275cc  (at 140027d56, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspDeviceCreate@1400275cc  (at 140027d83, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspVsmbDelayIoControl@140035a48  (at 140035ace, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspDeviceAdd@14002aa40  (at 14002af42, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspAllocateChannelContext@140008270  (at 1400082a1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspAuthGetVmWorkerProcessCapabilitySid@14000ea6c  (at 14000eabb, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspAdapterCreate@140024694  (at 1400246da, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspVsmbDelayCreate@14002cadc  (at 14002cb55, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  FcGetNpivInstance@1400292d8  (at 1400293c6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  FcGetNpivInstance@1400292d8  (at 1400295d8, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  ParserSystemAllocateParserContext@140034ee4  (at 140034f1a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspInitializeReservedPacket@14000970c  (at 140009746, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspDeviceStartMetaOperation@140028f54  (at 1400290ab, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePool2  <-  VspDeviceSendPacket@140033bcc  (at 140033c3a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoQueueWorkItem  <-  ?  (at 1400210c8, type=DATA)
+XREF NTOSKRNL.EXE!IoQueueWorkItem  <-  VspAdapterQoSIdleDeviceDetectionDpc@140009480  (at 14000949b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoQueueWorkItem  <-  VspIoPerfTimerHandler@140007960  (at 1400079bc, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoQueueWorkItem  <-  VspQueueRetriableRequest@14000d1f4  (at 14000d343, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoQueueWorkItem  <-  VspDeviceChangeRecoveryState@14000a1e8  (at 14000a3ad, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoQueueWorkItem  <-  VspDeviceRecoveryTimerDpc@14000af00  (at 14000af7d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!_vsnwprintf  <-  ?  (at 140021208, type=DATA)
+XREF NTOSKRNL.EXE!_vsnwprintf  <-  RtlStringCchPrintfW@1400079dc  (at 140007a0e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!_vsnwprintf  <-  RtlStringCbPrintfW@14000ca7c  (at 14000cac0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!_vsnwprintf  <-  RtlUnicodeStringPrintf@1400086c0  (at 140008723, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!PsRevertToSelf  <-  ?  (at 1400213f0, type=DATA)
+XREF NTOSKRNL.EXE!PsRevertToSelf  <-  VspVsmbStopImpersonatingSecurityContext@140007ac4  (at 140007aee, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!SeDeleteClientSecurity  <-  ?  (at 1400214e0, type=DATA)
+XREF NTOSKRNL.EXE!SeDeleteClientSecurity  <-  VspVsmbStopImpersonatingSecurityContext@140007ac4  (at 140007aff, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExWaitForRundownProtectionRelease  <-  ?  (at 140021548, type=DATA)
+XREF NTOSKRNL.EXE!ExWaitForRundownProtectionRelease  <-  VspVsmbFileCleanup@14000f430  (at 14000f469, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExWaitForRundownProtectionRelease  <-  VspDeviceCleanup@14002702c  (at 140027183, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExWaitForRundownProtectionRelease  <-  VspDeviceCleanup@14002702c  (at 1400272bb, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExWaitForRundownProtectionRelease  <-  VspDeviceCleanup@14002702c  (at 140027173, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExWaitForRundownProtectionRelease  <-  VspDeviceCleanup@14002702c  (at 14002714f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExWaitForRundownProtectionRelease  <-  VspIoPerfCleanup@14000f07c  (at 14000f0a4, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExWaitForRundownProtectionRelease  <-  VspDeviceCreate@1400275cc  (at 1400276bb, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExWaitForRundownProtectionRelease  <-  VspDeviceDissociateAdapter@140027e68  (at 140027f89, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExWaitForRundownProtectionRelease  <-  VspFreeChannelContext@140007b14  (at 140007bcc, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExWaitForRundownProtectionRelease  <-  VspFreeChannelContext@140007b14  (at 140007b45, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExWaitForRundownProtectionRelease  <-  VspAdapterCleanup@140033f54  (at 140034037, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoFreeWorkItem  <-  ?  (at 140021098, type=DATA)
+XREF NTOSKRNL.EXE!IoFreeWorkItem  <-  VspDeviceCleanup@14002702c  (at 14002751a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoFreeWorkItem  <-  VspDeviceCleanup@14002702c  (at 1400274fb, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoFreeWorkItem  <-  VspIoPerfCleanup@14000f07c  (at 14000f0c3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoFreeWorkItem  <-  VspAdapterDelete@1400249dc  (at 140024b6b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoFreeWorkItem  <-  VspVsmbCreateFileWorker@14002ca50  (at 14002cab6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoFreeWorkItem  <-  VspVsmbDelayIoControl@140035a48  (at 140035bd8, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoFreeWorkItem  <-  VspDeviceMetaOperationContextCleanup@14000aab4  (at 14000aac6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoFreeWorkItem  <-  VspVsmbDelayCreate@14002cadc  (at 14002cb98, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoFreeWorkItem  <-  VspFreeChannelContext@140007b14  (at 140007b54, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoFreeWorkItem  <-  VspFreeChannelContext@140007b14  (at 140007bdc, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeCancelTimer  <-  ?  (at 140021088, type=DATA)
+XREF NTOSKRNL.EXE!KeCancelTimer  <-  VspIoPerfCleanup@14000f07c  (at 14000f091, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeCancelTimer  <-  VspDeviceRecoveryCleanup@14000ae00  (at 14000ae7b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeCancelTimer  <-  VspAdapterCancelQoSIdleDeviceDetectionTimer@140009230  (at 140009240, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeCancelTimer  <-  VspFreeChannelContext@140007b14  (at 140007ba8, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IofCompleteRequest  <-  ?  (at 1400211b0, type=DATA)
+XREF NTOSKRNL.EXE!IofCompleteRequest  <-  VspDeviceRegisterRecoveryStatusNotification@1400288c8  (at 140028971, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IofCompleteRequest  <-  VspDeviceTeardownNotificationCsq@140034570  (at 1400345b8, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IofCompleteRequest  <-  VspQueryInformation@14000d170  (at 14000d1d3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IofCompleteRequest  <-  VspDeviceKsdNotification@14000a990  (at 14000a9e8, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IofCompleteRequest  <-  VspDeviceMetaOperationCompletionHelper@1400285fc  (at 14002861c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IofCompleteRequest  <-  VspDeviceChangeRecoveryState@14000a1e8  (at 14000a420, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IofCompleteRequest  <-  VspDeviceControl@140007e90  (at 140007f4c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IofCompleteRequest  <-  VstorSendNotification@14000be80  (at 14000bec1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IofCompleteRequest  <-  VspDeviceUpdateAndNotifyQoSStatus@14000b2ac  (at 14000b34f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IofCompleteRequest  <-  VspDeviceCompleteCanceledNotificationIrp@14000a6f0  (at 14000a738, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IofCompleteRequest  <-  VspEmulatedRequestComplete@140007f74  (at 140008011, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoAllocateWorkItem  <-  ?  (at 140021670, type=DATA)
+XREF NTOSKRNL.EXE!IoAllocateWorkItem  <-  VspDeviceCreate@1400275cc  (at 140027da2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoAllocateWorkItem  <-  VspDeviceCreate@1400275cc  (at 140027dc1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoAllocateWorkItem  <-  VspVsmbDelayIoControl@140035a48  (at 140035a7b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoAllocateWorkItem  <-  VspAllocateChannelContext@140008270  (at 1400082e9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoAllocateWorkItem  <-  VspAllocateChannelContext@140008270  (at 14000833c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoAllocateWorkItem  <-  VspAdapterCreate@140024694  (at 140024888, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoAllocateWorkItem  <-  VspVsmbDelayCreate@14002cadc  (at 14002cb02, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoAllocateWorkItem  <-  VspDeviceStartMetaOperation@140028f54  (at 1400290fa, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoAllocateWorkItem  <-  VspInitializeIoPerfCheckpoint@14000efcc  (at 14000efd9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExInitializeRundownProtection  <-  ?  (at 1400210f8, type=DATA)
+XREF NTOSKRNL.EXE!ExInitializeRundownProtection  <-  VspVsmbFileCreate@14000f484  (at 14000f5c8, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExInitializeRundownProtection  <-  VspDeviceCreate@1400275cc  (at 140027683, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExInitializeRundownProtection  <-  VspDeviceCreate@1400275cc  (at 140027696, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExInitializeRundownProtection  <-  VspDeviceCreate@1400275cc  (at 1400276ac, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExInitializeRundownProtection  <-  VspAllocateChannelContext@140008270  (at 140008321, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExInitializeRundownProtection  <-  VspAllocateChannelContext@140008270  (at 14000836b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExInitializeRundownProtection  <-  VspInitializeIoPerfCheckpoint@14000efcc  (at 14000f034, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExInitializeRundownProtection  <-  VspObjectInitializeHeader@1400083f8  (at 140008407, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeInitializeTimerEx  <-  ?  (at 140021568, type=DATA)
+XREF NTOSKRNL.EXE!KeInitializeTimerEx  <-  VspDeviceCreate@1400275cc  (at 1400277c5, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeInitializeTimerEx  <-  VspAllocateChannelContext@140008270  (at 14000838c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeInitializeTimerEx  <-  VspAdapterCreate@140024694  (at 14002484a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeInitializeTimerEx  <-  VspInitializeIoPerfCheckpoint@14000efcc  (at 14000f001, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeInitializeDpc  <-  ?  (at 140021658, type=DATA)
+XREF NTOSKRNL.EXE!KeInitializeDpc  <-  VspDeviceCreate@1400275cc  (at 1400277e2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeInitializeDpc  <-  VspAllocateChannelContext@140008270  (at 1400083a9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeInitializeDpc  <-  VspAdapterCreate@140024694  (at 140024867, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeInitializeDpc  <-  VspInitializeIoPerfCheckpoint@14000efcc  (at 14000f021, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeSetCoalescableTimer  <-  ?  (at 1400210e0, type=DATA)
+XREF NTOSKRNL.EXE!KeSetCoalescableTimer  <-  VspDeviceRecoverDiskCompletionRoutine@14000aca0  (at 14000adb3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeSetCoalescableTimer  <-  VspAdapterActivateQoSIdleDeviceDetectionTimer@1400091c8  (at 14000920a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeSetCoalescableTimer  <-  VspInitializeIoPerfCheckpoint@14000efcc  (at 14000f05f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlInitString  <-  ?  (at 1400210b0, type=DATA)
+XREF NTOSKRNL.EXE!RtlInitString  <-  VspAdapterHandleInquiry@140009278  (at 1400093a7, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlInitString  <-  VspAdapterHandleInquiry@140009278  (at 1400093be, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlInitString  <-  VspAdapterHandleInquiry@140009278  (at 1400093d5, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLockFromDpcLevel  <-  ?  (at 1400210a0, type=DATA)
+XREF NTOSKRNL.EXE!KeReleaseSpinLockFromDpcLevel  <-  VspPvtKmclChannelClosedInternal@140009828  (at 140009a51, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLockFromDpcLevel  <-  VspAdapterUnlinkDeviceNotificationPacket@14000958c  (at 140009605, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseSpinLockFromDpcLevel  <-  VspSendReservedPacket@140009ec4  (at 140009fbd, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockSharedEx  <-  ?  (at 1400210a8, type=DATA)
+XREF NTOSKRNL.EXE!ExAcquirePushLockSharedEx  <-  VspResetChannel@14002b530  (at 14002b6cc, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockSharedEx  <-  VspResetChannel@14002b530  (at 14002b658, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockSharedEx  <-  InsertEventEntryInLookUpTable@140010930  (at 140010a00, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockSharedEx  <-  VspAdapterGetInternalStats@140024ef0  (at 140024f80, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockSharedEx  <-  VspAdapterQoSIdleDeviceDetectionRoutine@1400253b0  (at 1400253e3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquirePushLockSharedEx  <-  VspPvtKmclChannelStarted@140009ba0  (at 140009c0e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockSharedEx  <-  ?  (at 140021080, type=DATA)
+XREF NTOSKRNL.EXE!ExReleasePushLockSharedEx  <-  VspResetChannel@14002b530  (at 14002b6f3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockSharedEx  <-  VspResetChannel@14002b530  (at 14002b690, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockSharedEx  <-  InsertEventEntryInLookUpTable@140010930  (at 140010c02, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockSharedEx  <-  VspAdapterGetInternalStats@140024ef0  (at 140024ffd, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockSharedEx  <-  VspAdapterQoSIdleDeviceDetectionRoutine@1400253b0  (at 140025456, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleasePushLockSharedEx  <-  VspPvtKmclChannelStarted@140009ba0  (at 140009c3c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoCsqRemoveNextIrp  <-  ?  (at 1400211a0, type=DATA)
+XREF NTOSKRNL.EXE!IoCsqRemoveNextIrp  <-  VspFileCleanup@140035840  (at 1400358a4, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoCsqRemoveNextIrp  <-  VspDeviceRegisterRecoveryStatusNotification@1400288c8  (at 140028953, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoCsqRemoveNextIrp  <-  VspDeviceTeardownNotificationCsq@140034570  (at 140034596, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoCsqRemoveNextIrp  <-  VspDeviceKsdNotification@14000a990  (at 14000a9b1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoCsqRemoveNextIrp  <-  VspDeviceChangeRecoveryState@14000a1e8  (at 14000a3f9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoCsqRemoveNextIrp  <-  VstorSendNotification@14000be80  (at 14000bea8, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoCsqRemoveNextIrp  <-  VspDeviceUpdateAndNotifyQoSStatus@14000b2ac  (at 14000b31b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoQueueWorkItemEx  <-  ?  (at 140021188, type=DATA)
+XREF NTOSKRNL.EXE!IoQueueWorkItemEx  <-  VspDeviceMetaOperationCompletionRoutine@14000aa30  (at 14000aa99, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoQueueWorkItemEx  <-  VspDeviceCompleteCanceledMetaOperationIrp@14000a650  (at 14000a6d4, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoQueueWorkItemEx  <-  VspVsmbDelayIoControl@140035a48  (at 140035b94, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoQueueWorkItemEx  <-  VspQueueSchedulerAndUnlock@14000c2ac  (at 14000c366, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoQueueWorkItemEx  <-  VspVsmbDelayCreate@14002cadc  (at 14002cc05, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoCsqRemoveIrp  <-  ?  (at 140021148, type=DATA)
+XREF NTOSKRNL.EXE!IoCsqRemoveIrp  <-  VspDeviceMetaOperationCompletionRoutine@14000aa30  (at 14000aa48, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoCsqRemoveIrp  <-  VspDeviceStartMetaOperation@140028f54  (at 1400291b2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlNotifyFeatureUsage  <-  ?  (at 1400211c0, type=DATA)
+XREF NTOSKRNL.EXE!RtlNotifyFeatureUsage  <-  wil_details_FeatureReporting_ReportUsageToServiceDirect@14000b91c  (at 14000b9cd, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeSetTimerEx  <-  ?  (at 140021260, type=DATA)
+XREF NTOSKRNL.EXE!KeSetTimerEx  <-  VspQueueSchedulerAndUnlock@14000c2ac  (at 14000c389, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwUnregister  <-  ?  (at 1400212f8, type=DATA)
+XREF NTOSKRNL.EXE!EtwUnregister  <-  TlgUnregisterAggregateProvider@14002f094  (at 14002f122, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwUnregister  <-  TlgUnregisterAggregateProvider@14002f094  (at 14002f166, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwUnregister  <-  TlgUnregisterAggregateProvider@14002f094  (at 14002f19a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwUnregister  <-  VspDriverUnload@14000cda0  (at 14000cdbf, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwUnregister  <-  VspDriverUnload@14000cda0  (at 14000cde1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwUnregister  <-  McGenEventUnregister_EtwUnregister@14000d5f0  (at 14000d604, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!PcwUnregister  <-  ?  (at 140021318, type=DATA)
+XREF NTOSKRNL.EXE!PcwUnregister  <-  VspIoPerfCleanup@14000f07c  (at 14000f0e7, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!PcwUnregister  <-  VspDriverUnloadInternal@14000ce20  (at 14000ceb0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwRegister  <-  ?  (at 140021328, type=DATA)
+XREF NTOSKRNL.EXE!EtwRegister  <-  McGenEventRegister_EtwRegister@14000d5b0  (at 14000d5d7, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwRegister  <-  TraceLoggingRegisterEx_EtwRegister_EtwSetInformation@14002b7ac  (at 14002b806, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlArmFeatureUsageProviderFlushNotification  <-  ?  (at 140021298, type=DATA)
+XREF NTOSKRNL.EXE!RtlArmFeatureUsageProviderFlushNotification  <-  wil_details_RecordFeatureUsageReporting@14000db20  (at 14000db54, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlRecordFeatureUsage  <-  ?  (at 140021300, type=DATA)
+XREF NTOSKRNL.EXE!RtlRecordFeatureUsage  <-  wil_details_RecordFeatureUsageCallback@14002c094  (at 14002c098, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlRecordFeatureUsage  <-  wil_details_RecordFeatureUsageReporting@14000db20  (at 14000db86, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlLengthSid  <-  ?  (at 140021398, type=DATA)
+XREF NTOSKRNL.EXE!RtlLengthSid  <-  VspAuthCreateAdapterCreationSecurityDescriptor@14000dc78  (at 14000dce5, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlLengthSid  <-  VspAuthCreateAdapterCreationSecurityDescriptor@14000dc78  (at 14000dd04, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlLengthSid  <-  VspAuthCreateAdapterCreationSecurityDescriptor@14000dc78  (at 14000dd16, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlLengthSid  <-  VspAuthCreateAdapterCreationSecurityDescriptor@14000dc78  (at 14000dd2b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlLengthSid  <-  VspAuthCreateDeviceAcl@14000e37c  (at 14000e3db, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlLengthSid  <-  VspAuthCreateDeviceAcl@14000e37c  (at 14000e3fa, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlLengthSid  <-  VspAuthCreateDeviceAcl@14000e37c  (at 14000e419, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlLengthSid  <-  VspAuthCreateDeviceAcl@14000e37c  (at 14000e42c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlLengthSid  <-  VspAuthCreateDeviceAcl@14000e37c  (at 14000e443, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlCreateSecurityDescriptor  <-  ?  (at 1400213d0, type=DATA)
+XREF NTOSKRNL.EXE!RtlCreateSecurityDescriptor  <-  VspAuthCreateAdapterCreationSecurityDescriptor@14000dc78  (at 14000dd63, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlCreateSecurityDescriptor  <-  VspAuthUpdateDeviceSecurity@14000ec64  (at 14000ed53, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlCreateSecurityDescriptor  <-  VspAuthCreateRestrictedSecurityDescriptor@14000e578  (at 14000e629, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlSetDaclSecurityDescriptor  <-  ?  (at 140021388, type=DATA)
+XREF NTOSKRNL.EXE!RtlSetDaclSecurityDescriptor  <-  VspAuthCreateAdapterCreationSecurityDescriptor@14000dc78  (at 14000ddeb, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlSetDaclSecurityDescriptor  <-  VspAuthUpdateDeviceSecurity@14000ec64  (at 14000edb8, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlSetDaclSecurityDescriptor  <-  VspAuthCreateRestrictedSecurityDescriptor@14000e578  (at 14000e691, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlSetOwnerSecurityDescriptor  <-  ?  (at 140021370, type=DATA)
+XREF NTOSKRNL.EXE!RtlSetOwnerSecurityDescriptor  <-  VspAuthCreateAdapterCreationSecurityDescriptor@14000dc78  (at 14000de5f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlSetOwnerSecurityDescriptor  <-  VspAuthCreateRestrictedSecurityDescriptor@14000e578  (at 14000e704, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlSetGroupSecurityDescriptor  <-  ?  (at 1400213c8, type=DATA)
+XREF NTOSKRNL.EXE!RtlSetGroupSecurityDescriptor  <-  VspAuthCreateAdapterCreationSecurityDescriptor@14000dc78  (at 14000ded3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlSetGroupSecurityDescriptor  <-  VspAuthCreateRestrictedSecurityDescriptor@14000e578  (at 14000e777, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlLengthSecurityDescriptor  <-  ?  (at 140021368, type=DATA)
+XREF NTOSKRNL.EXE!RtlLengthSecurityDescriptor  <-  VspAuthCreateAdapterCreationSecurityDescriptor@14000dc78  (at 14000df33, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlLengthSecurityDescriptor  <-  VspAuthCreateRestrictedSecurityDescriptor@14000e578  (at 14000e7d6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlAbsoluteToSelfRelativeSD  <-  ?  (at 1400213b0, type=DATA)
+XREF NTOSKRNL.EXE!RtlAbsoluteToSelfRelativeSD  <-  VspAuthCreateAdapterCreationSecurityDescriptor@14000dc78  (at 14000dfc9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlAbsoluteToSelfRelativeSD  <-  VspAuthCreateRestrictedSecurityDescriptor@14000e578  (at 14000e86b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlCreateAcl  <-  ?  (at 1400213b8, type=DATA)
+XREF NTOSKRNL.EXE!RtlCreateAcl  <-  VspAuthCreateBaseAcl@14000e0ac  (at 14000e117, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlAddAccessAllowedAce  <-  ?  (at 1400213a8, type=DATA)
+XREF NTOSKRNL.EXE!RtlAddAccessAllowedAce  <-  VspAuthCreateBaseAcl@14000e0ac  (at 14000e194, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlAddAccessAllowedAce  <-  VspAuthCreateBaseAcl@14000e0ac  (at 14000e204, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlAddAccessAllowedAce  <-  VspAuthCreateBaseAcl@14000e0ac  (at 14000e26b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlAddAccessAllowedAce  <-  VspAuthCreateBaseAcl@14000e0ac  (at 14000e2ca, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlAddAccessAllowedAce  <-  VspAuthCreateDeviceAcl@14000e37c  (at 14000e493, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlLengthRequiredSid  <-  ?  (at 1400213a0, type=DATA)
+XREF NTOSKRNL.EXE!RtlLengthRequiredSid  <-  VspAuthGetVmGroupSid@14000e918  (at 14000e94e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlLengthRequiredSid  <-  VspAuthGetVmWorkerProcessCapabilitySid@14000ea6c  (at 14000eaa2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlInitializeSid  <-  ?  (at 140021378, type=DATA)
+XREF NTOSKRNL.EXE!RtlInitializeSid  <-  VspAuthGetVmGroupSid@14000e918  (at 14000e990, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlInitializeSid  <-  VspAuthGetVmWorkerProcessCapabilitySid@14000ea6c  (at 14000eae4, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlSubAuthoritySid  <-  ?  (at 140021380, type=DATA)
+XREF NTOSKRNL.EXE!RtlSubAuthoritySid  <-  VspAuthGetVmGroupSid@14000e918  (at 14000ea18, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlSubAuthoritySid  <-  VspAuthGetVmGroupSid@14000e918  (at 14000ea32, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlSubAuthoritySid  <-  VspAuthGetVmWorkerProcessCapabilitySid@14000ea6c  (at 14000eb3f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlSubAuthoritySid  <-  VspAuthGetVmWorkerProcessCapabilitySid@14000ea6c  (at 14000eb59, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlSubAuthoritySid  <-  VspAuthGetVmWorkerProcessCapabilitySid@14000ea6c  (at 14000eb73, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlSubAuthoritySid  <-  VspAuthGetVmWorkerProcessCapabilitySid@14000ea6c  (at 14000eb8d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlSubAuthoritySid  <-  VspAuthGetVmWorkerProcessCapabilitySid@14000ea6c  (at 14000eba7, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlSubAuthoritySid  <-  VspAuthGetVmWorkerProcessCapabilitySid@14000ea6c  (at 14000ebc1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlSubAuthoritySid  <-  VspAuthGetVmWorkerProcessCapabilitySid@14000ea6c  (at 14000ebdb, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlSubAuthoritySid  <-  VspAuthGetVmWorkerProcessCapabilitySid@14000ea6c  (at 14000ebf5, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlSubAuthoritySid  <-  VspAuthGetVmWorkerProcessCapabilitySid@14000ea6c  (at 14000ec0f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlSubAuthoritySid  <-  VspAuthGetVmWorkerProcessCapabilitySid@14000ea6c  (at 14000ec29, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ObOpenObjectByPointer  <-  ?  (at 140021390, type=DATA)
+XREF NTOSKRNL.EXE!ObOpenObjectByPointer  <-  VspAuthUpdateDeviceSecurity@14000ec64  (at 14000ecb3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwSetSecurityObject  <-  ?  (at 1400213c0, type=DATA)
+XREF NTOSKRNL.EXE!ZwSetSecurityObject  <-  VspAuthUpdateDeviceSecurity@14000ec64  (at 14000ee1d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!PcwRegister  <-  ?  (at 140021278, type=DATA)
+XREF NTOSKRNL.EXE!PcwRegister  <-  DriverEntry@14003803c  (at 140038365, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!PcwRegister  <-  VspInitializeIoPerf@14000eed4  (at 14000ef93, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeFlushQueuedDpcs  <-  ?  (at 1400213e0, type=DATA)
+XREF NTOSKRNL.EXE!KeFlushQueuedDpcs  <-  VspIoPerfCleanup@14000f07c  (at 14000f0b0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlEqualUnicodeString  <-  ?  (at 140021418, type=DATA)
+XREF NTOSKRNL.EXE!RtlEqualUnicodeString  <-  IoPerfPcwBuildInstancesForEntity@14002e034  (at 14002e0b2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlEqualUnicodeString  <-  IoPerfPcwBuildInstancesForEntity@14002e034  (at 14002e184, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlEqualUnicodeString  <-  VspVsmbFileCreate@14000f484  (at 14000f987, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlEqualUnicodeString  <-  VspVsmbFileCreate@14000f484  (at 14000f7ea, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!SeCaptureSubjectContext  <-  ?  (at 140021528, type=DATA)
+XREF NTOSKRNL.EXE!SeCaptureSubjectContext  <-  VspVsmbFileCreate@14000f484  (at 14000f8ba, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoCreateFileEx  <-  ?  (at 140021450, type=DATA)
+XREF NTOSKRNL.EXE!IoCreateFileEx  <-  VspVsmbFileCreate@14000f484  (at 14000f961, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoCreateFileEx  <-  VspVsmbHandleSetInformationFileRequest@14002d554  (at 14002d84d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoCreateFileEx  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 1400309a0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwOpenDirectoryObject  <-  ?  (at 140021498, type=DATA)
+XREF NTOSKRNL.EXE!ZwOpenDirectoryObject  <-  VspVsmbFileCreate@14000f484  (at 14000f9a0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwQueryVolumeInformationFile  <-  ?  (at 140021430, type=DATA)
+XREF NTOSKRNL.EXE!ZwQueryVolumeInformationFile  <-  VspVsmbFileCreate@14000f484  (at 14000fa21, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetRequestorProcess  <-  ?  (at 140021508, type=DATA)
+XREF NTOSKRNL.EXE!IoGetRequestorProcess  <-  VspVsmbDispatchIoControl@14002cc3c  (at 14002cc68, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetRequestorProcess  <-  VspVsmbIsUserTrusted@14000fc34  (at 14000fc4d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!PsReferencePrimaryToken  <-  ?  (at 1400214b8, type=DATA)
+XREF NTOSKRNL.EXE!PsReferencePrimaryToken  <-  VspVsmbIsUserTrusted@14000fc34  (at 14000fc8d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!SeTokenIsAdmin  <-  ?  (at 140021420, type=DATA)
+XREF NTOSKRNL.EXE!SeTokenIsAdmin  <-  VspVsmbIsUserTrusted@14000fc34  (at 14000fcb2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!SeQueryInformationToken  <-  ?  (at 140021480, type=DATA)
+XREF NTOSKRNL.EXE!SeQueryInformationToken  <-  VspVsmbIsUserTrusted@14000fc34  (at 14000fcdb, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlEqualSid  <-  ?  (at 140021500, type=DATA)
+XREF NTOSKRNL.EXE!RtlEqualSid  <-  VspVsmbIsUserTrusted@14000fc34  (at 14000fd39, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!PsDereferencePrimaryToken  <-  ?  (at 140021448, type=DATA)
+XREF NTOSKRNL.EXE!PsDereferencePrimaryToken  <-  VspVsmbIsUserTrusted@14000fc34  (at 14000fd6e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlCopyUnicodeString  <-  ?  (at 140021158, type=DATA)
+XREF NTOSKRNL.EXE!RtlCopyUnicodeString  <-  DriverEntry@14003803c  (at 1400382c3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlCopyUnicodeString  <-  VspDeviceDuplicateUnicodeString@1400280a4  (at 14002811e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlCopyUnicodeString  <-  FxDriverEntryWorker@14000feb4  (at 14000ff06, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!DbgPrintEx  <-  ?  (at 140021648, type=DATA)
+XREF NTOSKRNL.EXE!DbgPrintEx  <-  FxStubBindClasses@140010074  (at 140010139, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!DbgPrintEx  <-  FxStubBindClasses@140010074  (at 140010192, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!DbgPrintEx  <-  FxStubBindClasses@140010074  (at 1400101ac, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!DbgPrintEx  <-  FxStubBindClasses@140010074  (at 1400100b0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!DbgPrintEx  <-  FxStubUnbindClasses@1400101d4  (at 140010270, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!DbgPrintEx  <-  FxDriverEntryWorker@14000feb4  (at 14000ff81, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!DbgPrintEx  <-  FxStubInitTypes@1400102d8  (at 14001037d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!DbgPrintEx  <-  FxStubInitTypes@1400102d8  (at 14001030e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  ?  (at 140021640, type=DATA)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  IoPerfPcwBuildInstancesForEntity@14002e034  (at 14002e1b2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  IoPerfPcwBuildInstancesForEntity@14002e034  (at 14002e2cd, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  IoPerfPcwBuildInstancesForEntity@14002e034  (at 14002e14b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  IoPerfInitialize@1400388e8  (at 140038988, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  IoPerfInitialize@1400388e8  (at 1400389a6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  CreateNewEventEntry@14001053c  (at 1400105ed, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  IoPerfInitializeSummaryData@140035924  (at 140035962, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  IoPerfInitializeSummaryData@140035924  (at 1400359a2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  IoPerfInitializeCountersData@140033d88  (at 140033dd6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  IoPerfInitializeCountersData@140033d88  (at 140033dfb, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  IoPerfInitializeCountersData@140033d88  (at 140033e1a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  IoPerfInitializeCountersData@140033d88  (at 140033e39, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  IoPerfInitializeCountersData@140033d88  (at 140033e58, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  IoPerfPrepareToSendData@1400319ec  (at 140031adc, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  IoPerfPrepareToSendData@1400319ec  (at 140031ab6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  IoPerfInitializeEntityData@14003435c  (at 14003440d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  IoPerfInitializeEntityData@14003435c  (at 14003442b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  IoPerfInitializeEntityData@14003435c  (at 140034449, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  IoPerfPcwAddEntityToCache@14002df58  (at 14002dfa1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  IoPerfInitializeEntityData@14003435c  (at 1400343e6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  CreateTlgAggregateSession@14002ebe4  (at 14002ec24, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocatePoolWithTag  <-  CreateTlgAggregateSession@14002ebe4  (at 14002ec74, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExSetTimer  <-  ?  (at 1400215c8, type=DATA)
+XREF NTOSKRNL.EXE!ExSetTimer  <-  EnableFlushTimer@1400107a4  (at 1400107d9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquireSpinLockExclusive  <-  ?  (at 140021570, type=DATA)
+XREF NTOSKRNL.EXE!ExAcquireSpinLockExclusive  <-  FlushLookUpTableBucket@14001081c  (at 14001086c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseSpinLockExclusive  <-  ?  (at 1400215c0, type=DATA)
+XREF NTOSKRNL.EXE!ExReleaseSpinLockExclusive  <-  FlushLookUpTableBucket@14001081c  (at 1400108e2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeIsExecutingDpc  <-  ?  (at 1400215d0, type=DATA)
+XREF NTOSKRNL.EXE!KeIsExecutingDpc  <-  InsertEventEntryInLookUpTable@140010930  (at 140010998, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquireSpinLockShared  <-  ?  (at 140021580, type=DATA)
+XREF NTOSKRNL.EXE!ExAcquireSpinLockShared  <-  InsertEventEntryInLookUpTable@140010930  (at 1400109e9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquireSpinLockSharedAtDpcLevel  <-  ?  (at 140021578, type=DATA)
+XREF NTOSKRNL.EXE!ExAcquireSpinLockSharedAtDpcLevel  <-  InsertEventEntryInLookUpTable@140010930  (at 140010a51, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseSpinLockShared  <-  ?  (at 140021588, type=DATA)
+XREF NTOSKRNL.EXE!ExReleaseSpinLockShared  <-  InsertEventEntryInLookUpTable@140010930  (at 140010bdd, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseSpinLockSharedFromDpcLevel  <-  ?  (at 140021598, type=DATA)
+XREF NTOSKRNL.EXE!ExReleaseSpinLockSharedFromDpcLevel  <-  InsertEventEntryInLookUpTable@140010930  (at 140010beb, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExQueueWorkItem  <-  ?  (at 140021590, type=DATA)
+XREF NTOSKRNL.EXE!ExQueueWorkItem  <-  TlgAggregateInternalFlushTimerCallbackKernelMode@140010d70  (at 140010d8b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwOpenKey  <-  ?  (at 140021250, type=DATA)
+XREF NTOSKRNL.EXE!ZwOpenKey  <-  VspGetRegistryUINT32@140024008  (at 1400240db, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwOpenKey  <-  ParserSystemGetRegistryPathByParserId@140035040  (at 14003514f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwOpenKey  <-  ParserSystemGetOverrideParserId@140029948  (at 140029a36, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwQueryValueKey  <-  ?  (at 140021330, type=DATA)
+XREF NTOSKRNL.EXE!ZwQueryValueKey  <-  VspGetRegistryUINT32@140024008  (at 14002410b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ObReferenceObjectByHandle  <-  ?  (at 140021178, type=DATA)
+XREF NTOSKRNL.EXE!ObReferenceObjectByHandle  <-  VspDeviceGetAdapterFromHandle@140024170  (at 1400241b2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ObfDereferenceObject  <-  ?  (at 140021138, type=DATA)
+XREF NTOSKRNL.EXE!ObfDereferenceObject  <-  VspDeviceCleanup@14002702c  (at 140027460, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ObfDereferenceObject  <-  VspDeviceGetAdapterFromHandle@140024170  (at 140024215, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ObfDereferenceObject  <-  FcRescanVirtualPortWmi@14002965c  (at 140029756, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ObfDereferenceObject  <-  FcGetNpivInstance@1400292d8  (at 140029577, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ObfDereferenceObject  <-  VspDeviceMountAndAssociateAdapter@140031ef4  (at 140032227, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ObfDereferenceObject  <-  ParserSystemUnloadAll@140029f0c  (at 140029fb2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExEnterCriticalRegionAndAcquireResourceExclusive  <-  ?  (at 140021618, type=DATA)
+XREF NTOSKRNL.EXE!ExEnterCriticalRegionAndAcquireResourceExclusive  <-  IoPerfEntityDisable@140024490  (at 1400244a0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExEnterCriticalRegionAndAcquireResourceExclusive  <-  IoPerfFreeEntityData@14002dd30  (at 14002dd63, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExEnterCriticalRegionAndAcquireResourceExclusive  <-  IoPerfAddEntityToEntityList@14002dba0  (at 14002dbb0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseResourceAndLeaveCriticalRegion  <-  ?  (at 140021610, type=DATA)
+XREF NTOSKRNL.EXE!ExReleaseResourceAndLeaveCriticalRegion  <-  IoPerfEntityDisable@140024490  (at 1400244be, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseResourceAndLeaveCriticalRegion  <-  IoPerfFreeEntityData@14002dd30  (at 14002ddb0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseResourceAndLeaveCriticalRegion  <-  IoPerfAddEntityToEntityList@14002dba0  (at 14002dc0c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  ?  (at 140021650, type=DATA)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspAdapterDissociateDevice@140024c2c  (at 140024c6b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspDeviceCleanup@14002702c  (at 140027078, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspBeginSave@14002a42c  (at 14002a46c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspDeviceCleanup@14002702c  (at 140027336, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspDeviceCleanup@14002702c  (at 140027211, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspAdapterReset@1400254b0  (at 1400254f0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspPauseChannelProcessing@140032ca8  (at 140032d10, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspDeviceSetBehavior@140028cc8  (at 140028e31, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspVsmbHandleRelativeCreateFileRequest@14002f8d0  (at 14002f9e1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspBeginRestore@14002a0f8  (at 14002a13f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspResetChannel@14002b530  (at 14002b598, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspAdapterPause@140025190  (at 1400251d0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspDeviceRestoreSaveStateData@1400289ac  (at 140028a19, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspAdapterDelete@1400249dc  (at 140024a13, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspDeviceCreate@1400275cc  (at 140027822, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspDeviceCreate@1400275cc  (at 140027ad1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspDeviceDissociateAdapter@140027e68  (at 140027eae, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspResumeChannelProcessing@140032a9c  (at 140032b01, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspAdapterCreate@140024694  (at 140024701, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspAdapterAssociateDevice@1400326d4  (at 140032719, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspDeviceMountAndAssociateAdapter@140031ef4  (at 140031f3b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspDeviceParserMount@14003231c  (at 14003235e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 1400307c9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspAdapterStart@140025b14  (at 140025e02, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspAdapterCleanup@140033f54  (at 140033f8b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspAdapterResume@140025750  (at 140025790, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwActivityIdControl  <-  VspDeviceGetSaveStateData@1400283d8  (at 140028443, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeInitializeEvent  <-  ?  (at 1400210c0, type=DATA)
+XREF NTOSKRNL.EXE!KeInitializeEvent  <-  VspVsmbDelayIoControl@140035a48  (at 140035b1d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeInitializeEvent  <-  VspAdapterCreate@140024694  (at 14002481f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeInitializeEvent  <-  ParserSystemAllocateParserContext@140034ee4  (at 140034f41, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeInitializeEvent  <-  ParserSystemInitialize@140029b14  (at 140029b64, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeInitializeEvent  <-  CreateTlgAggregateSession@14002ebe4  (at 14002ecaa, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlFreeUnicodeString  <-  ?  (at 140021550, type=DATA)
+XREF NTOSKRNL.EXE!RtlFreeUnicodeString  <-  IoPerfPcwBuildInstancesForEntity@14002e034  (at 14002e0cc, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlFreeUnicodeString  <-  IoPerfPcwBuildInstancesForEntity@14002e034  (at 14002e2aa, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlFreeUnicodeString  <-  IoPerfPcwBuildInstancesForEntity@14002e034  (at 14002e0f2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlFreeUnicodeString  <-  ParserSystemGetRegistryPathByParserId@140035040  (at 14003523a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlFreeUnicodeString  <-  ParserSystemGetRegistryPathByParserId@140035040  (at 140035229, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlFreeUnicodeString  <-  ParserSystemFreeContext@14002990c  (at 140029919, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlFreeUnicodeString  <-  ParserSystemGetOverrideParserId@140029948  (at 140029ac3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlFreeUnicodeString  <-  VspAdapterDelete@1400249dc  (at 140024b3b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlFreeUnicodeString  <-  FcGetNpivInstance@1400292d8  (at 140029609, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlFreeUnicodeString  <-  IoPerfPcwFreeEntityInstances@14002e74c  (at 14002e799, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlRbRemoveNode  <-  ?  (at 140021078, type=DATA)
+XREF NTOSKRNL.EXE!RtlRbRemoveNode  <-  VspAdapterDissociateDevice@140024c2c  (at 140024d4e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeQueryNodeActiveAffinity  <-  ?  (at 1400210e8, type=DATA)
+XREF NTOSKRNL.EXE!KeQueryNodeActiveAffinity  <-  VspDeviceAdd@14002aa40  (at 14002af7c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeQueryNodeActiveAffinity  <-  VspPvtSetInterruptPreferredProcessor@140026b1c  (at 140026b60, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeQueryNodeActiveAffinity  <-  VspGetSettingsFromRegistry@140035f10  (at 140035f4a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeGetProcessorIndexFromNumber  <-  ?  (at 140021100, type=DATA)
+XREF NTOSKRNL.EXE!KeGetProcessorIndexFromNumber  <-  VspPvtSetInterruptPreferredProcessor@140026b1c  (at 140026b8c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!PcwCloseInstance  <-  ?  (at 1400211b8, type=DATA)
+XREF NTOSKRNL.EXE!PcwCloseInstance  <-  VspDeviceCleanup@14002702c  (at 1400271a7, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireGuardedMutex  <-  ?  (at 140021240, type=DATA)
+XREF NTOSKRNL.EXE!KeAcquireGuardedMutex  <-  VspDeviceCleanup@14002702c  (at 14002747c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireGuardedMutex  <-  ParserSystemLoadAndReferenceParserById@140034ae4  (at 140034b18, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireGuardedMutex  <-  ParserSystemLoadAndReferenceParserById@140034ae4  (at 140034b5c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireGuardedMutex  <-  ParserSystemLoadAndReferenceParserById@140034ae4  (at 140034ca1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireGuardedMutex  <-  ParserSystemLoadAndReferenceParserById@140034ae4  (at 140034cfa, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireGuardedMutex  <-  ParserSystemLoadAndReferenceParserById@140034ae4  (at 140034de1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireGuardedMutex  <-  ParserSystemUnloadAll@140029f0c  (at 140029f32, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireGuardedMutex  <-  ParserSystemUnloadAll@140029f0c  (at 14002a07d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeAcquireGuardedMutex  <-  ParserSystemRegister@140029b88  (at 140029d20, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseGuardedMutex  <-  ?  (at 140021238, type=DATA)
+XREF NTOSKRNL.EXE!KeReleaseGuardedMutex  <-  VspDeviceCleanup@14002702c  (at 140027498, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseGuardedMutex  <-  ParserSystemLoadAndReferenceParserById@140034ae4  (at 140034b3b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseGuardedMutex  <-  ParserSystemLoadAndReferenceParserById@140034ae4  (at 140034cd9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseGuardedMutex  <-  ParserSystemLoadAndReferenceParserById@140034ae4  (at 140034dc2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseGuardedMutex  <-  ParserSystemLoadAndReferenceParserById@140034ae4  (at 140034eae, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseGuardedMutex  <-  ParserSystemLoadAndReferenceParserById@140034ae4  (at 140034c74, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseGuardedMutex  <-  ParserSystemUnloadAll@140029f0c  (at 140029fa2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseGuardedMutex  <-  ParserSystemUnloadAll@140029f0c  (at 14002a0c3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseGuardedMutex  <-  ParserSystemRegister@140029b88  (at 140029ed0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeReleaseGuardedMutex  <-  ParserSystemRegister@140029b88  (at 140029e2e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoCsqInitializeEx  <-  ?  (at 140021140, type=DATA)
+XREF NTOSKRNL.EXE!IoCsqInitializeEx  <-  VspDeviceCreate@1400275cc  (at 14002772c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoCsqInitialize  <-  ?  (at 140021190, type=DATA)
+XREF NTOSKRNL.EXE!IoCsqInitialize  <-  VspDeviceCreate@1400275cc  (at 14002778d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoCsqInsertIrpEx  <-  ?  (at 140021128, type=DATA)
+XREF NTOSKRNL.EXE!IoCsqInsertIrpEx  <-  VspDeviceRegisterRecoveryStatusNotification@1400288c8  (at 140028924, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoCsqInsertIrpEx  <-  VspDeviceNotifyMediaEvent@140028668  (at 140028690, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoCsqInsertIrpEx  <-  VspDeviceIoControl@140032f6c  (at 140033209, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlxUnicodeStringToAnsiSize  <-  ?  (at 140021160, type=DATA)
+XREF NTOSKRNL.EXE!RtlxUnicodeStringToAnsiSize  <-  VspDeviceSetAnsiDeviceName@140028c24  (at 140028c40, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlUnicodeStringToAnsiString  <-  ?  (at 140021170, type=DATA)
+XREF NTOSKRNL.EXE!RtlUnicodeStringToAnsiString  <-  VspDeviceSetAnsiDeviceName@140028c24  (at 140028ca2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetRelatedDeviceObject  <-  ?  (at 140021130, type=DATA)
+XREF NTOSKRNL.EXE!IoGetRelatedDeviceObject  <-  VspDeviceStartMetaOperation@140028f54  (at 1400290eb, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoCsqInsertIrp  <-  ?  (at 1400211a8, type=DATA)
+XREF NTOSKRNL.EXE!IoCsqInsertIrp  <-  VspDeviceStartMetaOperation@140028f54  (at 14002916f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlQueryFeatureConfiguration  <-  ?  (at 140021120, type=DATA)
+XREF NTOSKRNL.EXE!RtlQueryFeatureConfiguration  <-  wil_details_UpdateFeatureConfiguredStates@14002c0cc  (at 14002c11c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlQueryFeatureConfiguration  <-  wil_details_PopulateInitialConfiguredFeatureStates@140038514  (at 14003856d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlQueryFeatureConfiguration  <-  wil_RtlStagingConfig_QueryFeatureState@14002920c  (at 14002924e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoWMIOpenBlock  <-  ?  (at 1400211d8, type=DATA)
+XREF NTOSKRNL.EXE!IoWMIOpenBlock  <-  FcRescanVirtualPortWmi@14002965c  (at 140029694, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoWMIOpenBlock  <-  FcGetNpivInstance@1400292d8  (at 14002934e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoWMIQueryAllData  <-  ?  (at 1400211c8, type=DATA)
+XREF NTOSKRNL.EXE!IoWMIQueryAllData  <-  FcGetNpivInstance@1400292d8  (at 14002939b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoWMIQueryAllData  <-  FcGetNpivInstance@1400292d8  (at 1400293ef, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlCompareMemory  <-  ?  (at 1400211f8, type=DATA)
+XREF NTOSKRNL.EXE!RtlCompareMemory  <-  FcGetNpivInstance@1400292d8  (at 140029536, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlCompareMemory  <-  FcGetNpivInstance@1400292d8  (at 140029509, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlInitUnicodeString  <-  ?  (at 1400211d0, type=DATA)
+XREF NTOSKRNL.EXE!RtlInitUnicodeString  <-  WppLoadTracingSupport@14002b9e4  (at 14002ba03, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlInitUnicodeString  <-  WppLoadTracingSupport@14002b9e4  (at 14002ba31, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlInitUnicodeString  <-  WppLoadTracingSupport@14002b9e4  (at 14002ba5f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlInitUnicodeString  <-  WppLoadTracingSupport@14002b9e4  (at 14002baed, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlInitUnicodeString  <-  WppLoadTracingSupport@14002b9e4  (at 14002baba, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlInitUnicodeString  <-  FcGetNpivInstance@1400292d8  (at 14002961b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoWMIExecuteMethod  <-  ?  (at 1400211f0, type=DATA)
+XREF NTOSKRNL.EXE!IoWMIExecuteMethod  <-  FcRescanVirtualPortWmi@14002965c  (at 140029705, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeWaitForSingleObject  <-  ?  (at 1400211e8, type=DATA)
+XREF NTOSKRNL.EXE!KeWaitForSingleObject  <-  VspVsmbDelayIoControl@140035a48  (at 140035bb3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeWaitForSingleObject  <-  CancelTimerCallbacksAndDeleteTimer@14002eab0  (at 14002eaf2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeWaitForSingleObject  <-  ParserSystemLoadAndReferenceParserById@140034ae4  (at 140034c92, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeWaitForSingleObject  <-  FcVirtualPortRescan@140029784  (at 1400297c7, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeSetEvent  <-  ?  (at 1400211e0, type=DATA)
+XREF NTOSKRNL.EXE!KeSetEvent  <-  TlgAggregateInternalFlushWorkItemRoutineKernelMode@14002eea0  (at 14002ef0d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeSetEvent  <-  ParserSystemLoadAndReferenceParserById@140034ae4  (at 140034e6b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeSetEvent  <-  ParserSystemLoadAndReferenceParserById@140034ae4  (at 140034e9a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeSetEvent  <-  ParserSystemUnloadAll@140029f0c  (at 14002a097, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeSetEvent  <-  VspVsmbIoControlWorker@14002db30  (at 14002db84, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeSetEvent  <-  FcVirtualPortRescan@140029784  (at 1400298b0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeSetEvent  <-  FcVirtualPortRescan@140029784  (at 14002987d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlQueryRegistryValuesEx  <-  ?  (at 140021200, type=DATA)
+XREF NTOSKRNL.EXE!RtlQueryRegistryValuesEx  <-  ParserSystemGetRegistryPathByParserId@140035040  (at 1400351ac, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlQueryRegistryValuesEx  <-  ParserSystemGetOverrideParserId@140029948  (at 140029a8e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlGUIDFromString  <-  ?  (at 140021210, type=DATA)
+XREF NTOSKRNL.EXE!RtlGUIDFromString  <-  VspParseAndRemoveGuidComponent@14002b4a0  (at 14002b4eb, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlGUIDFromString  <-  ParserSystemGetOverrideParserId@140029948  (at 140029aaa, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeInitializeGuardedMutex  <-  ?  (at 140021218, type=DATA)
+XREF NTOSKRNL.EXE!KeInitializeGuardedMutex  <-  ParserSystemInitialize@140029b14  (at 140029b34, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ObfReferenceObject  <-  ?  (at 140021090, type=DATA)
+XREF NTOSKRNL.EXE!ObfReferenceObject  <-  VspAdapterAssociateDevice@1400326d4  (at 14003297c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ObfReferenceObject  <-  ParserSystemRegister@140029b88  (at 140029e1b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeResetEvent  <-  ?  (at 140021248, type=DATA)
+XREF NTOSKRNL.EXE!KeResetEvent  <-  ParserSystemLoadAndReferenceParserById@140034ae4  (at 140034cca, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeResetEvent  <-  ParserSystemUnloadAll@140029f0c  (at 140029f87, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwUnloadDriver  <-  ?  (at 140021228, type=DATA)
+XREF NTOSKRNL.EXE!ZwUnloadDriver  <-  ParserSystemLoadAndReferenceParserById@140034ae4  (at 140034dd2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwUnloadDriver  <-  ParserSystemUnloadAll@140029f0c  (at 140029fc2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlPrefixUnicodeString  <-  ?  (at 1400212c0, type=DATA)
+XREF NTOSKRNL.EXE!RtlPrefixUnicodeString  <-  VspFileCreate@14002b010  (at 14002b105, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlPrefixUnicodeString  <-  VspCheckAndRemovePrefix@14002a904  (at 14002a925, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeQueryHighestNodeNumber  <-  ?  (at 1400212d8, type=DATA)
+XREF NTOSKRNL.EXE!KeQueryHighestNodeNumber  <-  VspDeviceAdd@14002aa40  (at 14002af1d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeQueryHighestNodeNumber  <-  VspGetSettingsFromRegistry@140035f10  (at 140035f2a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetFileObjectGenericMapping  <-  ?  (at 1400212a0, type=DATA)
+XREF NTOSKRNL.EXE!IoGetFileObjectGenericMapping  <-  VspFileCreate@14002b010  (at 14002b16a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoGetFileObjectGenericMapping  <-  VspFileCreate@14002b010  (at 14002b228, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!SeAccessCheck  <-  ?  (at 140021290, type=DATA)
+XREF NTOSKRNL.EXE!SeAccessCheck  <-  VspFileCreate@14002b010  (at 14002b1b6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!SeAccessCheck  <-  VspFileCreate@14002b010  (at 14002b274, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!EtwSetInformation  <-  ?  (at 140021288, type=DATA)
+XREF NTOSKRNL.EXE!EtwSetInformation  <-  TraceLoggingRegisterEx_EtwRegister_EtwSetInformation@14002b7ac  (at 14002b826, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoWMIRegistrationControl  <-  ?  (at 140021668, type=DATA)
+XREF NTOSKRNL.EXE!IoWMIRegistrationControl  <-  WppCleanupKm@14002b858  (at 14002b895, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoWMIRegistrationControl  <-  WppInitKm@14002b908  (at 14002b99a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!MmGetSystemRoutineAddress  <-  ?  (at 140021320, type=DATA)
+XREF NTOSKRNL.EXE!MmGetSystemRoutineAddress  <-  WppLoadTracingSupport@14002b9e4  (at 14002ba13, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!MmGetSystemRoutineAddress  <-  WppLoadTracingSupport@14002b9e4  (at 14002ba41, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!MmGetSystemRoutineAddress  <-  WppLoadTracingSupport@14002b9e4  (at 14002ba6f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!MmGetSystemRoutineAddress  <-  WppLoadTracingSupport@14002b9e4  (at 14002baca, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!MmGetSystemRoutineAddress  <-  WppLoadTracingSupport@14002b9e4  (at 14002bafd, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlUnregisterFeatureConfigurationChangeNotification  <-  ?  (at 1400212f0, type=DATA)
+XREF NTOSKRNL.EXE!RtlUnregisterFeatureConfigurationChangeNotification  <-  wil_UninitializeFeatureStaging@14002bdb8  (at 14002bdc8, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlUnregisterFeatureUsageProvider  <-  ?  (at 1400212e8, type=DATA)
+XREF NTOSKRNL.EXE!RtlUnregisterFeatureUsageProvider  <-  wil_UninitializeFeatureStaging@14002bdb8  (at 14002bde8, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!FsRtlAllocateExtraCreateParameter  <-  ?  (at 140021438, type=DATA)
+XREF NTOSKRNL.EXE!FsRtlAllocateExtraCreateParameter  <-  operator()@14002c808  (at 14002c85a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!FsRtlAllocateExtraCreateParameter  <-  operator()@14002c808  (at 14002c9e2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!FsRtlAllocateExtraCreateParameter  <-  operator()@14002c808  (at 14002c957, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!FsRtlAllocateExtraCreateParameter  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 1400306b0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!FsRtlInsertExtraCreateParameter  <-  ?  (at 140021428, type=DATA)
+XREF NTOSKRNL.EXE!FsRtlInsertExtraCreateParameter  <-  operator()@14002c808  (at 14002c99f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!FsRtlInsertExtraCreateParameter  <-  operator()@14002c808  (at 14002ca0a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!FsRtlInsertExtraCreateParameter  <-  operator()@14002c808  (at 14002c90b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!FsRtlInsertExtraCreateParameter  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 1400306fa, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!FsRtlFreeExtraCreateParameter  <-  ?  (at 1400214b0, type=DATA)
+XREF NTOSKRNL.EXE!FsRtlFreeExtraCreateParameter  <-  operator()@14002c808  (at 14002ca20, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!FsRtlFreeExtraCreateParameter  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 140030710, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwQueryInformationFile  <-  ?  (at 140021518, type=DATA)
+XREF NTOSKRNL.EXE!ZwQueryInformationFile  <-  VspVsmbHandleRelativeCreateFileRequest@14002f8d0  (at 14002fb9f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwQueryInformationFile  <-  VspVsmbHandleRelativeCreateFileRequest@14002f8d0  (at 140030185, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwQueryInformationFile  <-  VspVsmbFileQueryReparseData@14002cda8  (at 14002ce0c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwQueryInformationFile  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 140030f9e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwQueryInformationFile  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 140030fef, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwQueryInformationFile  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 140030e53, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwCreateEvent  <-  ?  (at 1400214c8, type=DATA)
+XREF NTOSKRNL.EXE!ZwCreateEvent  <-  VspVsmbFileQueryReparseData@14002cda8  (at 14002ce98, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwFsControlFile  <-  ?  (at 1400213e8, type=DATA)
+XREF NTOSKRNL.EXE!ZwFsControlFile  <-  VspVsmbFileQueryReparseData@14002cda8  (at 14002cf39, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwWaitForSingleObject  <-  ?  (at 1400213f8, type=DATA)
+XREF NTOSKRNL.EXE!ZwWaitForSingleObject  <-  VspVsmbFileQueryReparseData@14002cda8  (at 14002cf55, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwClearEvent  <-  ?  (at 140021440, type=DATA)
+XREF NTOSKRNL.EXE!ZwClearEvent  <-  VspVsmbFileQueryReparseData@14002cda8  (at 14002cf98, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ObDuplicateObject  <-  ?  (at 140021488, type=DATA)
+XREF NTOSKRNL.EXE!ObDuplicateObject  <-  VspVsmbHandleRelativeCreateFileRequest@14002f8d0  (at 14002fc2f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ObDuplicateObject  <-  VspVsmbHandleQuerySecurityInfoRequest@140031104  (at 1400311c1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ObDuplicateObject  <-  VspVsmbHandleSetInformationFileRequest@14002d554  (at 14002d91e, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ObDuplicateObject  <-  VspVsmbHandleSetInfoRequest@14002d2cc  (at 14002d42a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ObReferenceObjectByHandleWithTag  <-  ?  (at 140021460, type=DATA)
+XREF NTOSKRNL.EXE!ObReferenceObjectByHandleWithTag  <-  VspVsmbHandleQuerySecurityInfoRequest@140031104  (at 140031204, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ObReferenceObjectByHandleWithTag  <-  VspVsmbHandleSetInformationFileRequest@14002d554  (at 14002d972, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ObReferenceObjectByHandleWithTag  <-  VspVsmbHandleSetInfoRequest@14002d2cc  (at 14002d491, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ObfDereferenceObjectWithTag  <-  ?  (at 1400214d0, type=DATA)
+XREF NTOSKRNL.EXE!ObfDereferenceObjectWithTag  <-  VspVsmbHandleQuerySecurityInfoRequest@140031104  (at 1400312cc, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ObfDereferenceObjectWithTag  <-  VspVsmbHandleSetInformationFileRequest@14002d554  (at 14002dae4, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ObfDereferenceObjectWithTag  <-  VspVsmbHandleSetInfoRequest@14002d2cc  (at 14002d525, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!FsRtlDissectName  <-  ?  (at 140021400, type=DATA)
+XREF NTOSKRNL.EXE!FsRtlDissectName  <-  VspVsmbHandleSetInformationFileRequest@14002d554  (at 14002d762, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!FsRtlDissectName  <-  VspVsmbHandleSetInformationFileRequest@14002d554  (at 14002d789, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwSetInformationFile  <-  ?  (at 1400214a0, type=DATA)
+XREF NTOSKRNL.EXE!ZwSetInformationFile  <-  VspVsmbHandleRelativeCreateFileRequest@14002f8d0  (at 14003022a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwSetInformationFile  <-  VspVsmbHandleSetInformationFileRequest@14002d554  (at 14002d9ee, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwSetInformationFile  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 140030ccc, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExDeleteResourceLite  <-  ?  (at 140021620, type=DATA)
+XREF NTOSKRNL.EXE!ExDeleteResourceLite  <-  IoPerfCleanup@14002dc6c  (at 14002dcba, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlDuplicateUnicodeString  <-  ?  (at 1400215f0, type=DATA)
+XREF NTOSKRNL.EXE!RtlDuplicateUnicodeString  <-  IoPerfPcwBuildInstancesForEntity@14002e034  (at 14002e1df, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlDuplicateUnicodeString  <-  IoPerfPcwBuildInstancesForEntity@14002e034  (at 14002e118, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!PcwAddInstance  <-  ?  (at 1400215e0, type=DATA)
+XREF NTOSKRNL.EXE!PcwAddInstance  <-  IoPerfPcwCollectOneInstance@14002e4f8  (at 14002e5f0, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!PcwAddInstance  <-  IoPerfPcwEnumerateInstances@14002e62c  (at 14002e6e5, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!PcwAddInstance  <-  IoPerfPcwCollectAllInstances@14002e3a4  (at 14002e458, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquireResourceExclusiveLite  <-  ?  (at 1400215e8, type=DATA)
+XREF NTOSKRNL.EXE!ExAcquireResourceExclusiveLite  <-  IoPerfPcwCollectData@14002e4a0  (at 14002e4b2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquireResourceExclusiveLite  <-  IoPerfPcwRemoveCounter@14002ea18  (at 14002ea3b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquireResourceExclusiveLite  <-  IoPerfPcwEnumerateInstances@14002e62c  (at 14002e664, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseResourceLite  <-  ?  (at 1400215d8, type=DATA)
+XREF NTOSKRNL.EXE!ExReleaseResourceLite  <-  IoPerfPcwCollectData@14002e4a0  (at 14002e4dc, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseResourceLite  <-  fin$0@14003610b  (at 14003611b, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseResourceLite  <-  IoPerfPcwRemoveCounter@14002ea18  (at 14002ea92, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseResourceLite  <-  IoPerfPcwEnumerateInstances@14002e62c  (at 14002e717, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExDeleteTimer  <-  ?  (at 1400215b8, type=DATA)
+XREF NTOSKRNL.EXE!ExDeleteTimer  <-  CancelTimerCallbacksAndDeleteTimer@14002eab0  (at 14002eb1f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAllocateTimer  <-  ?  (at 1400215a8, type=DATA)
+XREF NTOSKRNL.EXE!ExAllocateTimer  <-  CreateTlgAggregateSession@14002ebe4  (at 14002ecf3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoSetActivityIdThread  <-  ?  (at 140021510, type=DATA)
+XREF NTOSKRNL.EXE!IoSetActivityIdThread  <-  VspVsmbHandleRelativeCreateFileRequest@14002f8d0  (at 14002fa18, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!PsGetCurrentProcess  <-  ?  (at 140021310, type=DATA)
+XREF NTOSKRNL.EXE!PsGetCurrentProcess  <-  VspFastIoDeviceControl@140035c10  (at 140035d48, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!PsGetCurrentProcess  <-  VspFastIoDeviceControl@140035c10  (at 140035d8a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!PsGetCurrentProcess  <-  VspVsmbHandleRelativeCreateFileRequest@14002f8d0  (at 14002fbff, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!IoClearActivityIdThread  <-  ?  (at 140021478, type=DATA)
+XREF NTOSKRNL.EXE!IoClearActivityIdThread  <-  VspVsmbHandleRelativeCreateFileRequest@14002f8d0  (at 14002fda2, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!PsGetHostSilo  <-  ?  (at 140021458, type=DATA)
+XREF NTOSKRNL.EXE!PsGetHostSilo  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 140030476, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!PsAttachSiloToCurrentThread  <-  ?  (at 140021470, type=DATA)
+XREF NTOSKRNL.EXE!PsAttachSiloToCurrentThread  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 140030485, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!FsRtlAllocateExtraCreateParameterList  <-  ?  (at 1400214a8, type=DATA)
+XREF NTOSKRNL.EXE!FsRtlAllocateExtraCreateParameterList  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 14003058c, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!FsRtlFreeExtraCreateParameterList  <-  ?  (at 140021408, type=DATA)
+XREF NTOSKRNL.EXE!FsRtlFreeExtraCreateParameterList  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 14003062f, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!PsDetachSiloFromCurrentThread  <-  ?  (at 1400214f0, type=DATA)
+XREF NTOSKRNL.EXE!PsDetachSiloFromCurrentThread  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 140030645, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!FsRtlIsNonEmptyDirectoryReparsePointAllowed  <-  ?  (at 1400214e8, type=DATA)
+XREF NTOSKRNL.EXE!FsRtlIsNonEmptyDirectoryReparsePointAllowed  <-  VspVsmbCommonRelativeCreate@1400302f0  (at 140030e05, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwQuerySecurityObject  <-  ?  (at 1400214f8, type=DATA)
+XREF NTOSKRNL.EXE!ZwQuerySecurityObject  <-  VspVsmbHandleQuerySecurityInfoRequest@140031104  (at 140031247, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReInitializeRundownProtection  <-  ?  (at 140021150, type=DATA)
+XREF NTOSKRNL.EXE!ExReInitializeRundownProtection  <-  VspDeviceMountAndAssociateAdapter@140031ef4  (at 1400321c1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlRbInsertNodeEx  <-  ?  (at 140021560, type=DATA)
+XREF NTOSKRNL.EXE!RtlRbInsertNodeEx  <-  VspAdapterAssociateDevice@1400326d4  (at 14003293a, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!PcwCreateInstance  <-  ?  (at 140021198, type=DATA)
+XREF NTOSKRNL.EXE!PcwCreateInstance  <-  StorVspPcCreateDeviceCounterSet@140032ebc  (at 140032f16, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExAcquireFastMutexUnsafe  <-  ?  (at 140021220, type=DATA)
+XREF NTOSKRNL.EXE!ExAcquireFastMutexUnsafe  <-  ParserSystemRetrieveTable@1400345f4  (at 140034677, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseFastMutexUnsafe  <-  ?  (at 140021258, type=DATA)
+XREF NTOSKRNL.EXE!ExReleaseFastMutexUnsafe  <-  ParserSystemRetrieveTable@1400345f4  (at 1400346b1, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExReleaseFastMutexUnsafe  <-  ParserSystemRetrieveTable@1400345f4  (at 1400347df, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ZwLoadDriver  <-  ?  (at 140021230, type=DATA)
+XREF NTOSKRNL.EXE!ZwLoadDriver  <-  ParserSystemLoadAndReferenceParserById@140034ae4  (at 140034ce9, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExTryAcquirePushLockExclusiveEx  <-  ?  (at 1400215a0, type=DATA)
+XREF NTOSKRNL.EXE!ExTryAcquirePushLockExclusiveEx  <-  TlgAggregateInternalProviderCallback@140035730  (at 140035749, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExGetPreviousMode  <-  ?  (at 140021358, type=DATA)
+XREF NTOSKRNL.EXE!ExGetPreviousMode  <-  VspFastIoDeviceControl@140035c10  (at 140035c6d, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlQueryFeatureConfigurationChangeStamp  <-  ?  (at 1400212c8, type=DATA)
+XREF NTOSKRNL.EXE!RtlQueryFeatureConfigurationChangeStamp  <-  wil_InitializeFeatureStaging@140038424  (at 140038448, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlRegisterFeatureConfigurationChangeNotification  <-  ?  (at 140021280, type=DATA)
+XREF NTOSKRNL.EXE!RtlRegisterFeatureConfigurationChangeNotification  <-  wil_InitializeFeatureStaging@140038424  (at 1400384a3, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!RtlRegisterFeatureUsageProvider  <-  ?  (at 140021270, type=DATA)
+XREF NTOSKRNL.EXE!RtlRegisterFeatureUsageProvider  <-  wil_InitializeFeatureStaging@140038424  (at 1400384df, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeInitializeSpinLock  <-  ?  (at 1400215f8, type=DATA)
+XREF NTOSKRNL.EXE!KeInitializeSpinLock  <-  IoPerfInitializeSleepDetection@1400387c4  (at 1400387ed, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!KeQueryActiveProcessorCountEx  <-  ?  (at 140021638, type=DATA)
+XREF NTOSKRNL.EXE!KeQueryActiveProcessorCountEx  <-  IoPerfInitialize@1400388e8  (at 1400389f6, type=COMPUTED_CALL)
+XREF NTOSKRNL.EXE!ExInitializeResourceLite  <-  ?  (at 140021630, type=DATA)
+XREF NTOSKRNL.EXE!ExInitializeResourceLite  <-  IoPerfInitialize@1400388e8  (at 140038a37, type=COMPUTED_CALL)
+XREF HAL.DLL!KeQueryPerformanceCounter  <-  ?  (at 140021000, type=DATA)
+XREF HAL.DLL!KeQueryPerformanceCounter  <-  DriverEntry@14003803c  (at 140038387, type=COMPUTED_CALL)
+XREF HAL.DLL!KeQueryPerformanceCounter  <-  VspHandleSCSIRequest@140002490  (at 1400024b9, type=COMPUTED_CALL)
+XREF HAL.DLL!KeQueryPerformanceCounter  <-  IoPerfCheckForSleepSince@140005ce8  (at 140005d4b, type=COMPUTED_CALL)
+XREF HAL.DLL!KeQueryPerformanceCounter  <-  VspPvtKmclProcessPacket@140006140  (at 140006337, type=COMPUTED_CALL)
+XREF HAL.DLL!KeQueryPerformanceCounter  <-  VspRequestComplete@140005180  (at 1400051a3, type=COMPUTED_CALL)
+XREF HAL.DLL!KeQueryPerformanceCounter  <-  VspRequestComplete@140005180  (at 1400054bf, type=COMPUTED_CALL)
+XREF HAL.DLL!KeQueryPerformanceCounter  <-  VspRequestComplete@140005180  (at 140005898, type=COMPUTED_CALL)
+XREF HAL.DLL!KeQueryPerformanceCounter  <-  VspStartJob@140003a30  (at 140003cb7, type=COMPUTED_CALL)
+XREF HAL.DLL!KeQueryPerformanceCounter  <-  IoPerfInitializeLatencyInfo@140038718  (at 140038746, type=COMPUTED_CALL)
+XREF HAL.DLL!KeQueryPerformanceCounter  <-  IoPerfPrivBucketizeImpl@140005b30  (at 140005b8b, type=COMPUTED_CALL)
+XREF HAL.DLL!KeQueryPerformanceCounter  <-  VspWorker@1400033b0  (at 1400033f0, type=COMPUTED_CALL)
+XREF HAL.DLL!KeQueryPerformanceCounter  <-  VspWorker@1400033b0  (at 1400034db, type=COMPUTED_CALL)
+XREF HAL.DLL!KeQueryPerformanceCounter  <-  IoPerfInitializeSleepDetection@1400387c4  (at 1400387fe, type=COMPUTED_CALL)
+XREF HAL.DLL!KeQueryPerformanceCounter  <-  IoPerfInitializeSleepDetection@1400387c4  (at 140038823, type=COMPUTED_CALL)
+XREF HAL.DLL!KeQueryPerformanceCounter  <-  IoPerfSnapshotEntityCounters@14002f3e0  (at 14002f521, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelGetPointer  <-  ?  (at 1400216a8, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelGetPointer  <-  VspPvtKmclChannelClosedInternal@140009828  (at 140009843, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelGetPointer  <-  VspPvtKmclProcessingComplete@1400030f0  (at 140003108, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelGetPointer  <-  VspGetChannelContext@140007540  (at 140007544, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelGetPointer  <-  VspPvtKmclProcessPacket@140006140  (at 1400061b8, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelGetPointer  <-  VspPvtKmclChannelSuspend@140009dd0  (at 140009dda, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelGetPointer  <-  VspPvtKmclChannelOpened@140009aa0  (at 140009ab2, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelGetPointer  <-  VspPvtKmclChannelStarted@140009ba0  (at 140009bbb, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelSetPollingMode  <-  ?  (at 1400216b8, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelSetPollingMode  <-  VspWorker@1400033b0  (at 140003435, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelSetPollingMode  <-  VspWorker@1400033b0  (at 14000380f, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelPollRingBuffer  <-  ?  (at 1400216d0, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelPollRingBuffer  <-  VspWorker@1400033b0  (at 140003951, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelPollRingBuffer  <-  VspWorker@1400033b0  (at 140003523, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelPacketComplete  <-  ?  (at 140021700, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelPacketComplete  <-  VspCompleteRequestToInitiator@140006c60  (at 140006d20, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelPacketComplete  <-  VspPvtKmclProcessPacket@140006140  (at 1400064cc, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelPacketComplete  <-  VspRequestComplete@140005180  (at 1400053f9, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelPacketGetClientContext  <-  ?  (at 140021790, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelPacketGetClientContext  <-  VspPvtKmclProcessPacket@140006140  (at 140006168, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelPacketEnableDeferredPause  <-  ?  (at 140021778, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelPacketEnableDeferredPause  <-  VspPvtKmclProcessPacket@140006140  (at 14000629d, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelPacketGetExternalData  <-  ?  (at 140021748, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelPacketGetExternalData  <-  VspPvtKmclProcessPacket@140006140  (at 1400062f4, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelPacketFail  <-  ?  (at 1400217e8, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelPacketFail  <-  VspPvtKmclProcessPacket@140006140  (at 1400063ef, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelPacketDeferToPassive  <-  ?  (at 140021758, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelPacketDeferToPassive  <-  VspPvtKmclProcessPacket@140006140  (at 140006442, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelCleanup  <-  ?  (at 1400217c0, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelCleanup  <-  VspFreeChannelContext@140007b14  (at 140007bef, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelUpdateClientContextSize  <-  ?  (at 1400217e0, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelUpdateClientContextSize  <-  VspIncreaseChannelRequestContextSize@140009680  (at 1400096a8, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelUpdateClientContextSize  <-  VspIncreaseChannelRequestContextSize@140009680  (at 1400096d3, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelSizeofPacket  <-  ?  (at 1400216e8, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelSizeofPacket  <-  VspInitializeReservedPacket@14000970c  (at 14000972d, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelSizeofPacket  <-  VspInitializeReservedPacket@14000970c  (at 14000978e, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbPacketInitialize  <-  ?  (at 140021738, type=DATA)
+XREF VMBKMCLR.SYS!VmbPacketInitialize  <-  VspInitializeReservedPacket@14000970c  (at 1400097a7, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbPacketSetPointer  <-  ?  (at 1400216d8, type=DATA)
+XREF VMBKMCLR.SYS!VmbPacketSetPointer  <-  VspInitializeReservedPacket@14000970c  (at 1400097b9, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbPacketSetCompletionRoutine  <-  ?  (at 140021798, type=DATA)
+XREF VMBKMCLR.SYS!VmbPacketSetCompletionRoutine  <-  VspInitializeReservedPacket@14000970c  (at 1400097cf, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelGetNodeNumber  <-  ?  (at 140021808, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelGetNodeNumber  <-  VspPvtKmclSubChannelOpened@140026a80  (at 140026a98, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelGetNodeNumber  <-  VspPvtKmclSubChannelOpened@140026a80  (at 140026aef, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelGetNodeNumber  <-  VspPvtKmclChannelOpened@140009aa0  (at 140009ac7, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelGetNodeNumber  <-  VspPvtSetInterruptPreferredProcessor@140026b1c  (at 140026b4a, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbPacketGetPointer  <-  ?  (at 1400216e0, type=DATA)
+XREF VMBKMCLR.SYS!VmbPacketGetPointer  <-  VspReservedPacketCompletionRoutine@140009e30  (at 140009e48, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbPacketSend  <-  ?  (at 140021730, type=DATA)
+XREF VMBKMCLR.SYS!VmbPacketSend  <-  VspSendReservedPacket@140009ec4  (at 140009fe2, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelGetStatistics  <-  ?  (at 140021800, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelGetStatistics  <-  VspAdapterGetInternalStats@140024ef0  (at 140024f98, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelGetStatistics  <-  VspAdapterGetInternalStats@140024ef0  (at 140024fcb, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelSaveContinue  <-  ?  (at 1400216a0, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelSaveContinue  <-  VspAdapterGetSaveStateData@140025054  (at 1400250db, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelRestoreFromBuffer  <-  ?  (at 140021698, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelRestoreFromBuffer  <-  VspAdapterRestoreSaveStateData@1400256bc  (at 14002572a, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbConvertVmbusHandleToKernelHandle  <-  ?  (at 1400217f0, type=DATA)
+XREF VMBKMCLR.SYS!VmbConvertVmbusHandleToKernelHandle  <-  VspAdapterStart@140025b14  (at 140025d1b, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelAllocate  <-  ?  (at 140021760, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelAllocate  <-  VspOpenChannel@140026448  (at 140026550, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelAllocate  <-  VspOfferSubChannel@140026098  (at 140026101, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelSetPointer  <-  ?  (at 1400217b0, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelSetPointer  <-  VspOpenChannel@140026448  (at 140026575, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelSetPointer  <-  VspOfferSubChannel@140026098  (at 14002617e, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelInitSetMaximumPacketSize  <-  ?  (at 1400216f0, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelInitSetMaximumPacketSize  <-  VspOpenChannel@140026448  (at 14002658a, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelInitSetMaximumPacketSize  <-  VspOfferSubChannel@140026098  (at 140026197, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelInitSetMaximumExternalData  <-  ?  (at 140021728, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelInitSetMaximumExternalData  <-  VspOpenChannel@140026448  (at 1400265a4, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelInitSetMaximumExternalData  <-  VspOfferSubChannel@140026098  (at 1400261ad, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelInitSetClientContextSize  <-  ?  (at 140021710, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelInitSetClientContextSize  <-  VspOpenChannel@140026448  (at 1400265c1, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelInitSetClientContextSize  <-  VspOfferSubChannel@140026098  (at 1400261c9, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbServerChannelInitSetMonitoredNotifications  <-  ?  (at 1400217a8, type=DATA)
+XREF VMBKMCLR.SYS!VmbServerChannelInitSetMonitoredNotifications  <-  VspOpenChannel@140026448  (at 1400265d9, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbServerChannelInitSetMonitoredNotifications  <-  VspOfferSubChannel@140026098  (at 1400261e0, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbServerChannelInitSetVmbusHandle  <-  ?  (at 1400216f8, type=DATA)
+XREF VMBKMCLR.SYS!VmbServerChannelInitSetVmbusHandle  <-  VspOpenChannel@140026448  (at 1400265f2, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbServerChannelInitSetVmbusHandle  <-  VspOfferSubChannel@140026098  (at 1400261f9, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbServerChannelInitSetVmId  <-  ?  (at 140021720, type=DATA)
+XREF VMBKMCLR.SYS!VmbServerChannelInitSetVmId  <-  VspOpenChannel@140026448  (at 14002660e, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbServerChannelInitSetVmId  <-  VspOfferSubChannel@140026098  (at 140026214, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbServerChannelInitSetTargetVtl  <-  ?  (at 140021708, type=DATA)
+XREF VMBKMCLR.SYS!VmbServerChannelInitSetTargetVtl  <-  VspOpenChannel@140026448  (at 14002662e, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbServerChannelInitSetTargetVtl  <-  VspOfferSubChannel@140026098  (at 140026233, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelInitSetProcessPacketCallbacks  <-  ?  (at 1400217d0, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelInitSetProcessPacketCallbacks  <-  VspOpenChannel@140026448  (at 140026786, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelInitSetProcessPacketCallbacks  <-  VspOfferSubChannel@140026098  (at 140026283, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelInitSetStateChangeCallbacks  <-  ?  (at 1400217c8, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelInitSetStateChangeCallbacks  <-  VspOpenChannel@140026448  (at 1400267d8, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelInitSetStateChangeCallbacks  <-  VspOfferSubChannel@140026098  (at 1400262c5, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelInitSetPrimaryChannel  <-  ?  (at 1400217d8, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelInitSetPrimaryChannel  <-  VspOfferSubChannel@140026098  (at 1400262e8, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelSetTransactionQuota  <-  ?  (at 140021750, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelSetTransactionQuota  <-  VspSetChannelQuota@140026c0c  (at 140026c4d, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelSetTransactionQuota  <-  VspSetChannelQuota@140026c0c  (at 140026c70, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelSetTransactionQuota  <-  VspOpenChannel@140026448  (at 140026802, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelSetTransactionQuota  <-  VspOfferSubChannel@140026098  (at 1400262fd, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbServerChannelInitEnableDeferredPause  <-  ?  (at 1400217a0, type=DATA)
+XREF VMBKMCLR.SYS!VmbServerChannelInitEnableDeferredPause  <-  VspOpenChannel@140026448  (at 1400267ed, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbServerChannelInitEnableDeferredPause  <-  VspOfferSubChannel@140026098  (at 140026310, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelEnable  <-  ?  (at 140021770, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelEnable  <-  VspOpenChannel@140026448  (at 1400268bc, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelEnable  <-  VspOfferSubChannel@140026098  (at 140026378, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbServerChannelInitSetTargetInterfaceId  <-  ?  (at 140021788, type=DATA)
+XREF VMBKMCLR.SYS!VmbServerChannelInitSetTargetInterfaceId  <-  VspOpenChannel@140026448  (at 1400266c7, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbServerChannelInitSetTargetInterfaceId  <-  VspOpenChannel@140026448  (at 140026700, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbServerChannelInitSetTargetInterfaceId  <-  VspOpenChannel@140026448  (at 14002671e, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelInitSetFriendlyName  <-  ?  (at 140021780, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelInitSetFriendlyName  <-  VspOpenChannel@140026448  (at 140026732, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbServerChannelInitSetFlags  <-  ?  (at 140021740, type=DATA)
+XREF VMBKMCLR.SYS!VmbServerChannelInitSetFlags  <-  VspOpenChannel@140026448  (at 14002674e, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbServerChannelInitSetOfferData  <-  ?  (at 1400217b8, type=DATA)
+XREF VMBKMCLR.SYS!VmbServerChannelInitSetOfferData  <-  VspOpenChannel@140026448  (at 140026768, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelGetVirtualProcessorCount  <-  ?  (at 140021718, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelGetVirtualProcessorCount  <-  VspOpenChannel@140026448  (at 14002693a, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelGetVirtualProcessorCount  <-  VspOpenChannel@140026448  (at 14002695e, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelSetInterruptPolicy  <-  ?  (at 140021768, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelSetInterruptPolicy  <-  VspPvtSetInterruptPreferredProcessor@140026b1c  (at 140026ba9, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelSaveBegin  <-  ?  (at 140021688, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelSaveBegin  <-  VspBeginSave@14002a42c  (at 14002a571, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelSaveEnd  <-  ?  (at 140021690, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelSaveEnd  <-  VspEndSave@14002a6dc  (at 14002a6ec, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelPurge  <-  ?  (at 1400216c0, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelPurge  <-  VspResetChannel@14002b530  (at 14002b6af, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelStart  <-  ?  (at 1400216c8, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelStart  <-  VspResumeChannelProcessing@140032a9c  (at 140032be2, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelPause  <-  ?  (at 1400216b0, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelPause  <-  VspPauseChannelProcessing@140032ca8  (at 140032df6, type=COMPUTED_CALL)
+XREF VMBKMCLR.SYS!VmbChannelDisable  <-  ?  (at 1400217f8, type=DATA)
+XREF VMBKMCLR.SYS!VmbChannelDisable  <-  VspAdapterCleanup@140033f54  (at 140034064, type=COMPUTED_CALL)
+XREF WPPRECORDER.SYS!WppAutoLogTrace  <-  ?  (at 140021050, type=DATA)
+XREF WPPRECORDER.SYS!WppAutoLogTrace  <-  WPP_RECORDER_SF_sds@140005e50  (at 140005f5c, type=COMPUTED_CALL)
+XREF WPPRECORDER.SYS!imp_WppRecorderReplay  <-  ?  (at 140021058, type=DATA)
+XREF WPPRECORDER.SYS!imp_WppRecorderReplay  <-  WppClassicProviderCallback@14000d940  (at 14000d975, type=COMPUTED_CALL)
+XREF WPPRECORDER.SYS!WppAutoLogStop  <-  ?  (at 140021040, type=DATA)
+XREF WPPRECORDER.SYS!WppAutoLogStop  <-  WppCleanupKm@14002b858  (at 14002b8ab, type=COMPUTED_CALL)
+XREF WPPRECORDER.SYS!WppAutoLogStart  <-  ?  (at 140021048, type=DATA)
+XREF WPPRECORDER.SYS!WppAutoLogStart  <-  WppInitKm@14002b908  (at 14002b9b3, type=COMPUTED_CALL)
+XREF WDFLDR.SYS!WdfVersionUnbind  <-  ?  (at 140021010, type=DATA)
+XREF WDFLDR.SYS!WdfVersionUnbind  <-  FxStubDriverUnloadCommon@14000fe40  (at 14000fe5e, type=COMPUTED_CALL)
+XREF WDFLDR.SYS!WdfVersionBind  <-  ?  (at 140021030, type=DATA)
+XREF WDFLDR.SYS!WdfVersionBind  <-  FxDriverEntryWorker@14000feb4  (at 14000ff26, type=COMPUTED_CALL)
+XREF WDFLDR.SYS!WdfLdrQueryInterface  <-  ?  (at 140021018, type=DATA)
+XREF WDFLDR.SYS!WdfLdrQueryInterface  <-  FxDriverEntryWorker@14000feb4  (at 14000ffbf, type=COMPUTED_CALL)
+XREF WDFLDR.SYS!WdfVersionBindClass  <-  ?  (at 140021020, type=DATA)
+XREF WDFLDR.SYS!WdfVersionBindClass  <-  FxStubBindClasses@140010074  (at 14001015a, type=COMPUTED_CALL)
+XREF WDFLDR.SYS!WdfVersionUnbindClass  <-  ?  (at 140021028, type=DATA)
+XREF WDFLDR.SYS!WdfVersionUnbindClass  <-  FxStubUnbindClasses@1400101d4  (at 140010251, type=COMPUTED_CALL)

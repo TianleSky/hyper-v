@@ -1,0 +1,116 @@
+======================================================================
+FILE: winhv.sys
+SIZE: 75,152 bytes
+PE entry point (DriverEntry): RVA 0x12010  (VA 0x1C0012010)
+ImageBase: 0x1C0000000   Machine: 0x8664
+Subsystem: 0x1
+
+--- Sections ---
+  .text      VA=0x1000 VSize=0x3DB7 Raw=0x4000 Char=0x68000020
+  fothk      VA=0x5000 VSize=0x1000 Raw=0x1000 Char=0x68000020
+  .rdata     VA=0x6000 VSize=0xA08 Raw=0x1000 Char=0x48000040
+  .data      VA=0x7000 VSize=0x682C Raw=0x1000 Char=0xC8000040
+  .pdata     VA=0xE000 VSize=0x660 Raw=0x1000 Char=0x48000040
+  .idata     VA=0xF000 VSize=0xBB6 Raw=0x1000 Char=0x48000040
+  PAGE       VA=0x10000 VSize=0xBFF Raw=0x1000 Char=0x60000020
+  .edata     VA=0x11000 VSize=0x434 Raw=0x1000 Char=0x40000040
+  INIT       VA=0x12000 VSize=0x6DE Raw=0x1000 Char=0x62000020
+  GFIDS      VA=0x13000 VSize=0x104 Raw=0x1000 Char=0x42000040
+  .rsrc      VA=0x14000 VSize=0x408 Raw=0x1000 Char=0x42000040
+  .reloc     VA=0x15000 VSize=0x3F0 Raw=0x1000 Char=0x42000040
+
+--- Exports (32) ---
+  RVA 0x12080  DllInitialize
+  RVA 0x10010  DllUnload
+  RVA 0x12120  DriverEntry
+  RVA 0x2380  WinHvAllocateOverlayPages
+  RVA 0x3F70  WinHvControlHypervisorIptTrace
+  RVA 0x3C40  WinHvDisablePartitionVtl
+  RVA 0x3CD0  WinHvDisableVpVtl
+  RVA 0x3D70  WinHvEnablePartitionVtl
+  RVA 0x3E40  WinHvEnableVpVtl
+  RVA 0x23A0  WinHvFreeOverlayPages
+  RVA 0x3520  WinHvGetCurrentVpIndex
+  RVA 0x1010  WinHvGetSintEventFlags
+  RVA 0x2B90  WinHvGetSintEventFlags2
+  RVA 0x2C20  WinHvGetSintMessage
+  RVA 0x2C50  WinHvGetSintMessage2
+  RVA 0x3580  WinHvGetVpRegisters
+  RVA 0x1080  WinHvModifySparseGpaPageHostVisibility
+  RVA 0x3610  WinHvNtProcessorToVpIndex
+  RVA 0x28C0  WinHvPostMessage
+  RVA 0x28E0  WinHvPostMessage2
+  RVA 0x3650  WinHvProcessorNumberToVpIndex
+  RVA 0x4020  WinHvQueryReferenceCounter
+  RVA 0x2CE0  WinHvReconnectSynic
+  RVA 0x107C0  WinHvRetargetDeviceInterrupt
+  RVA 0x2D00  WinHvSetEndOfMessage
+  RVA 0x2D20  WinHvSetEndOfMessage2
+  RVA 0x2D80  WinHvSetSint
+  RVA 0x2DC0  WinHvSetSint2
+  RVA 0x2EC0  WinHvSetSintOnCurrentProcessor
+  RVA 0x2EF0  WinHvSetSintOnCurrentProcessor2
+  RVA 0x36A0  WinHvSetVpRegisters
+  RVA 0x2A00  WinHvSignalEvent
+
+--- Import libraries ---
+  ntoskrnl.exe  (59 funcs)
+      ExAllocatePool2
+      RtlCopyUnicodeString
+      RtlRecordFeatureUsage
+      RtlRegisterFeatureUsageProvider
+      RtlArmFeatureUsageProviderFlushNotification
+      RtlQueryFeatureConfiguration
+      RtlRegisterFeatureConfigurationChangeNotification
+      RtlQueryFeatureConfigurationChangeStamp
+      ExFreePoolWithTag
+      RtlUnregisterFeatureUsageProvider
+      RtlUnregisterFeatureConfigurationChangeNotification
+      IoCreateDriver
+      IoDeleteDriver
+      ZwSetSystemInformation
+      KeGetCurrentIrql
+      MmGetPhysicalAddress
+      ExFreeToNPagedLookasideList
+      ExAllocateFromNPagedLookasideList
+      ExReleaseFastMutex
+      KeReleaseSpinLock
+      ExAcquireFastMutex
+      KeAcquireSpinLockRaiseToDpc
+      ExInitializeNPagedLookasideList
+      ExDeleteNPagedLookasideList
+      KeInitializeSpinLock
+      KeInitializeEvent
+      HvlInvokeHypercall
+      KeQueryActiveProcessorCountEx
+      KeSetSystemGroupAffinityThread
+      InitializeSListHead
+      MmMapLockedPagesSpecifyCache
+      ExpInterlockedPushEntrySList
+      ExpInterlockedPopEntrySList
+      KeRevertToUserGroupAffinityThread
+      KfRaiseIrql
+      KeLowerIrql
+      KeAcquireSpinLockAtDpcLevel
+      KeReleaseSpinLockFromDpcLevel
+      RtlInitializeGenericTable
+      MmAllocatePagesForMdlEx
+      MmUnmapLockedPages
+      MmFreePagesFromMdl
+      RtlInsertElementGenericTable
+      RtlLookupElementGenericTable
+      RtlDeleteElementGenericTable
+      MmMapIoSpaceEx
+      MmUnmapIoSpace
+      KeQueryGroupAffinity
+      RtlInitializeBitMap
+      RtlTestBit
+      RtlSetBit
+      RtlClearAllBits
+      KeQueryMaximumProcessorCountEx
+      KeQueryHighestNodeNumber
+      KeQueryNodeActiveAffinity
+      KeGetProcessorIndexFromNumber
+      __C_specific_handler
+      KeGetProcessorNumberFromIndex
+      RtlGetVersion
